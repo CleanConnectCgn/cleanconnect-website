@@ -67,6 +67,7 @@ jobs:
             put -O $SFTP_DIR praxisreinigung-koeln.html;
             put -O $SFTP_DIR unterhaltsreinigung-koeln.html;
             put -O $SFTP_DIR treppenhausreinigung-koeln.html;
+            put -O $SFTP_DIR winterdienst-koeln.html;
             put -O $SFTP_DIR broschuere.html;
             put -O $SFTP_DIR angebot.html;
             put -O $SFTP_DIR CleanConnect_Broschuere.pdf;
@@ -99,5 +100,6 @@ jobs:
             rm -f $SFTP_DIR/images/praxis/teekueche-spuele-nachher.webp;
             rm -f $SFTP_DIR/standorte/unterhaltsreinigung-koeln.html;
             rm -f $SFTP_DIR/standorte/treppenhausreinigung-koeln.html;
+            rm -f $SFTP_DIR/standorte/winterdienst-koeln.html;
             rm -f $SFTP_DIR/images/img_00.png $SFTP_DIR/images/img_02.jpg $SFTP_DIR/images/img_02.webp $SFTP_DIR/images/img_09.jpg $SFTP_DIR/images/img_09.webp $SFTP_DIR/images/img_11.jpg $SFTP_DIR/images/img_11.webp $SFTP_DIR/images/img_15.png $SFTP_DIR/images/img-001.webp;
           "

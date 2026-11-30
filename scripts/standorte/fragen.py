@@ -137,7 +137,7 @@ FRAGEN = [
         ("Wird der Winterdienst dokumentiert, etwa für die Versicherung?",
          "Ja, bei jedem Einsatz dokumentieren wir Datum, Uhrzeit und Leistung. Kommt es zu einem Unfall, können Sie oder Ihre "
          "Versicherung so nachweisen, dass geräumt und gestreut wurde.",
-         ("standorte/winterdienst-koeln.html", "Winterdienst in Köln"), "mail"),
+         ("winterdienst-koeln.html", "Winterdienst in Köln"), "mail"),
     ]),
     ("Team und Vertrauen", [
         ("Arbeiten Sie mit Subunternehmern?",
