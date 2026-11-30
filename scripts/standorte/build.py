@@ -399,7 +399,7 @@ def seite(lk, ort, basis_css):
     a(f'  <h1>{e(l["name"])} in <em>{e(o["name"])}</em></h1>')
     a(f'  <p class="lead">{e(lead)}</p>')
     a(f"  {eco}")
-    a('  <div class="cta-row">\n    <a href="../#kontakt" class="btn btn-p">Kostenloses Angebot &rarr;</a>\n    <a href="tel:022195490625" class="btn btn-g">&#128222; 0221 95490625</a>\n  </div>')
+    a('  <div class="cta-row">\n    <a href="../#kontakt" class="btn btn-p">Kostenloses Angebot &rarr;</a>\n    <a href="tel:+4922195490625" class="btn btn-g">0221 95490625</a>\n  </div>')
     a('  <div class="facts">')
     a(f'    <div class="fact">{svg("ort")}<div><b>{e(fact_ort[0])}</b><span>{e(fact_ort[1])}</span></div></div>')
     a(f'    <div class="fact">{svg("euro")}<div><b>{e(preis_kurz)}</b><span>Anfahrt inklusive</span></div></div>')
@@ -580,7 +580,7 @@ def rechner_seite(basis_css, geaendert):
       "Unterhalts- und Büroreinigung, 38 € für Grundreinigung und 45 € für Glasreinigung. Das Ergebnis ist eine Schätzung, "
       "das verbindliche Angebot bekommen Sie nach einer kostenlosen Besichtigung oder anhand von Fotos.</p>")
     a(f'  <p class="rechner-fuss" style="margin:-14px 0 22px">Preisstand: {PREISSTAND[1]}</p>')
-    a('  <div class="cta-row">\n    <a href="./#kontakt" class="btn btn-p">Kostenloses Angebot &rarr;</a>\n    <a href="tel:022195490625" class="btn btn-g">&#128222; 0221 95490625</a>\n  </div>')
+    a('  <div class="cta-row">\n    <a href="./#kontakt" class="btn btn-p">Kostenloses Angebot &rarr;</a>\n    <a href="tel:+4922195490625" class="btn btn-g">0221 95490625</a>\n  </div>')
     a("</div>")
     a('<div class="wrap">')
     a(f'<section>\n  <div class="kurz">\n    <h2>Kurz gesagt</h2>\n    <p>{e(kurz)}</p>\n  </div>\n</section>')
@@ -611,7 +611,7 @@ def hero(kicker, h1, lead, stand=None):
              f"  <h1>{h1}</h1>", f'  <p class="lead">{lead}</p>']
     if stand:
         teile.append(f'  <p class="stand">{stand}</p>')
-    teile.append('  <div class="cta-row">\n    <a href="./#kontakt" class="btn btn-p">Kostenloses Angebot &rarr;</a>\n    <a href="tel:022195490625" class="btn btn-g">&#128222; 0221 95490625</a>\n  </div>')
+    teile.append('  <div class="cta-row">\n    <a href="./#kontakt" class="btn btn-p">Kostenloses Angebot &rarr;</a>\n    <a href="tel:+4922195490625" class="btn btn-g">0221 95490625</a>\n  </div>')
     teile.append("</div>")
     teile.append('<div class="wrap">')
     return teile
@@ -815,8 +815,8 @@ def vorher_nachher_seite(basis_css, geaendert):
     """vorher-nachher.html: alle Vorher/Nachher-Paare aus praxis.py, nach Leistung (06.11.2026)."""
     canonical = f"{BASE}/vorher-nachher.html"
     titel = "Vorher und nachher: Reinigung in Köln | Clean Connect"
-    meta = (f"{len(PRAXIS)} Vorher/Nachher-Beispiele aus unseren eigenen Einsätzen: Entrümpelung, Bauendreinigung, Grundreinigung, "
-            "Gastronomie, Glas, Sanitär und Fassade. Echte Fotos, keine Bilddatenbank.")
+    meta = (f"{len(PRAXIS)} Vorher/Nachher-Beispiele aus eigenen Einsätzen: Entrümpelung, Bauend-, Grund-, Glas- und "
+            "Sanitärreinigung. Echte Fotos, keine Bilddatenbank.")
     gruppen = {}
     for f in PRAXIS:
         gruppen.setdefault(f["leistung"], []).append(f)
@@ -857,8 +857,8 @@ def aktualisiere_hub(geaendert):
             f'      <a href="{("" if (lk, o) in AUSNAHMEN else "standorte/")}{url(lk, o).replace("../", "")}">{e(ORTE[o]["name"])}</a>'
             for o in ORT_REIHENFOLGE)
         karten.append(f'  <div class="hub-card">\n    <h2>{e(l["name"])}</h2>\n    <p>{e(l["kicker"])}</p>\n    <div class="hub-links">\n{links}\n    </div>\n  </div>')
-    neu = '<div class="wrap hub-grid">\n' + "\n".join(karten) + "\n</div>\n<footer>"
-    s, n = re.subn(r'<div class="wrap hub-grid">.*?</div>\s*</div>\s*<footer>', lambda m: neu, s, count=1, flags=re.S)
+    neu = '<div class="wrap hub-grid">\n' + "\n".join(karten) + "\n</div>\n</main>\n<footer>"
+    s, n = re.subn(r'<div class="wrap hub-grid">.*?</div>\s*</div>\s*(?:</main>\s*)?<footer>', lambda m: neu, s, count=1, flags=re.S)
     assert n == 1, "hub-grid nicht gefunden"
     s = re.sub(r"mit \S+ Leistungen in elf Städten", f"mit {len(LEISTUNG_REIHENFOLGE)} Leistungen in elf Städten", s)
     schreibe(p, s, geaendert)
