@@ -76,7 +76,7 @@ FRAGEN = [
          None, "mail"),
         ("Geht auch eine einmalige Reinigung ohne Vertrag?",
          "Ja, Glasreinigung, Grundreinigung und Bauendreinigung buchen Sie auch einmalig ohne Reinigungsvertrag. Der "
-         "Mindestauftrag liegt bei 150 € netto.",
+         "Mindestauftrag für einmalige Reinigungen liegt bei 150 € netto.",
          None, "mail"),
     ]),
     ("Ablauf im Alltag", [
@@ -131,9 +131,10 @@ FRAGEN = [
          "Mehrfamilienhäuser und Wohnanlagen, mit festem Ansprechpartner und dokumentierten Einsätzen.",
          None, "mail"),
         ("Bis wann muss in Köln Schnee geräumt sein?",
-         "Laut Kölner Satzung werktags bis 7 Uhr und an Sonn- und Feiertagen bis 9 Uhr, und zwar auf 1,5 Metern Breite. "
-         "Fällt nach 20 Uhr Schnee, reicht in der Regel der Einsatz am nächsten Morgen.",
-         ("blog/winterdienst-koeln-pflicht.html", "Winterdienst in Köln: Wer muss räumen?"), "suche"),
+         "Laut Kölner Straßenreinigungssatzung sofort nach jedem Schneefall, auf 1,50 Metern Breite. Fällt Schnee nach "
+         "20 Uhr oder entsteht danach Glätte, muss bis 7 Uhr am nächsten Morgen geräumt und gestreut sein, an Sonn- und "
+         "Feiertagen bis 9 Uhr.",
+         ("winterdienst-koeln.html#uhrzeit", "Uhrzeit-Check Winterdienst Köln"), "suche"),
         ("Wird der Winterdienst dokumentiert, etwa für die Versicherung?",
          "Ja, bei jedem Einsatz dokumentieren wir Datum, Uhrzeit und Leistung. Kommt es zu einem Unfall, können Sie oder Ihre "
          "Versicherung so nachweisen, dass geräumt und gestreut wurde.",
