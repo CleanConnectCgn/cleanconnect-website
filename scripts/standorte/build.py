@@ -46,6 +46,20 @@ AUSNAHMEN = {("bueroreinigung", "koeln"): "../bueroreinigung-koeln.html",
 
 e = html.escape
 
+# Umland-Seiten verweisen oben auf die Köln-Hauptseite derselben Leistung (seit 01.12.2026)
+HAUPTSEITE_HINWEIS = {
+    "unterhaltsreinigung": "Dort stellen Sie Ihr Leistungsverzeichnis selbst zusammen und sehen sofort, was es ungefähr kostet. Stundensatz und Ablauf sind {in} dieselben.",
+    "bueroreinigung": "Dort zeichnen Sie Ihr Büro als Grundriss und sehen Reinigungszeit und Kosten. Stundensatz und Ablauf sind {in} dieselben.",
+    "treppenhausreinigung": "Dort berechnen Sie die Pauschale für Ihr Treppenhaus und die Umlage je Wohnung. Pauschale und Ablauf sind {in} dieselben.",
+    "winterdienst": "Dort sehen Sie, wie Bereitschaft und Einsätze aufgebaut sind und wie wir jeden Einsatz nachweisen. {In} gilt die Satzung Ihrer eigenen Stadt, mehr dazu weiter unten.",
+}
+CSS_HAUPTSEITE = """
+.hauptseite{border:1px solid var(--br2);border-left:3px solid var(--teal);border-radius:12px;padding:16px 20px;background:var(--s1)}
+.hauptseite span{font-size:11.5px;color:var(--teal);text-transform:uppercase;letter-spacing:.08em;font-weight:600}
+.hauptseite p{font-size:14.5px;color:var(--mu2);margin-top:6px;line-height:1.65}
+.hauptseite a{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+"""
+
 
 def km(a, b):
     r = 6371
@@ -376,7 +390,8 @@ def seite(lk, ort, basis_css):
     a('<link rel="icon" type="image/x-icon" href="../favicon.ico">\n<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">\n<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">')
     a('<script type="application/ld+json">\n' + json.dumps(schema, ensure_ascii=False, indent=1) + "\n</script>")
     a('<link rel="preload" href="../fonts/inter-400-latin.woff2" as="font" type="font/woff2" crossorigin>\n<link rel="preload" href="../fonts/plus-jakarta-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>\n<link rel="stylesheet" href="../fonts.css">')
-    a("<style>\n" + basis_css + CSS_EXTRA + "</style>\n</head>\n<body>")
+    hinweis = HAUPTSEITE_HINWEIS.get(lk) if ort != "koeln" and (lk, "koeln") in AUSNAHMEN else None
+    a("<style>\n" + basis_css + CSS_EXTRA + (CSS_HAUPTSEITE if hinweis else "") + "</style>\n</head>\n<body>")
     a('<a href="#main" class="skip-link">Zum Inhalt springen</a>')
     a('<nav aria-label="Hauptnavigation">\n  <a href="../"><img src="../images/clean-connect-logo-96.webp" alt="Clean Connect Logo" width="96" height="96"></a>\n  <a class="back" href="../standorte.html">&larr; Alle Leistungen &amp; Standorte</a>\n</nav>')
     a('<main id="main">\n<div class="wrap hero">')
@@ -391,6 +406,9 @@ def seite(lk, ort, basis_css):
     a(f'    <div class="fact">{svg("uhr")}<div><b>Rückmeldung in 24 Std.</b><span>Besichtigung kostenlos</span></div></div>')
     a("  </div>\n</div>")
     a('<div class="wrap">')
+    if hinweis:
+        text = hinweis.format(**{"in": o["in"], "In": o["in"][:1].upper() + o["in"][1:]})
+        a(f'<section>\n  <div class="hauptseite"><span>Ausführlich auf unserer Köln-Seite</span>\n    <p><a href="{AUSNAHMEN[(lk, "koeln")]}">{e(l["name"])} Köln</a>: {e(text)}</p>\n  </div>\n</section>')
     if fk.get("kurz"):
         a(f'<section>\n  <div class="kurz">\n    <h2>Kurz gesagt</h2>\n    <p>{e(fk["kurz"])}</p>\n  </div>\n</section>')
     if fk.get("praxis"):
