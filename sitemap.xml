@@ -58,6 +58,13 @@
     <image:image><image:loc>https://cleanconnect.de/images/treppenhausreinigung-wohnanlage-koeln.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://cleanconnect.de/winterdienst-koeln.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/clean-connect-mitarbeiterin-firmenfahrzeug-koeln.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://cleanconnect.de/preise.html</loc>
     <lastmod>2026-11-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -620,13 +627,6 @@
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-bueroflur-nachher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-teppichboden-buero-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-teppichboden-buero-nachher.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://cleanconnect.de/standorte/winterdienst-koeln.html</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/clean-connect-mitarbeiterin-firmenfahrzeug-koeln.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/winterdienst-leverkusen.html</loc>

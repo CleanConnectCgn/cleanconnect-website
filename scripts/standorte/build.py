@@ -41,7 +41,8 @@ OUT = os.path.join(ROOT, "standorte")
 BASE = "https://cleanconnect.de"
 AUSNAHMEN = {("bueroreinigung", "koeln"): "../bueroreinigung-koeln.html",
              ("unterhaltsreinigung", "koeln"): "../unterhaltsreinigung-koeln.html",  # Köln-Hauptseite seit 30.11.2026
-             ("treppenhausreinigung", "koeln"): "../treppenhausreinigung-koeln.html"}
+             ("treppenhausreinigung", "koeln"): "../treppenhausreinigung-koeln.html",
+             ("winterdienst", "koeln"): "../winterdienst-koeln.html"}
 
 e = html.escape
 
