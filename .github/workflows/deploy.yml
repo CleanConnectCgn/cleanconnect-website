@@ -65,6 +65,7 @@ jobs:
             put -O $SFTP_DIR 404.html;
             put -O $SFTP_DIR bueroreinigung-koeln.html;
             put -O $SFTP_DIR praxisreinigung-koeln.html;
+            put -O $SFTP_DIR unterhaltsreinigung-koeln.html;
             put -O $SFTP_DIR broschuere.html;
             put -O $SFTP_DIR angebot.html;
             put -O $SFTP_DIR CleanConnect_Broschuere.pdf;
@@ -95,5 +96,6 @@ jobs:
             rm -f $SFTP_DIR/images/praxis/cafe-boden-nasssauger.webp $SFTP_DIR/images/praxis/fassade-klinker-vorher.webp $SFTP_DIR/images/praxis/fassade-klinker-nachher.webp $SFTP_DIR/images/praxis/fenster-vorher.webp $SFTP_DIR/images/praxis/fenster-nachher.webp $SFTP_DIR/images/praxis/glasdach-vorher.webp;
             rm -f $SFTP_DIR/images/praxis/glasdach-nachher.webp $SFTP_DIR/images/praxis/kueche-fliesenboden-vorher.webp $SFTP_DIR/images/praxis/kueche-fliesenboden-nachher.webp $SFTP_DIR/images/praxis/sanitaer-wc-vorher.webp $SFTP_DIR/images/praxis/sanitaer-wc-nachher.webp $SFTP_DIR/images/praxis/teekueche-spuele-vorher.webp;
             rm -f $SFTP_DIR/images/praxis/teekueche-spuele-nachher.webp;
+            rm -f $SFTP_DIR/standorte/unterhaltsreinigung-koeln.html;
             rm -f $SFTP_DIR/images/img_00.png $SFTP_DIR/images/img_02.jpg $SFTP_DIR/images/img_02.webp $SFTP_DIR/images/img_09.jpg $SFTP_DIR/images/img_09.webp $SFTP_DIR/images/img_11.jpg $SFTP_DIR/images/img_11.webp $SFTP_DIR/images/img_15.png $SFTP_DIR/images/img-001.webp;
           "

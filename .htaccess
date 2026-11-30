@@ -25,7 +25,9 @@ RewriteRule ^$ /cleanconnect/ [L,R=301]
 # Im Web-Verzeichnis liegt eine eigene .htaccess mit RewriteEngine, die die Rewrite-Regeln
 # dieser Datei verdraengt. Redirect-Regeln werden dagegen zusammengefuehrt (live geprueft 04.11.2026).
 # Neue Seiten hier ergaenzen, sonst liefert IONOS (mod_speling) "300 Multiple Choices".
-RedirectMatch 301 ^/(preise|rechner|standorte|impressum|datenschutz|agb|widerruf|angebot|broschuere|bueroreinigung-koeln|praxisreinigung-koeln|fragen|preisspiegel|team|vorher-nachher)/?$ /$1.html
+# Köln-Hauptseiten ersetzen die Vorlagenseiten (30.11.2026)
+RedirectMatch 301 ^/standorte/unterhaltsreinigung-koeln(\.html)?/?$ /unterhaltsreinigung-koeln.html
+RedirectMatch 301 ^/(preise|rechner|standorte|impressum|datenschutz|agb|widerruf|angebot|broschuere|bueroreinigung-koeln|praxisreinigung-koeln|unterhaltsreinigung-koeln|fragen|preisspiegel|team|vorher-nachher)/?$ /$1.html
 RedirectMatch 301 ^/(standorte|blog)/([a-z0-9-]+)$ /$1/$2.html
 # Alte Bildnamen auf sprechende Namen (09.11.2026), damit Google-Bilder und alte Links weiter funktionieren
 RedirectMatch 301 ^/images/img_01(-560)?\.(webp|jpg)$ /images/showroom-reinigung-harley-davidson-koeln$1.$2
