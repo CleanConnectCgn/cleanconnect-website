@@ -15,6 +15,9 @@ import sys
 from pathlib import Path
 from xml.sax.saxutils import escape
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from statistik import einbauen as einbauen_statistik  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 DRAFTS_DIR = ROOT / "content" / "blog-drafts"
 PUBLIC_DIR = ROOT / "blog"
@@ -113,6 +116,7 @@ def publish(due, today):
             print(f"[skip] {path.name}: enthaelt noch Platzhalter ({leftover.group(0)}...)")
             continue
         text = finalize_article(text, path.stem, parse_date(fields["publish_date"]))
+        text = einbauen_statistik(text, "blog/" + dest.name)
         dest.write_text(text, encoding="utf-8")
         path.unlink()
         published.append((dest, fields))
