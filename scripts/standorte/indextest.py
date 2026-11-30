@@ -23,6 +23,8 @@ Stoerfaktoren waehrend des Tests (beim Auswerten beachten):
   "4,9 von 5 aus 31 Google-Bewertungen", die Entruempelungsseiten zwei neue Vorher/Nachher-Faelle.
 - Dez. 2026: neue Koeln-Hauptseiten (zuerst praxisreinigung-koeln.html), spaeter Weiterleitung der
   Koeln-Vorlagenseiten auf diese Hauptseiten. Koeln-Seiten bei der Auswertung getrennt betrachten.
+- 01.12.2026: alle Umland-Seiten fuer Unterhalts-, Buero-, Treppenhausreinigung und Winterdienst
+  (Test- und Kontrollgruppe gleichermassen) bekommen oben einen Link auf die Koeln-Hauptseite.
 """
 
 TESTGRUPPE = {
