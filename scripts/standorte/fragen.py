@@ -12,6 +12,7 @@ stehen. Neue Fragen hier eintragen und build.py laufen lassen.
 STAND = ("2026-11-04", "November 2026")
 
 # (Gruppe, [(Frage, Antwort, (Link, Linktext) oder None, Quelle)])
+import bewertungen as BEW  # noqa: E402
 FRAGEN = [
     ("Kosten und Preise", [
         ("Was kostet eine Reinigungsfirma pro Stunde in Köln?",
@@ -151,9 +152,8 @@ FRAGEN = [
          "Ansprechpartner im Büro betreut die Kunden und schreibt die Angebote. Dazu kommen mehr als 20 feste Mitarbeitende.",
          ("team.html", "Unser Team"), "mail"),
         ("Wie wird Clean Connect bewertet?",
-         "Bei Google haben wir 27 Bewertungen, 26 mit fünf Sternen und eine mit vier, im Schnitt 4,96 von 5 "
-         "(Stand November 2026).",
-         ("https://www.google.com/maps?cid=6656574569178855580", "Bewertungen bei Google"), "ki"),
+         BEW.SATZ,
+         (BEW.PROFIL, "Bewertungen bei Google"), "ki"),
         ("Woran erkenne ich eine gute Reinigungsfirma?",
          "Fragen Sie nach einem festen Ansprechpartner, festem Personal und fest angestellten Mitarbeitenden ohne "
          "Subunternehmer. Ein gutes Angebot hat ein Leistungsverzeichnis, und eine Probereinigung zeigt die Qualität, "

@@ -22,6 +22,22 @@ Felder je Fall:
 """
 
 PRAXIS = [
+    # Entrümpelung einer stark vermüllten Wohnung, Fotos vom 28.11.2026 (WhatsApp). Zugeschnitten, damit keine Personen
+    # und kein Spiegelbild zu sehen sind; Ort bleibt leer, damit die Wohnung nicht zuzuordnen ist.
+    {"titel": "Bad in einer vermüllten Wohnung", "objekt": "Badezimmer in einer Wohnung", "leistung": "Entrümpelung",
+     "leistungen": ["entruempelung"], "ort": None, "seit": None,
+     "aufgabe": "Kleidung, Müll und Flaschen auf dem Boden, Toilette und Fliesen stark verschmutzt.",
+     "ergebnis": "Bad geräumt, Abfall entsorgt, Toilette, Waschbecken und Boden gründlich gereinigt.",
+     "vorher": "entruempelung-wohnung-bad-vorher.webp", "nachher": "entruempelung-wohnung-bad-nachher.webp", "format": "hoch",
+     "bildtext": "Badezimmer mit Waschbecken und Wand-WC, vorher Boden voller Kleidung, Müll und Verschmutzungen, nachher leer und sauber"},
+    {"titel": "Wohnzimmer voller Flaschen und Müll", "objekt": "Wohnbereich in derselben Wohnung", "leistung": "Entrümpelung",
+     "leistungen": ["entruempelung"], "ort": None, "seit": None,
+     "aufgabe": "Leere Flaschen, Müllsäcke und Verpackungen auf Boden, Sofa und Tisch.",
+     "ergebnis": "Flaschen und Müll geräumt und entsorgt, Laminat gereinigt. Die Nachher-Fotos zeigen den geräumten Wohnbereich und den Flur derselben Wohnung, nicht genau denselben Blickwinkel.",
+     "bilder": [("entruempelung-wohnung-wohnzimmer-vorher.webp", "vorher"), ("entruempelung-wohnung-wohnzimmer-nachher.webp", "nachher"),
+                ("entruempelung-wohnung-flur-nachher.webp", "nachher")],
+     "format": "hoch",
+     "bildtext": "Wohnung mit Laminatboden, vorher voller Flaschen und Müll, nachher geräumt und gereinigt"},
     # Mitarbeitende auf den Fotos haben eingewilligt (laut Julian 06.11.2026, AV und Datenschutzerklärung unterschrieben)
     {"titel": "Grundreinigung im Café", "objekt": "Gastraum eines Cafés mit Boden in Betonoptik", "leistung": "Grundreinigung",
      "leistungen": ["grundreinigung"], "ort": None, "seit": None,
