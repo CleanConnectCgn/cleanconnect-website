@@ -29,7 +29,7 @@ FRAGEN = [
          "Für ein Treppenhaus berechnen wir eine feste Monatspauschale von 120 bis 300 € netto. Ein Treppenhaus mit vier "
          "Etagen, wöchentlich gereinigt, liegt bei rund 195 € netto im Monat. Wo Ihr Haus in der Spanne liegt, hängt "
          "von Etagen, Parteien und Rhythmus ab.",
-         ("standorte/treppenhausreinigung-koeln.html", "Treppenhausreinigung in Köln"), "suche"),
+         ("treppenhausreinigung-koeln.html", "Treppenhausreinigung in Köln"), "suche"),
         ("Was kostet Gebäudereinigung pro Quadratmeter?",
          "Wir rechnen nicht pro Quadratmeter, sondern nach Zeit. Unser Rechner geht bei Büros von rund 180 m² pro Stunde aus, "
          "bei Praxen von rund 120 m². Ein Büro mit 200 m² braucht also etwa eine Stunde pro Einsatz, das sind 32 € netto.",

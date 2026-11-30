@@ -40,7 +40,8 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 OUT = os.path.join(ROOT, "standorte")
 BASE = "https://cleanconnect.de"
 AUSNAHMEN = {("bueroreinigung", "koeln"): "../bueroreinigung-koeln.html",
-             ("unterhaltsreinigung", "koeln"): "../unterhaltsreinigung-koeln.html"}  # Köln-Hauptseite seit 30.11.2026
+             ("unterhaltsreinigung", "koeln"): "../unterhaltsreinigung-koeln.html",  # Köln-Hauptseite seit 30.11.2026
+             ("treppenhausreinigung", "koeln"): "../treppenhausreinigung-koeln.html"}
 
 e = html.escape
 
