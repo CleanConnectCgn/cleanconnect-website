@@ -67,8 +67,8 @@ FRAGEN = [
          "Das Datum steht im Angebot, meist sind es vier bis sechs Wochen.",
          None, "mail"),
         ("Gibt es eine Mindestlaufzeit?",
-         "Nein. Die Kündigungsfrist steht im Vertrag, meist sind es drei Monate zum Monatsende. Wir wollen durch Leistung "
-         "überzeugen, nicht durch eine lange Bindung.",
+         "Nicht zwingend. Üblich ist eine Kündigungsfrist von drei Monaten zum Monatsende. Auf Wunsch geht es auch ohne "
+         "Mindestlaufzeit oder mit längerer Laufzeit, das wirkt sich leicht auf den Preis aus.",
          None, "mail"),
         ("Kann man mit 14-täglich anfangen und später erhöhen?",
          "Ja. Viele Kunden starten mit einem Rhythmus und passen ihn nach den ersten Wochen an. Mehr oder weniger Termine "
