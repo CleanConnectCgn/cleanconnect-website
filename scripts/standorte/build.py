@@ -32,6 +32,8 @@ from ratgeber import RATGEBER  # noqa: E402
 from fragen import FRAGEN, STAND as FRAGEN_STAND  # noqa: E402
 from praxis import PRAXIS  # noqa: E402
 import bewertungen as BEW  # noqa: E402
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
+from statistik import einbauen as statistik_einbauen  # noqa: E402
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 OUT = os.path.join(ROOT, "standorte")
@@ -842,6 +844,8 @@ def aktualisiere_hub(geaendert):
 
 def schreibe(pfad, inhalt, geaendert):
     """Datei nur bei echter Aenderung schreiben und sie dann fuer lastmod vormerken."""
+    if pfad.endswith(".html"):
+        inhalt = statistik_einbauen(inhalt, os.path.relpath(pfad, ROOT))
     if os.path.exists(pfad) and open(pfad, encoding="utf-8").read() == inhalt:
         return
     open(pfad, "w", encoding="utf-8").write(inhalt)
