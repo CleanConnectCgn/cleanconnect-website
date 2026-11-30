@@ -16,6 +16,11 @@ Ausgangswerte 25.11.2026 (Search Console):
 
 Auswerten ab ca. 07.01.2027 (6 Wochen): dieselben Werte erneut ablesen.
 Zurueckdrehen: TESTGRUPPE leeren, build.py laufen lassen, deployen.
+
+Stoerfaktoren waehrend des Tests (beim Auswerten beachten):
+- 10.-24.11.2026 Google Core Update (vor dem Teststart, Startseite fiel bei Koeln-Begriffen von Pos. ~15 auf ~27).
+- 30.11.2026 (PR hebel-bewertungen): alle Standortseiten bekommen in der Angebotsbox den Hinweis
+  "4,9 von 5 aus 31 Google-Bewertungen", die Entruempelungsseiten zwei neue Vorher/Nachher-Faelle.
 """
 
 TESTGRUPPE = {

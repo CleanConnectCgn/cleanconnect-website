@@ -31,6 +31,7 @@ from bilder import BILDER  # noqa: E402
 from ratgeber import RATGEBER  # noqa: E402
 from fragen import FRAGEN, STAND as FRAGEN_STAND  # noqa: E402
 from praxis import PRAXIS  # noqa: E402
+import bewertungen as BEW  # noqa: E402
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 OUT = os.path.join(ROOT, "standorte")
@@ -437,7 +438,8 @@ def seite(lk, ort, basis_css):
         for slug, t in artikel:
             a(f'    <a href="../blog/{slug}.html">{e(t)}</a>')
         a("  </div>\n</section>")
-    a(f'<section>\n  <div class="cta-box">\n    <h2>Angebot für {e(l["name"])} {e(o["in"])} anfordern</h2>\n    <p>Eine kurze Nachricht mit Objekt und Anliegen genügt, Sie bekommen innerhalb von 24 Stunden eine Rückmeldung.</p>\n    <a href="../#kontakt" class="btn btn-p">Kostenloses Angebot &rarr;</a>\n  </div>\n</section>')
+    a(f'<section>\n  <div class="cta-box">\n    <h2>Angebot für {e(l["name"])} {e(o["in"])} anfordern</h2>\n    <p>Eine kurze Nachricht mit Objekt und Anliegen genügt, Sie bekommen innerhalb von 24 Stunden eine Rückmeldung.</p>\n    <a href="../#kontakt" class="btn btn-p">Kostenloses Angebot &rarr;</a>\n'
+      f'    <p class="g-badge"><span class="g-sterne" aria-hidden="true">★★★★★</span> {BEW.SCHNITT} von 5 aus <a href="{BEW.PROFIL}">{BEW.ANZAHL} Google-Bewertungen</a></p>\n  </div>\n</section>')
     a("</div>\n</main>")
     a('<footer>\n  <a href="../">Clean Connect Gebäudereinigung UG</a> &middot;\n  <a href="../impressum.html">Impressum</a> &middot;\n  <a href="../datenschutz.html">Datenschutz</a> &middot;\n  <a href="../agb.html">AGB</a> &middot;\n  <a href="../widerruf.html">Widerruf</a>\n  <div style="margin-top:8px">&copy; 2026 Clean Connect Gebäudereinigung UG</div>\n  <div style="margin-top:8px">Forststraße 33, 51107 Köln &middot; <a href="tel:+4922195490625">0221 95490625</a> &middot; Mo–Fr 8–18 Uhr, Sa 8–16 Uhr</div>\n</footer>')
     a('<script src="../maps-consent.js" defer></script>\n<script src="rechner.js" defer></script>\n</body>\n</html>\n')
@@ -777,8 +779,8 @@ def team_seite(basis_css, geaendert):
     a('<section class="text">\n  <h2>Standort, Kunden und Engagement</h2>')
     a('  <p>Unser Büro und Lager liegen in der <strong>Forststraße 33, 51107 Köln</strong> (Rath/Heumar). Firmensitz laut '
       '<a href="impressum.html">Impressum</a> ist die Berliner Straße 957 in Köln, eingetragen beim Amtsgericht Köln unter HRB 119725.</p>')
-    a(f'  <p>Zu unseren Kunden zählen {e(", ".join(REFERENZEN[:-1]))} und {e(REFERENZEN[-1])}. Bei Google haben wir 27 Bewertungen, '
-      'im Schnitt 4,96 von 5 Sternen (Stand November 2026, <a href="https://www.google.com/maps?cid=6656574569178855580">Google-Profil</a>).</p>')
+    a(f'  <p>Zu unseren Kunden zählen {e(", ".join(REFERENZEN[:-1]))} und {e(REFERENZEN[-1])}. {e(BEW.SATZ[:-1])}, '
+      f'<a href="{BEW.PROFIL}">Google-Profil</a>).</p>')
     a('  <p>Wir unterstützen den Jugendfußball beim RSV Rath/Heumar 1920 e.V.</p>\n</section>')
     a(cta_box().replace("Ihre Frage war nicht dabei?", "Lernen Sie uns kennen"))
     teile += fuss()
@@ -789,7 +791,7 @@ def vorher_nachher_seite(basis_css, geaendert):
     """vorher-nachher.html: alle Vorher/Nachher-Paare aus praxis.py, nach Leistung (06.11.2026)."""
     canonical = f"{BASE}/vorher-nachher.html"
     titel = "Vorher und nachher: Reinigung in Köln | Clean Connect"
-    meta = (f"{len(PRAXIS)} Vorher/Nachher-Beispiele aus unseren eigenen Einsätzen: Bauendreinigung, Grundreinigung, "
+    meta = (f"{len(PRAXIS)} Vorher/Nachher-Beispiele aus unseren eigenen Einsätzen: Entrümpelung, Bauendreinigung, Grundreinigung, "
             "Gastronomie, Glas, Sanitär und Fassade. Echte Fotos, keine Bilddatenbank.")
     gruppen = {}
     for f in PRAXIS:
