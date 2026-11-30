@@ -13,6 +13,7 @@ Dazu kommen ein Rechner je Leistung und ortsbezogene FAQ.
 
 Ausnahme: Buero-Reinigung Koeln hat mit /bueroreinigung-koeln.html bereits eine
 eigene, ausgearbeitete Seite - dafuer wird keine Standortseite erzeugt.
+Seit 30.11.2026 ebenso Unterhaltsreinigung Koeln (/unterhaltsreinigung-koeln.html).
 """
 import html
 import json
@@ -38,7 +39,8 @@ from statistik import einbauen as statistik_einbauen  # noqa: E402
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 OUT = os.path.join(ROOT, "standorte")
 BASE = "https://cleanconnect.de"
-AUSNAHMEN = {("bueroreinigung", "koeln"): "../bueroreinigung-koeln.html"}
+AUSNAHMEN = {("bueroreinigung", "koeln"): "../bueroreinigung-koeln.html",
+             ("unterhaltsreinigung", "koeln"): "../unterhaltsreinigung-koeln.html"}  # Köln-Hauptseite seit 30.11.2026
 
 e = html.escape
 
