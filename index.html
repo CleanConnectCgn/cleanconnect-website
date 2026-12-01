@@ -313,6 +313,13 @@ nav.s{background:rgba(17,17,17,.93);backdrop-filter:blur(20px);-webkit-backdrop-
 .faq-item[open] summary::after{transform:rotate(45deg)}
 .faq-item p{padding:0 4px 18px;color:var(--mu2);line-height:1.7;font-size:14px}
 .faq-item summary::-webkit-details-marker{display:none}
+.ratgeber{margin-top:40px;padding-top:28px;border-top:1px solid var(--br)}
+.ratgeber h3{font-family:'Plus Jakarta Sans',sans-serif;font-size:17px;font-weight:700;color:var(--tx);margin-bottom:10px}
+.ratgeber ul{list-style:none;padding:0;margin:0 0 18px;display:grid}
+@media(min-width:680px){.ratgeber ul{grid-template-columns:1fr 1fr;column-gap:32px}}
+.ratgeber li a{display:block;padding:11px 0;color:var(--mu2);text-decoration:none;font-size:14px;line-height:1.5;border-bottom:1px solid var(--br)}
+.ratgeber li a:hover,.ratgeber li a:focus-visible{color:var(--teal)}
+.ratgeber-alle{color:var(--teal);font-weight:600;font-size:14px;text-decoration:none}
 
 /* BENTO Lucide icon styling */
 .bento{display:grid;grid-template-columns:1fr 1fr;gap:2px;margin-top:32px}
@@ -1447,6 +1454,21 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
         <p>Wir reinigen in ganz Köln und im Umland. Dazu zählen alle Kölner Stadtteile wie Flittard, Stammheim, Mülheim, Buchheim, Holweide, Dellbrück, Dünnwald, Höhenhaus, Nippes, Ehrenfeld, Lindenthal, Sülz, Deutz, Kalk, Porz, Rodenkirchen und die Innenstadt. Im Umland sind wir unter anderem in Leverkusen, Bergisch Gladbach, Bergheim, Pulheim, Frechen, Hürth, Wesseling, Brühl, Dormagen, Rösrath, Troisdorf, Langenfeld, Kerpen, Bornheim und Monheim am Rhein im Einsatz. Für größere Objekte übernehmen wir auf Anfrage auch Aufträge darüber hinaus, etwa in Wuppertal, Bonn und Aachen.</p>
       </details>
       <p style="margin-top:18px;font-size:14px"><a href="fragen.html" style="color:var(--teal);font-weight:600">Alle Fragen und Antworten &rarr;</a></p>
+
+<!-- RATGEBER_START -->
+<div class="ratgeber fu">
+  <h3>Ratgeber</h3>
+  <ul>
+    <li><a href="blog/reinigungskraft-oder-reinigungsfirma.html">Reinigungsdienst fürs Büro: eigene Kraft oder externe Firma?</a></li>
+    <li><a href="blog/reinigungsdienst-hausverwaltung.html">Hausverwaltung: Einen Reinigungsdienst für mehrere Objekte wählen</a></li>
+    <li><a href="blog/bueroreinigung-uhrzeit.html">Büroreinigung vor Arbeitsbeginn oder nach Feierabend?</a></li>
+    <li><a href="blog/winterdienst-koeln-pflicht.html">Winterdienst in Köln: Wer muss räumen und streuen?</a></li>
+    <li><a href="blog/angebote-reinigungsfirma-vergleichen.html">Angebote von Reinigungsfirmen vergleichen: Darauf kommt es an</a></li>
+    <li><a href="blog/reinigungsfirma-wechseln.html">Reinigungsfirma wechseln: So klappt der Übergang</a></li>
+  </ul>
+  <a class="ratgeber-alle" href="blog/index.html">Alle Ratgeber-Artikel &rarr;</a>
+</div>
+<!-- RATGEBER_ENDE -->
 
     </div>
   </div>
