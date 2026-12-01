@@ -599,6 +599,7 @@ footer{background:var(--bg);border-top:1px solid var(--br);padding:28px var(--gu
       var res = await fetch(FORMULAR.ENDPUNKT, {method:'POST', body:fd, headers:{'Accept':'application/json'}});
       var data = await res.json();
       if(!data.success) throw new Error(data.message || 'Fehler');
+      if (window.ccZaehle) window.ccZaehle('Formular', {formular: 'angebot'});
       form.querySelectorAll('input:not([type=hidden]):not([type=checkbox]), textarea, select').forEach(function(el){ el.value = ''; el.removeAttribute('aria-invalid'); });
       show('ok', '<strong>Vielen Dank, Ihre Anfrage ist bei uns eingegangen.</strong><br>Wir melden uns innerhalb von 24 Stunden bei Ihnen.');
     }catch(err){

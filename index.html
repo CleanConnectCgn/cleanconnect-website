@@ -1471,6 +1471,7 @@ document.getElementById('contactForm').addEventListener('submit', async function
     const data = await response.json();
     if(data.success){
       successEl.style.display = 'block';
+      if (window.ccZaehle) window.ccZaehle('Formular', {formular: 'startseite'});
       form.reset();
       btn.textContent = 'Angebot anfordern &#8594;'.replace('&#8594;','→');
     } else {
