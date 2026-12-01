@@ -168,7 +168,7 @@ def render(ort):
         f'<h1>{i["h1"]}</h1><p class="unter">{e(i["einstieg"])}</p>'
         '<div class="knoepfe"><a class="knopf knopf-haupt" href="#front">Zeit und Preis für Ihre Fenster</a>'
         '<a class="knopf" href="tel:+4922195490625">0221 95490625</a></div>'
-        f'<p class="eck"><span><b>45 €</b> netto pro Stunde</span><span><b>150 €</b> Mindestauftrag</span><span><b>auch einmalig</b> ohne Vertrag</span>'
+        f'<p class="eck"><span><b>45 €</b> netto pro Stunde, Anfahrt inklusive</span><span><b>150 €</b> Mindestauftrag</span><span><b>auch einmalig</b> ohne Vertrag</span>'
         f'<span><b>{"0" if ort == "koeln" else d} km</b> {"bis zu uns" if ort != "koeln" else "Heimatstandort"}</span></p></div></section>',
         # Fensterfront
         f'<section class="front" id="front" aria-labelledby="front-titel"><div class="huelle"><div class="front-raster">'

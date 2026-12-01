@@ -207,7 +207,7 @@ def render(ort):
         '<div class="knoepfe"><a class="knopf knopf-haupt" href="#belag">Belag wählen, Aufwand sehen</a>'
         '<a class="knopf" href="tel:+4922195490625">0221 95490625</a></div></div>'
         '<aside class="kenn" aria-label="Eckdaten"><dl>'
-        '<div><dt>Stundensatz</dt><dd>38 € netto</dd></div>'
+        '<div><dt>Stundensatz</dt><dd>38 € netto, Anfahrt inklusive</dd></div>'
         '<div><dt>Mindestauftrag</dt><dd>150 € netto</dd></div>'
         '<div><dt>Einpflege mit Schutzfilm</dt><dd>nicht im Preis</dd></div>'
         f'<div><dt>Weg zu Ihnen</dt><dd>{e(weg)}</dd></div></dl></aside></div></section>',

@@ -29,7 +29,8 @@ Messbare Ziele je Leistung (Prüfskript `pruefe_umland.py`):
 
 **Fakten (nicht abweichen):**
 - Unterhalts-/Büroreinigung 32 € netto/Std., Anfahrt eingerechnet, **mind. 300 € netto im Monat** je Objekt
-- Grundreinigung 38 €, Glasreinigung 45 €, Hausmeisterservice 45 € netto/Std.; Grund/Glas mind. 150 € je Auftrag
+- Grundreinigung 38 €, Glasreinigung 45 €, Hausmeisterservice 45 € netto/Std.; Grund/Glas mind. 150 € je Auftrag; Anfahrt ist in allen Angeboten inklusive (wird einkalkuliert, keine eigene Position) – bestätigt 01.12.
+- Fassade: Waschwasser wird standardmäßig nicht aufgefangen; auf Wunsch möglich, deutlich teurer – bestätigt 01.12.
 - Treppenhaus 120–300 € netto im Monat je Treppenhaus
 - **Winterdienst: keine Preise**, auch keine Beispiele in Euro (nur Bußgelder aus Satzungen)
 - Bauend, PV, Entrümpelung, Fassade, Teppich, Polster: Angebot nach Besichtigung/Fotos, **keine erfundenen Preise**
