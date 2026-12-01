@@ -13,6 +13,9 @@ from inhalte.entruempelung import INHALT
 LK = "entruempelung"
 pruefe_inhalt(LK, INHALT)
 
+NEUTRAL = {"bergisch-gladbach", "frechen", "huerth", "pulheim", "bruehl", "wesseling", "bergheim"}
+NEUTRAL_TEXT = "Sperrmüll aus Haushalten wird kommunal abgeholt. Termin und Menge erfahren Sie bei Ihrem Entsorger."
+
 FUELL = {0.4: "locker", 0.7: "normal möbliert", 1.0: "sehr voll"}
 
 
@@ -148,9 +151,9 @@ SKRIPT = r"""
       el(svg, 'path', {d: 'M' + (x + 8) + ' ' + (y + bh) + 'v8M' + (x + bw - 8) + ' ' + (y + bh) + 'v8', stroke: '#352d27', 'stroke-width': 3});
     }
     var t = el(svg, 'text', {x: 10, y: H - 8, 'font-size': 13, fill: '#645c54', 'font-family': 'Inter, sans-serif'});
-    t.textContent = (rund === 0 ? 'nichts angegeben' : fmt(rund) + ' m³ auf ' + c + (c === 1 ? ' Container' : ' Container')) + (c > 8 ? ' · Bild zeigt 8' : '');
+    t.textContent = (rund === 0 ? 'nichts angegeben' : fmt(rund) + ' m³, etwa ' + c + ' × 7 m³') + (c > 8 ? ' · Bild zeigt 8' : '');
     svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
-    svg.setAttribute('aria-label', 'Skizze: ' + c + (c === 1 ? ' Container' : ' Container') + ' zu 7 m³');
+    svg.setAttribute('aria-label', 'Skizze: Volumen als ' + c + ' × 7 m³');
   }
   f.addEventListener('input', rechne); f.addEventListener('change', rechne);
   f.addEventListener('click', function (ev) {
@@ -189,7 +192,7 @@ def render(ort):
         '<ul class="zettel"><li><b>Festpreis</b>nach der Besichtigung</li>'
         f'<li><b>Besenrein</b>auf Wunsch grundgereinigt</li><li><b>{"Heimatstandort" if ort == "koeln" else str(d) + " km"}</b>{"Büro in Rath/Heumar" if ort == "koeln" else "Luftlinie bis zu unserem Büro"}</li></ul></div></section>',
         # Sperrmüll-Streifen
-        f'<section class="sperr"><div class="huelle"><h2>{e(om["titel"])}</h2><p class="sperr-lead">{e(o["sperrmuell"])} {e(om["lead"])}</p>'
+        f'<section class="sperr"><div class="huelle"><h2>{e(om["titel"])}</h2><p class="sperr-lead">{e(NEUTRAL_TEXT if ort in NEUTRAL else o["sperrmuell"])} {e(om["lead"])}</p>'
         f'<div class="sperr-karten">{karten}</div></div></section>',
         # Raumliste
         f'<section class="liste-abschnitt" id="raumliste"><div class="huelle"><h2>{e(i["werkzeug_titel"])}</h2>'
@@ -203,12 +206,12 @@ def render(ort):
         '<div class="karte-mengen"><svg id="e-bild" viewBox="0 0 440 120" role="img" aria-label="Skizze der Container"></svg>'
         '<dl class="werte" aria-live="polite">'
         f'<div><dt>Volumen</dt><dd id="e-vol">ca. {zahl(rund)} m³</dd></div>'
-        f'<div><dt>Container</dt><dd id="e-con">ca. {cont} × 7 m³</dd></div>'
+        f'<div><dt>Entspricht</dt><dd id="e-con">ca. {cont} × 7 m³</dd></div>'
         f'<div><dt>Dauer</dt><dd id="e-dauer">{dauer}</dd></div></dl>'
         '<p class="annahme">Gerechnet mit 8 m³ je Zimmer und 5 m³ je Kellerraum, mal Füllgrad. Das ist eine grobe Schätzung, den Festpreis nennen wir nach der Besichtigung.</p>'
         f'<a class="e-knopf voll" href="../?quelle=entruempelung-{ort}#kontakt" style="justify-self:start">Besichtigung anfragen</a></div></div>'
         f'<div class="beispiel"><div><small>Rechenbeispiel</small><b>{zahl(rund)} m³</b></div>'
-        f'<p>{e(b["text"])} Bei „{FUELL[b["fuell"]]}“ ergibt das etwa {zahl(rund)} m³, also {cont} Container zu 7 m³. Dauer: {dauer}.</p></div>'
+        f'<p>{e(b["text"])} Bei „{FUELL[b["fuell"]]}“ ergibt das etwa {zahl(rund)} m³, also etwa {cont} Container à 7 m³ Volumen. Dauer: {dauer}.</p></div>'
         "</div></section>",
         # Ort
         f'<section class="lokal"><div class="huelle"><h2>{e(i["lokal_titel"])}</h2><div class="spalten">'

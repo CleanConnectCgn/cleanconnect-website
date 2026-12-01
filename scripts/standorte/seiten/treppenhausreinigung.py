@@ -189,7 +189,7 @@ def render(ort):
         '<div class="knoepfe"><a class="knopf knopf-haupt" href="#leiste">Pauschale und Umlage berechnen</a>'
         f'<a class="knopf" href="tel:+4922195490625">0221 95490625</a></div></div>'
         f'<aside class="schild" aria-label="Eckdaten"><p>Pauschale je Treppenhaus</p><b>120 bis 300 € netto im Monat</b>'
-        f'<p>Rückmeldung</p><b>innerhalb von 24 Stunden</b><p>Luftlinie bis zu unserem Büro</p><b>{d} km</b></aside></div>'
+        f'<p>Luftlinie bis zu unserem Büro</p><b>{d} km</b></aside></div>'
         + hinweis + "</div></section>",
         # Etagen-Leiste
         f'<section class="leiste" id="leiste" aria-labelledby="leiste-titel"><div class="huelle">'
@@ -218,12 +218,12 @@ def render(ort):
         + "".join(f"<p>{e(x)}</p>" for x in i["lokal"])
         + f'<p class="weg"><b>{d} km</b> Luftlinie von unserem Büro in Köln-Rath/Heumar bis zur Ortsmitte.</p></div>'
         '<aside class="umlage"><h3>Umlage auf die Mieter</h3>'
-        '<p>Die Reinigung gemeinsam genutzter Treppen und Flure gehört zu den Kosten der Gebäudereinigung nach § 2 Nr. 9 BetrKV. Umlegen dürfen Sie sie nur, wenn der Mietvertrag es vorsieht.</p></aside>'
+        '<p>Die Reinigung gemeinsam genutzter Treppen und Flure gehört zu den Kosten der Gebäudereinigung nach § 2 Nr. 9 BetrKV. Umlegen dürfen Sie sie nur, wenn der Mietvertrag es vorsieht.</p><p>Die Zahl je Wohnung geht von gleichen Anteilen aus. Üblich ist die Verteilung nach Wohnfläche oder dem im Mietvertrag vereinbarten Schlüssel.</p></aside>'
         "</div></div></section>",
         # Rechenbeispiel als Tabelle
         '<section class="abschnitt"><div class="huelle"><h2>Rechenbeispiel</h2>'
-        f'<p class="beispiel-text">{e(b["text"])}</p>'
-        '<table class="beleg"><caption>Berechnung nach dem Modell oben</caption><thead><tr><th scope="col">Etagen</th><th scope="col">Wohnungen</th>'
+        f'<p class="beispiel-text"><b>Annahme.</b> {e(b["text"])}</p>'
+        '<table class="beleg"><caption>Die Rechnung</caption><thead><tr><th scope="col">Etagen</th><th scope="col">Wohnungen</th>'
         '<th scope="col">Turnus</th><th scope="col">Keller</th><th scope="col">Pauschale netto</th><th scope="col">Umlage je Wohnung</th></tr></thead><tbody><tr>'
         f'<td data-l="Etagen">{b["etagen"]}</td><td data-l="Wohnungen">{wohnungen}</td><td data-l="Turnus">{"wöchentlich" if b["woechentlich"] else "alle zwei Wochen"}</td><td data-l="Keller">{"ja" if b["keller"] else "nein"}</td>'
         f'<td data-l="Pauschale netto"><b>{eur(rechnung["netto"])}</b> im Monat</td><td data-l="Umlage je Wohnung"><b>{zahl(umlage, 2)} €</b> brutto im Monat</td></tr></tbody></table></div></section>',

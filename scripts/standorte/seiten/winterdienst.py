@@ -228,7 +228,7 @@ def render(ort):
         f'<div><span>Gehweg mit Räumbreite</span><b id="a-gehweg">{_zahl1(gehweg_m2)} m²</b></div>'
         f'<div><span>Vertragsfläche gesamt</span><b id="a-summe">{_zahl1(summe)} m²</b><small>Gehweg, Zugänge und Parkplatz zusammen</small></div>'
         f'<div><span>Einsatzart</span><b id="a-art">{"Handarbeit und Maschine" if b["parkplatz"] > 300 else "Handarbeit"}</b><small>Maschine ab 300 m² Parkplatz</small></div></div></div>'
-        f'<p class="beispiel-text"><b>Beispiel.</b> {e(b["text"])} Zusammen sind das rund {_zahl1(summe)} Quadratmeter. Den Preis nennen wir nach der Besichtigung.</p></div></section>',
+        f'<p class="beispiel-text"><b>Annahme.</b> {e(b["text"])} Zusammen sind das rund {_zahl1(summe)} Quadratmeter. Den Preis nennen wir nach der Besichtigung.</p></div></section>',
         # Besonderheiten
         f'<section class="abschnitt tief"><div class="huelle"><h2>{e(om["titel"])}</h2><ul class="zeitstrahl">'
         + "".join(f"<li><b>{e(n)}</b><span>{e(t)}</span></li>" for n, t in om["items"])
@@ -237,7 +237,7 @@ def render(ort):
         f'<section class="abschnitt"><div class="huelle"><div class="zwei"><div><h2>{e(i["lokal_titel"])}</h2>'
         + "".join(f"<p>{e(x)}</p>" for x in i["lokal"])
         + f'<p class="klein">{d} km Luftlinie von unserem Büro in Köln-Rath/Heumar bis zur Ortsmitte.</p></div>'
-        '<aside class="wer"><h3>Wer räumt?</h3><p><b>Die Pflicht liegt bei den Eigentümern.</b> Sie lässt sich per Vertrag auf uns übertragen.</p>'
+        '<aside class="wer"><h3>Wer räumt?</h3><p><b>Die Pflicht liegt bei den Eigentümern.</b> Wir übernehmen die Ausführung per Vertrag. Die Pflicht selbst geht nur auf einen Dritten über, wenn die Stadt zustimmt.</p>'
         f'<p>{e(s["dritte"])} ({e(s["p_dritte"])})</p></aside></div>'
         + buss + "</div></section>",
         # Fragen

@@ -12,13 +12,13 @@ pruefe_inhalt(LK, INHALT)
 
 MATERIAL = {
     "putz": ("Putz", "Niederdruck + Reiniger"),
-    "klinker": ("Klinker und Stein", "Heißwasser / Niederdruck"),
+    "klinker": ("Klinker", "Heißwasser / Niederdruck"),
     "glas": ("Glas und Metall", "Reinwasser"),
 }
 
 
 def technik(h):
-    return "Hebebühne nötig" if h > 6 else "vom Boden / Leiter"
+    return "Hebebühne oder Gerüst" if h > 6 else "vom Boden mit Teleskoplanze"
 
 
 CSS = """
@@ -126,14 +126,14 @@ SKRIPT = r"""
   if (!f) return;
   var NS = 'http://www.w3.org/2000/svg';
   var V = {putz: 'Niederdruck + Reiniger', klinker: 'Heißwasser / Niederdruck', glas: 'Reinwasser'};
-  var N = {putz: 'Putz', klinker: 'Klinker und Stein', glas: 'Glas und Metall'};
+  var N = {putz: 'Putz', klinker: 'Klinker', glas: 'Glas und Metall'};
   function el(p, n, a) { var x = document.createElementNS(NS, n); for (var k in a) x.setAttribute(k, a[k]); p.appendChild(x); return x; }
   function wert(i) { var v = parseFloat(String(i.value).replace(',', '.')); if (isNaN(v)) v = +i.min; return Math.max(+i.min, Math.min(+i.max, v)); }
   function fmt(n) { return n.toLocaleString('de-DE', {maximumFractionDigits: 1}); }
   function rechne() {
     var b = wert(f.elements.breite), h = wert(f.elements.hoehe), m = f.elements.material.value;
     document.getElementById('f-flaeche').textContent = 'ca. ' + fmt(Math.round(b * h)) + ' m²';
-    document.getElementById('f-technik').textContent = h > 6 ? 'Hebebühne nötig' : 'vom Boden / Leiter';
+    document.getElementById('f-technik').textContent = h > 6 ? 'Hebebühne oder Gerüst' : 'vom Boden mit Teleskoplanze';
     document.getElementById('f-verfahren').textContent = V[m];
     while (svg.firstChild) svg.removeChild(svg.firstChild);
     var W = 400, H = 280, ax = 44, ay = 16, aw = W - ax - 20, ah = H - ay - 50;
@@ -203,7 +203,7 @@ def render(ort):
         f'<fieldset class="stoffe"><legend>Material</legend><div class="stoff-reihe">{stoffe}</div></fieldset>'
         f'<div class="masse"><div><label for="f-breite">Breite in m</label><input id="f-breite" name="breite" type="number" min="1" max="1000" step="any" value="{b["breite"]}" inputmode="decimal"></div>'
         f'<div><label for="f-hoehe">Höhe in m</label><input id="f-hoehe" name="hoehe" type="number" min="1" max="120" step="any" value="{b["hoehe"]}" inputmode="decimal"></div></div>'
-        '<p class="probe">Vor der ganzen Fläche reinigen wir eine Probefläche. Den Preis nennen wir nach der Besichtigung.</p>'
+        '<p class="probe">Vor der ganzen Fläche reinigen wir eine Probefläche. Klinker: Heißwasser oder Niederdruck. Naturstein nur nach Probefläche und mit niedrigem Druck. Den Preis nennen wir nach der Besichtigung.</p>'
         f'<a class="knopf voll" href="../?quelle=fassadenreinigung-{ort}#kontakt" style="justify-self:start">Besichtigung anfragen</a></form>'
         '<div class="zeichnung"><svg id="f-bild" viewBox="0 0 400 280" role="img" aria-label="Skizze der Fassade mit Maßen"></svg>'
         '<dl class="befunde" aria-live="polite">'

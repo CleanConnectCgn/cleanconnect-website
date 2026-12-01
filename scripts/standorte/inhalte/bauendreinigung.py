@@ -12,9 +12,9 @@ INHALT = {
         "einstieg": "Nach der Baustelle liegt der Feinstaub in jeder Ritze. Wir machen Kölner Räume bezugsfertig und richten uns nach Ihrem Abnahme- oder Einzugstermin.",
         "lokal_titel": "Gebaut wird in Köln ständig",
         "lokal": [
-            "In Köln wird ständig gebaut und saniert, von Dachgeschossausbauten im Veedel bis zu Quartieren wie dem Deutzer Hafen. Nach jeder Baustelle bleibt Feinstaub, der sich ohne gründliche Endreinigung wochenlang verteilt. Er legt sich auf Fensterbänke, Türzargen und in jede Steckdosenblende.",
+            "Köln baut und saniert fortlaufend, vom Dachgeschossausbau im Veedel bis zu Quartieren wie dem Deutzer Hafen. Was eine Baustelle als Feinstaub hinterlässt, verteilt sich ohne Endreinigung über Wochen. Er legt sich auf Fensterbänke, Türzargen und in jede Steckdosenblende.",
             "Viele Kölner Häuser sind Altbauten aus der Gründerzeit und der Nachkriegszeit. Bei einer Sanierung bleiben dort Putzreste, Farbspritzer und Folien zurück, oft auf Holzstufen und Terrazzo. Wer die Wohnung danach übergeben oder vermieten will, braucht eine Fläche, die ohne Nachbesserung abgenommen wird.",
-            "Wir sitzen in Rath/Heumar im Stadtbezirk Kalk, nah an A3 und A4. Eine Besichtigung auf Ihrer Baustelle lässt sich deshalb schnell einrichten, auch kurzfristig vor dem Abnahmetermin.",
+            "Wir sitzen in Rath/Heumar im Stadtbezirk Kalk, nah an A3 und A4. Wir melden uns innerhalb von 24 Stunden und nennen Ihnen einen Besichtigungstermin.",
             "Auf Schildergasse, Hohe Straße und Ehrenstraße sitzen Läden, die nach einem Umbau schnell wieder öffnen wollen. Dort zählt jeder Tag, an dem der Boden und die Glasflächen noch nicht fertig sind. Mit der Übergabeliste gehen wir Raum für Raum vor und halten fest, was erledigt ist.",
         ],
         "ortsmodul": {"titel": "Baulagen in Köln", "lagen": [
@@ -27,7 +27,7 @@ INHALT = {
                      "text": "Angenommen, eine sanierte Altbauetage in Ehrenfeld mit Malerarbeiten, neuem Putz, neuem Boden und neuen Fenstern."},
         "fragen_titel": "Fragen zur Bauendreinigung in Köln",
         "fragen": [
-            ("Wie früh vor der Übergabe sollten wir Sie in Köln anfragen?", "Je früher, desto besser, am besten schon beim Zeitplan der Baustelle. Für die Besichtigung brauchen wir nur wenige Tage Vorlauf. Der Reinigungstermin selbst folgt, wenn die letzten Gewerke raus sind."),
+            ("Wie früh vor der Übergabe sollten wir Sie in Köln anfragen?", "Je früher, desto besser, am besten schon beim Zeitplan der Baustelle. Nach Ihrer Anfrage nennen wir Ihnen innerhalb von 24 Stunden einen Besichtigungstermin. Der Reinigungstermin selbst folgt, wenn die letzten Gewerke raus sind."),
             ("Reinigen Sie auch Treppenhäuser mit Holzstufen nach der Sanierung?", "Ja, wir sehen uns den Belag vorher an und wählen die Methode danach. Bei Holz prüfen wir zuerst, wie viel Feuchtigkeit der Belag verträgt."),
             ("Was kostet die Bauendreinigung für eine Etage in Köln?", "Das sagen wir erst nach Besichtigung oder anhand von Fotos. Zustand, Fläche und Gewerke ändern den Aufwand stark. Oben auf der Seite sehen Sie eine Schätzung der Arbeitsstunden."),
             ("Können Sie in Köln auch am Wochenende reinigen, damit die Übergabe am Montag klappt?", "Ja. Samstags berechnen wir keinen Zuschlag, an Sonn- und Feiertagen schon. Ob ein Wochenende nötig ist, klären wir mit Ihrer Bauleitung."),
@@ -43,14 +43,14 @@ INHALT = {
         "einstieg": "Leverkusen grenzt im Norden an Köln und gehört zu unserem täglichen Einsatzgebiet. Wir übernehmen die Endreinigung, wenn Wohnungen und Gewerberäume zum Einzug fertig sein müssen.",
         "lokal_titel": "Neubau an der Bahnstadt, Umbau im Bestand",
         "lokal": [
-            "Rund um die Opladener Neue Bahnstadt sind in den letzten Jahren neue Wohn- und Gewerbebauten entstanden. Neubauten brauchen vor dem Einzug eine gründliche Endreinigung, und bei vielen Wohnungen im selben Haus lohnt ein abgestimmter Ablauf. Wir arbeiten dann Etage für Etage, damit die Schlüsselübergabe nicht wartet.",
+            "Die Opladener Neue Bahnstadt hat neue Wohn- und Gewerbebauten bekommen. Vor dem Einzug steht dort die Endreinigung an, und bei vielen Wohnungen im selben Haus lohnt ein abgestimmter Ablauf. Wir arbeiten dann Etage für Etage, damit die Schlüsselübergabe nicht wartet.",
             "Mit dem Chempark ist Leverkusen einer der großen Chemiestandorte in NRW, rundherum liegen Werkstätten, Labore und Lagerflächen. Bei Gewerbeflächen reinigen wir Hallenböden, Rolltore und Sozialräume vor der Übergabe. Besondere Vorgaben des Betriebs stimmen wir vorher ab.",
             "In Schlebusch, Lützenkirchen und Steinbüchel stehen viele Mehrfamilienhäuser aus den 60er- und 70er-Jahren, oft von Hausverwaltungen betreut. Wird dort eine Wohnung modernisiert, folgt die Endreinigung vor dem Einzug des nächsten Mieters.",
             "Die Wiesdorfer Fußgängerzone und die Opladener Innenstadt bringen laufend Ladenumbauten mit sich. Eine Glasfront, die Kunden täglich ansehen, sollte am Eröffnungstag klar sein, ohne Folienreste oder Klebeband am Rahmen.",
         ],
         "ortsmodul": {"titel": "Baulagen in Leverkusen", "lagen": [
             ("Neue Bahnstadt Opladen", "Neue Wohn- und Gewerbebauten, viele Einheiten in einem Zeitfenster."),
-            ("Wiesdorf", "Büro- und Verwaltungsumbauten im Umfeld des Zentrums."),
+            ("Wiesdorf", "Umbauten von Büro- und Ladenflächen im Stadtteil."),
             ("Schlebusch und Steinbüchel", "Modernisierte Wohnungen in Häusern aus den 60er- und 70er-Jahren."),
             ("Gewerbeumfeld Chempark", "Hallen, Werkstätten und Sozialräume vor der Übergabe."),
         ]},
@@ -68,13 +68,13 @@ INHALT = {
         "kontakt_titel": "Bauendreinigung in Leverkusen anfragen",
     },
     "bergisch-gladbach": {
-        "titel": "Bauendreinigung Bergisch Gladbach: Angebot",
+        "titel": "Bauendreinigung Bergisch Gladbach: Angebot nach Besuch",
         "meta": "Bauendreinigung in Bergisch Gladbach: Sanierungen, Umbauten und das Zanders-Quartier. Übergabeliste je Gewerk, Aufwand schätzen, Angebot nach Besichtigung.",
         "h1": "Bauendreinigung in Bergisch Gladbach<span>für Sanierungen in Refrath und Bensberg und für das Quartier auf dem Zanders-Gelände.</span>",
-        "einstieg": "Das Büro von Clean Connect liegt am Königsforst, Refrath ist nur wenige Minuten entfernt. Für Bauleitungen heißt das, dass eine Besichtigung kurzfristig möglich ist.",
+        "einstieg": "Das Büro von Clean Connect liegt am Königsforst, Refrath ist nur wenige Minuten entfernt. Nach Ihrer Anfrage melden wir uns innerhalb von 24 Stunden und nennen Ihnen einen Besichtigungstermin.",
         "lokal_titel": "Sanieren am Hang, bauen auf dem Papierstandort",
         "lokal": [
-            "Auf dem früheren Zanders-Gelände in der Stadtmitte entsteht in den nächsten Jahren ein neues Stadtquartier. Solche Projekte laufen in Abschnitten, und jeder Abschnitt braucht am Ende eine Reinigung. Wir planen sie nach Ihrem Bauzeitenplan, damit jede Übergabe ihren eigenen Termin hat.",
+            "Das frühere Zanders-Gelände in der Stadtmitte soll in den nächsten Jahren ein neues Stadtquartier werden. Solche Projekte laufen in Abschnitten, und jeder Abschnitt braucht am Ende eine Reinigung. Wir planen sie nach Ihrem Bauzeitenplan, damit jede Übergabe ihren eigenen Termin hat.",
             "In vielen Stadtteilen werden ältere Häuser saniert. Refrath, Frankenforst und Moitzfeld sind ruhige Wohnlagen mit vielen Eigentümergemeinschaften. Nach einer Treppenhaussanierung oder einem neuen Bodenbelag im Flur reinigen wir das Treppenhaus mit, bis Stufen und Setzstufen wieder sauber sind.",
             "In der Stadtmitte und in Bensberg liegen kleine Büros und Kanzleien oft in umgebauten Wohnhäusern mit mehreren Etagen. Beim Umbau staubt es durch alle Geschosse. Eine Endreinigung etagenweise spart Wege und Zeit.",
             "Bergisch Gladbach liegt am Übergang zum Bergischen Land, mit Hanglagen in Bensberg, Herkenrath und Moitzfeld. Auf Baustellen am Hang gibt es oft lange Wege vom Fahrzeug zur Tür. Wir planen die Zeit für das Tragen von Maschine und Material gleich mit ein.",
@@ -89,7 +89,7 @@ INHALT = {
                      "text": "Angenommen, eine Kanzlei in Bensberg wird in einem Wohnhaus auf zwei Etagen komplett umgebaut, mit Farbe, Putz, Fliesen und neuem Sanitär."},
         "fragen_titel": "Fragen zur Bauendreinigung in Bergisch Gladbach",
         "fragen": [
-            ("Wie schnell können Sie zur Besichtigung nach Refrath oder Bensberg?", "Meist in wenigen Tagen. Unser Büro liegt am Königsforst in Rath/Heumar, Refrath und Bensberg sind nur wenige Minuten entfernt. Bei Zeitdruck rufen Sie uns direkt an."),
+            ("Wie schnell können Sie zur Besichtigung nach Refrath oder Bensberg?", "Wir melden uns innerhalb von 24 Stunden und nennen Ihnen einen Besichtigungstermin. Unser Büro liegt am Königsforst in Rath/Heumar, Refrath und Bensberg sind nur wenige Minuten entfernt."),
             ("Arbeiten Sie in Bensberg im bewohnten Haus?", "Ja, wenn über oder unter der Baustelle noch Menschen wohnen, räumen wir leise und decken Wege ab. Das Treppenhaus reinigen wir auf Wunsch mit."),
             ("Reinigen Sie in Etappen auf einer großen Baustelle?", "Ja, abschnittsweise nach dem Bauzeitenplan. Wir kommen für jeden fertigen Abschnitt, damit die Übergabe nicht vom letzten Gewerk abhängt."),
             ("Wie genau schätzen Sie den Aufwand vor der Besichtigung?", "Mit Fläche und Zustand rechnen wir die Arbeitsstunden als Spanne. Das hilft beim Termin. Das Angebot gibt es erst nach Besichtigung oder Fotos."),
@@ -105,7 +105,7 @@ INHALT = {
         "einstieg": "In Frechen werden Wohngebiete erschlossen und ältere Gewerbeflächen umgenutzt. Vor dem Einzug steht jeweils die Bauendreinigung, und die machen wir nach Ihrem Zeitplan.",
         "lokal_titel": "Neue Gebiete und alte Gewerbeflächen",
         "lokal": [
-            "Rund um Frechen werden neue Wohngebiete erschlossen, und ältere Gewerbeflächen bekommen eine neue Nutzung. Aus einer früheren Halle wird ein Büro, aus einem Lager ein Laden. Dort sind Hallenböden, Rolltore und Sozialräume nach dem Umbau mit zu reinigen.",
+            "Frechen erschließt neue Wohngebiete, und ältere Gewerbeflächen werden anders genutzt. Aus einer früheren Halle wird ein Büro, aus einem Lager ein Laden. Dort sind Hallenböden, Rolltore und Sozialräume nach dem Umbau mit zu reinigen.",
             "Frechen liegt am Rand des Rheinischen Braunkohlereviers. Staub aus der Umgebung setzt sich an Fenstern und Fassaden fest. Deshalb reinigen wir Fenster und Rahmen zum Schluss, damit das Ergebnis bis zur Übergabe hält und nicht am nächsten trockenen Tag wieder matt wirkt.",
             "In Königsdorf, Bachem und Frechen-Mitte wohnen viele Pendler, die in Köln arbeiten. Wohnanlagen werden dort oft von Verwaltungen betreut. Frechen grenzt im Westen an Köln-Lindenthal, über die A4 sind wir schnell vor Ort.",
             "Wer in Frechen eine frühere Industriefläche umnutzt, findet oft große Fensterflächen und lange Wände. Das bedeutet viel Glas und viel Wandanschluss, an dem Baustaub haften bleibt. Bei der Besichtigung zählen wir diese Flächen mit, damit die Schätzung stimmt.",
@@ -123,7 +123,7 @@ INHALT = {
             ("Warum reinigen Sie die Fenster erst zum Schluss?", "Weil Staub von außen und von der Arbeit in den Räumen sich sonst wieder auf der frisch gereinigten Scheibe absetzt. Fenster, Rahmen und Falze sind deshalb der letzte Schritt."),
             ("Reinigen Sie auch Hallenböden nach dem Umbau?", "Ja, bei Gewerbeflächen auch Hallenböden, Rolltore und Sozialräume. Welche Methode wir wählen, hängt vom Belag ab. Für Bodenschutzanstriche sprechen wir vorab mit Ihnen."),
             ("Wie lange dauert die Endreinigung eines Ladenumbaus an der Hauptstraße?", "Das hängt von Fläche und Zustand ab. Ein Laden mit 90 m² und normalem Zustand liegt bei rund zehn Arbeitsstunden, also einem Tag mit kleinem Team."),
-            ("Kommen Sie auch kurzfristig nach Frechen?", "Meist ja. Von Rath/Heumar sind es über die A4 nur wenige Minuten. Rufen Sie uns an, wenn die Eröffnung näher rückt."),
+            ("Kommen Sie auch kurzfristig nach Frechen?", "Frechen erreichen wir über die A4 zügig. Rufen Sie uns an, wenn die Eröffnung näher rückt, wir melden uns innerhalb von 24 Stunden."),
             ("Wie nehme ich die Reinigung ab?", "Wir gehen gemeinsam durch die Räume, mit der Übergabeliste in der Hand. Was Ihnen auffällt, bessern wir nach."),
         ],
         "stadtteile": ["Frechen-Mitte", "Königsdorf", "Bachem", "Buschbell", "Habbelrath", "Grefrath", "Hücheln", "Benzelrath"],
@@ -139,7 +139,7 @@ INHALT = {
             "Hürth grenzt im Südwesten an Köln. Wer dort Wohnraum oder Gewerbefläche schafft, baut oft unter Zeitdruck, weil die Nachfrage groß ist. Eine Endreinigung, die zum Übergabetermin fertig ist, entscheidet dann über den Einzugstag.",
             "In Kalscheuren werden Fernsehsendungen produziert, und rund um den Hürth Park sitzen Dienstleister und Verwaltungen. Büro- und Studioflächen werden dort umgebaut, mit Teppich, Glaswänden und Technikräumen. Bei Glas und Technik ist Sorgfalt gefragt, wir reinigen Steckdosen und Rahmen von Hand.",
             "Hermülheim, Efferen und Fischenich sind beliebte Wohnorte mit vielen Mehrfamilienhäusern. Über den Kölner Ring und die A4 erreichen wir Efferen und Kalscheuren direkt an der Stadtgrenze schnell. Höher gelegene Stadtteile wie Gleuel liegen am Hang der Ville.",
-            "Der Hürth Park und die kleineren Läden in Hermülheim und Efferen bauen um, wenn Mieter wechseln. Nach dem Auszug des alten und vor dem Einzug des neuen Mieters ist die Fläche kurz leer. Genau dann reinigen wir am gründlichsten.",
+            "Wechselt ein Mieter, ist die Fläche kurz leer. Dann lassen sich Boden, Wand und Glas ohne Möbel reinigen.",
         ],
         "ortsmodul": {"titel": "Baulagen in Hürth", "lagen": [
             ("Kalscheuren", "Büro- und Medienflächen mit Glas, Teppich und Technik."),
@@ -198,13 +198,13 @@ INHALT = {
         "einstieg": "In Brühl werden ältere Häuser im Zentrum laufend saniert, dazu kommen neue Wohnbauten am Stadtrand. Wir reinigen nach dem Bau und halten Ihren Übergabetermin.",
         "lokal_titel": "Zwischen Schlossnähe und Stadtrand",
         "lokal": [
-            "Im Zentrum von Brühl werden ältere Häuser laufend saniert. Zwischen Uhlstraße und Markt liegen Läden, Praxen und Wohnungen dicht beieinander. Bei einer Sanierung bleibt der Staub oft im ganzen Haus, bis ins Treppenhaus.",
+            "Im Brühler Zentrum werden ältere Häuser nach und nach saniert. Zwischen Uhlstraße und Markt liegen Läden, Praxen und Wohnungen dicht beieinander. Bei einer Sanierung bleibt der Staub oft im ganzen Haus, bis ins Treppenhaus.",
             "Am Stadtrand entstehen neue Wohnbauten. Viele Grundstücke grenzen an Grünflächen und Parks, deren Laub im Herbst und Pollen im Frühjahr hereinwehen. Fenster und Fensterbänke reinigen wir deshalb ganz zum Schluss.",
             "Brühl liegt südwestlich von Köln an der A553, von dort aus sind wir über die A4 oder die Bonner Straße vor Ort. Im Gewerbegebiet Brühl-Ost werden Hallen und Lagerflächen ausgebaut, dort reinigen wir Böden, Tore und Sozialräume.",
             "Wer in Brühl baut, hat oft Besucher im Blick, denn die Schlösser Augustusburg und Falkenlust ziehen viele Menschen an. Läden, Cafés und Praxen im Zentrum eröffnen nach einem Umbau gern zügig. Die Endreinigung sollte dann ohne Verzögerung stattfinden.",
         ],
         "ortsmodul": {"titel": "Baulagen in Brühl", "lagen": [
-            ("Altstadt und Uhlstraße", "Sanierung von Läden und Geschäftshäusern."),
+            ("Uhlstraße und Markt", "Sanierung von Läden und Geschäftshäusern."),
             ("Rathausumfeld", "Umbau von Kanzleien und Praxen."),
             ("Pingsdorf und Badorf", "Neue Wohnbauten und modernisierte Mehrfamilienhäuser."),
             ("Brühl-Ost", "Hallen und Lager nach dem Ausbau."),
@@ -217,7 +217,7 @@ INHALT = {
             ("Wie lange dauert die Endreinigung eines Ladens in der Fußgängerzone?", "Bei 90 m² und normalem Zustand rechnen wir mit rund zehn Arbeitsstunden. Ein kleines Team schafft das an einem Tag."),
             ("Kann ich die Reinigung vor einer Neueröffnung terminieren?", "Ja, wir planen rückwärts vom Eröffnungstag. Ein bis zwei Tage Puffer nach der Reinigung sind sinnvoll, damit Einrichtung und Dekoration noch Platz haben."),
             ("Kommen Sie auch nach Schwadorf?", "Ja, nach Absprache. Wir klären bei der Besichtigung, wie wir hinkommen, und planen die Anfahrt mit ein."),
-            ("Reinigen Sie auch Treppenhäuser nach der Sanierung?", "Ja, Stufen nass, Setzstufen abgewischt. Wir entfernen Baustaub und Abfall."),
+            ("Reinigen Sie auch Treppenhäuser nach der Sanierung?", "Ja. Wir prüfen zuerst den Belag. Stein und Fliesen reinigen wir nass, Holz nur mit wenig Feuchtigkeit."),
         ],
         "stadtteile": ["Brühl-Mitte", "Badorf", "Pingsdorf", "Vochem", "Kierberg", "Heide", "Schwadorf", "Brühl-Ost", "Brühl-West"],
         "kontakt_titel": "Bauendreinigung in Brühl anfragen",
@@ -260,7 +260,7 @@ INHALT = {
         "einstieg": "Der Strukturwandel bringt neue Gewerbe- und Wohnprojekte nach Bergheim. Wo gebaut wird, folgt eine gründliche Bauendreinigung, und die planen wir nach Ihrem Zeitplan.",
         "lokal_titel": "Neue Flächen im Revier",
         "lokal": [
-            "Das Rheinische Braunkohlerevier mit dem Kraftwerk Niederaußem hat Bergheim geprägt. Im Strukturwandel entstehen neue Gewerbeflächen für Handwerk, Logistik und Energie. Bei neuen Hallen reinigen wir Hallenböden, Rolltore und Sozialräume vor der Übergabe.",
+            "Bergheim liegt im Rheinischen Revier, das Kraftwerk Niederaußem steht in der Nähe. Mit dem Strukturwandel kommen neue Gewerbeflächen, etwa für Handwerk, Logistik und Energie. Bei neuen Hallen reinigen wir Hallenböden, Rolltore und Sozialräume vor der Übergabe.",
             "Staub aus dem Revier lässt sich auf Fenstern, Fassaden und Solarmodulen deutlich sehen. Bei einem Neubau kommt er auch während der Arbeit hinein. Fenster und Rahmen sind bei uns deshalb der letzte Schritt vor der Abnahme.",
             "In Kenten, Quadrath-Ichendorf und Zieverich gibt es Mehrfamilienhäuser und Siedlungen, die früher für die Beschäftigten im Revier gebaut wurden. Werden Wohnungen dort modernisiert, reinigen wir sie vor dem Einzug. Bergheim liegt westlich von Köln, über die A61 und A4 gut erreichbar.",
             "Als Kreisstadt hat Bergheim viele Verwaltungsstandorte, dazu Praxen, Kanzleien und Büros im Zentrum. Wird dort eine Etage neu geordnet, bleiben Staub und Reste von Trennwänden zurück. Eine Endreinigung bringt die Räume vor dem Wiedereinzug in einen Zustand, mit dem Mitarbeitende am nächsten Morgen arbeiten können.",
@@ -292,7 +292,7 @@ INHALT = {
         "lokal_titel": "Bauen an Autobahn und Heide",
         "lokal": [
             "Troisdorf wächst: Neue Wohngebiete, Hallen und Bürogebäude entstehen in den Gewerbegebieten. Bei Hallen liegen Folien, Verpackung und Mörtel auf großen Flächen. Wir reinigen Böden, Tore und Sozialräume, bevor der Betrieb einzieht.",
-            "Troisdorf ist traditionell ein Industriestandort, vor allem für Kunststoff und Chemie. Wer dort Verwaltungs- oder Sozialräume baut, übergibt sie an Menschen mit Erwartungen an Ordnung. Wir gehen vor der Übergabe die Übergabeliste Gewerk für Gewerk durch.",
+            "Troisdorf ist seit langem Industriestandort, besonders für Kunststoff und Chemie. Wer dort Verwaltungs- oder Sozialräume baut, übergibt sie an Menschen mit Erwartungen an Ordnung. Wir gehen vor der Übergabe die Übergabeliste Gewerk für Gewerk durch.",
             "Die Stadt liegt zwischen Sieg und Agger, direkt neben der Wahner Heide und dem Flughafen Köln/Bonn. Durch den Verkehr rund um Flughafen und A59 setzen Fenster und Fassaden schneller einen grauen Film an. Über A3 und A59 sind wir von Rath/Heumar ohne Umweg über die Rheinbrücken dort.",
             "In der Kölner Straße, der Fußgängerzone in Troisdorf-Mitte, sind gepflegte Eingänge und Glasflächen für viele Läden wichtig. Nach einem Umbau gehört das Schaufenster zur Endreinigung. Wir schließen Rahmen und Scheiben an den Schluss, damit Staub keine Chance mehr hat.",
         ],
@@ -322,10 +322,10 @@ INHALT = {
         "einstieg": "Viele der alten Häuser in Wuppertal werden Stück für Stück saniert. Nach solchen Arbeiten liegt Staub bis in die letzte Treppenstufe, und wir kommen zur Endreinigung.",
         "lokal_titel": "Sanieren im Tal",
         "lokal": [
-            "Wuppertal hat einen der größten Bestände an Gründerzeithäusern in Deutschland, etwa im Ölberg-Viertel und im Briller Viertel. Hohe, verwinkelte Treppenhäuser mit alten Holzstufen sind hier eher die Regel. Bei einer Sanierung zieht der Staub durch das ganze Haus.",
-            "Vom Dachausbau bis zur kompletten Kernsanierung reicht die Bandbreite. Bei Wohnungen reinigen wir Küchenfronten, Bad und Steckdosenrahmen bis ins Detail. Fenster mit alten Rahmen und Falzen brauchen dafür mehr Zeit als glatte Neubaufenster.",
-            "Wuppertal liegt etwas weiter von Köln entfernt, wir erreichen es über die A1. Für Bauleitungen heißt das, dass wir den Reinigungstermin früh festlegen, am besten schon mit dem Bauzeitenplan. Bürolagen in Elberfeld und Barmen liegen oft in historischen Geschäftshäusern, in denen sich Büros über mehrere Etagen verteilen.",
-            "Viele Straßen in Wuppertal haben starkes Gefälle, und die Häuser liegen eng am Hang. Für die Anlieferung von Maschinen und für Pausen der Arbeiter bedeutet das mehr Wege. Wir planen das beim Termin ein und klären Parken und Zugang vorab.",
+            "In Wuppertal stehen besonders viele Gründerzeithäuser, etwa im Ölberg-Viertel und im Briller Viertel. Hohe, verwinkelte Treppenhäuser mit alten Holzstufen sind dort häufig. Bei einer Sanierung zieht der Staub durch das ganze Haus.",
+            "Vom Dachausbau bis zur kompletten Kernsanierung reicht die Bandbreite. Bei Wohnungen reinigen wir Küchenfronten, Bad und Steckdosenrahmen bis ins Detail. Fenster mit alten Rahmen und Falzen brauchen dafür mehr Zeit als glatte Neubaufenster. In Elberfeld und Barmen liegen Büros häufig in historischen Geschäftshäusern, verteilt über mehrere Etagen.",
+            "Wuppertal liegt etwas weiter von Köln entfernt, wir erreichen es über die A1. Für Bauleitungen heißt das, dass wir den Reinigungstermin früh festlegen, am besten schon mit dem Bauzeitenplan.",
+            "Viele Straßen in Wuppertal haben starkes Gefälle, und die Häuser liegen eng am Hang. Für die Anlieferung von Maschinen und Material bedeutet das längere Wege. Wir planen das beim Termin ein und klären Parken und Zugang vorab.",
         ],
         "ortsmodul": {"titel": "Baulagen in Wuppertal", "lagen": [
             ("Ölberg und Briller Viertel", "Gründerzeithäuser, Kernsanierung, Treppenhaus mit Holzstufen."),

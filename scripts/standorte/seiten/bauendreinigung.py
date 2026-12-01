@@ -17,7 +17,7 @@ pruefe_inhalt(LK, INHALT)
 ZUSTAND = [("14", "nur Feinstaub"), ("9", "normal nach Ausbau"), ("6", "stark: Farbe, Mörtel, Folien")]
 # Gewerk: (Schlüssel, Name, was bei der Übergabe geprüft und gereinigt wird)
 GEWERKE = [
-    ("maler", "Maler und Lackierer", "Farbreste, Abdeckfolie und Abdeckvlies von Flächen und Rahmen entfernen"),
+    ("maler", "Maler und Lackierer", "Farbspritzer auf Glas, Fliesen und Rahmen materialgerecht lösen, Lackflächen nur nach Absprache"),
     ("putz", "Trockenbau und Putz", "Baustaub und Mörtelreste von Wänden, Sockeln und Fensterbänken nehmen"),
     ("boden", "Bodenleger", "Folienreste und Klebeband aufnehmen, den Boden nach Belag reinigen"),
     ("fliese", "Fliesenleger", "Mörtelreste von Fliesen, Fugen und Sockeln lösen"),

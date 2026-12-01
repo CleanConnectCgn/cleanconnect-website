@@ -116,7 +116,7 @@ SKRIPT = r"""
     var std = Math.max(1, Math.round(fl * 3 * seiten * (rahmen ? 1.4 : 1) * (oben ? 1.25 : 1) / 60 * 4) / 4);
     var preis = Math.max(MIN, Math.round(std * SATZ));
     document.getElementById('g-preis').textContent = preis.toLocaleString('de-DE') + ' €';
-    document.getElementById('g-zeit').textContent = 'rund ' + std.toLocaleString('de-DE') + ' Stunden zu 45 € netto' + (std * SATZ < MIN ? ', Mindestauftrag 150 €' : '');
+    document.getElementById('g-zeit').textContent = 'rund ' + std.toLocaleString('de-DE') + (std === 1 ? ' Stunde' : ' Stunden') + ' zu 45 € netto' + (std * SATZ < MIN ? ', Mindestauftrag 150 €' : '');
     // Fassade zeichnen: bis zu 48 Flügel sichtbar, Rest als Zahl
     while (svg.firstChild) svg.removeChild(svg.firstChild);
     var zeigen = Math.min(fl, 48), spalten = Math.min(8, Math.max(3, Math.ceil(Math.sqrt(zeigen * 1.6)))), reihen = Math.ceil(zeigen / spalten);
@@ -178,7 +178,7 @@ def render(ort):
         f'<div class="feld"><label for="g-hoehe">Lage</label><select id="g-hoehe" name="hoehe"><option value="unten"{"" if b.get("oben") else " selected"}>Erdgeschoss, mit Stange erreichbar</option><option value="oben"{" selected" if b.get("oben") else ""}>Obergeschosse</option></select></div>'
         f'<label class="haken"><input type="checkbox" name="rahmen"{" checked" if b.get("rahmen") else ""}> Rahmen und Fensterbänke mit</label></form>'
         '<div class="bild"><svg id="g-front" viewBox="0 0 440 320" role="img" aria-label="Skizze der Fensterfront"></svg></div>'
-        f'<div class="aus" aria-live="polite"><div class="gross"><span>geschätzt, netto</span><b id="g-preis">{eur(preis)}</b><small id="g-zeit">rund {std_txt} Stunden zu 45 € netto</small></div>'
+        f'<div class="aus" aria-live="polite"><div class="gross"><span>geschätzt, netto</span><b id="g-preis">{eur(preis)}</b><small id="g-zeit">rund {std_txt} {"Stunde" if std == 1 else "Stunden"} zu 45 € netto</small></div>'
         '<p>Gerechnet mit rund 3 Minuten je Flügel und Seite, Rahmen und Obergeschosse brauchen länger. Sehr große Scheiben oder eine Hebebühne kalkulieren wir gesondert.</p>'
         f'<a class="knopf knopf-haupt" href="../?quelle=glas-{ort}#kontakt">Angebot anfragen</a></div></div></div></section>',
         # Ort
@@ -188,7 +188,7 @@ def render(ort):
         f'<ul class="lagen" aria-label="{e(om["titel"])}">'
         + "".join(f"<li><b>{e(n)}</b><span>{e(t)}</span></li>" for n, t in om["lagen"])
         + "</ul></div>"
-        f'<div class="beispiel"><div><span>Rechenbeispiel</span><b>{eur(preis)}</b></div><p>{e(b["text"])} Das sind rund {std_txt} Stunden zu 45 € netto'
+        f'<div class="beispiel"><div><span>Rechenbeispiel</span><b>{eur(preis)}</b></div><p>{e(b["text"])} Das sind rund {std_txt} {"Stunde" if std == 1 else "Stunden"} zu 45 € netto'
         + (f", also der Mindestauftrag von 150 €." if std * STUNDE["glas"] < MINDEST_AUFTRAG else f", zusammen {eur(preis)} netto.") + "</p></div></div></section>",
         # Vorher/Nachher + Fragen
         f'<section class="abschnitt weiss"><div class="huelle"><h2>{e(i["fragen_titel"])}</h2><div class="fragen">{fragen_html(i["fragen"])}</div>'

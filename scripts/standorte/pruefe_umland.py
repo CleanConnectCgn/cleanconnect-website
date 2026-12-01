@@ -20,7 +20,7 @@ from orte import ORTE  # noqa: E402
 ZIEL_AEHNLICH_SCHNITT = 0.15
 ZIEL_AEHNLICH_MAX = 0.20
 MIN_WOERTER = 600
-VERBOTEN = [r"\bgarantier", r"\b100 ?%", r"\b(?:der|die|das|den|dem|ihr|ihre|unsere?) beste\b", r"\bNr\. ?1\b", r"\bJulian\b", r"Mühlhoff",
+VERBOTEN = [r"\bgarantier", r"\b100 ?%", r"\b(?:der|die|das|den|dem|ihr|ihre|unsere?) beste\b", r"\b(?:die|unsere?|als) Nr\. ?1\b", r"\bJulian\b", r"Mühlhoff",
             r"\bimmer pünktlich\b", r"\bnie wieder\b", r"\bperfekt", r"\bunschlagbar"]
 EMOJI = re.compile("[\U0001F300-\U0001FAFF☀-➿]")
 

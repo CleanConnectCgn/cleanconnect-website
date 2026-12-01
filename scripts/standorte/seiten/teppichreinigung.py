@@ -17,7 +17,7 @@ FLECKEN = {
     "laufstrassen": {
         "name": "Laufstraßen",
         "ursache": "Sohlen reiben Staub und Feinsand in die Fasern, am stärksten an Eingängen und Durchgängen.",
-        "schritte": ["Gründlich absaugen, damit loser Sand nicht in die Lauge gerät.",
+        "schritte": ["Gründlich absaugen, damit loser Sand nicht in die Reinigungslösung gerät.",
                      "Reiniger auftragen und kurz einwirken lassen.",
                      "Mit Sprühextraktion durchspülen und den Schmutz samt Wasser absaugen."],
         "grenze": "Die Bahn wird deutlich heller. Eine plattgetretene Faser richtet sich nicht in jedem Fall wieder auf.",
