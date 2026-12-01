@@ -17,18 +17,18 @@
       titel: 'Was kostet die Reinigung ungefähr?',
       felder: [
         ['flaeche', 'Fläche in m²', 'number', 200, 20, 10000],
-        ['nutzung', 'Nutzung', 'select', [['180', 'Büro'], ['120', 'Praxis'], ['140', 'Kita / Schule'], ['200', 'Laden / Showroom']]],
+        ['nutzung', 'Nutzung', 'select', [['120', 'Büro'], ['100', 'Praxis'], ['110', 'Kita / Schule'], ['130', 'Laden / Showroom']]],
         ['einsaetze', 'Einsätze pro Woche', 'select', [['1', '1×'], ['2', '2×'], ['3', '3×'], ['5', '5× (werktäglich)']]]
       ],
       rechne: function (v) {
-        var h = viertel(v.flaeche / v.nutzung);
+        var h = viertel(0.5 + v.flaeche / v.nutzung); // eine halbe Stunde je Einsatz für Anfahrt und Vorbereitung
         var monat = h * v.einsaetze * 4.33 * STUNDE.unterhalt;
         if (monat < MINDEST.unterhalt_monat) {
           return [['Zeit pro Einsatz', 'ca. ' + fmt(h, 2) + ' Std.'], ['Pro Monat', eur(MINDEST.unterhalt_monat) + ' netto (Mindestpreis)']];
         }
         return [['Zeit pro Einsatz', 'ca. ' + fmt(h, 2) + ' Std.'], ['Pro Einsatz', 'ca. ' + eur(h * STUNDE.unterhalt) + ' netto'], ['Pro Monat', 'ca. ' + eur(monat) + ' netto']];
       },
-      fuss: 'Grundlage: 32 € netto pro Stunde und typische Reinigungsleistung je Nutzung, mindestens 300 € netto im Monat je Objekt. Den genauen Stundenumfang legen wir nach der Begehung fest.'
+      fuss: 'Grundlage: 32 € netto pro Stunde, typische Reinigungsleistung je Nutzung plus eine halbe Stunde je Einsatz für Anfahrt und Vorbereitung, mindestens 300 € netto im Monat je Objekt. Den genauen Stundenumfang legen wir nach der Begehung fest.'
     },
     glas: {
       titel: 'Wie lange dauert die Glasreinigung?',

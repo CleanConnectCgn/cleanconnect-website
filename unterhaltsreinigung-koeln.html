@@ -455,11 +455,11 @@ footer a{color:#9fb0ad}
       <aside class="ergebnis" aria-live="polite" aria-label="Richtwert">
         <h3>Richtwert für Ihr Objekt</h3>
         <dl>
-          <div><dt>Zeit pro Einsatz</dt><dd id="e-zeit">1,25 Std.</dd></div>
-          <div><dt>Pro Monat, netto</dt><dd id="e-monat">520 €<small>bei 3 Einsätzen pro Woche</small></dd></div>
+          <div><dt>Zeit pro Einsatz</dt><dd id="e-zeit">2,50 Std.</dd></div>
+          <div><dt>Pro Monat, netto</dt><dd id="e-monat">1.040 €<small>bei 3 Einsätzen pro Woche</small></dd></div>
           <div><dt>Positionen</dt><dd id="e-pos">18<small>11 je Einsatz · 5 wöchentlich · 2 monatlich</small></dd></div>
         </dl>
-        <p id="e-fuss">32 € netto pro Stunde, mindestens 300 € netto im Monat. Den genauen Stundenumfang legen wir nach einer Begehung oder Erstreinigung fest.</p>
+        <p id="e-fuss">32 € netto pro Stunde inklusive eine halbe Stunde je Einsatz für Anfahrt und Vorbereitung, mindestens 300 € netto im Monat. Den genauen Stundenumfang legen wir nach einer Begehung oder Erstreinigung fest.</p>
         <a class="knopf knopf-haupt" id="e-mail" href="mailto:jm@cleanconnect.de">Verzeichnis per E-Mail an uns</a>
         <button type="button" class="knopf" id="e-druck">Verzeichnis drucken</button>
       </aside>
@@ -586,7 +586,7 @@ footer a{color:#9fb0ad}
 <script>
 (function () {
   var STUNDE = 32, MINDEST = 300;
-  var QM = {buero: 180, praxis: 120, laden: 200, kita: 140};
+  var QM = {buero: 120, praxis: 100, laden: 130, kita: 110}, ANFAHRT = 0.5; // m² pro Stunde, dazu Anfahrt und Vorbereitung je Einsatz
   var NAME = {buero: 'Büro', praxis: 'Praxis', laden: 'Laden / Showroom', kita: 'Kita / Schule'};
   var RAUM = {buero: 'Büro- und Arbeitsräume', praxis: 'Behandlungs- und Arbeitsräume', laden: 'Verkaufsfläche', kita: 'Gruppen- und Seminarräume'};
   var TAKT = {e: 'jeder Einsatz', w: '1× pro Woche', m: '1× pro Monat', '0': 'nicht'};
@@ -672,7 +672,7 @@ footer a{color:#9fb0ad}
     var a = art();
     var flaeche = Math.min(10000, Math.max(30, parseInt(form.elements.flaeche.value, 10) || 240));
     var e = parseInt(form.elements.einsaetze.value, 10);
-    var h = Math.max(1, Math.round(flaeche / QM[a] * 4) / 4);
+    var h = Math.max(1, Math.round((ANFAHRT + flaeche / QM[a]) * 4) / 4);
     var monat = h * e * 4.33 * STUNDE;
     var mindest = monat < MINDEST;
     var liste = auswahl();
@@ -685,7 +685,7 @@ footer a{color:#9fb0ad}
     document.getElementById('e-zeit').textContent = fmt(h, h % 1 ? 2 : 0) + ' Std.';
     document.getElementById('e-monat').innerHTML = (mindest ? fmt(MINDEST) : fmt(Math.round(monat / 10) * 10)) + ' €<small>' + (mindest ? 'Mindestpreis je Objekt' : 'bei ' + e + (e === 1 ? ' Einsatz' : ' Einsätzen') + ' pro Woche') + '</small>';
     document.getElementById('e-pos').innerHTML = (n.e + n.w + n.m) + '<small>' + n.e + ' je Einsatz · ' + n.w + ' wöchentlich · ' + n.m + ' monatlich</small>';
-    document.getElementById('e-fuss').textContent = '32 € netto pro Stunde, mindestens 300 € netto im Monat.' + (zusatz ? ' Gewählte Zusatzleistungen sind im Richtwert nicht enthalten.' : '') + ' Den genauen Stundenumfang legen wir nach einer Begehung oder Erstreinigung fest.';
+    document.getElementById('e-fuss').textContent = '32 € netto pro Stunde inklusive eine halbe Stunde je Einsatz für Anfahrt und Vorbereitung, mindestens 300 € netto im Monat.' + (zusatz ? ' Gewählte Zusatzleistungen sind im Richtwert nicht enthalten.' : '') + ' Den genauen Stundenumfang legen wir nach einer Begehung oder Erstreinigung fest.';
 
     var text = 'Hallo Clean Connect,\n\nbitte um ein Angebot für die Unterhaltsreinigung.\n\nObjekt: ' + NAME[a] + ', ' + fmt(flaeche) + ' m², ' + e + '× pro Woche\nAdresse: \nAnsprechpartner und Telefon: \n\nLeistungsverzeichnis:\n';
     liste.forEach(function (x) { if (x[2] !== '0') text += x[0] + ' ' + x[1] + ': ' + TAKT[x[2]] + '\n'; });

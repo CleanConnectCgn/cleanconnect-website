@@ -114,7 +114,7 @@
           "name": "Was kostet Büroreinigung in Köln?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Wir berechnen die Büroreinigung mit 32 Euro netto pro Stunde, mindestens 300 Euro netto im Monat. Ein Büro mit rund 230 m² und drei Einsätzen pro Woche liegt bei rund 520 Euro netto im Monat. Den genauen Umfang legen wir nach einer kostenlosen Begehung oder einer Erstreinigung fest."
+            "text": "Wir berechnen die Büroreinigung mit 32 Euro netto pro Stunde, mindestens 300 Euro netto im Monat. Ein Büro mit rund 230 m² und drei Einsätzen pro Woche liegt bei rund 1.040 Euro netto im Monat. Den genauen Umfang legen wir nach einer kostenlosen Begehung oder einer Erstreinigung fest."
           }
         },
         {
@@ -363,14 +363,14 @@ footer a{color:var(--leise)}
           <div class="legende" aria-hidden="true"><span><i style="background:#00C5C4"></i>viel Aufwand je Einsatz (WC, Küche)</span><span><i style="background:#1f8f8e"></i>mittlerer Aufwand</span><span><i style="background:#22403e"></i>Arbeitsplätze</span></div>
           <div class="zahlen" aria-live="polite">
             <div><span>Fläche</span><b id="z-flaeche">230 m²</b></div>
-            <div><span>Zeit je Einsatz</span><b id="z-zeit">1,25 Std.</b></div>
-            <div><span>Pro Einsatz</span><b id="z-einsatz">40 €</b></div>
-            <div><span>Pro Monat, netto</span><b id="z-monat">520 €</b></div>
+            <div><span>Zeit je Einsatz</span><b id="z-zeit">2,50 Std.</b></div>
+            <div><span>Pro Einsatz</span><b id="z-einsatz">80 €</b></div>
+            <div><span>Pro Monat, netto</span><b id="z-monat">1.040 €</b></div>
           </div>
           <table class="verteilung" aria-label="So verteilt sich die Zeit pro Einsatz"><tbody id="z-vert"></tbody></table>
         </div>
       </div>
-      <div class="rahmen-fuss"><span id="z-fuss">Richtwert: 32 € netto pro Stunde, rund 180 m² Bürofläche pro Stunde, mindestens 300 € netto im Monat. Den genauen Umfang legen wir nach Begehung oder Erstreinigung fest.</span><a class="knopf knopf-haupt" id="z-anfrage" href="./?quelle=buero-grundriss#kontakt">Angebot für dieses Büro anfragen</a></div>
+      <div class="rahmen-fuss"><span id="z-fuss">Richtwert: 32 € netto pro Stunde, rund 120 m² Bürofläche pro Stunde plus eine halbe Stunde je Einsatz für Anfahrt und Vorbereitung, mindestens 300 € netto im Monat. Den genauen Umfang legen wir nach Begehung oder Erstreinigung fest.</span><a class="knopf knopf-haupt" id="z-anfrage" href="./?quelle=buero-grundriss#kontakt">Angebot für dieses Büro anfragen</a></div>
     </div>
   </div>
 </section>
@@ -440,7 +440,7 @@ footer a{color:var(--leise)}
   <div class="huelle">
     <h2>Häufige Fragen zur Büroreinigung in Köln</h2>
     <div class="fragen">
-      <details><summary>Was kostet Büroreinigung in Köln?</summary><p>Wir berechnen die Büroreinigung mit 32 Euro netto pro Stunde, mindestens 300 Euro netto im Monat. Ein Büro mit rund 230 m² und drei Einsätzen pro Woche liegt bei rund 520 Euro netto im Monat. Den genauen Umfang legen wir nach einer kostenlosen Begehung oder einer Erstreinigung fest.</p></details>
+      <details><summary>Was kostet Büroreinigung in Köln?</summary><p>Wir berechnen die Büroreinigung mit 32 Euro netto pro Stunde, mindestens 300 Euro netto im Monat. Ein Büro mit rund 230 m² und drei Einsätzen pro Woche liegt bei rund 1.040 Euro netto im Monat. Den genauen Umfang legen wir nach einer kostenlosen Begehung oder einer Erstreinigung fest.</p></details>
       <details><summary>Wie oft sollte ein Büro gereinigt werden?</summary><p>Entscheidend sind Mitarbeiterzahl und Kundenverkehr. Ein kleines Büro ohne Publikum kommt oft mit ein bis zwei Terminen pro Woche aus, Büros mit Empfang und Besprechungsräumen eher mit mehreren. Sanitärräume und Teeküche brauchen öfter Aufmerksamkeit als die Arbeitsplätze.</p></details>
       <details><summary>Was ist die Erstreinigung und was kostet sie?</summary><p>Die Erstreinigung ist eine einmalige, unverbindliche Reinigung Ihres Büros zum regulären Stundensatz von 32 Euro netto, Anfahrt inklusive und ohne Vertragsbindung. Danach erstellen wir ein passgenaues Angebot. Sie kann vor oder nach der Angebotserstellung stattfinden.</p></details>
       <details><summary>Reinigen Sie außerhalb der Geschäftszeiten?</summary><p>Ja, das ist bei Büros der Normalfall. Wir kommen vor Arbeitsbeginn, nach Feierabend oder am Wochenende, damit niemand am Schreibtisch gestört wird und Telefonate und Meetings ungestört bleiben.</p></details>
@@ -488,7 +488,7 @@ footer a{color:var(--leise)}
 
 <script>
 (function () {
-  var STUNDE = 32, MINDEST = 300, QM_STD = 180;
+  var STUNDE = 32, MINDEST = 300, QM_STD = 120, ANFAHRT = 0.5; // Anfahrt und Vorbereitung je Einsatz
   var M2 = {platz: 12, bespr: 20, kueche: 12, wc: 5, empfang: 15};
   var W = {platz: 1, bespr: .8, kueche: 1.8, wc: 3.2, empfang: 1.3};
   var F = {stark: '#00C5C4', mittel: '#1f8f8e', ruhig: '#22403e', linie: '#4c6d6a', text: '#e6f1f0'};
@@ -563,12 +563,12 @@ footer a{color:var(--leise)}
     flaecheGesch = Math.round(flaecheGesch / 5) * 5;
     var flaeche = (v.qm >= 20 && v.qm <= 5000) ? v.qm : flaecheGesch;
     form.elements.qm.placeholder = 'geschätzt: ' + flaecheGesch;
-    var h = Math.max(1, Math.round(flaeche / QM_STD * 4) / 4);
+    var h = Math.max(1, Math.round((ANFAHRT + flaeche / QM_STD) * 4) / 4);
     var monat = h * v.einsaetze * 4.33 * STUNDE, mindest = monat < MINDEST;
     // Zeitverteilung nach Fläche und Aufwand
     var teile = {platz: v.plaetze * M2.platz * W.platz, bespr: v.bespr * M2.bespr * W.bespr, kueche: v.kueche ? M2.kueche * W.kueche : 0, wc: v.wc * M2.wc * W.wc, empfang: v.empfang ? M2.empfang * W.empfang : 0};
     var summe = 0, k; for (k in teile) summe += teile[k];
-    var minuten = {}; for (k in teile) minuten[k] = teile[k] ? Math.max(5, Math.round(h * 60 * teile[k] / summe / 5) * 5) : 0;
+    var minuten = {}; for (k in teile) minuten[k] = teile[k] ? Math.max(5, Math.round((h - ANFAHRT) * 60 * teile[k] / summe / 5) * 5) : 0;
     zeichnen(v, minuten);
     document.getElementById('g-flaeche-kopf').textContent = 'ca. ' + fmt(flaeche) + ' m² · ' + v.einsaetze + (v.einsaetze === 1 ? ' Einsatz' : ' Einsätze') + ' pro Woche';
     document.getElementById('z-flaeche').textContent = fmt(flaeche) + ' m²';
@@ -582,8 +582,9 @@ footer a{color:var(--leise)}
       if (!minuten[key]) return;
       html += '<tr><td>' + namen[key] + '<span class="balken" style="width:' + Math.round(minuten[key] / max * 100) + '%"></span></td><td>≈ ' + minuten[key] + ' Min.</td></tr>';
     });
+    html += '<tr><td>Anfahrt und Vorbereitung</td><td>≈ ' + Math.round(ANFAHRT * 60) + ' Min.</td></tr>';
     document.getElementById('z-vert').innerHTML = html;
-    document.getElementById('z-fuss').textContent = 'Richtwert: 32 € netto pro Stunde, rund 180 m² Bürofläche pro Stunde, ' + (mindest ? 'hier gilt der Mindestpreis von 300 € netto im Monat.' : 'mindestens 300 € netto im Monat.') + ' Die Minuten je Bereich sind eine Schätzung. Den genauen Umfang legen wir nach Begehung oder Erstreinigung fest.';
+    document.getElementById('z-fuss').textContent = 'Richtwert: 32 € netto pro Stunde, rund 120 m² Bürofläche pro Stunde plus eine halbe Stunde je Einsatz für Anfahrt und Vorbereitung, ' + (mindest ? 'hier gilt der Mindestpreis von 300 € netto im Monat.' : 'mindestens 300 € netto im Monat.') + ' Die Minuten je Bereich sind eine Schätzung. Den genauen Umfang legen wir nach Begehung oder Erstreinigung fest.';
     svg.setAttribute('aria-label', 'Grundriss: ' + v.plaetze + ' Arbeitsplätze, ' + v.bespr + ' Besprechungsräume, ' + v.wc + ' WCs' + (v.kueche ? ', Teeküche' : '') + (v.empfang ? ', Empfang' : ''));
   }
   form.addEventListener('input', rechnen);

@@ -547,8 +547,8 @@ def rechner_seite(basis_css, geaendert):
         if art not in [x[1] for x in arten]:
             arten.append((lk, art))
     namen = {"unterhaltsreinigung": "Unterhalts- und Büroreinigung"}
-    kurz = ("Eine Büroreinigung von 200 m² zweimal pro Woche braucht rund eine Stunde je Einsatz zu 32 € netto, das sind "
-            "rund 277 € im Monat. Weil das unter unserem Mindestpreis liegt, berechnen wir dafür 300 € netto im Monat. Ein Treppenhaus mit vier Etagen, wöchentlich gereinigt, liegt bei rund 195 € netto im Monat. "
+    kurz = ("Eine Büroreinigung von 200 m² zweimal pro Woche braucht mit Anfahrt und Vorbereitung rund 2,25 Stunden je Einsatz "
+            "zu 32 € netto, das sind rund 620 € netto im Monat. Kleine Objekte kosten mindestens 300 € netto im Monat. Ein Treppenhaus mit vier Etagen, wöchentlich gereinigt, liegt bei rund 195 € netto im Monat. "
             "Die Anfahrt ist immer inklusive.")
     schema = {
         "@context": "https://schema.org",

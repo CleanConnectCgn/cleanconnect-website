@@ -21,7 +21,7 @@ FOKUS = {
     },
     ("unterhaltsreinigung", "koeln"): {
         "kurz": "Unterhaltsreinigung in Köln kostet bei uns 32 € netto pro Stunde, die Anfahrt ist inklusive. Wie viele Stunden Ihr Objekt braucht, legen wir nach einer kostenlosen Besichtigung oder einer Erstreinigung fest, danach zahlen Sie jeden Monat denselben Betrag. Wir reinigen Büros, Praxen, Läden und Showrooms in allen Kölner Stadtbezirken.",
-        "beispiel": "Ein Büro mit 300 m² in der Innenstadt, zweimal pro Woche gereinigt, braucht bei uns etwa 1,75 Stunden je Einsatz. Das sind rund 56 € netto pro Einsatz und rund 485 € netto im Monat.",
+        "beispiel": "Ein Büro mit 300 m² in der Innenstadt, zweimal pro Woche gereinigt, braucht bei uns mit Anfahrt etwa 3 Stunden je Einsatz. Das sind rund 96 € netto pro Einsatz und rund 830 € netto im Monat.",
         "fragen": [
             ("Wie hoch sind Ihre Stundensätze, und gibt es Zuschläge für Sonn- und Feiertage?",
              "Die Unterhaltsreinigung kostet 32 € netto pro Stunde, die Grundreinigung 38 € und die Glasreinigung 45 €. Für Einsätze nachts oder an Sonn- und Feiertagen gibt es einen Zuschlag. Wie hoch er ist, steht vorher im Angebot, damit Sie nicht überrascht werden."),
@@ -61,7 +61,7 @@ FOKUS = {
     },
     ("unterhaltsreinigung", "bergheim"): {
         "kurz": "Unterhaltsreinigung in Bergheim kostet bei uns 32 € netto pro Stunde, die Anfahrt aus Köln ist inklusive. Wir reinigen Büros, Praxen und Gewerbeflächen in Bergheim-Mitte, Quadrath-Ichendorf, Kenten und den übrigen Stadtteilen, mit festem Reinigungstag und festem Team. Den Stundenumfang legen wir nach einer kostenlosen Besichtigung fest.",
-        "beispiel": "Eine Arztpraxis mit 150 m², dreimal pro Woche gereinigt, braucht bei uns etwa 1,25 Stunden je Einsatz. Das sind rund 40 € netto pro Einsatz und rund 520 € netto im Monat.",
+        "beispiel": "Eine Arztpraxis mit 150 m², dreimal pro Woche gereinigt, braucht bei uns mit Anfahrt etwa 2 Stunden je Einsatz. Das sind rund 64 € netto pro Einsatz und rund 830 € netto im Monat.",
         "fragen": [
             ("Kommen Sie für eine Reinigung extra aus Köln nach Bergheim?",
              "Ja, und die Anfahrt kostet Sie nichts extra. Wir planen Einsätze in Bergheim so, dass dasselbe Team immer an festen Tagen kommt."),
@@ -70,7 +70,7 @@ FOKUS = {
     },
     ("bueroreinigung", "leverkusen"): {
         "kurz": "Büroreinigung in Leverkusen kostet bei uns 32 € netto pro Stunde, die Anfahrt ist inklusive. Wir reinigen Büros in Wiesdorf, Opladen, Schlebusch und den anderen Stadtteilen, abends oder zu Zeiten, in denen Sie nicht gestört werden. Nach einer kostenlosen Besichtigung bekommen Sie einen festen Monatspreis.",
-        "beispiel": "Ein Büro mit 400 m², zweimal pro Woche gereinigt, braucht bei uns etwa 2,25 Stunden je Einsatz. Das sind rund 72 € netto pro Einsatz und rund 624 € netto im Monat.",
+        "beispiel": "Ein Büro mit 400 m², zweimal pro Woche gereinigt, braucht bei uns mit Anfahrt etwa 3,75 Stunden je Einsatz. Das sind rund 120 € netto pro Einsatz und rund 1.040 € netto im Monat.",
         "fragen": [],
         "praxis": [],
     },
@@ -100,7 +100,7 @@ FOKUS = {
     },
     ("unterhaltsreinigung", "wesseling"): {
         "kurz": "Unterhaltsreinigung in Wesseling kostet bei uns 32 € netto pro Stunde, die Anfahrt ist inklusive. Wir reinigen Büros, Praxen und Läden in Wesseling-Mitte, Berzdorf, Keldenich und Urfeld mit festem Reinigungstag und festem Team. Nach einer kostenlosen Besichtigung bekommen Sie einen festen Monatspreis.",
-        "beispiel": "Ein Laden mit 200 m², der an fünf Tagen pro Woche gereinigt wird, braucht bei uns etwa eine Stunde je Einsatz. Das sind 32 € netto pro Einsatz und rund 693 € netto im Monat.",
+        "beispiel": "Ein Laden mit 200 m², der an fünf Tagen pro Woche gereinigt wird, braucht bei uns mit Anfahrt etwa 2 Stunden je Einsatz. Das sind 64 € netto pro Einsatz und rund 1.390 € netto im Monat.",
         "fragen": [],
         "praxis": [],
     },

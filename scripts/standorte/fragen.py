@@ -31,8 +31,9 @@ FRAGEN = [
          "von Etagen, Parteien und Rhythmus ab.",
          ("treppenhausreinigung-koeln.html", "Treppenhausreinigung in Köln"), "suche"),
         ("Was kostet Gebäudereinigung pro Quadratmeter?",
-         "Wir rechnen nicht pro Quadratmeter, sondern nach Zeit. Unser Rechner geht bei Büros von rund 180 m² pro Stunde aus, "
-         "bei Praxen von rund 120 m². Ein Büro mit 200 m² braucht also etwa eine Stunde pro Einsatz, das sind 32 € netto.",
+         "Wir rechnen nicht pro Quadratmeter, sondern nach Zeit. Unser Rechner geht bei Büros von rund 120 m² pro Stunde aus, "
+         "bei Praxen von rund 100 m², dazu kommt eine halbe Stunde je Einsatz für Anfahrt und Vorbereitung. Ein Büro mit "
+         "200 m² braucht also etwa 2,25 Stunden pro Einsatz, das sind 72 € netto.",
          ("rechner.html", "Zum Rechner"), "suche"),
         ("Sind Reinigungsmittel und Anfahrt im Preis enthalten?",
          "Ja. Reinigungsmittel, Wasseraufbereitung und die Anfahrt sind im Preis enthalten. Verbrauchsmaterial wie "
