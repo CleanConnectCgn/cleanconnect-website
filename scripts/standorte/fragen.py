@@ -103,6 +103,10 @@ FRAGEN = [
          ("blog/grundreinigung-wann-faellig.html", "Wann eine Grundreinigung fällig ist"), "suche"),
     ]),
     ("Leistungen", [
+        ("Bieten Sie auch Hausmeisterservice an?",
+         "Ja. Wir übernehmen Kontrollgänge, stellen die Mülltonnen zur Abholung raus und wieder zurück, tauschen "
+         "Leuchtmittel und erledigen kleine Reparaturen, für 45 € netto pro Stunde. Grünpflege bieten wir nicht an.",
+         ("hausmeisterservice-koeln.html", "Hausmeisterservice in Köln"), "mail"),
         ("Machen Sie auch reine Fenster- und Glasreinigung?",
          "Ja, auch ohne Reinigungsvertrag. Wir reinigen Fenster, Rahmen, Schaufenster und Glasfronten zu 45 € netto pro "
          "Stunde, mindestens 150 € pro Auftrag.",

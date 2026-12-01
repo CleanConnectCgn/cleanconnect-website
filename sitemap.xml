@@ -65,6 +65,12 @@
     <image:image><image:loc>https://cleanconnect.de/images/clean-connect-mitarbeiterin-firmenfahrzeug-koeln.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://cleanconnect.de/hausmeisterservice-koeln.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://cleanconnect.de/preise.html</loc>
     <lastmod>2026-11-04</lastmod>
     <changefreq>monthly</changefreq>

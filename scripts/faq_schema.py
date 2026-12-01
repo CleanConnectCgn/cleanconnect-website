@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SEITEN = ['praxisreinigung-koeln.html', 'unterhaltsreinigung-koeln.html', 'bueroreinigung-koeln.html',
-          'treppenhausreinigung-koeln.html', 'winterdienst-koeln.html']
+          'treppenhausreinigung-koeln.html', 'winterdienst-koeln.html', 'hausmeisterservice-koeln.html']
 # Einsatzgebiet wie in llms.txt und standorte.html (Winterdienst bleibt bei Köln, Satzung gilt nur dort)
 ORTE = ['Köln', 'Leverkusen', 'Bergisch Gladbach', 'Pulheim', 'Frechen', 'Hürth', 'Brühl', 'Wesseling',
         'Troisdorf', 'Bergheim']
