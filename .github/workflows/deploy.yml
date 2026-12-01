@@ -68,6 +68,7 @@ jobs:
             put -O $SFTP_DIR unterhaltsreinigung-koeln.html;
             put -O $SFTP_DIR treppenhausreinigung-koeln.html;
             put -O $SFTP_DIR winterdienst-koeln.html;
+            put -O $SFTP_DIR hausmeisterservice-koeln.html;
             put -O $SFTP_DIR broschuere.html;
             put -O $SFTP_DIR angebot.html;
             put -O $SFTP_DIR CleanConnect_Broschuere.pdf;

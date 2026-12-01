@@ -22,7 +22,7 @@ FRAGEN = [
          ("preise.html", "Alle Preise"), "suche"),
         ("Was kostet Unterhaltsreinigung im Monat?",
          "Bei einer Reinigung pro Woche lag die Hälfte unserer Angebote zwischen 303 und 694 € netto im Monat, der Median "
-         "bei 404 €. Bei zwei Terminen pro Woche lag der Median bei 971 €. Unter 280 € netto im Monat je Objekt nehmen wir "
+         "bei 404 €. Bei zwei Terminen pro Woche lag der Median bei 971 €. Unter 300 € netto im Monat je Objekt nehmen wir "
          "keine Unterhaltsreinigung an, weil Verwaltung, Material und Anfahrt sonst nicht gedeckt sind.",
          ("preisspiegel.html", "Preisspiegel aus 113 Angeboten"), "mail"),
         ("Was kostet Treppenhausreinigung?",
@@ -31,8 +31,9 @@ FRAGEN = [
          "von Etagen, Parteien und Rhythmus ab.",
          ("treppenhausreinigung-koeln.html", "Treppenhausreinigung in Köln"), "suche"),
         ("Was kostet Gebäudereinigung pro Quadratmeter?",
-         "Wir rechnen nicht pro Quadratmeter, sondern nach Zeit. Unser Rechner geht bei Büros von rund 180 m² pro Stunde aus, "
-         "bei Praxen von rund 120 m². Ein Büro mit 200 m² braucht also etwa eine Stunde pro Einsatz, das sind 32 € netto.",
+         "Wir rechnen nicht pro Quadratmeter, sondern nach Zeit. Unser Rechner geht bei Büros von rund 120 m² pro Stunde aus, "
+         "bei Praxen von rund 100 m², dazu kommt eine halbe Stunde je Einsatz für Anfahrt und Vorbereitung. Ein Büro mit "
+         "200 m² braucht also etwa 2,25 Stunden pro Einsatz, das sind 72 € netto.",
          ("rechner.html", "Zum Rechner"), "suche"),
         ("Sind Reinigungsmittel und Anfahrt im Preis enthalten?",
          "Ja. Reinigungsmittel, Wasseraufbereitung und die Anfahrt sind im Preis enthalten. Verbrauchsmaterial wie "
@@ -103,6 +104,10 @@ FRAGEN = [
          ("blog/grundreinigung-wann-faellig.html", "Wann eine Grundreinigung fällig ist"), "suche"),
     ]),
     ("Leistungen", [
+        ("Bieten Sie auch Hausmeisterservice an?",
+         "Ja. Wir übernehmen Kontrollgänge, stellen die Mülltonnen zur Abholung raus und wieder zurück, tauschen "
+         "Leuchtmittel und erledigen kleine Reparaturen, für 45 € netto pro Stunde. Grünpflege bieten wir nicht an.",
+         ("hausmeisterservice-koeln.html", "Hausmeisterservice in Köln"), "mail"),
         ("Machen Sie auch reine Fenster- und Glasreinigung?",
          "Ja, auch ohne Reinigungsvertrag. Wir reinigen Fenster, Rahmen, Schaufenster und Glasfronten zu 45 € netto pro "
          "Stunde, mindestens 150 € pro Auftrag.",

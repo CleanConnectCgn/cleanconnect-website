@@ -49,7 +49,7 @@
      "name": "Was kostet Unterhaltsreinigung im Monat?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Bei einer Reinigung pro Woche lag die Hälfte unserer Angebote zwischen 303 und 694 € netto im Monat, der Median bei 404 €. Bei zwei Terminen pro Woche lag der Median bei 971 €. Unter 280 € netto im Monat je Objekt nehmen wir keine Unterhaltsreinigung an, weil Verwaltung, Material und Anfahrt sonst nicht gedeckt sind."
+      "text": "Bei einer Reinigung pro Woche lag die Hälfte unserer Angebote zwischen 303 und 694 € netto im Monat, der Median bei 404 €. Bei zwei Terminen pro Woche lag der Median bei 971 €. Unter 300 € netto im Monat je Objekt nehmen wir keine Unterhaltsreinigung an, weil Verwaltung, Material und Anfahrt sonst nicht gedeckt sind."
      }
     },
     {
@@ -65,7 +65,7 @@
      "name": "Was kostet Gebäudereinigung pro Quadratmeter?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Wir rechnen nicht pro Quadratmeter, sondern nach Zeit. Unser Rechner geht bei Büros von rund 180 m² pro Stunde aus, bei Praxen von rund 120 m². Ein Büro mit 200 m² braucht also etwa eine Stunde pro Einsatz, das sind 32 € netto."
+      "text": "Wir rechnen nicht pro Quadratmeter, sondern nach Zeit. Unser Rechner geht bei Büros von rund 120 m² pro Stunde aus, bei Praxen von rund 100 m², dazu kommt eine halbe Stunde je Einsatz für Anfahrt und Vorbereitung. Ein Büro mit 200 m² braucht also etwa 2,25 Stunden pro Einsatz, das sind 72 € netto."
      }
     },
     {
@@ -194,6 +194,14 @@
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Die Unterhaltsreinigung hält den Alltag sauber und läuft regelmäßig. Die Grundreinigung ist eine gründliche Tiefenreinigung, bei der Böden maschinell gereinigt und Ablagerungen entfernt werden, etwa vor einer Eröffnung, bei einem Mieterwechsel oder einmal im Quartal."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Bieten Sie auch Hausmeisterservice an?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ja. Wir übernehmen Kontrollgänge, stellen die Mülltonnen zur Abholung raus und wieder zurück, tauschen Leuchtmittel und erledigen kleine Reparaturen, für 45 € netto pro Stunde. Grünpflege bieten wir nicht an."
      }
     },
     {
@@ -413,6 +421,8 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var
 .fall img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:12px;display:block}
 .fall.quer img{aspect-ratio:4/3}
 .fall .bilder.drei{grid-template-columns:repeat(3,1fr)}
+.fall .bilder.eins{grid-template-columns:minmax(0,1fr);max-width:50%}
+@media(max-width:600px){.fall .bilder.eins{max-width:none}}
 @media(max-width:600px){.fall .bilder.drei{grid-template-columns:1fr 1fr}}
 .fall figure.einsatz figcaption{background:#fff;color:#111}
 .fall figcaption{position:absolute;left:8px;top:8px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:rgba(0,0,0,.65);color:#fff;padding:3px 8px;border-radius:6px}
@@ -505,7 +515,7 @@ ol.steps li::before{content:counter(s);position:absolute;left:14px;top:50%;trans
   <div class="kicker"><span style="width:6px;height:6px;border-radius:50%;background:var(--teal);display:inline-block"></span>Häufige Fragen</div>
   <h1>Fragen und Antworten zur <em>Gebäudereinigung</em> in Köln</h1>
   <p class="lead">Diese Fragen stellen uns Interessenten und Kunden immer wieder, per Mail und über die Suche. Die Antwort steht jeweils im ersten Satz, Details und Links folgen danach.</p>
-  <p class="stand">Stand: November 2026 &middot; 35 Fragen</p>
+  <p class="stand">Stand: November 2026 &middot; 36 Fragen</p>
   <div class="cta-row">
     <a href="./#kontakt" class="btn btn-p">Kostenloses Angebot &rarr;</a>
     <a href="tel:+4922195490625" class="btn btn-g">0221 95490625</a>
@@ -532,7 +542,7 @@ ol.steps li::before{content:counter(s);position:absolute;left:14px;top:50%;trans
   </div>
   <div class="frage" id="was-kostet-unterhaltsreinigung-im-monat">
     <h3>Was kostet Unterhaltsreinigung im Monat?</h3>
-    <p>Bei einer Reinigung pro Woche lag die Hälfte unserer Angebote zwischen 303 und 694 € netto im Monat, der Median bei 404 €. Bei zwei Terminen pro Woche lag der Median bei 971 €. Unter 280 € netto im Monat je Objekt nehmen wir keine Unterhaltsreinigung an, weil Verwaltung, Material und Anfahrt sonst nicht gedeckt sind. <a href="preisspiegel.html">Preisspiegel aus 113 Angeboten &rarr;</a></p>
+    <p>Bei einer Reinigung pro Woche lag die Hälfte unserer Angebote zwischen 303 und 694 € netto im Monat, der Median bei 404 €. Bei zwei Terminen pro Woche lag der Median bei 971 €. Unter 300 € netto im Monat je Objekt nehmen wir keine Unterhaltsreinigung an, weil Verwaltung, Material und Anfahrt sonst nicht gedeckt sind. <a href="preisspiegel.html">Preisspiegel aus 113 Angeboten &rarr;</a></p>
   </div>
   <div class="frage" id="was-kostet-treppenhausreinigung">
     <h3>Was kostet Treppenhausreinigung?</h3>
@@ -540,7 +550,7 @@ ol.steps li::before{content:counter(s);position:absolute;left:14px;top:50%;trans
   </div>
   <div class="frage" id="was-kostet-gebaeudereinigung-pro-quadratmeter">
     <h3>Was kostet Gebäudereinigung pro Quadratmeter?</h3>
-    <p>Wir rechnen nicht pro Quadratmeter, sondern nach Zeit. Unser Rechner geht bei Büros von rund 180 m² pro Stunde aus, bei Praxen von rund 120 m². Ein Büro mit 200 m² braucht also etwa eine Stunde pro Einsatz, das sind 32 € netto. <a href="rechner.html">Zum Rechner &rarr;</a></p>
+    <p>Wir rechnen nicht pro Quadratmeter, sondern nach Zeit. Unser Rechner geht bei Büros von rund 120 m² pro Stunde aus, bei Praxen von rund 100 m², dazu kommt eine halbe Stunde je Einsatz für Anfahrt und Vorbereitung. Ein Büro mit 200 m² braucht also etwa 2,25 Stunden pro Einsatz, das sind 72 € netto. <a href="rechner.html">Zum Rechner &rarr;</a></p>
   </div>
   <div class="frage" id="sind-reinigungsmittel-und-anfahrt-im-preis-enthalten">
     <h3>Sind Reinigungsmittel und Anfahrt im Preis enthalten?</h3>
@@ -615,6 +625,10 @@ ol.steps li::before{content:counter(s);position:absolute;left:14px;top:50%;trans
 </section>
 <section id="leistungen">
   <h2>Leistungen</h2>
+  <div class="frage" id="bieten-sie-auch-hausmeisterservice-an">
+    <h3>Bieten Sie auch Hausmeisterservice an?</h3>
+    <p>Ja. Wir übernehmen Kontrollgänge, stellen die Mülltonnen zur Abholung raus und wieder zurück, tauschen Leuchtmittel und erledigen kleine Reparaturen, für 45 € netto pro Stunde. Grünpflege bieten wir nicht an. <a href="hausmeisterservice-koeln.html">Hausmeisterservice in Köln &rarr;</a></p>
+  </div>
   <div class="frage" id="machen-sie-auch-reine-fenster-und-glasreinigung">
     <h3>Machen Sie auch reine Fenster- und Glasreinigung?</h3>
     <p>Ja, auch ohne Reinigungsvertrag. Wir reinigen Fenster, Rahmen, Schaufenster und Glasfronten zu 45 € netto pro Stunde, mindestens 150 € pro Auftrag. <a href="standorte/glasreinigung-koeln.html">Glasreinigung in Köln &rarr;</a></p>
