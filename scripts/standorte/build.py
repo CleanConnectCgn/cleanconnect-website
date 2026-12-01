@@ -682,7 +682,7 @@ def preisspiegel_seite(basis_css, geaendert):
     z = {(r["art"], r["intervall"]): r for r in d["zeilen"]}
     u1, u2, u5 = z[("unterhalt", "1x")], z[("unterhalt", "2x")], z[("unterhalt", "5x")]
     canonical = f"{BASE}/preisspiegel.html"
-    titel = "Preisspiegel Unterhaltsreinigung Köln 2026 | Clean Connect"
+    titel = f"Unterhaltsreinigung Preise Köln: Median aus {d['objekte']} Angeboten"
     meta = (f"Was kostet Unterhaltsreinigung in Köln wirklich? Monatspreise aus {d['objekte']} Angeboten: "
             f"Median {tausend(u1['median'])} netto bei einer Reinigung pro Woche.")
     zeitraum = f"{monat_de(d['von'])} bis {monat_de(d['bis'])}"
