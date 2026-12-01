@@ -203,7 +203,7 @@ def render(ort):
         f'<fieldset class="stoffe"><legend>Material</legend><div class="stoff-reihe">{stoffe}</div></fieldset>'
         f'<div class="masse"><div><label for="f-breite">Breite in m</label><input id="f-breite" name="breite" type="number" min="1" max="1000" step="any" value="{b["breite"]}" inputmode="decimal"></div>'
         f'<div><label for="f-hoehe">Höhe in m</label><input id="f-hoehe" name="hoehe" type="number" min="1" max="120" step="any" value="{b["hoehe"]}" inputmode="decimal"></div></div>'
-        '<p class="probe">Vor der ganzen Fläche reinigen wir eine Probefläche. Klinker: Heißwasser oder Niederdruck. Naturstein nur nach Probefläche und mit niedrigem Druck. Den Preis nennen wir nach der Besichtigung.</p>'
+        '<p class="probe">Vor der ganzen Fläche reinigen wir eine Probefläche. Klinker: Heißwasser oder Niederdruck. Naturstein nur nach Probefläche und mit niedrigem Druck. Auf Wunsch fangen wir das Waschwasser auf und entsorgen es, das ist deutlich aufwendiger und kostet mehr. Den Preis nennen wir nach der Besichtigung.</p>'
         f'<a class="knopf voll" href="../?quelle=fassadenreinigung-{ort}#kontakt" style="justify-self:start">Besichtigung anfragen</a></form>'
         '<div class="zeichnung"><svg id="f-bild" viewBox="0 0 400 280" role="img" aria-label="Skizze der Fassade mit Maßen"></svg>'
         '<dl class="befunde" aria-live="polite">'

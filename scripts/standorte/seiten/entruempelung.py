@@ -13,8 +13,6 @@ from inhalte.entruempelung import INHALT
 LK = "entruempelung"
 pruefe_inhalt(LK, INHALT)
 
-NEUTRAL = {"bergisch-gladbach", "frechen", "huerth", "pulheim", "bruehl", "wesseling", "bergheim"}
-NEUTRAL_TEXT = "Sperrmüll aus Haushalten wird kommunal abgeholt. Termin und Menge erfahren Sie bei Ihrem Entsorger."
 
 FUELL = {0.4: "locker", 0.7: "normal möbliert", 1.0: "sehr voll"}
 
@@ -192,7 +190,7 @@ def render(ort):
         '<ul class="zettel"><li><b>Festpreis</b>nach der Besichtigung</li>'
         f'<li><b>Besenrein</b>auf Wunsch grundgereinigt</li><li><b>{"Heimatstandort" if ort == "koeln" else str(d) + " km"}</b>{"Büro in Rath/Heumar" if ort == "koeln" else "Luftlinie bis zu unserem Büro"}</li></ul></div></section>',
         # Sperrmüll-Streifen
-        f'<section class="sperr"><div class="huelle"><h2>{e(om["titel"])}</h2><p class="sperr-lead">{e(NEUTRAL_TEXT if ort in NEUTRAL else o["sperrmuell"])} {e(om["lead"])}</p>'
+        f'<section class="sperr"><div class="huelle"><h2>{e(om["titel"])}</h2><p class="sperr-lead">{e(o["sperrmuell"])} <a href="{e(o["sperrmuell_quelle"])}" rel="noopener" target="_blank">Zur Seite des Entsorgers</a>. {e(om["lead"])}</p>'
         f'<div class="sperr-karten">{karten}</div></div></section>',
         # Raumliste
         f'<section class="liste-abschnitt" id="raumliste"><div class="huelle"><h2>{e(i["werkzeug_titel"])}</h2>'

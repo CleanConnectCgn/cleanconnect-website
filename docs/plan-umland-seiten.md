@@ -29,7 +29,8 @@ Messbare Ziele je Leistung (Prüfskript `pruefe_umland.py`):
 
 **Fakten (nicht abweichen):**
 - Unterhalts-/Büroreinigung 32 € netto/Std., Anfahrt eingerechnet, **mind. 300 € netto im Monat** je Objekt
-- Grundreinigung 38 €, Glasreinigung 45 €, Hausmeisterservice 45 € netto/Std.; Grund/Glas mind. 150 € je Auftrag
+- Grundreinigung 38 €, Glasreinigung 45 €, Hausmeisterservice 45 € netto/Std.; Grund/Glas mind. 150 € je Auftrag; Anfahrt ist in allen Angeboten inklusive (wird einkalkuliert, keine eigene Position) – bestätigt 01.12.
+- Fassade: Waschwasser wird standardmäßig nicht aufgefangen; auf Wunsch möglich, deutlich teurer – bestätigt 01.12.
 - Treppenhaus 120–300 € netto im Monat je Treppenhaus
 - **Winterdienst: keine Preise**, auch keine Beispiele in Euro (nur Bußgelder aus Satzungen)
 - Bauend, PV, Entrümpelung, Fassade, Teppich, Polster: Angebot nach Besichtigung/Fotos, **keine erfundenen Preise**
@@ -124,6 +125,6 @@ Pflichtübertragung, städtisch geräumte Abschnitte in Pulheim/Brühl und Lever
 über alle Leistungen (unbelegte Orts-/Belagsangaben, Termin-/Anfahrtszusagen, fachlich riskante Sätze entfernt).
 Index-Test beendet, alle 128 Seiten indexierbar.
 
-Offen zur Klärung: Waschwasser bei der Fassadenreinigung (auffangen/entsorgen?) nicht erwähnt; „Anfahrt inklusive“ bei
-38 €/45 € nicht behauptet; Sperrmüll-Zuständigkeit in 7 Umlandstädten neutral formuliert; Satzungen Frechen (2014),
+Geklärt 01.12.: Anfahrt bei allen Leistungen inklusive (eingerechnet); Waschwasser Fassade auf Wunsch, deutlich teurer;
+Sperrmüll-Entsorger aller 11 Städte recherchiert und mit Quelle in orte.py (sperrmuell_quelle). Offen: Satzungen Frechen (2014),
 Bergheim (2025), Troisdorf (2025) gelegentlich auf neuere Fassung prüfen.
