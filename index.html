@@ -410,6 +410,8 @@ nav.s{background:rgba(17,17,17,.93);backdrop-filter:blur(20px);-webkit-backdrop-
 .stag{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--br2);color:var(--mu2);font-size:11px;font-weight:600;padding:4px 10px;border-radius:100px;margin-bottom:12px}
 .scopy p{font-size:14px;color:var(--mu2);line-height:1.8;margin-bottom:10px}
 .scopy p:first-of-type{font-size:15px;color:var(--tx);font-weight:500}
+.sseite{display:flex;flex-direction:column;gap:20px}
+@media(max-width:767px){.sseite{display:contents}#storyImg{order:1}.scopy{order:2}.sseite .fynn-card{order:3}.sseite .rsv-karte{order:4}}
 @media(min-width:680px){.sgrid{grid-template-columns:1fr 1fr}.simg img{height:100%;min-height:320px}}
 
 /* ══ KONTAKT ═════════════════════════ */
@@ -664,17 +666,17 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
 
 /* Wegweiser und Vergleich (30.11.2026) */
 .wg-raster{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px}
-.wg-karte{display:flex;flex-direction:column;background:var(--s1);border:1px solid var(--br);border-radius:12px;overflow:hidden;text-decoration:none;color:var(--tx);transition:border-color .2s,transform .2s}
+.wg-karte{display:flex;flex-direction:column;background:rgba(0,197,196,.07);border:1px solid rgba(0,197,196,.15);border-radius:12px;overflow:hidden;text-decoration:none;color:var(--tx);transition:border-color .2s,transform .2s}
 .wg-karte:hover{border-color:var(--teal);transform:translateY(-2px)}
-.wg-kopf{background:var(--farbe);color:var(--schrift);padding:16px 18px 14px;min-height:74px;display:flex;flex-direction:column;justify-content:space-between;gap:8px}
-.wg-kopf span{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:11.5px;opacity:.85}
-.wg-kopf b{font-family:'Plus Jakarta Sans',sans-serif;font-size:18px;line-height:1.2}
-.wg-text{padding:14px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.wg-kopf{padding:18px 18px 0;display:flex;flex-direction:column;gap:6px}
+.wg-kopf span{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mu)}
+.wg-kopf b{font-size:17px;font-weight:700;line-height:1.3;color:#f0f0f0}
+.wg-text{padding:8px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
 .wg-text p{font-size:14px;color:var(--mu2);line-height:1.6}
-.wg-fuer{font-size:12.5px;color:var(--teal)}
-.wg-mehr{margin-top:auto;font-size:13.5px;font-weight:600;color:var(--tx)}
+.wg-fuer{font-size:13px;color:var(--teal)}
+.wg-mehr{margin-top:auto;padding-top:4px;font-size:13.5px;font-weight:600;color:var(--tx)}
 .wg-rest{background:none;border-style:dashed}
-.wg-rest .wg-text{justify-content:center}
+.wg-rest .wg-text{justify-content:center;padding-top:18px}
 .vg-check{display:grid;grid-template-columns:300px minmax(0,1fr);margin-top:30px;background:var(--s1);border:1px solid var(--br);border-radius:12px;overflow:hidden}
 .vg-ein{padding:22px;border-right:1px solid var(--br);display:grid;gap:14px;align-content:start}
 .vg-ein h3{font-family:'Plus Jakarta Sans',sans-serif;font-size:17px;line-height:1.3}
@@ -682,17 +684,26 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
 .vg-feld input,.vg-feld select{width:100%;background:var(--bg);color:var(--tx);border:1px solid var(--br2);border-radius:8px;padding:10px 12px;font:inherit;font-size:15px}
 .vg-feld small{display:block;font-size:12px;color:var(--mu);margin-top:5px;line-height:1.5}
 .vg-aus{padding:24px 26px;display:grid;gap:16px;align-content:start}
-.vg-satz span{display:block;font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:11.5px;color:var(--mu2)}
+.vg-satz span{display:block;font-size:12px;color:var(--mu2)}
 .vg-satz b{font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(30px,4vw,42px);letter-spacing:-.02em}
 .vg-satz small{display:block;font-size:13px;color:var(--mu2)}
 .vg-skala svg{width:100%;height:auto;display:block}
 .vg-urteil{border-left:3px solid var(--teal);padding:4px 0 4px 14px;font-size:15px;line-height:1.65;color:var(--tx)}
 .vg-urteil.rot{border-color:var(--red)}
+.vg-regler output{color:var(--tx);font-weight:700;font-variant-numeric:tabular-nums}
+.vg-regler input[type=range]{width:100%;padding:0;border:0;background:none;accent-color:#00C5C4;height:28px;cursor:pointer}
+.vg-regler-skala{display:flex;justify-content:space-between;font-size:12px;color:var(--mu)}
+.vg-aus-angebot{border-top:1px solid var(--br);padding-top:12px}
+.vg-aus-angebot summary{cursor:pointer;font-size:13.5px;color:var(--teal);font-weight:600}
+.vg-aus-angebot[open] summary{margin-bottom:12px}
+.vg-aus-angebot .vg-feld{margin-bottom:12px}
+.vg-std-monat{font-size:13px;color:var(--mu2);font-variant-numeric:tabular-nums}
+.vg-urteil.gelb{border-color:#e0a43a}
 .vg-quelle{font-size:12px;color:var(--mu);line-height:1.6}
 .vg-quelle a,.vg-preise .sp a,.vg-punkte p a{color:var(--teal);text-decoration:underline;text-underline-offset:2px}
 .vg-liste{margin-top:44px}
 .vg-liste h3,.vg-preise h3{font-family:'Plus Jakarta Sans',sans-serif;font-size:20px;margin-bottom:6px}
-.vg-zaehler{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:13px;color:var(--teal);margin:8px 0 14px}
+.vg-zaehler{font-size:13px;color:var(--teal);margin:8px 0 14px}
 .vg-punkte{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;border-top:1px solid var(--br)}
 .vg-punkte li{border-bottom:1px solid var(--br);padding:14px 0}
 .vg-punkte label{display:flex;gap:12px;align-items:flex-start;cursor:pointer;font-size:15px;font-weight:600;color:var(--tx)}
@@ -704,7 +715,7 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
 .vg-preistab div{padding:16px 18px;border-right:1px solid var(--br)}
 .vg-preistab div:last-child{border-right:0}
 .vg-preistab span{display:block;font-size:12.5px;color:var(--mu2)}
-.vg-preistab b{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:22px;color:var(--tx)}
+.vg-preistab b{font-size:22px;font-variant-numeric:tabular-nums;color:var(--tx)}
 .vg-preistab small{display:block;font-size:12px;color:var(--mu)}
 @media(max-width:900px){.wg-raster{grid-template-columns:1fr 1fr}.vg-preistab{grid-template-columns:1fr 1fr}.vg-preistab div:nth-child(2){border-right:0}.vg-preistab div:nth-child(-n+2){border-bottom:1px solid var(--br)}}
 @media(max-width:700px){.wg-raster,.vg-check,.vg-punkte{grid-template-columns:1fr}.vg-ein{border-right:0;border-bottom:1px solid var(--br)}.vg-aus{padding:20px 18px}}
@@ -890,11 +901,11 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
     <h2 class="sh" id="wg-titel">Welche Reinigung suchen Sie in Köln?</h2>
     <p class="sp">Für jede unserer Kernleistungen gibt es eine eigene Seite mit Ablauf, Leistungsumfang und einem Werkzeug, mit dem Sie Ihr Objekt selbst durchgehen können.</p>
     <div class="wg-raster">
-      <a class="wg-karte" href="unterhaltsreinigung-koeln.html" style="--farbe:#f4f6f5;--schrift:#1d2523"><div class="wg-kopf"><span>Leistungsverzeichnis-Baukasten</span><b>Unterhaltsreinigung Köln</b></div><div class="wg-text"><span class="wg-fuer">Gewerbe, Läden, Wohnanlagen</span><p>Regelmäßige Reinigung, Position für Position schriftlich vereinbart. Stellen Sie Ihr Leistungsverzeichnis selbst zusammen.</p><span class="wg-mehr">Zur Unterhaltsreinigung &rarr;</span></div></a>
-      <a class="wg-karte" href="bueroreinigung-koeln.html" style="--farbe:#0e3a3a;--schrift:#e8f4f3"><div class="wg-kopf"><span>Grundriss-Rechner</span><b>Büroreinigung Köln</b></div><div class="wg-text"><span class="wg-fuer">Büros, Agenturen, Kanzleien</span><p>Zeichnen Sie Ihr Büro und sehen Sie Reinigungszeit und Kosten. Dazu eine Anleitung für den Wechsel der Reinigungsfirma.</p><span class="wg-mehr">Zur Büroreinigung &rarr;</span></div></a>
-      <a class="wg-karte" href="praxisreinigung-koeln.html" style="--farbe:#e6f5f4;--schrift:#12302f"><div class="wg-kopf"><span>Reinigungsplan zum Ausdrucken</span><b>Praxisreinigung Köln</b></div><div class="wg-text"><span class="wg-fuer">Arzt-, Zahnarzt-, Physio- und Therapiepraxen</span><p>Nach der letzten Sprechstunde gereinigt, nach Ihrem Hygieneplan und mit klarer Absprache, was bei Ihrem Team bleibt.</p><span class="wg-mehr">Zur Praxisreinigung &rarr;</span></div></a>
-      <a class="wg-karte" href="treppenhausreinigung-koeln.html" style="--farbe:#dfe4e2;--schrift:#1a2321"><div class="wg-kopf"><span>Umlage je Wohnung</span><b>Treppenhausreinigung Köln</b></div><div class="wg-text"><span class="wg-fuer">Hausverwaltungen, WEGs, Vermieter</span><p>Feste Pauschale pro Treppenhaus, Nachweis jedes Einsatzes. Rechnen Sie aus, was jede Wohnung zahlt.</p><span class="wg-mehr">Zur Treppenhausreinigung &rarr;</span></div></a>
-      <a class="wg-karte" href="winterdienst-koeln.html" style="--farbe:#132230;--schrift:#7fe3e2"><div class="wg-kopf"><span>Pflichtfläche nach Satzung</span><b style="color:#fff">Winterdienst Köln</b></div><div class="wg-text"><span class="wg-fuer">Eigentümer, Verwaltungen, Gewerbe</span><p>Räumen und Streuen nach der Kölner Straßenreinigungssatzung. Prüfen Sie, welche Fläche und welche Uhrzeit für Sie gelten.</p><span class="wg-mehr">Zum Winterdienst &rarr;</span></div></a>
+      <a class="wg-karte" href="unterhaltsreinigung-koeln.html"><div class="wg-kopf"><span>Leistungsverzeichnis-Baukasten</span><b>Unterhaltsreinigung Köln</b></div><div class="wg-text"><span class="wg-fuer">Gewerbe, Läden, Wohnanlagen</span><p>Regelmäßige Reinigung, Position für Position schriftlich vereinbart. Stellen Sie Ihr Leistungsverzeichnis selbst zusammen.</p><span class="wg-mehr">Zur Unterhaltsreinigung &rarr;</span></div></a>
+      <a class="wg-karte" href="bueroreinigung-koeln.html"><div class="wg-kopf"><span>Grundriss-Rechner</span><b>Büroreinigung Köln</b></div><div class="wg-text"><span class="wg-fuer">Büros, Agenturen, Kanzleien</span><p>Zeichnen Sie Ihr Büro und sehen Sie Reinigungszeit und Kosten. Dazu eine Anleitung für den Wechsel der Reinigungsfirma.</p><span class="wg-mehr">Zur Büroreinigung &rarr;</span></div></a>
+      <a class="wg-karte" href="praxisreinigung-koeln.html"><div class="wg-kopf"><span>Reinigungsplan zum Ausdrucken</span><b>Praxisreinigung Köln</b></div><div class="wg-text"><span class="wg-fuer">Arzt-, Zahnarzt-, Physio- und Therapiepraxen</span><p>Nach der letzten Sprechstunde gereinigt, nach Ihrem Hygieneplan und mit klarer Absprache, was bei Ihrem Team bleibt.</p><span class="wg-mehr">Zur Praxisreinigung &rarr;</span></div></a>
+      <a class="wg-karte" href="treppenhausreinigung-koeln.html"><div class="wg-kopf"><span>Umlage je Wohnung</span><b>Treppenhausreinigung Köln</b></div><div class="wg-text"><span class="wg-fuer">Hausverwaltungen, WEGs, Vermieter</span><p>Feste Pauschale pro Treppenhaus, Nachweis jedes Einsatzes. Rechnen Sie aus, was jede Wohnung zahlt.</p><span class="wg-mehr">Zur Treppenhausreinigung &rarr;</span></div></a>
+      <a class="wg-karte" href="winterdienst-koeln.html"><div class="wg-kopf"><span>Pflichtfläche nach Satzung</span><b>Winterdienst Köln</b></div><div class="wg-text"><span class="wg-fuer">Eigentümer, Verwaltungen, Gewerbe</span><p>Räumen und Streuen nach der Kölner Straßenreinigungssatzung. Prüfen Sie, welche Fläche und welche Uhrzeit für Sie gelten.</p><span class="wg-mehr">Zum Winterdienst &rarr;</span></div></a>
       <a class="wg-karte wg-rest" href="standorte.html"><div class="wg-text"><span class="wg-fuer">Etwas anderes?</span><p>Grundreinigung, Glasreinigung, Bauendreinigung, Entrümpelung und unsere Leistungen im Umland von Köln.</p><span class="wg-mehr">Alle Leistungen und Orte &rarr;</span></div></a>
     </div>
   </div>
@@ -1013,8 +1024,8 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
       </figure>
       <div class="vn-seite">
         <figure class="vn-paar">
-          <div class="vn-paar-bilder"><div><img src="images/praxis/bauendreinigung-granittreppe-vorher.webp" alt="Granittreppe nach Bauarbeiten, vorher: Granittreppe, vorher staubig mit Abfall, nachher sauber" width="800" height="1067" loading="lazy"><span class="vn-tag">Vorher</span></div><div><img src="images/praxis/bauendreinigung-granittreppe-nachher.webp" alt="Granittreppe nach Bauarbeiten, nachher: Granittreppe, vorher staubig mit Abfall, nachher sauber" width="800" height="1067" loading="lazy"><span class="vn-tag vn-tag-n">Nachher</span></div></div>
-          <figcaption><strong>Granittreppe nach Bauarbeiten</strong> Baustaub und Abfall auf den Stufen, danach nass gereinigt.</figcaption>
+          <div class="vn-paar-bilder"><div><img src="images/praxis/bauendreinigung-teppichboden-buero-vorher.webp" alt="Dunkler Teppichboden an einer Glastür nach Bauarbeiten, vorher mit weißen Putz- und Farbspritzern, Staub und Kabelresten" width="800" height="600" loading="lazy"><span class="vn-tag">Vorher</span></div><div><img src="images/praxis/bauendreinigung-teppichboden-buero-nachher.webp" alt="Derselbe Teppichboden an der Glastür nach der Bauendreinigung, sauber und einheitlich dunkel" width="800" height="600" loading="lazy"><span class="vn-tag vn-tag-n">Nachher</span></div></div>
+          <figcaption><strong>Büro nach Bauarbeiten</strong> Putz- und Farbspritzer, Staub und Kabelreste auf dem Teppich, danach entfernt und gesaugt.</figcaption>
         </figure>
         <figure class="vn-paar">
           <div class="vn-paar-bilder"><div><img src="images/praxis/grundreinigung-gewerbekueche-fliesenboden-vorher.webp" alt="Fliesenboden in einer Gewerbeküche, vorher: Fliesenboden einer Küche, vorher verschmutzt, nachher sauber" width="800" height="1067" loading="lazy"><span class="vn-tag">Vorher</span></div><div><img src="images/praxis/grundreinigung-gewerbekueche-fliesenboden-nachher.webp" alt="Fliesenboden in einer Gewerbeküche, nachher: Fliesenboden einer Küche, vorher verschmutzt, nachher sauber" width="800" height="1067" loading="lazy"><span class="vn-tag vn-tag-n">Nachher</span></div></div>
@@ -1085,16 +1096,21 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
     <div class="vg-check">
       <form class="vg-ein" id="vgform" aria-label="Angaben aus dem Angebot" onsubmit="return false">
         <h3>Was kostet eine Stunde in Ihrem Angebot?</h3>
-        <div class="vg-feld"><label for="vg-preis">Monatspreis netto laut Angebot</label><input id="vg-preis" name="preis" type="number" min="0" max="100000" step="10" value="400" inputmode="decimal"></div>
-        <div class="vg-feld"><label for="vg-takt">Reinigungen pro Woche</label><select id="vg-takt" name="takt"><option value="1" selected>1×</option><option value="2">2×</option><option value="3">3×</option><option value="5">5× (werktäglich)</option><option value="6">6×</option><option value="7">7× (täglich)</option></select></div>
-        <div class="vg-feld"><label for="vg-std">Stunden pro Reinigung</label><input id="vg-std" name="std" type="number" min="0.25" max="100" step="0.25" value="3" inputmode="decimal"><small>Steht im Angebot keine Stundenzahl, fragen Sie danach. Eine seriöse Firma kann sie nennen.</small></div>
-        <div class="vg-feld"><label for="vg-lohn">Branchenmindestlohn pro Stunde</label><input id="vg-lohn" name="lohn" type="number" min="1" max="50" step="0.05" value="15.00" inputmode="decimal"><small>2026 für Innen- und Unterhaltsreinigung (Lohngruppe 1), gültig bis 31.12.2026. Ab 2027 tragen Sie den neuen Satz ein.</small></div>
+        <div class="vg-feld vg-regler"><label for="vg-satz">Stundensatz netto <output id="vg-satz-wert" for="vg-satz">32,00 €</output></label><input id="vg-satz" name="satz" type="range" min="10" max="50" step="0.5" value="32"><div class="vg-regler-skala" aria-hidden="true"><span>10 €</span><span>30 €</span><span>50 €</span></div></div>
+        <details class="vg-aus-angebot">
+          <summary>Nur Monatspreis bekannt? Stundensatz ausrechnen</summary>
+          <div class="vg-feld"><label for="vg-preis">Monatspreis netto laut Angebot</label><input id="vg-preis" name="preis" type="number" min="0" max="100000" step="10" value="416" inputmode="decimal"></div>
+          <div class="vg-feld"><label for="vg-takt">Reinigungen pro Woche</label><select id="vg-takt" name="takt"><option value="1" selected>1×</option><option value="2">2×</option><option value="3">3×</option><option value="5">5× (werktäglich)</option><option value="6">6×</option><option value="7">7× (täglich)</option></select></div>
+          <div class="vg-feld"><label for="vg-std">Stunden pro Reinigung</label><input id="vg-std" name="std" type="number" min="0.25" max="100" step="0.25" value="3" inputmode="decimal"><small>Steht im Angebot keine Stundenzahl, fragen Sie danach. Eine seriöse Firma kann sie nennen.</small></div>
+          <div class="vg-feld"><label for="vg-lohn">Branchenmindestlohn pro Stunde</label><input id="vg-lohn" name="lohn" type="number" min="1" max="50" step="0.05" value="15.00" inputmode="decimal"><small>2026 für Innen- und Unterhaltsreinigung (Lohngruppe 1), gültig bis 31.12.2026.</small></div>
+          <p class="vg-std-monat" id="vg-std-monat">416 € ÷ 13 Stunden im Monat = 32,00 €</p>
+        </details>
       </form>
       <div class="vg-aus" aria-live="polite">
-        <div class="vg-satz"><span>pro geleisteter Stunde, netto</span><b id="vg-stunde">30,77 €</b><small id="vg-std-monat">bei 13 Stunden im Monat</small></div>
-        <div class="vg-skala"><svg id="vg-skala" viewBox="0 0 600 92" role="img" aria-label="Skala von 0 bis 50 Euro pro Stunde"></svg></div>
+        <div class="vg-satz"><span>pro geleisteter Stunde, netto</span><b id="vg-stunde">32,00 €</b><small id="vg-bereich">im üblichen Bereich</small></div>
+        <div class="vg-skala"><svg id="vg-skala" viewBox="0 0 600 92" role="img" aria-label="Skala von 10 bis 50 Euro pro Stunde"></svg></div>
         <p class="vg-urteil" id="vg-urteil"></p>
-        <p class="vg-quelle">Gerechnet mit 52 Wochen ÷ 12 Monate. Mindestlohn laut <a href="https://www.gesetze-im-internet.de/tvmindestlohngeb_ude_2024/__2.html" target="_blank" rel="noopener">Verordnung über zwingende Arbeitsbedingungen in der Gebäudereinigung</a>, gültig bis 31.12.2026. Ihre Eingaben bleiben in Ihrem Browser.</p>
+        <p class="vg-quelle">Der übliche Bereich von 28 bis 40 € ist unser Erfahrungswert aus Vergleichsangeboten in Köln, keine amtliche Statistik. Monatspreise gerechnet mit 52 Wochen ÷ 12 Monate. Mindestlohn laut <a href="https://www.gesetze-im-internet.de/tvmindestlohngeb_ude_2024/__2.html" target="_blank" rel="noopener">Verordnung über zwingende Arbeitsbedingungen in der Gebäudereinigung</a>, gültig bis 31.12.2026. Ihre Eingaben bleiben in Ihrem Browser.</p>
       </div>
     </div>
 
@@ -1244,8 +1260,7 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
           <div class="ffield"><label for="f-email">E-Mail</label><input id="f-email" type="email" name="email" placeholder="info@beispiel.de"></div>
         </div>
         <div class="ffield"><label for="f-objektart">Objektart</label>
-          <select id="f-objektart" name="objektart"><option value="">Bitte wählen ...</option><option>Büro / Gewerbe</option><option>Hausverwaltung / Wohnanlage</option><option>Einzelhandel / Showroom</option><option>Gesundheitseinrichtung</option><option>Grundreinigung</option>
-          <option>Winterdienst</option><option>Bauendreinigung</option><option>Sonstiges</option></select>
+          <select id="f-objektart" name="objektart"><option value="">Bitte wählen ...</option><option>Büro, Kanzlei oder Agentur</option><option>Arzt-, Zahnarzt- oder Therapiepraxis</option><option>Treppenhaus oder Wohnanlage (Hausverwaltung)</option><option>Laden, Showroom oder Einzelhandel</option><option>Café, Restaurant oder Gastronomie</option><option>Hotel, Pension oder Ferienwohnung</option><option>Fitnessstudio oder Sportstätte</option><option>Kita, Schule oder Bildungseinrichtung</option><option>Lager, Werkstatt oder Industrie</option><option>Autohaus</option><option>Privathaushalt</option><option>Neubau oder Umbau (Bauendreinigung)</option><option>Grundreinigung</option><option>Außenflächen und Winterdienst</option><option>Sonstiges</option></select>
         </div>
         <div class="ffield"><label for="f-nachricht">Nachricht</label><textarea id="f-nachricht" name="nachricht" placeholder="Kurze Beschreibung Ihres Objekts ..."></textarea></div>
         <div class="ffield"><label for="f-gefunden_ueber">Wie sind Sie auf uns aufmerksam geworden?</label>
@@ -1270,15 +1285,9 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
     <div class="snum fu">11 / Über uns</div>
     <div class="lw"><h2 class="sh">Wie Clean Connect entstand</h2></div>
     <div class="sgrid">
+      <div class="sseite">
       <div class="simg fl" id="storyImg"><img height="449" width="800" src="images/reinigungskraft-motorrad-showroom-koeln.webp" srcset="images/reinigungskraft-motorrad-showroom-koeln-560.webp 560w, images/reinigungskraft-motorrad-showroom-koeln.webp 800w" sizes="(min-width: 680px) 50vw, 100vw" style="width:100%;height:auto;max-height:380px;object-fit:cover;object-position:center 30%;border-radius:12px;display:block;max-width:100%" alt="Clean Connect Mitarbeiter im Harley-Davidson Store Köln-Bonn" loading="lazy"></div>
-      <div class="scopy fr2 d1">
-        <span class="stag">Köln, gegründet 2024</span>
-        <p>Clean Connect wurde von Fynn Laubkermeier gegründet, aus einer einfachen Erkenntnis heraus: Viele Reinigungsanbieter arbeiten an den eigentlichen Bedürfnissen ihrer Kunden vorbei. Fehlende Kommunikation, wechselndes Personal, keine echte Kontrolle.</p>
-        <p>Bevor Clean Connect entstand, sammelte unser Team als Subunternehmer wertvolle Praxiserfahrung bei verschiedenen Dienstleistern. Diese Zeit zeigte uns genau, was Kunden wirklich brauchen und was die meisten Anbieter nicht liefern.</p>
-        <p>Heute sind wir ein inhabergeführtes Unternehmen mit über 20 festen Mitarbeitern. Alle deutschsprachig, alle persönlich eingearbeitet. Fynn steht als Geschäftsführer persönlich für jeden Auftrag ein. Zu unseren Referenzen zählen Harley-Davidson Köln-Bonn, Rettig GmbH, Kraus Bäckereien, SAE Institute, Novalis, Bullhaus Köln und weitere.</p>
-        <a href="#kontakt" class="btn btn-p" style="margin-top:14px;display:inline-flex">Uns kennenlernen &#8594;</a>
-
-        <div class="fynn-card fu d2" style="margin-top:28px;display:flex;align-items:stretch;background:var(--bg);border:1px solid rgba(0,197,196,.12);border-radius:16px;overflow:hidden;position:relative;">
+        <div class="fynn-card fu d2" style="display:flex;align-items:stretch;background:var(--bg);border:1px solid rgba(0,197,196,.12);border-radius:16px;overflow:hidden;position:relative;">
 
           <div style="width:130px;min-width:130px;flex-shrink:0;position:relative;overflow:hidden;background:#0a1a2a;">
             <img loading="lazy" height="500" width="500" src="images/fynn-laubkermeier-geschaeftsfuehrer-clean-connect.webp" style="width:100%;height:100%;object-fit:cover;object-position:top center;display:block;" alt="Fynn Laubkermeier, Geschäftsführer von Clean Connect Gebäudereinigung in Köln">
@@ -1294,7 +1303,7 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
           </div>
         </div>
 
-        <a href="https://rsv-rath-heumar.de/" target="_blank" rel="noopener" class="fu d3" style="margin-top:20px;display:flex;align-items:center;gap:14px;border:1px solid rgba(0,197,196,.15);border-radius:12px;padding:16px 18px;background:var(--bg);text-decoration:none;transition:border-color .2s,background .2s;">
+        <a href="https://rsv-rath-heumar.de/" target="_blank" rel="noopener" class="rsv-karte fu d3" style="display:flex;align-items:center;gap:14px;border:1px solid rgba(0,197,196,.15);border-radius:12px;padding:16px 18px;background:var(--bg);text-decoration:none;transition:border-color .2s,background .2s;">
           <div style="width:38px;height:38px;flex-shrink:0;border-radius:50%;background:rgba(0,197,196,.08);border:1px solid rgba(0,197,196,.2);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;letter-spacing:.04em;color:var(--teal);" aria-hidden="true">RSV</div>
           <div>
             <div style="font-size:9px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin-bottom:4px">Lokales Engagement</div>
@@ -1303,6 +1312,14 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
           </div>
           <div style="margin-left:auto;color:var(--teal);font-size:14px;flex-shrink:0" aria-hidden="true">&#8594;</div>
         </a>
+      </div>
+      <div class="scopy fr2 d1">
+        <span class="stag">Köln, gegründet 2024</span>
+        <p>Clean Connect wurde von Fynn Laubkermeier gegründet, aus einer einfachen Erkenntnis heraus: Viele Reinigungsanbieter arbeiten an den eigentlichen Bedürfnissen ihrer Kunden vorbei. Fehlende Kommunikation, wechselndes Personal, keine echte Kontrolle.</p>
+        <p>Bevor Clean Connect entstand, sammelte unser Team als Subunternehmer wertvolle Praxiserfahrung bei verschiedenen Dienstleistern. Diese Zeit zeigte uns genau, was Kunden wirklich brauchen und was die meisten Anbieter nicht liefern.</p>
+        <p>Heute sind wir ein inhabergeführtes Unternehmen mit über 20 festen Mitarbeitern. Alle deutschsprachig, alle persönlich eingearbeitet. Fynn steht als Geschäftsführer persönlich für jeden Auftrag ein. Zu unseren Referenzen zählen Harley-Davidson Köln-Bonn, Rettig GmbH, Kraus Bäckereien, SAE Institute, Novalis, Bullhaus Köln und weitere.</p>
+        <a href="#kontakt" class="btn btn-p" style="margin-top:14px;display:inline-flex">Uns kennenlernen &#8594;</a>
+
       </div>
     </div>
   </div>
@@ -1715,48 +1732,72 @@ window.addEventListener('scroll',function(){
 (function () {
   var f = document.getElementById('vgform'), svg = document.getElementById('vg-skala');
   if (!f || !svg) return;
-  var NS = 'http://www.w3.org/2000/svg';
+  var NS = 'http://www.w3.org/2000/svg', MIN = 10, MAX = 50, UNTEN = 28, OBEN = 40, CC = 32;
   var geld = function (n) { return n.toLocaleString('de-DE', {minimumFractionDigits: 2, maximumFractionDigits: 2}) + ' €'; };
   function mk(n, a, t) { var e = document.createElementNS(NS, n); for (var k in a) e.setAttribute(k, a[k]); if (t != null) e.textContent = t; svg.appendChild(e); return e; }
   function zahl(feld) { return parseFloat(String(feld.value).replace(',', '.')) || 0; }
-  function rechne() {
-    var preis = Math.max(0, zahl(f.elements.preis)), takt = +f.elements.takt.value, std = Math.max(0, zahl(f.elements.std)), lohn = zahl(f.elements.lohn);
-    if (!(lohn > 0)) lohn = 15;
-    var stunden = takt * std * 52 / 12, satz = stunden > 0 ? preis / stunden : 0;
-    document.getElementById('vg-stunde').textContent = stunden > 0 ? geld(satz) : '–';
-    document.getElementById('vg-std-monat').textContent = 'bei ' + stunden.toLocaleString('de-DE', {maximumFractionDigits: 1}) + ' Stunden im Monat';
-    var u = document.getElementById('vg-urteil');
+  var regler = f.elements.satz;
+  function ausAngebot() {
+    var preis = Math.max(0, zahl(f.elements.preis)), takt = +f.elements.takt.value, std = Math.max(0, zahl(f.elements.std));
+    var stunden = takt * std * 52 / 12, h = document.getElementById('vg-std-monat');
+    if (stunden > 0 && preis > 0) {
+      var satz = preis / stunden;
+      h.textContent = geld(preis).replace(',00', '') + ' ÷ ' + stunden.toLocaleString('de-DE', {maximumFractionDigits: 1}) + ' Stunden im Monat = ' + geld(satz);
+      regler.value = Math.min(MAX, Math.max(MIN, Math.round(satz * 2) / 2));
+      return satz;
+    }
+    h.textContent = 'Tragen Sie Monatspreis und Stunden aus Ihrem Angebot ein.';
+    return null;
+  }
+  function rechne(satz) {
+    var lohn = zahl(f.elements.lohn); if (!(lohn > 0)) lohn = 15;
+    document.getElementById('vg-satz-wert').textContent = geld(satz);
+    document.getElementById('vg-stunde').textContent = geld(satz);
+    var u = document.getElementById('vg-urteil'), ber = document.getElementById('vg-bereich');
     u.className = 'vg-urteil';
-    if (!(stunden > 0) || !(preis > 0)) {
-      u.textContent = 'Tragen Sie Monatspreis und Stunden aus Ihrem Angebot ein.';
-    } else if (satz < lohn) {
-      u.className = 'vg-urteil rot';
-      u.textContent = 'Das liegt unter dem Branchenmindestlohn von ' + geld(lohn) + ' pro Stunde. Davon lässt sich nicht einmal der Lohn bezahlen, ohne Sozialabgaben, Urlaub, Reinigungsmittel und Anfahrt. Fragen Sie nach, wie viele Stunden tatsächlich vor Ort gearbeitet werden.';
-    } else if (satz < 32) {
-      u.textContent = 'Der Lohn ist gedeckt. Zwischen Mindestlohn und einem vollen Stundensatz liegen aber Arbeitgeberanteile zur Sozialversicherung, Urlaub, Krankheitstage, Reinigungsmittel, Anfahrt und Versicherung. Je näher der Preis am Mindestlohn liegt, desto genauer sollten Sie fragen, was enthalten ist und ob die Stunden wirklich geleistet werden.';
+    if (satz < lohn) {
+      u.className = 'vg-urteil rot'; ber.textContent = 'unter dem Mindestlohn';
+      u.textContent = 'Das liegt unter dem Branchenmindestlohn von ' + geld(lohn) + ' pro Stunde. Davon lässt sich nicht einmal der reine Bruttolohn bezahlen, geschweige denn Sozialabgaben, Urlaub, Material und Anfahrt. Fragen Sie nach, wie viele Stunden tatsächlich vor Ort gearbeitet werden.';
+    } else if (satz < UNTEN) {
+      u.className = 'vg-urteil gelb'; ber.textContent = 'unter dem üblichen Bereich';
+      u.textContent = 'Der Mindestlohn ist gedeckt, viel mehr aber nicht. Ein voller Stundensatz muss zusätzlich Arbeitgeberanteile zur Sozialversicherung, Urlaub, Krankheitstage, Material, Anfahrt und Versicherung tragen. Nach unserer Erfahrung liegen seriöse Angebote in Köln selten unter 28 € netto. Fragen Sie, wie viele Stunden wirklich geleistet werden und was enthalten ist.';
+    } else if (satz <= OBEN) {
+      ber.textContent = 'im üblichen Bereich';
+      u.textContent = 'Das liegt im üblichen Bereich für Gebäudereinigung in Köln. Wir rechnen mit ' + CC + ' € netto pro Stunde, Anfahrt inklusive. Vergleichen Sie dann vor allem das Leistungsverzeichnis: was wie oft gereinigt wird.';
     } else {
-      u.textContent = 'Das liegt auf oder über unserem Stundensatz von 32 € netto. Vergleichen Sie dann vor allem, was im Leistungsverzeichnis steht und wie oft. Gern rechnen wir Ihnen ein Vergleichsangebot für dieselben Leistungen.';
+      ber.textContent = 'über dem üblichen Bereich';
+      u.textContent = 'Das liegt über dem üblichen Bereich. Für Sonderreinigungen kann das passen, für eine regelmäßige Unterhaltsreinigung lohnt sich ein Vergleichsangebot. Wir rechnen mit ' + CC + ' € netto pro Stunde.';
     }
     while (svg.firstChild) svg.removeChild(svg.firstChild);
     var schmal = svg.parentNode.clientWidth < 480, VW = schmal ? 340 : 600, fs = schmal ? 13 : 12;
-    svg.setAttribute('viewBox', '0 0 ' + VW + ' ' + (schmal ? 100 : 92));
-    var max = 50, x0 = 10, w = VW - 20, x = function (v) { return x0 + Math.min(max, Math.max(0, v)) / max * w; };
+    svg.setAttribute('viewBox', '0 0 ' + VW + ' ' + (schmal ? 104 : 96));
+    var x0 = 10, w = VW - 20, x = function (v) { return x0 + (Math.min(MAX, Math.max(MIN, v)) - MIN) / (MAX - MIN) * w; };
+    var l = Math.min(Math.max(lohn, MIN), UNTEN);
     mk('rect', {x: x0, y: 34, width: w, height: 14, rx: 7, fill: '#222'});
-    mk('rect', {x: x0, y: 34, width: x(lohn) - x0, height: 14, rx: 7, fill: '#e8412e', 'fill-opacity': .55});
-    mk('rect', {x: Math.min(x(lohn), x(32)), y: 34, width: Math.abs(x(32) - x(lohn)), height: 14, fill: '#00C5C4', 'fill-opacity': .22});
-    [[lohn, 'Mindestlohn ' + geld(lohn), '#e8846f'], [32, 'Clean Connect 32 €', '#00C5C4']].forEach(function (m, i) {
-      mk('line', {x1: x(m[0]), y1: 28, x2: x(m[0]), y2: 54, stroke: m[2], 'stroke-width': 2});
-      mk('text', {x: Math.min(Math.max(x(m[0]), x0 + 60), x0 + w - 60), y: i ? 72 : 20, 'font-size': fs, 'text-anchor': 'middle', fill: m[2], 'font-family': 'Inter, sans-serif'}, m[1]);
-    });
-    (schmal ? [0, 25, 50] : [0, 10, 20, 30, 40, 50]).forEach(function (v) { mk('text', {x: x(v), y: schmal ? 94 : 88, 'font-size': fs - 1, 'text-anchor': v === 0 ? 'start' : (v === 50 ? 'end' : 'middle'), fill: '#777', 'font-family': 'ui-monospace, monospace'}, v + ' €'); });
-    if (stunden > 0 && preis > 0) {
-      var px = x(satz);
-      mk('circle', {cx: px, cy: 41, r: 9, fill: '#fff', stroke: '#111', 'stroke-width': 2});
-      if (satz > max) mk('text', {x: px - 14, y: 45, 'font-size': 12, 'text-anchor': 'end', fill: '#fff', 'font-family': 'Inter, sans-serif'}, 'über 50 €');
-    }
-    svg.setAttribute('aria-label', 'Skala: Angebot ' + (stunden > 0 ? geld(satz) : 'ohne Stunden') + ' pro Stunde, Mindestlohn ' + geld(lohn) + ', Clean Connect 32 €');
+    mk('rect', {x: x0, y: 34, width: x(l) - x0, height: 14, rx: 7, fill: '#e8412e', 'fill-opacity': .55});
+    mk('rect', {x: x(l), y: 34, width: x(UNTEN) - x(l), height: 14, fill: '#e0a43a', 'fill-opacity': .35});
+    mk('rect', {x: x(UNTEN), y: 34, width: x(OBEN) - x(UNTEN), height: 14, fill: '#00C5C4', 'fill-opacity': .35});
+    mk('text', {x: (x(UNTEN) + x(OBEN)) / 2, y: 22, 'font-size': fs, 'text-anchor': 'middle', fill: '#00C5C4', 'font-family': 'Inter, sans-serif'}, schmal ? 'üblich 28–40 €' : 'üblicher Bereich 28–40 €');
+    mk('line', {x1: x(lohn), y1: 30, x2: x(lohn), y2: 52, stroke: '#e8846f', 'stroke-width': 2});
+    mk('text', {x: Math.max(x(lohn), x0 + 2), y: 22, 'font-size': fs, 'text-anchor': 'start', fill: '#e8846f', 'font-family': 'Inter, sans-serif'}, schmal ? 'Mindestlohn' : 'Mindestlohn ' + geld(lohn));
+    mk('line', {x1: x(CC), y1: 30, x2: x(CC), y2: 52, stroke: '#fff', 'stroke-width': 2, 'stroke-dasharray': '3 2'});
+    mk('text', {x: x(CC), y: 68, 'font-size': fs, 'text-anchor': 'middle', fill: '#e6e6e6', 'font-family': 'Inter, sans-serif'}, 'Clean Connect 32 €');
+    (schmal ? [10, 30, 50] : [10, 20, 30, 40, 50]).forEach(function (v) { mk('text', {x: x(v), y: schmal ? 96 : 88, 'font-size': fs - 1, 'text-anchor': v === MIN ? 'start' : (v === MAX ? 'end' : 'middle'), fill: '#777', 'font-family': 'Inter, sans-serif'}, v + ' €'); });
+    var px = x(satz);
+    mk('circle', {cx: px, cy: 41, r: 9, fill: '#fff', stroke: '#111', 'stroke-width': 2});
+    if (satz > MAX) mk('text', {x: px - 14, y: 45, 'font-size': 12, 'text-anchor': 'end', fill: '#fff', 'font-family': 'Inter, sans-serif'}, 'über 50 €');
+    if (satz < MIN) mk('text', {x: px + 14, y: 45, 'font-size': 12, 'text-anchor': 'start', fill: '#fff', 'font-family': 'Inter, sans-serif'}, 'unter 10 €');
+    svg.setAttribute('aria-label', 'Skala: Angebot ' + geld(satz) + ' pro Stunde, Mindestlohn ' + geld(lohn) + ', üblicher Bereich 28 bis 40 €, Clean Connect 32 €');
   }
-  f.addEventListener('input', rechne); f.addEventListener('change', rechne); window.addEventListener('resize', rechne); rechne();
+  var letzter = CC;
+  f.addEventListener('input', function (e) {
+    if (e.target === regler) { letzter = +regler.value; }
+    else if (e.target.name !== 'lohn') { var s = ausAngebot(); if (s != null) letzter = s; }
+    rechne(letzter);
+  });
+  f.addEventListener('change', function () { rechne(letzter); });
+  window.addEventListener('resize', function () { rechne(letzter); });
+  rechne(letzter);
   var liste = document.getElementById('vg-punkte'), z = document.getElementById('vg-zaehler');
   function zaehle() { var n = liste.querySelectorAll('input:checked').length; z.textContent = n + ' von 9 Punkten erfüllt' + (n === 9 ? '. So soll es sein.' : ''); }
   liste.addEventListener('change', zaehle); zaehle();
