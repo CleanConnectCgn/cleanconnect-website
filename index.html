@@ -717,6 +717,12 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
 .vg-preistab span{display:block;font-size:12.5px;color:var(--mu2)}
 .vg-preistab b{font-size:22px;font-variant-numeric:tabular-nums;color:var(--tx)}
 .vg-preistab small{display:block;font-size:12px;color:var(--mu)}
+.vg-beispiele{grid-template-columns:repeat(3,minmax(0,1fr))}
+.vg-beispiele div{border-bottom:1px solid var(--br)}
+.vg-beispiele div:nth-child(3n){border-right:0}
+.vg-beispiele div:nth-last-child(-n+3){border-bottom:0}
+.vg-beispiele em{display:block;font-style:normal;font-size:12.5px;color:var(--teal);margin:2px 0 6px}
+@media(max-width:900px){.vg-beispiele{grid-template-columns:1fr 1fr}.vg-beispiele div{border-right:1px solid var(--br)!important;border-bottom:1px solid var(--br)!important}.vg-beispiele div:nth-child(2n){border-right:0!important}.vg-beispiele div:nth-last-child(-n+2){border-bottom:0!important}}
 @media(max-width:900px){.wg-raster{grid-template-columns:1fr 1fr}.vg-preistab{grid-template-columns:1fr 1fr}.vg-preistab div:nth-child(2){border-right:0}.vg-preistab div:nth-child(-n+2){border-bottom:1px solid var(--br)}}
 @media(max-width:700px){.wg-raster,.vg-check,.vg-punkte{grid-template-columns:1fr}.vg-ein{border-right:0;border-bottom:1px solid var(--br)}.vg-aus{padding:20px 18px}}
 </style>
@@ -1132,14 +1138,17 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
     </div>
 
     <div class="vg-preise">
-      <h3>Was Reinigung in Köln tatsächlich kostet</h3>
-      <p class="sp" style="max-width:640px">Unser <a href="preisspiegel.html" style="color:var(--teal)">Preisspiegel</a> wertet 113 eigene Angebote von März 2025 bis November 2026 aus. Median, netto pro Monat und Objekt:</p>
-      <div class="vg-preistab">
-        <div><span>Unterhaltsreinigung 1× pro Woche</span><b>404 €</b><small>48 Objekte</small></div>
-        <div><span>Unterhaltsreinigung 2× pro Woche</span><b>971 €</b><small>21 Objekte</small></div>
-        <div><span>Unterhaltsreinigung werktäglich</span><b>2.904 €</b><small>13 Objekte</small></div>
-        <div><span>Treppenhaus 1× pro Woche</span><b>218 €</b><small>6 Objekte, grober Anhaltspunkt</small></div>
+      <h3>Was Reinigung bei uns kostet: Beispiele</h3>
+      <p class="sp" style="max-width:640px">Gerechnet mit unserem <a href="rechner.html">Rechner</a>: 32 € netto pro Stunde, Anfahrt inklusive, typische Reinigungsleistung je Nutzung. Netto pro Monat. Den genauen Umfang legen wir nach einer kostenlosen Besichtigung fest.</p>
+      <div class="vg-preistab vg-beispiele">
+        <div><span>Kleines Büro, 150 m²</span><em>1× pro Woche</em><b>280 €</b><small>Mindestpreis je Objekt</small></div>
+        <div><span>Büro, 400 m²</span><em>1× pro Woche</em><b>ca. 310 €</b><small>2,25 Std. pro Einsatz</small></div>
+        <div><span>Büro, 300 m²</span><em>2× pro Woche</em><b>ca. 480 €</b><small>1,75 Std. pro Einsatz</small></div>
+        <div><span>Laden oder Showroom, 200 m²</span><em>3× pro Woche</em><b>ca. 420 €</b><small>1 Std. pro Einsatz</small></div>
+        <div><span>Arztpraxis, 150 m²</span><em>werktäglich</em><b>ca. 870 €</b><small>1,25 Std. pro Einsatz</small></div>
+        <div><span>Treppenhaus, 4 Etagen, 8 Wohnungen</span><em>1× pro Woche</em><b>ca. 195 €</b><small>rund 29 € je Wohnung inkl. MwSt.</small></div>
       </div>
+      <p class="vg-quelle" style="margin-top:12px">Wie sich unsere tatsächlichen Angebote verteilen, zeigt der <a href="preisspiegel.html">Preisspiegel</a>. <a href="rechner.html">Eigenes Objekt berechnen &rarr;</a></p>
     </div>
   </div>
 </section>
