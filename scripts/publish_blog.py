@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """
 Verschiebt faellige Blog-Entwuerfe aus content/blog-drafts/ nach blog/,
-regeneriert die Artikel-Liste in blog/index.html und aktualisiert sitemap.xml.
+regeneriert die Artikel-Liste in blog/index.html, den Ratgeber-Block der
+Startseite (index.html) und aktualisiert sitemap.xml.
 
 Ein Entwurf gilt als faellig, wenn sein FRONTMATTER-Feld publish_date
 kleiner oder gleich dem heutigen Datum ist. Dateien, deren Name mit "_"
@@ -23,6 +24,18 @@ DRAFTS_DIR = ROOT / "content" / "blog-drafts"
 PUBLIC_DIR = ROOT / "blog"
 SITEMAP_PATH = ROOT / "sitemap.xml"
 SITE_URL = "https://cleanconnect.de"
+STARTSEITE_PATH = ROOT / "index.html"
+
+# Ratgeber-Block der Startseite (01.12.2026): Google ruft die Website nur selten ab,
+# neue Artikel werden am schnellsten ueber Links von der Startseite gefunden.
+# Gezeigt werden die NEUESTEN_RATGEBER neuesten Artikel plus diese festen Artikel,
+# die laut Search Console am besten zu Kaufentscheidungen in Koeln passen.
+FESTE_RATGEBER = [
+    "winterdienst-koeln-pflicht",
+    "angebote-reinigungsfirma-vergleichen",
+    "reinigungsfirma-wechseln",
+]
+NEUESTE_RATGEBER = 3
 
 FRONTMATTER_RE = re.compile(r"<!--\s*FRONTMATTER\s*(.*?)-->", re.DOTALL)
 COMMENT_RE = re.compile(r"<!--(?!\s*FRONTMATTER).*?-->\s*", re.DOTALL)
@@ -194,6 +207,43 @@ def update_blog_index(articles):
     return True
 
 
+def update_startseite(articles):
+    """Schreibt den Ratgeber-Block der Startseite zwischen
+    <!-- RATGEBER_START --> und <!-- RATGEBER_ENDE --> neu."""
+    if not STARTSEITE_PATH.exists():
+        print("[warn] index.html fehlt, ueberspringe Ratgeber-Block")
+        return False
+    nach_slug = {path.stem: (path, fields) for path, fields in articles}
+
+    def sort_key(item):
+        return parse_date(item[1].get("publish_date")) or datetime.date.min
+
+    neueste = [a for a in sorted(articles, key=sort_key, reverse=True)
+               if a[0].stem not in FESTE_RATGEBER][:NEUESTE_RATGEBER]
+    feste = [nach_slug[s] for s in FESTE_RATGEBER if s in nach_slug]
+    items = "\n".join(
+        '    <li><a href="blog/{href}">{title}</a></li>'.format(
+            href=escape(path.name), title=escape(fields.get("title", path.stem)))
+        for path, fields in neueste + feste
+    )
+    block = (
+        "<!-- RATGEBER_START -->\n"
+        '<div class="ratgeber fu">\n'
+        "  <h3>Ratgeber</h3>\n"
+        "  <ul>\n" + items + "\n  </ul>\n"
+        '  <a class="ratgeber-alle" href="blog/index.html">Alle Ratgeber-Artikel &rarr;</a>\n'
+        "</div>\n"
+        "<!-- RATGEBER_ENDE -->"
+    )
+    text = STARTSEITE_PATH.read_text(encoding="utf-8")
+    new_text = re.sub(r"<!-- RATGEBER_START -->.*?<!-- RATGEBER_ENDE -->",
+                      lambda _m: block, text, flags=re.DOTALL)
+    if new_text == text:
+        return False
+    STARTSEITE_PATH.write_text(new_text, encoding="utf-8")
+    return True
+
+
 def update_sitemap(published, index_changed, today):
     if not SITEMAP_PATH.exists() or not (published or index_changed):
         return False
@@ -240,16 +290,19 @@ def main():
     due = due_drafts(today)
     published = publish(due, today) if due else []
 
-    index_changed = update_blog_index(collect_public_articles())
+    articles = collect_public_articles()
+    index_changed = update_blog_index(articles)
+    startseite_changed = update_startseite(articles)
     sitemap_changed = update_sitemap(published, index_changed, today)
 
-    if not published and not index_changed and not sitemap_changed:
+    if not published and not index_changed and not startseite_changed and not sitemap_changed:
         print("Keine faelligen Artikel, keine Aenderungen.")
         return 0
 
     print(
         f"Fertig: {len(published)} Artikel veroeffentlicht, "
         f"blog/index.html {'aktualisiert' if index_changed else 'unveraendert'}, "
+        f"Startseite {'aktualisiert' if startseite_changed else 'unveraendert'}, "
         f"sitemap.xml {'aktualisiert' if sitemap_changed else 'unveraendert'}."
     )
     return 0
