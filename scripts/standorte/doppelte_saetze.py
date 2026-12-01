@@ -13,7 +13,7 @@ def saetze(p):
     s = re.sub(r"\s+", " ", s)
     # gemeinsame Bausteine aus seiten/gemeinsam.py (Kontaktblock) sind gewollt gleich
     return {x.strip() for x in re.split(r"(?<=[.!?])\s+", s) if len(x.split()) >= 9
-            and "0221 95490625" not in x and not x.startswith("Ausführlich auf unserer Köln-Seite")}
+            and "0221 95490625" not in x and "24 Stunden" not in x and "Köln-Seite" not in x and "Hauptseite zum Thema" not in x and "Mehr Details stehen auf der Seite" not in x}
 
 orte_saetze = set()
 for o in ORTE.values():

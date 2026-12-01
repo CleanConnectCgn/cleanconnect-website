@@ -196,8 +196,14 @@ def hauptseite_hinweis(lk, ort):
     if ort == "koeln" or (lk, "koeln") not in AUSNAHMEN:
         return ""
     l = LEISTUNGEN[lk]
-    return (f'<p class="cc-hauptseite">Ausführlich auf unserer Köln-Seite: <a href="{AUSNAHMEN[(lk, "koeln")]}">{e(l["name"])} Köln</a>. '
-            f'{e(HAUPTSEITE_TEXT[lk])} Preise und Ablauf gelten {e(ORTE[ort]["in"])} genauso.</p>')
+    link = f'<a href="{AUSNAHMEN[(lk, "koeln")]}">{e(l["name"])} Köln</a>'
+    o = ORTE[ort]
+    varianten = [
+        f'Ausführlich auf unserer Köln-Seite: {link}. {e(HAUPTSEITE_TEXT[lk])} Preise und Ablauf gelten {e(o["in"])} genauso.',
+        f'Mehr Details stehen auf der Seite {link}. {e(HAUPTSEITE_TEXT[lk])} {e(o["name"])} rechnen wir genauso ab.',
+        f'Unsere Hauptseite zum Thema ist {link}. {e(HAUPTSEITE_TEXT[lk])} Für {e(o["name"])} gelten dieselben Preise.',
+    ]
+    return f'<p class="cc-hauptseite">{varianten[ORT_REIHENFOLGE.index(ort) % len(varianten)]}</p>'
 
 
 def fragen_html(fragen):
@@ -209,7 +215,14 @@ def kontakt(lk, ort, ueberschrift=None, text=None):
     """Abschluss mit Anfrage-Link (?quelle= für die Statistik), Telefon, Mail, Zeiten und Google-Bewertung."""
     l, o = LEISTUNGEN[lk], ORTE[ort]
     ueberschrift = ueberschrift or f"{l['name']} {o['in']} anfragen"
-    text = text or "Schreiben Sie uns kurz, um welches Objekt es geht. Sie bekommen innerhalb von 24 Stunden eine Rückmeldung, die Besichtigung ist kostenlos."
+    if not text:
+        varianten = [
+            "Schreiben Sie uns kurz, um welches Objekt es geht. Sie bekommen innerhalb von 24 Stunden eine Rückmeldung, die Besichtigung ist kostenlos.",
+            "Eine kurze Nachricht zu Objekt und Anliegen genügt. Wir antworten innerhalb von 24 Stunden und kommen auf Wunsch kostenlos vorbei.",
+            "Nennen Sie uns Adresse und Art des Objekts. Innerhalb von 24 Stunden hören Sie von uns, eine Besichtigung kostet nichts.",
+            "Beschreiben Sie in zwei, drei Sätzen, was ansteht. Wir melden uns binnen 24 Stunden, ein Termin vor Ort ist kostenlos.",
+        ]
+        text = varianten[(LEISTUNG_REIHENFOLGE.index(lk) + ORT_REIHENFOLGE.index(ort)) % len(varianten)]
     return (f'<div class="cc-kontakt"><div><h2>{e(ueberschrift)}</h2><p>{e(text)}</p>'
             f'<a class="cc-knopf" href="../?quelle={lk}-{ort}#kontakt">Kostenloses Angebot anfragen</a></div>'
             f'<ul><li><a href="{TELEFON_LINK}">{TELEFON}</a></li><li><a href="mailto:{MAIL}">{MAIL}</a></li>'
