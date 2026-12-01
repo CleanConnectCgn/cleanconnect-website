@@ -948,18 +948,37 @@ def aktualisiere_sitemap(heute, geaendert):
     open(p, "w", encoding="utf-8").write(s)
 
 
+def neues_modul(lk):
+    """seiten/<lk>.py (Umbau ab 01.12.2026, docs/plan-umland-seiten.md) oder None für den alten Aufbau."""
+    import importlib
+    if not os.path.exists(os.path.join(os.path.dirname(__file__), "seiten", f"{lk}.py")):
+        return None
+    return importlib.import_module(f"seiten.{lk}")
+
+
 def main():
+    import argparse
     import datetime
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--nur", help="nur die Standortseiten dieser Leistung bauen (ohne Sitemap, Hub, Sonderseiten)")
+    args = ap.parse_args()
     heute = datetime.date.today().isoformat()
     basis_css = lade_basis_css()
     geaendert = set()
     n = 0
     for lk in LEISTUNG_REIHENFOLGE:
+        if args.nur and lk != args.nur:
+            continue
+        modul = neues_modul(lk)
         for ort in ORT_REIHENFOLGE:
             if (lk, ort) in AUSNAHMEN:
                 continue
-            schreibe(os.path.join(OUT, f"{lk}-{ort}.html"), seite(lk, ort, basis_css), geaendert)
+            inhalt = modul.render(ort) if modul else seite(lk, ort, basis_css)
+            schreibe(os.path.join(OUT, f"{lk}-{ort}.html"), inhalt, geaendert)
             n += 1
+    if args.nur:
+        print(f"{n} Seiten für {args.nur} gebaut, davon {len(geaendert)} geändert (nur Standortseiten)")
+        return
     rechner_seite(basis_css, geaendert)
     fragen_seite(basis_css, geaendert)
     preisspiegel_seite(basis_css, geaendert)
