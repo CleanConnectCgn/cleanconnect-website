@@ -68,7 +68,7 @@ INHALT = {
         "kontakt_titel": "Bauendreinigung in Leverkusen anfragen",
     },
     "bergisch-gladbach": {
-        "titel": "Bauendreinigung Bergisch Gladbach: Angebot nach Besuch",
+        "titel": "Bauendreinigung Bergisch Gladbach: Neubau und Umbau",
         "meta": "Bauendreinigung in Bergisch Gladbach: Sanierungen, Umbauten und das Zanders-Quartier. Übergabeliste je Gewerk, Aufwand schätzen, Angebot nach Besichtigung.",
         "h1": "Bauendreinigung in Bergisch Gladbach<span>für Sanierungen in Refrath und Bensberg und für das Quartier auf dem Zanders-Gelände.</span>",
         "einstieg": "Das Büro von Clean Connect liegt am Königsforst, Refrath ist nur wenige Minuten entfernt. Nach Ihrer Anfrage melden wir uns innerhalb von 24 Stunden und nennen Ihnen einen Besichtigungstermin.",
@@ -106,8 +106,8 @@ INHALT = {
         "lokal_titel": "Neue Gebiete und alte Gewerbeflächen",
         "lokal": [
             "Frechen erschließt neue Wohngebiete, und ältere Gewerbeflächen werden anders genutzt. Aus einer früheren Halle wird ein Büro, aus einem Lager ein Laden. Dort sind Hallenböden, Rolltore und Sozialräume nach dem Umbau mit zu reinigen.",
-            "Frechen liegt am Rand des Rheinischen Braunkohlereviers. Staub aus der Umgebung setzt sich an Fenstern und Fassaden fest. Deshalb reinigen wir Fenster und Rahmen zum Schluss, damit das Ergebnis bis zur Übergabe hält und nicht am nächsten trockenen Tag wieder matt wirkt.",
-            "In Königsdorf, Bachem und Frechen-Mitte wohnen viele Pendler, die in Köln arbeiten. Wohnanlagen werden dort oft von Verwaltungen betreut. Frechen grenzt im Westen an Köln-Lindenthal, über die A4 sind wir schnell vor Ort.",
+            "Frechen liegt am Rand des Rheinischen Braunkohlereviers. Der Staub der Umgebung bleibt an Fenstern und Fassaden hängen. Deshalb reinigen wir Fenster und Rahmen zum Schluss, damit das Ergebnis bis zur Übergabe hält und nicht am nächsten trockenen Tag wieder matt wirkt.",
+            "Viele Pendler mit Arbeitsplatz in Köln wohnen in Königsdorf, Bachem und Frechen-Mitte. Wohnanlagen werden dort oft von Verwaltungen betreut. Frechen grenzt im Westen an Köln-Lindenthal, über die A4 sind wir schnell vor Ort.",
             "Wer in Frechen eine frühere Industriefläche umnutzt, findet oft große Fensterflächen und lange Wände. Das bedeutet viel Glas und viel Wandanschluss, an dem Baustaub haften bleibt. Bei der Besichtigung zählen wir diese Flächen mit, damit die Schätzung stimmt.",
         ],
         "ortsmodul": {"titel": "Baulagen in Frechen", "lagen": [
@@ -133,11 +133,11 @@ INHALT = {
         "titel": "Bauendreinigung Hürth: Angebot nach Besichtigung",
         "meta": "Bauendreinigung in Hürth: neue Wohnungen und Gewerbeflächen am Kölner Stadtrand, Studios und Büros. Übergabeliste je Gewerk, Angebot nach Besichtigung.",
         "h1": "Bauendreinigung in Hürth<span>für neue Wohnungen am Kölner Stadtrand und Umbauten rund um Kalscheuren.</span>",
-        "einstieg": "Durch die Nähe zu Köln entstehen in Hürth laufend neue Wohnungen und Gewerbeflächen. Wir sorgen dafür, dass sie zum Einzug sauber sind.",
+        "einstieg": "Hürth liegt nah an Köln, deshalb entstehen hier fortlaufend neue Wohnungen und Gewerbeflächen. Wir sorgen dafür, dass sie zum Einzug sauber sind.",
         "lokal_titel": "Wachsen am Stadtrand",
         "lokal": [
             "Hürth grenzt im Südwesten an Köln. Wer dort Wohnraum oder Gewerbefläche schafft, baut oft unter Zeitdruck, weil die Nachfrage groß ist. Eine Endreinigung, die zum Übergabetermin fertig ist, entscheidet dann über den Einzugstag.",
-            "In Kalscheuren werden Fernsehsendungen produziert, und rund um den Hürth Park sitzen Dienstleister und Verwaltungen. Büro- und Studioflächen werden dort umgebaut, mit Teppich, Glaswänden und Technikräumen. Bei Glas und Technik ist Sorgfalt gefragt, wir reinigen Steckdosen und Rahmen von Hand.",
+            "Kalscheuren ist Produktionsstandort für Fernsehsendungen, und im Umfeld des Hürth Parks arbeiten Dienstleister und Verwaltungen. Büro- und Studioflächen werden dort umgebaut, mit Teppich, Glaswänden und Technikräumen. Bei Glas und Technik ist Sorgfalt gefragt, wir reinigen Steckdosen und Rahmen von Hand.",
             "Hermülheim, Efferen und Fischenich sind beliebte Wohnorte mit vielen Mehrfamilienhäusern. Über den Kölner Ring und die A4 erreichen wir Efferen und Kalscheuren direkt an der Stadtgrenze schnell. Höher gelegene Stadtteile wie Gleuel liegen am Hang der Ville.",
             "Wechselt ein Mieter, ist die Fläche kurz leer. Dann lassen sich Boden, Wand und Glas ohne Möbel reinigen.",
         ],
@@ -169,7 +169,7 @@ INHALT = {
         "lokal": [
             "Am Ortsrand von Pulheim wachsen neue Wohngebiete, oft mit Reihenhäusern, die gemeinsam übergeben werden. Wenn mehrere Häuser gleichzeitig fertig sind, planen wir die Reinigung als Folge von Einsätzen. So steht kein Haus leer und wartet.",
             "In den Ortskernen von Pulheim-Mitte und Brauweiler werden ältere Häuser umgebaut. Dort sind Wege schmal, Zufahrten knapp, und die Nachbarn wohnen direkt nebenan. Wir klären vorher, wo wir halten und wie wir Material tragen.",
-            "Pulheim liegt flach in der Kölner Bucht zwischen Feldern. Wind treibt Staub auf Wege und Fensterbänke, und beim Lüften im Neubau weht davon etwas hinein. Fensterbänke reinigen wir deshalb zuletzt.",
+            "Die Stadt breitet sich flach zwischen Feldern in der Kölner Bucht aus. Wind treibt Staub auf Wege und Fensterbänke, und beim Lüften im Neubau weht davon etwas hinein. Fensterbänke reinigen wir deshalb zuletzt.",
             "Die Venloer Straße in Pulheim-Mitte und der Ortskern von Brauweiler haben viele kleine Geschäfte. Wenn ein Laden umbaut, soll die Nachbarschaft möglichst wenig merken. Wir arbeiten dann nach Absprache zu Zeiten, in denen die Straße ruhiger ist.",
         ],
         "ortsmodul": {"titel": "Baulagen in Pulheim", "lagen": [
@@ -226,13 +226,13 @@ INHALT = {
         "titel": "Bauendreinigung Wesseling: Angebot nach Besichtigung",
         "meta": "Bauendreinigung in Wesseling: neue Wohngebiete, sanierte Mehrfamilienhäuser und Räume im Chemieumfeld. Übergabeliste je Gewerk, Angebot nach Besichtigung.",
         "h1": "Bauendreinigung in Wesseling<span>für neue Wohngebiete, sanierte Mehrfamilienhäuser und Räume im Chemieumfeld.</span>",
-        "einstieg": "Neue Wohngebiete und die Sanierung älterer Mehrfamilienhäuser sorgen in Wesseling für regelmäßige Bauendreinigungen. Die Stadt ist klein, mehrere Objekte lassen sich an einem Tag verbinden.",
+        "einstieg": "In Wesseling führen neue Wohngebiete und Sanierungen älterer Mehrfamilienhäuser regelmäßig zu Bauendreinigungen. Die Stadt ist klein, mehrere Objekte lassen sich an einem Tag verbinden.",
         "lokal_titel": "Sanierung und Neubau am Rhein",
         "lokal": [
             "In Keldenich, Berzdorf und Wesseling-Mitte prägen Mehrfamilienhäuser und Wohnanlagen das Bild, viele aus den 60er- und 70er-Jahren. Werden dort Bäder und Küchen erneuert, bleibt Staub in allen Wohnungen. Bei mehreren Wohnungen in einem Haus arbeiten wir Wohnung für Wohnung.",
-            "Wesseling ist einer der großen Chemie- und Raffineriestandorte am Rhein. Werkstätten, Sozialräume und Verwaltungsgebäude im Umfeld haben hohe Anforderungen an Ordnung und Sauberkeit. Nach Umbauten dort stimmen wir Zutritt und Vorgaben ab, bevor wir anfangen.",
+            "Am Rhein zählt Wesseling zu den großen Standorten für Chemie und Raffinerie. Werkstätten, Sozialräume und Verwaltungsgebäude im Umfeld haben hohe Anforderungen an Ordnung und Sauberkeit. Nach Umbauten dort stimmen wir Zutritt und Vorgaben ab, bevor wir anfangen.",
             "Die Stadt liegt flach am Rhein zwischen Köln und Bonn, Nebel und Feuchtigkeit vom Fluss sind auf Glasflächen sichtbar. Nach dem Einbau neuer Fenster reinigen wir Scheiben, Rahmen und Falze als letzten Schritt. Wesseling erreichen wir über die A555 schnell.",
-            "Wesseling ist klein genug, dass wir mehrere Objekte an einem Tag gut verbinden können. Wenn zwei Häuser derselben Hausverwaltung gleichzeitig fertig werden, fahren wir sie nacheinander an. Das spart Anfahrt und Absprache.",
+            "Die Wege in Wesseling sind kurz, mehrere Objekte lassen sich an einem Tag verbinden. Wenn zwei Häuser derselben Hausverwaltung gleichzeitig fertig werden, fahren wir sie nacheinander an. Das spart Anfahrt und Absprache.",
         ],
         "ortsmodul": {"titel": "Baulagen in Wesseling", "lagen": [
             ("Keldenich und Berzdorf", "Sanierte Bäder und Küchen in Mehrfamilienhäusern aus den 60er- und 70er-Jahren."),
@@ -261,7 +261,7 @@ INHALT = {
         "lokal_titel": "Neue Flächen im Revier",
         "lokal": [
             "Bergheim liegt im Rheinischen Revier, das Kraftwerk Niederaußem steht in der Nähe. Mit dem Strukturwandel kommen neue Gewerbeflächen, etwa für Handwerk, Logistik und Energie. Bei neuen Hallen reinigen wir Hallenböden, Rolltore und Sozialräume vor der Übergabe.",
-            "Staub aus dem Revier lässt sich auf Fenstern, Fassaden und Solarmodulen deutlich sehen. Bei einem Neubau kommt er auch während der Arbeit hinein. Fenster und Rahmen sind bei uns deshalb der letzte Schritt vor der Abnahme.",
+            "Revierstaub setzt sich sichtbar auf Fenstern, Fassaden und Solarmodulen ab. Bei einem Neubau kommt er auch während der Arbeit hinein. Fenster und Rahmen sind bei uns deshalb der letzte Schritt vor der Abnahme.",
             "In Kenten, Quadrath-Ichendorf und Zieverich gibt es Mehrfamilienhäuser und Siedlungen, die früher für die Beschäftigten im Revier gebaut wurden. Werden Wohnungen dort modernisiert, reinigen wir sie vor dem Einzug. Bergheim liegt westlich von Köln, über die A61 und A4 gut erreichbar.",
             "Als Kreisstadt hat Bergheim viele Verwaltungsstandorte, dazu Praxen, Kanzleien und Büros im Zentrum. Wird dort eine Etage neu geordnet, bleiben Staub und Reste von Trennwänden zurück. Eine Endreinigung bringt die Räume vor dem Wiedereinzug in einen Zustand, mit dem Mitarbeitende am nächsten Morgen arbeiten können.",
         ],
@@ -293,8 +293,8 @@ INHALT = {
         "lokal": [
             "Troisdorf wächst: Neue Wohngebiete, Hallen und Bürogebäude entstehen in den Gewerbegebieten. Bei Hallen liegen Folien, Verpackung und Mörtel auf großen Flächen. Wir reinigen Böden, Tore und Sozialräume, bevor der Betrieb einzieht.",
             "Troisdorf ist seit langem Industriestandort, besonders für Kunststoff und Chemie. Wer dort Verwaltungs- oder Sozialräume baut, übergibt sie an Menschen mit Erwartungen an Ordnung. Wir gehen vor der Übergabe die Übergabeliste Gewerk für Gewerk durch.",
-            "Die Stadt liegt zwischen Sieg und Agger, direkt neben der Wahner Heide und dem Flughafen Köln/Bonn. Durch den Verkehr rund um Flughafen und A59 setzen Fenster und Fassaden schneller einen grauen Film an. Über A3 und A59 sind wir von Rath/Heumar ohne Umweg über die Rheinbrücken dort.",
-            "In der Kölner Straße, der Fußgängerzone in Troisdorf-Mitte, sind gepflegte Eingänge und Glasflächen für viele Läden wichtig. Nach einem Umbau gehört das Schaufenster zur Endreinigung. Wir schließen Rahmen und Scheiben an den Schluss, damit Staub keine Chance mehr hat.",
+            "Die Stadt liegt zwischen Sieg und Agger, direkt neben der Wahner Heide und dem Flughafen Köln/Bonn. Flughafen und A59 bringen Verkehr, und Fenster und Fassaden bekommen dadurch schneller einen grauen Film. Über A3 und A59 sind wir von Rath/Heumar ohne Umweg über die Rheinbrücken dort.",
+            "Läden in der Kölner Straße, der Fußgängerzone von Troisdorf-Mitte, sind auf gepflegte Eingänge und saubere Scheiben angewiesen. Nach einem Umbau gehört das Schaufenster zur Endreinigung. Wir schließen Rahmen und Scheiben an den Schluss, damit Staub keine Chance mehr hat.",
         ],
         "ortsmodul": {"titel": "Baulagen in Troisdorf", "lagen": [
             ("Gewerbegebiete bei Spich", "Hallen und Bürogebäude, nahe am Flughafen."),

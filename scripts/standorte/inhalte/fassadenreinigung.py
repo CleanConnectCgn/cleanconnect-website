@@ -74,7 +74,7 @@ INHALT = {
         "titel": "Fassadenreinigung Bergisch Gladbach: kostenlose Besichtigung",
         "meta": "Fassadenreinigung in Bergisch Gladbach: Putz, Klinker, Glas und Metall materialgerecht reinigen, auch Hanglagen. Probefläche vorab, kostenlose Besichtigung.",
         "h1": "Fassadenreinigung in Bergisch Gladbach<span>Häuser am Hang in Bensberg, Geschäftshäuser in der Stadtmitte, Wohnlagen in Refrath.</span>",
-        "einstieg": "Bergisch Gladbach liegt gleich hinter dem Königsforst, an dessen Rand unser Büro steht. Wir reinigen Fassaden an Hang und Stadtmitte. Vorab prüfen wir an einer Probefläche, ob das Verfahren passt.",
+        "einstieg": "Unser Büro am Rand des Königsforsts liegt gleich vor Bergisch Gladbach. Wir reinigen Fassaden an Hang und Stadtmitte. Vorab prüfen wir an einer Probefläche, ob das Verfahren passt.",
         "lokal_titel": "Fassaden am Übergang zum Bergischen Land",
         "lokal": [
             "Zum Bergischen Land hin gibt es Hanglagen, etwa in Bensberg, Herkenrath und Moitzfeld. An Hängen ist die Zufahrt zur Fassade nicht überall ebenerdig. Bei der Besichtigung klären wir, wo eine Hebebühne stehen kann und ob Boden und Teleskoplanze genügen.",
@@ -173,7 +173,7 @@ INHALT = {
         "titel": "Fassadenreinigung Pulheim: Angebot nach Besichtigung",
         "meta": "Fassadenreinigung in Pulheim: Putz, Klinker, Glas und Metall reinigen, auch Wetterseiten in offener Feldlage. Probefläche vorab, Angebot nach Besichtigung.",
         "h1": "Fassadenreinigung in Pulheim<span>Häuser zwischen Feldern, Geschäfte im Ortskern, Gewerbe in Brauweiler.</span>",
-        "einstieg": "Aus Köln erreichen wir Pulheim über die A57 und die A1. Wir reinigen Fassaden von Wohnhäusern, Läden und Gewerbebauten. Vorab prüfen wir das Verfahren an einer Probefläche.",
+        "einstieg": "Nach Pulheim fahren wir von Köln über die A57 und die A1. Wir reinigen Fassaden von Wohnhäusern, Läden und Gewerbebauten. Vorab prüfen wir das Verfahren an einer Probefläche.",
         "lokal_titel": "Offene Lage, Wind und Wetterseiten",
         "lokal": [
             "Die Stadt liegt flach zwischen Feldern in der Kölner Bucht. Wind bringt Staub und im Herbst Laub. Fassaden ohne Windschutz zeigen das auf der Wetterseite zuerst.",
@@ -206,11 +206,11 @@ INHALT = {
         "titel": "Fassadenreinigung Brühl: Angebot nach Besichtigung",
         "meta": "Fassadenreinigung in Brühl: Putz, Klinker, Glas und Metall reinigen, auch bei Laub und Grün in der Nähe. Probefläche vorab, Angebot nach Besichtigung.",
         "h1": "Fassadenreinigung in Brühl<span>Gewachsene Viertel, Häuser an Parks und Grünflächen, Geschäfte rund um den Markt.</span>",
-        "einstieg": "Von Köln aus fahren wir über die A553 nach Brühl. Wir reinigen Fassaden von Wohnhäusern, Kanzleien und Läden. Zuerst testen wir an einer Probefläche, das Angebot folgt nach der Besichtigung.",
+        "einstieg": "Die A553 bringt uns von Köln direkt nach Brühl. Wir reinigen Fassaden von Wohnhäusern, Kanzleien und Läden. Zuerst testen wir an einer Probefläche, das Angebot folgt nach der Besichtigung.",
         "lokal_titel": "Fassaden neben Parks und Laub",
         "lokal": [
             "Brühl liegt am Rand der Ville. Viele Grundstücke liegen an Grünflächen und Parks, und im Herbst fällt dort viel Laub. An Fassaden in Parknähe prüfen wir deshalb Sockel und schattige Seiten genauer.",
-            "In den gewachsenen Vierteln Pingsdorf, Badorf und Vochem leben viele Menschen in Mehrfamilienhäusern, oft mit kleinen Eigentümergemeinschaften. Im Zentrum werden ältere Häuser laufend saniert, dazu kommen neue Wohnbauten am Stadtrand.",
+            "In den gewachsenen Vierteln Pingsdorf, Badorf und Vochem leben viele Menschen in Mehrfamilienhäusern, oft mit kleinen Eigentümergemeinschaften. Ältere Häuser im Zentrum werden fortlaufend saniert, am Stadtrand entstehen neue Wohnbauten.",
             "Brühl ist durch die Schlösser Augustusburg und Falkenlust bekannt, die zum UNESCO-Welterbe gehören. Die Uhlstraße und die Fußgängerzone am Markt ziehen viele Besucher an. Bei Läden dort reinigen wir Erdgeschoss, Eingang und Werbeflächen.",
             "Wenn Ihr Haus unter Bäumen steht, sagen Sie uns das bei der Anfrage. Dann sehen wir uns Sockel und Nordseite besonders an. Das Angebot erhalten Sie nach der Besichtigung, vorher machen wir eine Probefläche an einer unauffälligen Stelle.",
         ],
@@ -239,7 +239,7 @@ INHALT = {
         "titel": "Fassadenreinigung Wesseling: Angebot nach Besichtigung",
         "meta": "Fassadenreinigung in Wesseling: Putz, Klinker, Glas und Metall reinigen, für Wohnanlagen und Verwaltungsbauten am Rhein. Angebot nach Besichtigung.",
         "h1": "Fassadenreinigung in Wesseling<span>Wohnanlagen in Keldenich, Verwaltungsbauten im Chemieumfeld, alles nah am Rhein.</span>",
-        "einstieg": "Wesseling liegt südlich von Köln direkt am Rhein und ist über die A555 schnell erreichbar. Wir reinigen Fassaden von Wohnanlagen und Verwaltungsgebäuden und machen das Angebot nach der Besichtigung.",
+        "einstieg": "Südlich von Köln, direkt am Rhein, liegt Wesseling, über die A555 sind wir schnell dort. Wir reinigen Fassaden von Wohnanlagen und Verwaltungsgebäuden und machen das Angebot nach der Besichtigung.",
         "lokal_titel": "Fassaden am Fluss",
         "lokal": [
             "Die Stadt liegt flach am Rhein, zwischen Köln und Bonn. Nebel und Feuchtigkeit vom Fluss sieht man dort deutlich auf Glasflächen und Gehwegen. Bei der Besichtigung prüfen wir, ob auch die Fassade betroffen ist.",
@@ -309,7 +309,7 @@ INHALT = {
         "lokal_titel": "Verkehr, Flughafen und Heide",
         "lokal": [
             "Die Stadt liegt zwischen Sieg und Agger, neben der Wahner Heide und dem Flughafen Köln/Bonn. Wo Flughafen und A59 viel Verkehr bringen, werden Fassaden schneller grau.",
-            "Wegen der guten Verkehrslage entstehen neue Wohngebiete, Hallen und Bürogebäude. Wir reinigen dort Fassaden aus Glas, Metall und Putz, bei Höhen über sechs Metern mit Hebebühne oder Gerüst.",
+            "Die gute Verkehrslage zieht neue Wohngebiete, Hallen und Bürogebäude an. Wir reinigen dort Fassaden aus Glas, Metall und Putz, bei Höhen über sechs Metern mit Hebebühne oder Gerüst.",
             "In Sieglar, Oberlar und Spich stehen viele Wohnanlagen, die Hausverwaltungen betreuen. Für sie machen wir ein Gesamtangebot für alle betroffenen Fassadenseiten.",
             "Bei großen Hallen ist die Höhe oft entscheidend. Nennen Sie uns bei der Anfrage die ungefähre Höhe und Art der Fassade. Das Angebot folgt nach der Besichtigung, die Probefläche zeigt, welches Verfahren das Material verträgt. Für Hallen und Bürogebäude legen wir fest, welche Seite zu welcher Zeit an die Reihe kommt, damit Zufahrten und Eingänge nutzbar bleiben.",
         ],
@@ -338,7 +338,7 @@ INHALT = {
         "titel": "Fassadenreinigung Wuppertal: Angebot nach Besichtigung",
         "meta": "Fassadenreinigung in Wuppertal: Putz, Klinker, Glas und Metall reinigen, auch Gründerzeithäuser und Hanglagen. Probefläche vorab, Angebot nach Besichtigung.",
         "h1": "Fassadenreinigung in Wuppertal<span>Gründerzeithäuser im Ölberg, Geschäftshäuser im Tal, Fassaden an steilen Hängen.</span>",
-        "einstieg": "Aus Köln fahren wir über die A1 nach Wuppertal. Wir reinigen Fassaden von Gründerzeithäusern, Geschäftshäusern und Bürobauten. Zuerst testen wir das Verfahren an einer Probefläche, dann folgt das Angebot.",
+        "einstieg": "Nach Wuppertal geht es für uns von Köln aus über die A1. Wir reinigen Fassaden von Gründerzeithäusern, Geschäftshäusern und Bürobauten. Zuerst testen wir das Verfahren an einer Probefläche, dann folgt das Angebot.",
         "lokal_titel": "Fassaden im Tal und am Hang",
         "lokal": [
             "Im Ölberg-Viertel und im Briller Viertel steht ein sehr großer Bestand an Gründerzeithäusern. Solche Fassaden sind oft über viele Jahrzehnte gewachsen. Wir reinigen schonend und testen vorher an einer Probefläche.",

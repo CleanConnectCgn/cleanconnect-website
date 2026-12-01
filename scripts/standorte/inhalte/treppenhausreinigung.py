@@ -72,7 +72,7 @@ INHALT = {
         "lokal_titel": "Ruhige Wohnlagen, gepflegte Treppenhäuser",
         "lokal": [
             "Refrath, Frankenforst und Moitzfeld sind ruhige Wohnlagen mit vielen Eigentümergemeinschaften. Bei ihnen müssen Treppenhaus, Keller und Außenanlagen regelmäßig gepflegt werden. Wir übernehmen den Teil, der im Haus liegt.",
-            "Bergisch Gladbach liegt gleich hinter dem Königsforst, an dessen Rand unser Büro in Rath/Heumar steht. Zwischen uns und Refrath liegt nur die Stadtgrenze. Die Stadtmitte und Paffrath erreichen wir über die A4 schnell.",
+            "Von unserem Büro in Rath/Heumar am Waldrand liegt Bergisch Gladbach gleich hinter dem Königsforst. Zwischen uns und Refrath liegt nur die Stadtgrenze. Die Stadtmitte und Paffrath erreichen wir über die A4 schnell.",
             "Kleine Häuser mit wenigen Etagen rechnen wir häufig alle zwei Wochen ab. Die Pauschale bleibt dabei an der Untergrenze unserer Spanne. Ob der Turnus für Ihr Haus passt, klären wir bei der Besichtigung.",
             "Das Leistungsverzeichnis mit Turnus und Pauschale können Sie in der Versammlung vorlegen. Die Umlage je Wohnung rechnet die Etagen-Leiste oben aus.",
         ],
@@ -150,7 +150,7 @@ INHALT = {
         "lokal_titel": "Beliebte Wohnorte am Kölner Stadtrand",
         "lokal": [
             "Hermülheim, Efferen und Fischenich sind beliebte Wohnorte am Kölner Stadtrand. Es gibt dort viele Mehrfamilienhäuser und Wohnanlagen, in denen mehrere Parteien denselben Aufgang nutzen. Entsprechend wichtig ist ein verlässlicher Reinigungsplan.",
-            "Efferen und Kalscheuren liegen direkt an der Stadtgrenze. Über den Kölner Ring und die A4 sind wir von Rath/Heumar aus gut dort. Mit den anderen Hürther Stadtteilen verbinden uns kurze Wege über die Autobahn.",
+            "Efferen und Kalscheuren liegen direkt an der Stadtgrenze. Von Rath/Heumar fahren wir über den Kölner Ring und die A4 dorthin. Mit den anderen Hürther Stadtteilen verbinden uns kurze Wege über die Autobahn.",
             "Hürth wächst, weil die Nähe zu Köln neue Wohnungen und Gewerbeflächen entstehen lässt. Nach einer Sanierung übernehmen wir auf Wunsch eine einmalige Grundreinigung des Treppenhauses, bevor der laufende Turnus beginnt.",
             "Gerade bei neu bezogenen Häusern sieht man in den ersten Monaten, wie viel Schmutz ein Eingang tatsächlich aufnimmt. Wir passen den Turnus gern nach dem ersten Quartal an, wenn sich zeigt, dass wöchentlich zu viel oder zu wenig ist. Die Pauschale richtet sich dann nach dem neuen Takt.",
         ],
@@ -185,12 +185,12 @@ INHALT = {
         "titel": "Treppenhausreinigung Pulheim | Clean Connect",
         "meta": "Treppenhausreinigung in Pulheim für Eigentümergemeinschaften und Verwaltungen: Pauschale 120 bis 300 € netto im Monat, Umlage je Wohnung, mit Nachweis.",
         "h1": "Treppenhausreinigung in Pulheim<span>für Häuser in Brauweiler, Sinnersdorf und Pulheim-Mitte.</span>",
-        "einstieg": "Pulheim liegt nordwestlich von Köln an der A57 und der A1. Wir reinigen hier Treppenhäuser in Reihen- und Mehrfamilienhäusern, mit fester Monatspauschale und Nachweis für jeden Einsatz.",
+        "einstieg": "Pulheim erreichen wir nordwestlich von Köln über A57 und A1. Wir reinigen hier Treppenhäuser in Reihen- und Mehrfamilienhäusern, mit fester Monatspauschale und Nachweis für jeden Einsatz.",
         "lokal_titel": "Reihen- und Mehrfamilienhäuser mit Eigentümergemeinschaft",
         "lokal": [
             "Viele Familien wohnen in Pulheim, Brauweiler und Sinnersdorf in Reihen- und Mehrfamilienhäusern, oft in Eigentümergemeinschaften. Wo eine Gemeinschaft gemeinsam entscheidet, hilft eine feste Pauschale, die sich in den Beschluss einfügt. Die Pauschale legen wir im Leistungsverzeichnis fest.",
-            "Pulheim liegt flach in der Kölner Bucht zwischen Feldern. Wind treibt dort Staub und im Herbst Blätter bis vor die Haustür, und am Eingang landet beides auf der Fußmatte. Wir planen im Herbst darum mehr Zeit für den Eingangsbereich ein.",
-            "Für Einsätze in Brauweiler oder Stommeln planen wir die Route über den Kölner Norden. Gerade in kleinen Häusern mit wenigen Etagen reicht ein Termin alle zwei Wochen. Wo das nicht reicht, wechseln wir auf wöchentlich.",
+            "Pulheim sitzt flach zwischen Feldern in der Kölner Bucht. Wind treibt dort Staub und im Herbst Blätter bis vor die Haustür, und am Eingang landet beides auf der Fußmatte. Wir planen im Herbst darum mehr Zeit für den Eingangsbereich ein.",
+            "Zu Häusern in Brauweiler oder Stommeln geht es für uns durch den Kölner Norden. Gerade in kleinen Häusern mit wenigen Etagen reicht ein Termin alle zwei Wochen. Wo das nicht reicht, wechseln wir auf wöchentlich.",
             "Wo mehrere Parteien denselben Aufgang nutzen, tragen wir unsere Reinigungstage ins Leistungsverzeichnis ein. Die Verwaltung kann sie an die Bewohner weitergeben.",
         ],
         "ortsmodul": {"titel": "Wohnorte in Pulheim", "items": [
@@ -267,8 +267,8 @@ INHALT = {
         "lokal_titel": "Mehrfamilienhäuser aus den 60er- und 70er-Jahren",
         "lokal": [
             "In Keldenich, Berzdorf und Wesseling-Mitte prägen Mehrfamilienhäuser und Wohnanlagen das Bild, viele davon aus den 60er- und 70er-Jahren. Dort haben die Häuser meist mehrere Aufgänge, und jeder Aufgang braucht einen eigenen Eintrag im Leistungsverzeichnis.",
-            "Wesseling ist klein genug, dass wir mehrere Objekte an einem Tag gut verbinden können. Über die A555 erreichen wir die Stadt schnell. Das ist für Verwaltungen praktisch, weil alle Häuser denselben Wochentag bekommen können.",
-            "Die Stadt liegt flach am Rhein zwischen Köln und Bonn. Nebel und Feuchtigkeit vom Fluss lassen sich auf Gehwegen und Glasflächen deutlich sehen. Am Hauseingang bedeutet das nasse Schuhe, und deshalb werfen wir bei der Besichtigung einen Blick auf den Eingangsbereich.",
+            "Wesseling ist so klein, dass sich mehrere Häuser am selben Tag anfahren lassen. Über die A555 erreichen wir die Stadt schnell. Das ist für Verwaltungen praktisch, weil alle Häuser denselben Wochentag bekommen können.",
+            "Zwischen Köln und Bonn breitet sich Wesseling flach am Rhein aus. Nebel und Feuchtigkeit vom Fluss lassen sich auf Gehwegen und Glasflächen deutlich sehen. Am Hauseingang bedeutet das nasse Schuhe, und deshalb werfen wir bei der Besichtigung einen Blick auf den Eingangsbereich.",
             "Die Uhrzeit der Reinigung stimmen wir mit der Verwaltung ab und tragen sie im Nachweis ein.",
         ],
         "ortsmodul": {"titel": "Wohnbestand in Wesseling", "items": [
@@ -306,7 +306,7 @@ INHALT = {
         "lokal_titel": "Mehrfamilienhäuser und Revier-Siedlungen",
         "lokal": [
             "In Kenten, Quadrath-Ichendorf und Zieverich gibt es viele Mehrfamilienhäuser und Wohnanlagen. Dazu kommen Siedlungen, die früher für die Beschäftigten im Revier gebaut wurden. Dort stehen oft mehrere gleichartige Häuser nebeneinander, die wir in einem Durchgang reinigen können.",
-            "Bergheim liegt an der Erft mitten im Rheinischen Revier. Staub aus dem Revier lässt sich auf Fenstern und Fassaden deutlich sehen und kommt auch bis in die Treppenhäuser. Wir planen darum Zeit für Eingang und Fußmatten fest ein.",
+            "Bergheim an der Erft gehört zum Rheinischen Revier. Staub aus dem Revier lässt sich auf Fenstern und Fassaden deutlich sehen und kommt auch bis in die Treppenhäuser. Wir planen darum Zeit für Eingang und Fußmatten fest ein.",
             "Von Köln aus erreichen wir die Stadt über die A61 und die A4. Für regelmäßige Einsätze legen wir feste Tage fest. So wissen Verwaltung und Bewohner, wann das Haus gereinigt wird.",
             "In Siedlungen mit gleichartigen Häusern spart ein einheitliches Leistungsverzeichnis viel Abstimmung. Wir schreiben es einmal und übertragen es auf die übrigen Häuser. Abweichungen, etwa bei Kellerfluren oder Etagenzahl, tragen wir für jedes Haus einzeln ein und rechnen sie in die Pauschale.",
         ],
@@ -345,7 +345,7 @@ INHALT = {
         "lokal_titel": "Wohnanlagen unter Verwaltung",
         "lokal": [
             "In Sieglar, Oberlar und Spich gibt es viele Mehrfamilienhäuser und Wohnanlagen. Sie werden von Hausverwaltungen betreut, und die schätzen es, wenn mehrere Häuser mit denselben Regeln und demselben Nachweis laufen. Das erreichen wir mit einem einheitlichen Leistungsverzeichnis.",
-            "Troisdorf liegt südöstlich von Köln an der A59. Über die A3 und die A59 sind wir von Rath/Heumar aus ohne Umweg über die Rheinbrücken dort.",
+            "Troisdorf liegt südöstlich von Köln an der A59. Von Rath/Heumar kommen wir über A3 und A59 nach Troisdorf, ohne Umweg über die Rheinbrücken.",
             "Neben der Wahner Heide und dem Flughafen Köln/Bonn setzt der Verkehr rund um die A59 Fenstern und Fassaden zu. Im Treppenhaus merkt man das am Eingangsbereich, der durch Türglas und Fußmatten mehr Schmutz abbekommt als die Etagen darüber.",
             "Mit der Zahl der Etagen wächst nicht nur die Pauschale, sondern auch die Zeit am Treppenlauf. Ein Haus mit sechs Etagen hat mehr Podeste, mehr Handlauf und mehr Fläche, die nach jedem Einsatz trocknen muss. Das kalkulieren wir im Modell schon mit 25 € je Etage ein.",
         ],
@@ -384,8 +384,8 @@ INHALT = {
         "lokal_titel": "Hohe Treppenhäuser mit alten Holzstufen",
         "lokal": [
             "Im Ölberg-Viertel und im Briller Viertel sind hohe, verwinkelte Treppenhäuser mit alten Holzstufen eher die Regel als die Ausnahme. Holz wird anders gepflegt als Stein, mit weniger Wasser und passenden Mitteln. Das legen wir im Leistungsverzeichnis je Haus fest.",
-            "Wuppertal liegt etwas weiter von Köln entfernt, deshalb planen wir hier vor allem regelmäßige Einsätze. Wir erreichen die Stadt aus Köln über die A1. Für Verwaltungen mit mehreren Häusern legen wir die Termine auf einen Tag, damit die Anfahrt die Pauschale nicht treibt.",
-            "Viele alte Häuser werden Stück für Stück saniert, vom Dachausbau bis zur Kernsanierung. Nach solchen Arbeiten liegt Staub bis in die letzte Treppenstufe. Wir übernehmen dann einmalig eine Grundreinigung des Treppenhauses und wechseln danach in den laufenden Turnus.",
+            "Weil Wuppertal weiter von Köln entfernt liegt, richten wir uns hier auf regelmäßige Einsätze aus. Wir erreichen die Stadt aus Köln über die A1. Für Verwaltungen mit mehreren Häusern legen wir die Termine auf einen Tag, damit die Anfahrt die Pauschale nicht treibt.",
+            "Ältere Häuser werden in Wuppertal nach und nach saniert, vom Dachausbau bis zur Kernsanierung. Nach solchen Arbeiten bleibt Staub bis auf die letzte Stufe zurück. Wir übernehmen dann einmalig eine Grundreinigung des Treppenhauses und wechseln danach in den laufenden Turnus.",
             "Gründerzeithäuser haben oft Treppenhäuser mit Fenstern auf jedem Podest, mit Stuck oder alten Geländern. Das macht sie schön, aber auch aufwendig. Wir erfassen bei der Besichtigung, welche Teile wie gepflegt werden, und legen das als Positionen ins Leistungsverzeichnis.",
         ],
         "ortsmodul": {"titel": "Altbau in Wuppertal", "items": [

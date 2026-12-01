@@ -123,7 +123,7 @@ INHALT = {'koeln': {'titel': 'Teppichreinigung Köln: Flecken und Laufstraßen',
                                'Flecken gezielt. Fleckenkarte und Zeitschätzung.',
                        'h1': 'Teppichreinigung in Bergisch Gladbach<span>für Kanzleien in der Stadtmitte, Praxen in Bensberg und '
                              'Treppenteppiche in Wohnhäusern.</span>',
-                       'einstieg': 'Bergisch Gladbach liegt gleich hinter dem Königsforst, an dessen Rand unser Büro steht. Wir reinigen '
+                       'einstieg': 'Nur der Königsforst trennt unser Büro von Bergisch Gladbach. Wir reinigen '
                                    'Teppichböden vor Ort mit Sprühextraktion. Die Zeitschätzung unter der Fleckenkarte zeigt, wie lange '
                                    'Ihre Kanzlei oder Praxis dauert.',
                        'lokal_titel': 'Teppiche in Häusern mit mehreren Etagen',
@@ -184,7 +184,7 @@ INHALT = {'koeln': {'titel': 'Teppichreinigung Köln: Flecken und Laufstraßen',
                      'gezielt entfernt. Zeitschätzung online.',
              'h1': 'Teppichreinigung in Frechen<span>für Büros am Kölner Rand, Läden an der Hauptstraße und Eingangsbereiche mit viel '
                    'Staub.</span>',
-             'einstieg': 'Frechen grenzt im Westen an Köln-Lindenthal, über die A4 sind wir schnell dort. Wir reinigen Teppichböden vor '
+             'einstieg': 'Im Westen grenzt Frechen an Köln-Lindenthal, die A4 bringt uns zu Ihnen. Wir reinigen Teppichböden vor '
                          'Ort mit Sprühextraktion. Wie viel Zeit Ihre Fläche in Frechen braucht, sehen Sie unter der Fleckenkarte.',
              'lokal_titel': 'Staub am Rand des Reviers, Teppiche im Eingang',
              'lokal': ['Frechen liegt am Rand des Rheinischen Braunkohlereviers. Staub aus der Umgebung setzt sich nicht nur an Fenstern '
@@ -292,7 +292,7 @@ INHALT = {'koeln': {'titel': 'Teppichreinigung Köln: Flecken und Laufstraßen',
                      'Zeitschätzung. Angebot nach Fläche.',
              'h1': 'Teppichreinigung in Pulheim<span>für Praxen und Büros in den Ortsteilen und Eingangsbereiche, in die Wind und Laub '
                    'hineingetragen werden.</span>',
-             'einstieg': 'Pulheim liegt nordwestlich von Köln an der A57 und der A1. Wir reinigen Teppichböden vor Ort mit '
+             'einstieg': 'Von Köln aus liegt Pulheim nordwestlich, angebunden an die A57 und die A1. Wir reinigen Teppichböden vor Ort mit '
                          'Sprühextraktion. Auch kleine Flächen in Brauweiler oder Stommeln lassen sich mit der Zeitschätzung unter der '
                          'Fleckenkarte einordnen.',
              'lokal_titel': 'Teppichböden in einer Stadt der kurzen Wege',
@@ -300,7 +300,7 @@ INHALT = {'koeln': {'titel': 'Teppichreinigung Köln: Flecken und Laufstraßen',
                        'vor allem am Rand von Pulheim-Mitte und Brauweiler.',
                        'Der Ort liegt flach in der Kölner Bucht zwischen Feldern. Wind treibt Staub heran, und im Herbst kommen Blätter an '
                        'den Schuhen in den Eingang. Beides landet im Teppichboden, bevor es jemand bemerkt.',
-                       'Für Einsätze in Brauweiler oder Stommeln planen wir die Route über den Kölner Norden. Mehrere kleine Flächen in '
+                       'Die Fahrt nach Brauweiler oder Stommeln führt bei uns durch den Kölner Norden. Mehrere kleine Flächen in '
                        'demselben Ortsteil verbinden wir auf einen Termin, dann lohnt sich auch eine kleine Praxis.'],
              'ortsmodul': {'titel': 'Teppichbestand in Pulheim',
                            'zeilen': [('Praxen und Kanzleien',
@@ -357,8 +357,7 @@ INHALT = {'koeln': {'titel': 'Teppichreinigung Köln: Flecken und Laufstraßen',
             'lokal': ['Neben dem Rathausumfeld gibt es in Brühl viele Kanzleien, Praxen und Verwaltungsstandorte, darunter '
                       'Bildungseinrichtungen des Bundes. In diesen Häusern liegt Teppich meist auf Fluren und in Seminar- oder '
                       'Besprechungsräumen.',
-                      'Die Uhlstraße und die Fußgängerzone rund um den Markt ziehen viele Besucher an, auch Touristen auf dem Weg zum '
-                      'Schloss. Wer dort Gäste empfängt, hat Eingang und Empfang oft im Blick der Straße. Ein gepflegter Teppich fällt in '
+                      'Rund um den Markt und in der Uhlstraße sind viele Besucher unterwegs, darunter Touristen mit Ziel Schloss. Wer dort Gäste empfängt, hat Eingang und Empfang oft im Blick der Straße. Ein gepflegter Teppich fällt in '
                       'dieser Lage positiv auf.',
                       'Brühl liegt am Rand der Ville, viele Grundstücke grenzen an Parks. Laub und feuchter Boden gelangen im Herbst an '
                       'den Schuhen ins Haus. Danach lohnt sich eine Reinigung der Eingangsbereiche.'],
@@ -451,14 +450,14 @@ INHALT = {'koeln': {'titel': 'Teppichreinigung Köln: Flecken und Laufstraßen',
                       'entfernt. Fleckenkarte und Zeitschätzung.',
               'h1': 'Teppichreinigung in Bergheim<span>für Verwaltungsstandorte der Kreisstadt, Praxen und Büros in '
                     'Quadrath-Ichendorf.</span>',
-              'einstieg': 'Bergheim liegt westlich von Köln an der Erft, über die A61 und die A4 gut zu erreichen. Wir reinigen '
+              'einstieg': 'Westlich von Köln liegt Bergheim an der Erft, unsere Teams fahren dafür über die A61 und die A4. Wir reinigen '
                           'Teppichböden vor Ort mit Sprühextraktion. Die Zeitschätzung unter der Fleckenkarte gibt Ihnen für Bergheim eine '
                           'erste Orientierung.',
               'lokal_titel': 'Teppichböden in der Kreisstadt',
               'lokal': ['Als Kreisstadt hat Bergheim viele Verwaltungsstandorte, dazu Praxen, Kanzleien und Büros im Zentrum und in '
                         'Quadrath-Ichendorf. Dort laufen täglich viele Besucher über Flure und durch Wartebereiche, und Teppichboden zeigt '
                         'das nach einiger Zeit.',
-                        'Bergheim liegt an der Erft mitten im Rheinischen Revier. Staub aus dem Revier lässt sich auf Fenstern, Fassaden '
+                        'Die Stadt an der Erft liegt mitten im Rheinischen Revier. Staub aus dem Revier lässt sich auf Fenstern, Fassaden '
                         'und Solarmodulen sehen, und er gelangt auch an Schuhen in die Eingänge. Ein Teppich, der nur gesaugt wird, hält '
                         'ihn in den Fasern fest.',
                         'Für regelmäßige Aufgaben legen wir feste Tage fest. So wissen Hausmeister und Verwaltung, wann der Teppich nass '
@@ -509,7 +508,7 @@ INHALT = {'koeln': {'titel': 'Teppichreinigung Köln: Flecken und Laufstraßen',
                        'Ort, Fleckenkarte und Zeitschätzung.',
                'h1': 'Teppichreinigung in Troisdorf<span>für Büros in den Gewerbegebieten rund um Spich und Läden in der Kölner '
                      'Straße.</span>',
-               'einstieg': 'Troisdorf liegt südöstlich von Köln an der A59, über die A3 sind wir ohne Umweg über die Rheinbrücken dort. '
+               'einstieg': 'Wir erreichen Troisdorf südöstlich von Köln über die A3, ohne Umweg über die Rheinbrücken. '
                            'Wir reinigen Teppichböden vor Ort mit Sprühextraktion. Auch große Etagen lassen sich mit der Zeitschätzung '
                            'unter der Fleckenkarte einordnen.',
                'lokal_titel': 'Teppichböden zwischen Gewerbegebiet und Fußgängerzone',

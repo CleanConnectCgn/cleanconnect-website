@@ -267,7 +267,7 @@ INHALT = {
         "fragen_titel": "Fragen zur Büroreinigung in Bergheim",
         "fragen": [
             ("Reinigen Sie auch größere Verwaltungen in Bergheim?", "Ja. Bei 60 Arbeitsplätzen wie im Beispiel planen wir mit mehreren Reinigungskräften und festen Zeiten."),
-            ("Wie gehen Sie mit Staub aus der Umgebung um?", "Wir wischen Fensterbänke und Oberflächen regelmäßig feucht, Lüftungen in größeren Abständen."),
+            ("Was tun Sie gegen Staub von draußen im Büro?", "Wir wischen Fensterbänke und Oberflächen regelmäßig feucht, Lüftungen in größeren Abständen."),
             ("Reinigen Sie auch in Quadrath-Ichendorf?", "Ja, in allen Stadtteilen der Stadt Bergheim."),
             ("Wie lange binde ich mich?", "Üblich sind drei Monate Kündigungsfrist, auf Wunsch ohne Mindestlaufzeit."),
             ("Kann ich einen Probeeinsatz buchen?", "Ja, eine Erstreinigung rechnen wir zum Stundensatz ab. Danach bekommen Sie das feste Angebot."),

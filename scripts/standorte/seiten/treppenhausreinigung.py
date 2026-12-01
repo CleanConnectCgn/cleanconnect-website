@@ -216,7 +216,7 @@ def render(ort):
         # Text + Umlage
         f'<section class="abschnitt hell"><div class="huelle"><div class="text-spalte"><div><h2>{e(i["lokal_titel"])}</h2>'
         + "".join(f"<p>{e(x)}</p>" for x in i["lokal"])
-        + f'<p class="weg"><b>{d} km</b> Luftlinie von unserem Büro in Köln-Rath/Heumar bis zur Ortsmitte.</p></div>'
+        + f'<p class="weg">Von unserem Büro in Köln-Rath/Heumar sind es <b>{d} km</b> Luftlinie bis zur Ortsmitte, so weit ist es für unser Team bis zu Ihrem Haus.</p></div>'
         '<aside class="umlage"><h3>Umlage auf die Mieter</h3>'
         '<p>Die Reinigung gemeinsam genutzter Treppen und Flure gehört zu den Kosten der Gebäudereinigung nach § 2 Nr. 9 BetrKV. Umlegen dürfen Sie sie nur, wenn der Mietvertrag es vorsieht.</p><p>Die Zahl je Wohnung geht von gleichen Anteilen aus. Üblich ist die Verteilung nach Wohnfläche oder dem im Mietvertrag vereinbarten Schlüssel.</p></aside>'
         "</div></div></section>",
@@ -230,7 +230,7 @@ def render(ort):
         # Fragen
         f'<section class="abschnitt hell"><div class="huelle"><div class="fragen-gitter"><h2>{e(i["fragen_titel"])}</h2>'
         f'<div class="fragen">{fragen_html(i["fragen"])}</div></div>'
-        + (f'<h3 style="margin-top:44px">Aus unseren Einsätzen</h3>{vn_html}' if vn_html else "")
+        + (f'<h3 style="margin-top:44px">Ein Treppenhaus nach dem Umbau</h3>{vn_html}' if vn_html else "")
         + "</div></section>",
         # Gebiet
         f'<section class="abschnitt"><div class="huelle"><h2>Treppenhäuser in ganz {e(o["name"])}</h2><div class="gebiet"><div><div class="chips">'

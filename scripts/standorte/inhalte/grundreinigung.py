@@ -39,7 +39,7 @@ INHALT = {
         "titel": "Grundreinigung Leverkusen: 38 €/Std. | Clean Connect",
         "meta": "Grundreinigung in Leverkusen: Büroböden, Hausflure und Sozialräume gründlich gereinigt. 38 € netto pro Stunde, ab 150 € je Auftrag. Aufwand online schätzen.",
         "h1": "Grundreinigung in Leverkusen<span>für Büroteppich in Wiesdorf, Hausflure in Schlebusch und Sozialräume rund um die Industrie.</span>",
-        "einstieg": "Leverkusen grenzt im Norden an Köln und gehört zu unserem täglichen Einsatzgebiet. Wir reinigen Böden dort, wo der normale Wischdienst an Grenzen stößt, und nennen den Aufwand vorher.",
+        "einstieg": "Im Norden schließt Leverkusen an Köln an und zählt zu unserem täglichen Einsatzgebiet. Wir reinigen Böden dort, wo der normale Wischdienst an Grenzen stößt, und nennen den Aufwand vorher.",
         "lokal_titel": "Chempark, Bahnstadt und Wohnblöcke: Böden in Leverkusen",
         "lokal": [
             "Rund um den Chempark sitzen Verwaltungen und Dienstleister, die für die Industrie arbeiten, vor allem in Wiesdorf und Opladen. Ist in den Büros Teppich verlegt, verliert er mit den Jahren sichtbar an Frische. Sprühextraktion holt den Schmutz aus der Faser.",
@@ -73,7 +73,7 @@ INHALT = {
         "lokal_titel": "Böden zwischen Königsforst und Bergischem Land",
         "lokal": [
             "In der Stadtmitte und in Bensberg sitzen viele kleinere Büros, Kanzleien und Praxen, oft in umgebauten Wohnhäusern mit mehreren Etagen. Jede Etage hat ihren eigenen Boden, und der Flur trägt die meisten Schritte. Dort setzt sich der Schmutz zuerst ab.",
-            "Refrath, Frankenforst und Moitzfeld sind ruhige Wohnlagen mit vielen Eigentümergemeinschaften. Treppenhaus und Keller werden gemeinsam gepflegt. Eine Grundreinigung des ganzen Hauses lässt sich in einem Termin bündeln.",
+            "Ruhige Wohnlagen wie Refrath, Frankenforst und Moitzfeld haben viele Eigentümergemeinschaften. Treppenhaus und Keller werden gemeinsam gepflegt. Eine Grundreinigung des ganzen Hauses lässt sich in einem Termin bündeln.",
             "Auf dem früheren Zanders-Gelände entsteht in den nächsten Jahren ein neues Stadtquartier, und in vielen Stadtteilen werden ältere Häuser saniert. Nach Umbauten folgt oft eine Grundreinigung, wenn der Boden neu eingepflegt werden soll. Die Einpflege selbst ist nicht im Stundensatz enthalten.",
             "In den Gewerbegebieten am Stadtrand sitzen Handwerk, Handel und Dienstleister. Deren Sozialräume und Verkaufsflächen reinigen wir außerhalb der Betriebszeiten.",
         ],
@@ -104,7 +104,7 @@ INHALT = {
         "lokal_titel": "Staub, Keramikstadt und Pendlerwohnen",
         "lokal": [
             "Staub aus der Umgebung setzt sich in Frechen an Fenstern und Fassaden fest, und was die Schuhe hineintragen, landet auf dem Boden. In Eingangsbereichen entsteht so ein matter Belag, der in Fugen und Profilen sitzt. Mit der Einscheibenmaschine und dem Nasssauger kommt er heraus.",
-            "Die Hauptstraße in Frechen-Mitte ist die Einkaufsmeile der Stadt mit vielen inhabergeführten Läden. Ein Laden mit hellen Fliesen zeigt jeden Fleck. Eine Grundreinigung vor einer Neueröffnung oder nach einem Pächterwechsel schafft eine saubere Ausgangslage.",
+            "Inhabergeführte Läden prägen die Hauptstraße in Frechen-Mitte, die Einkaufsmeile der Stadt. Ein Laden mit hellen Fliesen zeigt jeden Fleck. Eine Grundreinigung vor einer Neueröffnung oder nach einem Pächterwechsel schafft eine saubere Ausgangslage.",
             "Die Keramik- und Steinzeugherstellung hat Frechen bekannt gemacht, heute sitzen in den Gewerbegebieten Handel, Logistik und Handwerk. In solchen Räumen setzen wir Maschinen und Reiniger für Fliesen und Steinzeug ein. In den Wohnanlagen von Königsdorf, Bachem und Frechen-Mitte lassen sich auch Flure und Keller gründlich reinigen.",
         ],
         "ortsmodul": {"titel": "Böden im Bestand von Frechen", "boeden": [
@@ -165,7 +165,7 @@ INHALT = {
         "lokal": [
             "Der Wind weht Staub und im Herbst Laub auf Wege und Fensterbänke. Von dort gelangt der Schmutz an Schuhen und Rollen in Eingangsbereiche. Auf glatten Belägen entsteht daraus ein grauer Film, auf Teppich eine Zone vor der Tür, die nicht mehr heller wird.",
             "Büros, Praxen und Kanzleien verteilen sich in Pulheim über die Ortsteile, Gewerbe sitzt vor allem am Rand von Pulheim-Mitte und Brauweiler. Wir planen die Termine nach der Lage Ihres Objekts.",
-            "In der Venloer Straße in Pulheim-Mitte und im Ortskern von Brauweiler gibt es viele kleine Geschäfte. Viele Familien wohnen in Reihen- und Mehrfamilienhäusern, oft in Eigentümergemeinschaften, bei denen Treppenhaus und Keller gemeinsam gereinigt werden. Pulheim liegt nordwestlich von Köln an der A57 und der A1, für Brauweiler und Stommeln planen wir die Route über den Kölner Norden.",
+            "An der Venloer Straße in Pulheim-Mitte und im Kern von Brauweiler sitzen viele kleine Geschäfte. Viele Familien wohnen in Reihen- und Mehrfamilienhäusern, oft in Eigentümergemeinschaften, bei denen Treppenhaus und Keller gemeinsam gereinigt werden. Pulheim liegt nordwestlich von Köln an der A57 und der A1, für Brauweiler und Stommeln planen wir die Route über den Kölner Norden.",
         ],
         "ortsmodul": {"titel": "Böden im Bestand von Pulheim", "boeden": [
             ("Praxis im Ortskern", "pvc", "Wartezimmer und Flur mit PVC oder Linoleum, stark begangen."),
@@ -195,7 +195,7 @@ INHALT = {
         "lokal": [
             "Mit den Schlössern Augustusburg und Falkenlust, beide UNESCO-Welterbe, und dem Phantasialand kommen viele Gäste in die Stadt. Wer in der Uhlstraße oder der Fußgängerzone rund um den Markt ein Geschäft betreibt, hat viele Besucher auf dem Weg zum Schloss. Das spürt der Boden im Eingang jeden Tag.",
             "Rund um das Rathaus gibt es viele Kanzleien, Praxen und Verwaltungsstandorte, darunter Bildungseinrichtungen des Bundes. Dort zählt ein ruhiger, gepflegter Eindruck in Fluren und Wartebereichen. Viele Grundstücke grenzen an Grünflächen und Parks, deren Laub im Herbst auf Wegen landet und an den Sohlen hineingetragen wird.",
-            "Im Gewerbegebiet Brühl-Ost sitzen Handwerksbetriebe, Händler und Logistik mit Hallen und Lagerflächen. Brühl liegt südwestlich von Köln an der A553. Aus Köln sind wir über die A4 und A553 oder über die Bonner Straße schnell dort.",
+            "Handwerksbetriebe, Händler und Logistiker im Gewerbegebiet Brühl-Ost arbeiten auf Hallen- und Lagerflächen. Brühl liegt südwestlich von Köln an der A553. Von Köln kommen wir wahlweise über A4 und A553 oder über die Bonner Straße nach Brühl.",
         ],
         "ortsmodul": {"titel": "Böden im Bestand von Brühl", "boeden": [
             ("Laden an der Uhlstraße", "fliesen", "Eingangsbereich mit viel Laufkundschaft, auch von Touristen."),
@@ -223,9 +223,9 @@ INHALT = {
         "einstieg": "Wesseling ist klein genug, dass wir mehrere Objekte an einem Tag verbinden können. Das hilft bei der Grundreinigung, weil Maschine und Team nur einmal anfahren.",
         "lokal_titel": "Chemiestandort am Rhein: was Böden in Wesseling aushalten",
         "lokal": [
-            "Wesseling ist einer der großen Chemie- und Raffineriestandorte am Rhein. Werkstätten, Sozialräume und Verwaltungsgebäude in diesem Umfeld haben hohe Anforderungen an Ordnung und Sauberkeit. In Umkleiden und Teeküchen sitzt der Schmutz in den Fugen.",
+            "Wesseling ist einer der großen Chemie- und Raffineriestandorte am Rhein. In diesem Umfeld gelten für Werkstätten, Sozialräume und Verwaltungsgebäude hohe Anforderungen an Ordnung und Sauberkeit. In Umkleiden und Teeküchen sitzt der Schmutz in den Fugen.",
             "Die Stadt liegt flach am Rhein zwischen Köln und Bonn. Nebel und Feuchtigkeit vom Fluss lassen sich auf Glas und Gehwegen deutlich sehen, und Feuchtigkeit trägt auch Schmutz in Eingänge. Matten fangen viel ab, ersetzen aber keine Grundreinigung.",
-            "In Keldenich, Berzdorf und Wesseling-Mitte prägen Mehrfamilienhäuser und Wohnanlagen das Bild, viele davon aus den 60er- und 70er-Jahren. Neue Wohngebiete und die Sanierung älterer Häuser sorgen für regelmäßige Bauendreinigungen, danach folgt manchmal eine Grundreinigung. Wesseling liegt südlich von Köln direkt am Rhein, über die A555 schnell erreichbar.",
+            "Mehrfamilienhäuser und Wohnanlagen, viele aus den 60er- und 70er-Jahren, bestimmen das Bild in Keldenich, Berzdorf und Wesseling-Mitte. Neue Wohngebiete und die Sanierung älterer Häuser sorgen für regelmäßige Bauendreinigungen, danach folgt manchmal eine Grundreinigung. Wesseling erreichen wir über die A555, die Stadt liegt südlich von Köln am Rhein.",
         ],
         "ortsmodul": {"titel": "Böden im Bestand von Wesseling", "boeden": [
             ("Sozialraum im Industrieumfeld", "fliesen", "Umkleiden, Teeküchen und Waschräume mit Fliesen und beanspruchten Fugen."),
@@ -254,8 +254,8 @@ INHALT = {
         "lokal_titel": "Kreisstadt im Revier: Böden in Bergheim",
         "lokal": [
             "Als Kreisstadt hat Bergheim viele Verwaltungsstandorte, dazu Praxen, Kanzleien und Büros im Zentrum und in Quadrath-Ichendorf. In Gebäuden mit Publikumsverkehr tragen Flure und Treppen die meisten Schritte.",
-            "Bergheim liegt im Rheinischen Revier, in dessen Nähe das Kraftwerk Niederaußem steht, und Revierstaub zeigt sich an Fenstern und Fassaden. Auch in den Böden bleibt davon etwas hängen. Im Strukturwandel entstehen neue Gewerbeflächen für Handwerk, Logistik und Energie.",
-            "In Kenten, Quadrath-Ichendorf und Zieverich gibt es viele Mehrfamilienhäuser und Wohnanlagen, dazu Siedlungen, die früher für die Beschäftigten im Revier gebaut wurden. Für Hausverwaltungen reinigen wir Flure und Keller. Bergheim liegt westlich von Köln an der Erft, über die A61 und die A4 gut zu erreichen.",
+            "Bergheim liegt im Rheinischen Revier, in dessen Nähe das Kraftwerk Niederaußem steht, und Revierstaub zeigt sich an Fenstern und Fassaden. Auch in den Böden bleibt davon etwas hängen. Neue Gewerbeflächen für Handwerk, Logistik und Energie entstehen mit dem Strukturwandel.",
+            "Mehrfamilienhäuser und Wohnanlagen prägen Kenten, Quadrath-Ichendorf und Zieverich, dazu gehören Siedlungen für frühere Revierbeschäftigte. Für Hausverwaltungen reinigen wir Flure und Keller. Die Anfahrt nach Bergheim, westlich von Köln an der Erft, führt über die A61 und die A4.",
         ],
         "ortsmodul": {"titel": "Böden im Bestand von Bergheim", "boeden": [
             ("Büro in der Kreisstadt", "pvc", "Verwaltungs- und Praxisflure, hier als Beispiel mit PVC oder Linoleum."),
@@ -285,7 +285,7 @@ INHALT = {
         "lokal": [
             "In Troisdorf sitzen Kunststoff und Chemie, dazu Hallen und Werkstätten in den Gewerbegebieten. Deren Sozialräume und Verwaltungstrakte bekommen anderen Schmutz als ein Büro. Fliesen und Steinzeug brauchen dort passende Reiniger und die Einscheibenmaschine.",
             "In Troisdorf-Mitte und rund um Spich haben sich viele Dienstleister angesiedelt, auch wegen der Nähe zum Flughafen Köln/Bonn. Durch die gute Verkehrslage wird viel gebaut, von neuen Wohngebieten bis zu Hallen und Bürogebäuden. Wo der Bau fertig ist, folgt nach einiger Zeit die Grundreinigung des Bodens.",
-            "In Sieglar, Oberlar und Spich gibt es viele Mehrfamilienhäuser und Wohnanlagen, die von Hausverwaltungen betreut werden. Die Kölner Straße ist die Fußgängerzone in Troisdorf-Mitte, dort sind gepflegte Eingänge für viele Läden wichtig. Troisdorf liegt südöstlich von Köln an der A59, über die A3 und die A59 sind wir ohne Umweg über die Rheinbrücken dort.",
+            "Mehrfamilienhäuser und Wohnanlagen, die Hausverwaltungen betreuen, gibt es viele in Sieglar, Oberlar und Spich. Die Kölner Straße ist die Fußgängerzone in Troisdorf-Mitte, dort sind gepflegte Eingänge für viele Läden wichtig. Troisdorf liegt südöstlich von Köln an der A59, über die A3 und die A59 sind wir ohne Umweg über die Rheinbrücken dort.",
         ],
         "ortsmodul": {"titel": "Böden im Bestand von Troisdorf", "boeden": [
             ("Sozialtrakt im Hallenbetrieb", "fliesen", "Umkleiden, Waschräume und Kantine mit Fliesen und Fugen."),

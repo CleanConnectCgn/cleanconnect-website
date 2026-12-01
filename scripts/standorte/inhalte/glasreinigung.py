@@ -163,7 +163,7 @@ INHALT = {
         "lokal_titel": "Offenes Land, kleine Ortskerne: Glas in Pulheim",
         "lokal": [
             "Rund um Pulheim ist es offen und flach. Der Wind treibt Staub und im Herbst Blätter auf Wege und Fensterbänke, von dort gelangt der Schmutz schnell an die Scheiben.",
-            "In der Venloer Straße in Pulheim-Mitte und im Ortskern von Brauweiler gibt es viele kleine Geschäfte. Meist ist es ein Schaufenster mit Tür, das sich in einer knappen Stunde reinigen lässt. Das ergibt den Mindestauftrag von 150 €.",
+            "Kleine Läden reihen sich in Pulheim-Mitte an der Venloer Straße und in Brauweiler im Ortskern. Meist ist es ein Schaufenster mit Tür, das sich in einer knappen Stunde reinigen lässt. Das ergibt den Mindestauftrag von 150 €.",
             "Büros, Praxen und Kanzleien verteilen sich über die Ortsteile. Für mehrere kleine Aufträge in Stommeln, Sinnersdorf oder Brauweiler planen wir die Route über den Kölner Norden und legen sie auf einen Tag. Wer mehrere Standorte in Pulheim hat, bekommt dafür ein gemeinsames Angebot.",
         ],
         "ortsmodul": {"titel": "Wo wir in Pulheim Glas reinigen", "lagen": [
@@ -255,8 +255,8 @@ INHALT = {
         "lokal_titel": "Kreisstadt im Revier: Glas in Bergheim",
         "lokal": [
             "Staub aus dem Rheinischen Revier ist in Bergheim auf Fenstern und Fassaden gut zu sehen. Er setzt sich als grauer Film fest und macht Scheiben matt, auch wenn sie innen sauber sind.",
-            "Als Kreisstadt hat Bergheim viele Verwaltungsstandorte, dazu Praxen, Kanzleien und Büros im Zentrum und in Quadrath-Ichendorf. Gerade öffentliche Gebäude haben viele gleichartige Fenster, die sich gut in einem Durchgang reinigen lassen.",
-            "Die Hauptstraße in Bergheim-Mitte und die Einkaufsstraßen in Quadrath-Ichendorf leben von gepflegten Ladenlokalen. Für sie lohnt ein kürzerer Turnus als für das Büro im Obergeschoss.",
+            "Behörden, Praxen, Kanzleien und Büros prägen die Kreisstadt, besonders im Zentrum und in Quadrath-Ichendorf. Gerade öffentliche Gebäude haben viele gleichartige Fenster, die sich gut in einem Durchgang reinigen lassen.",
+            "Läden an der Hauptstraße in Bergheim-Mitte und in den Einkaufsstraßen von Quadrath-Ichendorf zeigen ihre Schaufenster zur Straße. Für sie lohnt ein kürzerer Turnus als für das Büro im Obergeschoss. Den Rhythmus legen wir nach der kostenlosen Besichtigung gemeinsam mit Ihnen fest.",
             "Für Verwaltungen mit vielen Etagen bieten sich zwei Wege an. Entweder reinigen wir alles in einem langen Termin, oder wir teilen das Haus auf zwei Tage, damit nicht alle Büros gleichzeitig gestört werden. Abgerechnet wird in beiden Fällen nach Zeit.",
         ],
         "ortsmodul": {"titel": "Glaslagen in Bergheim", "lagen": [
@@ -282,7 +282,7 @@ INHALT = {
         "titel": "Glasreinigung Troisdorf: 45 €/Std. netto | Clean Connect",
         "meta": "Glasreinigung in Troisdorf, Spich und Sieglar: Fenster und Glasfronten nahe dem Flughafen Köln/Bonn für 45 € netto pro Stunde, ab 150 € je Auftrag.",
         "h1": "Glasreinigung in Troisdorf<span>zwischen Kölner Straße, Spich und dem Flughafen Köln/Bonn.</span>",
-        "einstieg": "Troisdorf liegt südöstlich von Köln an der A59, über die A3 sind wir ohne Umweg über die Rheinbrücken dort. Wir reinigen Fenster, Schaufenster und Glasfronten für 45 € netto pro Stunde.",
+        "einstieg": "Südöstlich von Köln liegt Troisdorf an der A59, und über die A3 kommen wir ohne Umweg über die Rheinbrücken. Wir reinigen Fenster, Schaufenster und Glasfronten für 45 € netto pro Stunde.",
         "lokal_titel": "Flughafen und A59: Glas in Troisdorf",
         "lokal": [
             "Troisdorf grenzt an die Wahner Heide und den Flughafen Köln/Bonn. Der Verkehr rund um Flughafen und A59 hinterlässt auf Fenstern und Fassaden schneller einen grauen Film als in ruhigeren Lagen.",

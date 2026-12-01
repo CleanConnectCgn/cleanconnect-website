@@ -80,7 +80,7 @@ INHALT = {
         "lokal_titel": "Hanglagen, Eigentümergemeinschaften und alte Häuser",
         "lokal": [
             "In Bensberg, Herkenrath und Moitzfeld liegen viele Häuser am Hang. Bis zur Haustür geht es oft bergauf oder über Treppen. Solche Wege merken wir uns bei der Besichtigung, weil sie die Zeit am Räumtag bestimmen.",
-            "Refrath, Frankenforst und Moitzfeld sind ruhige Wohnlagen mit vielen Eigentümergemeinschaften. Keller und Abstellräume werden dort selten leer, bis jemand auszieht. Wer eine Wohnung erbt oder verkauft, braucht oft beides, Räumung und danach einen sauberen Raum. Farben, Chemikalien oder Batterien aus Keller und Garage trennen wir ab und besprechen vorher mit Ihnen, wie sie entsorgt werden.",
+            "In Refrath, Frankenforst und Moitzfeld wohnen viele Eigentümergemeinschaften in ruhigen Lagen. Keller und Abstellräume werden dort selten leer, bis jemand auszieht. Wer eine Wohnung erbt oder verkauft, braucht oft beides, Räumung und danach einen sauberen Raum. Farben, Chemikalien oder Batterien aus Keller und Garage trennen wir ab und besprechen vorher mit Ihnen, wie sie entsorgt werden.",
             "In der Stadtmitte entsteht auf dem früheren Zanders-Gelände ein neues Quartier, und in vielen Stadtteilen werden ältere Häuser saniert. Vor jeder Sanierung wird geräumt, damit die Handwerker sofort anfangen können.",
         ],
         "ortsmodul": {"titel": "Sperrmüll in Bergisch Gladbach: Abholung und Räumung",
@@ -148,7 +148,7 @@ INHALT = {
         "lokal_titel": "Räumen am Rand von Köln: Wohnanlagen und Gewerbehallen",
         "lokal": [
             "Am Kölner Stadtrand wohnt man gern in Hermülheim, Efferen und Fischenich, meist in Mehrfamilienhäusern und Wohnanlagen. Wer dort auszieht, lässt oft einen Keller und eine volle Wohnung zurück. Wir kommen mit Team und Fahrzeug, meist reicht ein Tag, bei sehr vollen Haushalten sind es zwei.",
-            "Hürth ist eine der Medienstädte der Region. In Kalscheuren werden Fernsehsendungen produziert, und rund um den Hürth Park sitzen Dienstleister und Verwaltungen. Wenn Büroflächen frei werden, trennen wir Möbel, Technik und Papier sauber voneinander. Auch Farben, Chemikalien oder Batterien, die nicht in die normale Entsorgung dürfen, besprechen wir vorab mit Ihnen.",
+            "Hürth ist eine der Medienstädte der Region. Fernsehproduktionen sitzen in Kalscheuren, Dienstleister und Verwaltungen rund um den Hürth Park. Wenn Büroflächen frei werden, trennen wir Möbel, Technik und Papier sauber voneinander. Auch Farben, Chemikalien oder Batterien, die nicht in die normale Entsorgung dürfen, besprechen wir vorab mit Ihnen.",
             "Mit dem Chemiepark Knapsack ist Hürth ein Industriestandort, dazu kommen Gewerbegebiete mit Hallen und Lagern. Durch die Nähe zu Köln entstehen laufend neue Wohnungen und Gewerbeflächen. Das heißt auch: Alte Flächen werden geräumt.",
         ],
         "ortsmodul": {"titel": "Sperrmüll in Hürth: Abholung und Räumung",

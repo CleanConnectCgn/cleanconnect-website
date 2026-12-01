@@ -179,9 +179,9 @@ def render(ort):
         f'<section class="block"><div class="huelle"><h2>{e(i["lokal_titel"])}</h2><div class="text">'
         + "".join(f"<p>{e(x)}</p>" for x in i["lokal"]) + "</div></div></section>",
         # Bürolagen
-        f'<section class="block"><div class="huelle"><h2>{e(om["titel"])}</h2><div class="tabelle zeilen" role="table" aria-label="{e(om["titel"])}">'
-        '<span class="kopfz" role="columnheader">Lage</span><span class="kopfz" role="columnheader">Typisches Büro</span><span class="kopfz" role="columnheader">Unser Vorschlag</span>'
-        + "".join(f'<span class="lage" role="cell">{e(n)}</span><span class="fenster" role="cell">{e(t)}</span><span class="fenster" role="cell">{e(z)}</span>' for n, t, z in om["lagen"])
+        f'<section class="block"><div class="huelle"><h2>{e(om["titel"])}</h2><div class="tabelle zeilen">'
+        '<span class="kopfz">Lage</span><span class="kopfz">Typisches Büro</span><span class="kopfz">Unser Vorschlag</span>'
+        + "".join(f'<span class="lage">{e(n)}</span><span class="fenster">{e(t)}</span><span class="fenster">{e(z)}</span>' for n, t, z in om["lagen"])
         + "</div></div></section>",
         # Worauf es ankommt
         '<section class="block"><div class="huelle"><h2>Worauf es hier ankommt</h2><div class="text">'

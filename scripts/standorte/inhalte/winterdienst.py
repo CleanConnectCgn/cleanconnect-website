@@ -156,9 +156,9 @@ INHALT = {
         "einstieg": "In Hürth hat die Satzung der Stadtwerke die Winterwartung der Gehwege ausnahmslos den Eigentümern der angrenzenden Grundstücke übertragen. Wir zeigen, welche Fristen und Mittel dazugehören.",
         "lokal_titel": "Am Hang der Ville",
         "lokal": [
-            "Hürth liegt am Hang der Ville. Höher gelegene Stadtteile wie Gleuel oder Berrenrath bekommen im Winter oft früher Schnee als die Kölner Innenstadt. Wer dort ein Objekt hat, sollte die Fläche vor dem ersten Frost einplanen lassen.",
-            "Der Hürth Park ist eines der großen Einkaufszentren der Region, dazu kommen kleinere Läden in Hermülheim und Efferen. In den Wohnvierteln Hermülheim, Efferen und Fischenich stehen viele Mehrfamilienhäuser, in denen Eigentümer oder Verwaltungen die Pflicht tragen.",
-            "Hürth grenzt im Südwesten an Köln. Über den Kölner Ring und die A4 sind wir von Rath/Heumar aus gut dort, Efferen und Kalscheuren liegen direkt an der Stadtgrenze. Die Satzung ist deutlich: Die Pflicht liegt bei den Eigentümern. Wir übernehmen die Ausführung per Vertrag, die Pflicht selbst geht nur mit Zustimmung der Stadtwerke über.",
+            "Hürth liegt am Hang der Ville. Gleuel und Berrenrath liegen höher, dort fällt im Winter oft früher Schnee als in der Kölner Innenstadt. Wer dort ein Objekt hat, sollte die Fläche vor dem ersten Frost einplanen lassen.",
+            "Läden gibt es nicht nur im großen Einkaufszentrum Hürth Park, sondern auch in Hermülheim und Efferen. In den Wohnvierteln Hermülheim, Efferen und Fischenich stehen viele Mehrfamilienhäuser, in denen Eigentümer oder Verwaltungen die Pflicht tragen.",
+            "Hürth grenzt im Südwesten an Köln. Für die Bereitschaft in Hürth fahren wir von Rath/Heumar über den Kölner Ring und die A4, Efferen und Kalscheuren liegen direkt an der Stadtgrenze. Die Satzung ist deutlich: Die Pflicht liegt bei den Eigentümern. Wir übernehmen die Ausführung per Vertrag, die Pflicht selbst geht nur mit Zustimmung der Stadtwerke über.",
         ],
         "ortsmodul": {"titel": "Was in Hürth besonders ist", "items": [
             ("Ausnahmslos Eigentümer", "Reinigung und Winterwartung der Gehwege liegen ohne Einschränkung bei den Eigentümern der angrenzenden Grundstücke (§ 2 Abs. 3)."),
@@ -204,8 +204,8 @@ INHALT = {
         "lokal_titel": "Flach, windig und mit eigener Salzregel",
         "lokal": [
             "Pulheim liegt flach in der Kölner Bucht zwischen Feldern. Wind treibt Staub und im Herbst Blätter auf Wege, bis auf die Gehwege. Wir kontrollieren nach dem Einsatz, ob der Streifen frei geblieben ist.",
-            "In der Venloer Straße in Pulheim-Mitte und im Ortskern von Brauweiler gibt es viele kleine Geschäfte. Teile dieser Straßen reinigt die Stadt selbst. Sie stehen in Anlage 2 der Satzung und sind von der Übertragung auf die Eigentümer ausgenommen. Auf den übrigen stark frequentierten Gehwegen kann die Salzausnahme greifen. Welche Regel für Ihre Adresse gilt, prüfen wir bei der Besichtigung.",
-            "Pulheim liegt nordwestlich von Köln an der A57 und der A1. Für Einsätze in Brauweiler oder Stommeln planen wir die Route über den Kölner Norden. Für die Pflicht gilt dasselbe wie überall, sie liegt bei den Eigentümern.",
+            "Viele kleine Geschäfte liegen an der Venloer Straße in Pulheim-Mitte und im Ortskern von Brauweiler. Teile dieser Straßen reinigt die Stadt selbst. Sie stehen in Anlage 2 der Satzung und sind von der Übertragung auf die Eigentümer ausgenommen. Auf den übrigen stark frequentierten Gehwegen kann die Salzausnahme greifen. Welche Regel für Ihre Adresse gilt, prüfen wir bei der Besichtigung.",
+            "Aus Köln geht es nordwestlich über die A57 und die A1 nach Pulheim. Die Strecke nach Brauweiler oder Stommeln führt für Einsätze über den Kölner Norden. Für die Pflicht gilt dasselbe wie überall, sie liegt bei den Eigentümern.",
         ],
         "ortsmodul": {"titel": "Was in Pulheim besonders ist", "items": [
             ("Salz in Fußgängerzonen", "Zusätzlich zu Eisregen und Gefahrenstellen ist Salz auf stark frequentierten Gehwegen, Plätzen und in Fußgängerzonen erlaubt (§ 4 Abs. 2 Buchst. c)."),
@@ -251,8 +251,8 @@ INHALT = {
         "einstieg": "Die Brühler Satzung gilt in dieser Fassung seit dem 01.01.2026. Sie unterscheidet beim Bußgeld zwischen vorsätzlichem und fahrlässigem Handeln und regelt, wer die Pflicht von Eigentümern übernehmen kann.",
         "lokal_titel": "Viele Grünflächen, viel Laub, viele Besucher",
         "lokal": [
-            "Brühl liegt am Rand der Ville. Viele Grundstücke grenzen an Grünflächen und Parks, deren Laub im Herbst auf Wegen und Fensterbänken landet. Im Winter liegen Reste davon unter Schnee, und feuchtes Laub auf Gehwegen wird schnell zur Rutschfläche.",
-            "Die Uhlstraße und die Fußgängerzone rund um den Markt ziehen viele Besucher an, auch Touristen auf dem Weg zum Schloss. Wer dort wohnt oder ein Geschäft hat, sollte genau hinsehen. Die Anlage nennt für die Uhlstraße zwischen Bonnstraße und Markt, für den Markt und für Teile der Kölnstraße eine Straßenart, bei der der Stadtservicebetrieb den Gehweg räumt. Zwischen Pingsdorfer Straße und Bonnstraße bleibt es beim Anlieger.",
+            "Brühl liegt am Rand der Ville. Im Herbst fällt Laub von Grünflächen und Parks auf Wege und Fensterbänke der angrenzenden Grundstücke. Im Winter liegen Reste davon unter Schnee, und feuchtes Laub auf Gehwegen wird schnell zur Rutschfläche.",
+            "Besucher und Touristen auf dem Weg zum Schloss laufen durch die Uhlstraße und die Fußgängerzone am Markt. Wer dort wohnt oder ein Geschäft hat, sollte genau hinsehen. Die Anlage nennt für die Uhlstraße zwischen Bonnstraße und Markt, für den Markt und für Teile der Kölnstraße eine Straßenart, bei der der Stadtservicebetrieb den Gehweg räumt. Zwischen Pingsdorfer Straße und Bonnstraße bleibt es beim Anlieger.",
             "Von Köln erreichen wir Brühl über die A4 und die A553 oder über die Bonner Straße. Die Satzung hat ein Straßenverzeichnis mit Anlagen, aus denen sich ergibt, wer wo räumt. Wir gleichen das bei der Besichtigung mit Ihrer Adresse ab, denn es hängt vom Abschnitt ab.",
         ],
         "ortsmodul": {"titel": "Was in Brühl besonders ist", "items": [
@@ -298,9 +298,9 @@ INHALT = {
         "einstieg": "Die Wesselinger Satzung in der Fassung vom 08.07.2025 teilt die Straßen in Kategorien. Für den Innenstadtbereich übernimmt die Stadt die Winterwartung auf dem Gehweg, in anderen Straßen sind es die Anlieger.",
         "lokal_titel": "Rhein, Nebel und ein kleines Stadtgebiet",
         "lokal": [
-            "Wesseling liegt flach am Rhein zwischen Köln und Bonn. Nebel und Feuchtigkeit vom Fluss lassen sich auf Glasflächen und Gehwegen deutlich sehen. Im Winter gefriert diese Feuchtigkeit schneller auf dem Boden als man es von einem trockenen Tag erwartet.",
+            "Wesseling liegt flach am Rhein zwischen Köln und Bonn. Der Fluss bringt Nebel und Feuchtigkeit, die auf Glasflächen und Gehwegen sichtbar werden. Im Winter gefriert diese Feuchtigkeit schneller auf dem Boden als man es von einem trockenen Tag erwartet.",
             "Die Satzung nennt die Fußgängerzone aus Flach-Fengler-Straße und Bahnhofstraße als Stadtmitte. Dort liegen Handel, Dienstleistung und das Rathaus. Für diese Kategorie übernimmt laut Anlage die Stadt die Winterwartung des Gehwegs.",
-            "Wesseling ist klein genug, dass wir mehrere Objekte an einem Tag verbinden können. Über die A555 erreichen wir die Stadt schnell. Das ist besonders für Verwaltungen praktisch, die mehrere Häuser in den Anliegerstraßen haben.",
+            "Wesseling ist klein genug für Einsätze an mehreren Objekten am selben Tag. Über die A555 erreichen wir die Stadt schnell. Das ist besonders für Verwaltungen praktisch, die mehrere Häuser in den Anliegerstraßen haben.",
         ],
         "ortsmodul": {"titel": "Was in Wesseling besonders ist", "items": [
             ("Kategorien im Verzeichnis", "Nebenstraßen, Innenstadt, Hauptstraßen und Anliegerstraßen sind in vier Kategorien eingeteilt. Wer wo räumt, steht in der Anlage (§ 2 Abs. 1)."),
@@ -346,8 +346,8 @@ INHALT = {
         "lokal_titel": "An der Erft, mitten im Strukturwandel",
         "lokal": [
             "Bergheim liegt an der Erft mitten im Rheinischen Revier. Als Kreisstadt hat es viele Verwaltungsstandorte, Praxen und Kanzleien im Zentrum und in Quadrath-Ichendorf, die morgens früh gut erreichbar sein müssen.",
-            "In Kenten, Quadrath-Ichendorf und Zieverich gibt es viele Mehrfamilienhäuser und Wohnanlagen. Dazu kommen Siedlungen, die früher für die Beschäftigten im Revier gebaut wurden. Dort enden viele Straßen als Stichstraße, und für solche Straßen kennt die Satzung die Mischfläche.",
-            "Der Strukturwandel bringt neue Gewerbe- und Wohnprojekte nach Bergheim. Für neue Objekte planen wir die Fläche, bevor der Winter anfängt. Von Köln erreichen wir die Stadt über die A61 und die A4, für regelmäßige Einsätze legen wir feste Tage fest.",
+            "In Kenten, Quadrath-Ichendorf und Zieverich gibt es viele Mehrfamilienhäuser und Wohnanlagen. Hinzu kommen Siedlungen, die einst für Beschäftigte im Revier entstanden. Dort enden viele Straßen als Stichstraße, und für solche Straßen kennt die Satzung die Mischfläche.",
+            "Neue Gewerbe- und Wohnprojekte entstehen im Zuge des Strukturwandels. Für neue Objekte planen wir die Fläche, bevor der Winter anfängt. Von Köln erreichen wir die Stadt über die A61 und die A4, für regelmäßige Einsätze legen wir feste Tage fest.",
         ],
         "ortsmodul": {"titel": "Was in Bergheim besonders ist", "items": [
             ("Mischflächen", "Auch Mischflächen werden in einer Tiefe von 1,50 Metern ab begehbarem Straßenrand von Schnee freigehalten (§ 3 Abs. 2)."),
@@ -393,8 +393,8 @@ INHALT = {
         "lokal_titel": "Zwischen Sieg, Agger und Wahner Heide",
         "lokal": [
             "Troisdorf liegt zwischen Sieg und Agger, direkt neben der Wahner Heide und dem Flughafen Köln/Bonn. Verkehr rund um Flughafen und A59 setzt Fenstern und Fassaden zu und im Winter auch den Gehwegen, auf denen Spritzwasser gefriert.",
-            "In der Kölner Straße, der Fußgängerzone in Troisdorf-Mitte, sind gepflegte Eingänge und Glasflächen für viele Läden wichtig. In Sieglar, Oberlar und Spich gibt es viele Mehrfamilienhäuser und Wohnanlagen, die von Hausverwaltungen betreut werden.",
-            "Troisdorf ist traditionell ein Industriestandort, vor allem für Kunststoff und Chemie. In den Gewerbegebieten geht es oft um Parkplätze und Zufahrten, und Troisdorf liegt südöstlich von Köln an der A59. Über die A3 und die A59 sind wir ohne Umweg über die Rheinbrücken dort.",
+            "In der Fußgängerzone Kölner Straße in Troisdorf-Mitte achten viele Läden auf gepflegte Eingänge und Glasflächen. In Sieglar, Oberlar und Spich werden viele Wohnanlagen und Mehrfamilienhäuser von Hausverwaltungen betreut.",
+            "Kunststoff und Chemie machen Troisdorf seit langem zum Industriestandort. In den Gewerbegebieten geht es oft um Parkplätze und Zufahrten, und Troisdorf liegt südöstlich von Köln an der A59. Über die A3 und die A59 sind wir ohne Umweg über die Rheinbrücken dort.",
         ],
         "ortsmodul": {"titel": "Was in Troisdorf besonders ist", "items": [
             ("Pflicht nach Straßenverzeichnis", "Wer räumt, steht im anliegenden Straßenverzeichnis, das Bestandteil der Satzung ist (§ 2 Abs. 1)."),
@@ -440,9 +440,9 @@ INHALT = {
         "einstieg": "Wuppertal liegt im engen Tal der Wupper. Die Satzung gilt in der aktuellen Fassung seit dem 01.01.2026 und sagt, wann Salz erlaubt ist und wann nicht.",
         "lokal_titel": "Tal, Hänge und Treppen",
         "lokal": [
-            "Wuppertal liegt im engen Tal der Wupper mit steilen Hängen auf beiden Seiten. Viele Straßen haben starkes Gefälle, und im Winter wird es an den Hängen schneller glatt als im Tal. Streuen allein reicht dort oft nicht, kontrolliert und nachgestreut wird ohnehin.",
+            "Wuppertal liegt im engen Tal der Wupper mit steilen Hängen auf beiden Seiten. Starkes Gefälle ist in vielen Straßen normal, und an den Hängen wird es im Winter früher glatt als unten im Tal. Streuen allein reicht dort oft nicht, kontrolliert und nachgestreut wird ohnehin.",
             "Treppen, Brücken und steile Stellen sind in Wuppertal keine Seltenheit. Gerade dort darf Salz ausnahmsweise eingesetzt werden, wenn es zur Verkehrssicherung zwingend geboten ist. In allen anderen Fällen gilt abstumpfendes Material.",
-            "Die Einkaufsstraßen in Elberfeld und Barmen ziehen täglich viele Menschen an, gepflegte Schaufenster und freie Gehwege fallen dort auf. Wuppertal erreichen wir aus Köln über die A1. Für regelmäßige Einsätze bündeln wir die Termine, damit die Anfahrt den Preis nicht treibt.",
+            "Die Einkaufsstraßen in Elberfeld und Barmen ziehen täglich viele Menschen an, gepflegte Schaufenster und freie Gehwege fallen dort auf. Wuppertal erreichen wir aus Köln über die A1. Bei regelmäßigen Einsätzen legen wir Termine zusammen, damit sich die Fahrten bündeln lassen.",
         ],
         "ortsmodul": {"titel": "Was in Wuppertal besonders ist", "items": [
             ("Breite nach Bedarf", "Gehwege werden in der für Fußgänger erforderlichen Breite freigehalten, in Fußgängerstraßen mindestens ein Meter breit (§ 5 Abs. 1 und 2)."),

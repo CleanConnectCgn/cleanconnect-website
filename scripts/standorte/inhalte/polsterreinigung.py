@@ -79,7 +79,7 @@ INHALT = {'koeln': {'titel': 'Polsterreinigung Köln: Stühle und Sofas vor Ort'
                           'die Industrie. Bürostühle stehen dort in größerer Zahl und werden über Jahre täglich genutzt.',
                           'In der Wiesdorfer Fußgängerzone und in der Opladener Innenstadt kommen Ladenlokale hinzu, in denen Kunden auf '
                           'Sitzbänken oder Stühlen Platz nehmen. Dort sieht man Polster aus nächster Nähe.',
-                          'Von Rath/Heumar aus erreichen wir Schlebusch und Steinbüchel über die A3, Wiesdorf und Opladen über A3 und A1. '
+                          'Schlebusch und Steinbüchel erreichen wir ab Rath/Heumar über die A3, nach Wiesdorf und Opladen geht es über A3 und A1. '
                           'Mehrere Kleinobjekte im selben Stadtteil legen wir auf einen Tag.',
                           'Auch neue Polster nehmen schon nach kurzer Zeit Flecken an. Eine frühe Reinigung verhindert, dass sie sich '
                           'festsetzen.'],
@@ -247,8 +247,7 @@ INHALT = {'koeln': {'titel': 'Polsterreinigung Köln: Stühle und Sofas vor Ort'
             'lokal_titel': 'Sitzmöbel an Medienstandorten und im Büro',
             'lokal': ['Rund um den Hürth Park sitzen Dienstleister und Verwaltungen, und in Kalscheuren entstehen Fernsehproduktionen. '
                       'Sofas im Empfang und Sitzgruppen für Gäste gehören dort zum ersten Eindruck.',
-                      'Der Hürth Park ist eines der großen Einkaufszentren der Region, dazu kommen kleinere Läden in Hermülheim und '
-                      'Efferen. Wo Kunden verweilen, wird auch gesessen, und Polster sammeln Gebrauchsspuren schneller als Böden.',
+                      'Zum Hürth Park, einem der großen Einkaufszentren der Region, kommen kleinere Läden in Hermülheim und Efferen. Wo Kunden verweilen, wird auch gesessen, und Polster sammeln Gebrauchsspuren schneller als Böden.',
                       'Efferen und Kalscheuren liegen direkt an der Stadtgrenze zu Köln, die übrigen Ortsteile sind über Ring und A4 '
                       'schnell zu erreichen. Das macht auch kleine Aufträge möglich.',
                       'Die Nähe zu Köln sorgt dafür, dass in Hürth laufend neue Wohnungen und Gewerbeflächen entstehen. Wer neue Räume mit '
@@ -305,7 +304,7 @@ INHALT = {'koeln': {'titel': 'Polsterreinigung Köln: Stühle und Sofas vor Ort'
              'lokal_titel': 'Polster in vielen kleinen Objekten',
              'lokal': ['Büros, Praxen und Kanzleien liegen in Pulheim über die Ortsteile verteilt, das Gewerbe am Rand von Pulheim-Mitte '
                        'und Brauweiler. Entsprechend wenige Sitzmöbel hat jedes Objekt.',
-                       'Die Venloer Straße in Pulheim-Mitte und der Ortskern von Brauweiler haben viele kleine Geschäfte. Dort steht oft '
+                       'Kleine Geschäfte gibt es in der Venloer Straße in Pulheim-Mitte und im Ortskern von Brauweiler. Dort steht oft '
                        'eine Sitzecke oder ein Sofa für Kunden, das in einem Termin gemeinsam mit anderen Objekten im Ortsteil gereinigt '
                        'werden kann.',
                        'Für Einsätze in Brauweiler und Stommeln planen wir die Route über den Kölner Norden. Wer mehrere Stücke hat, '
@@ -461,12 +460,11 @@ INHALT = {'koeln': {'titel': 'Polsterreinigung Köln: Stühle und Sofas vor Ort'
               'lokal_titel': 'Sitzmöbel in der Kreisstadt',
               'lokal': ['Kreisstadt heißt viel Verwaltung. In Bergheim kommen Praxen, Kanzleien und Büros im Zentrum und in '
                         'Quadrath-Ichendorf hinzu, und in Wartebereichen sitzen Menschen nacheinander oft lange.',
-                        'Die Hauptstraße in Bergheim-Mitte und die Einkaufsstraßen in Quadrath-Ichendorf leben von gepflegten '
-                        'Ladenlokalen. Eine Sitzecke für Kunden gehört dazu und sollte sauber wirken. Gerade im Ladenlokal sieht der Kunde '
+                        'Ladenlokale an der Hauptstraße in Bergheim-Mitte und in den Einkaufsstraßen von Quadrath-Ichendorf wirken nur gepflegt, wenn es auch drinnen stimmt. Eine Sitzecke für Kunden gehört dazu und sollte sauber wirken. Gerade im Ladenlokal sieht der Kunde '
                         'zuerst, wie gepflegt die Sitzmöbel sind.',
                         'Bei regelmäßigen Einsätzen vereinbaren wir feste Wochentage. So wissen Sie, wann die Polster nass sind, und '
                         'können Möbel bis zum nächsten Morgen freihalten. Auch das lässt sich über die Stückliste oben vorab abschätzen.',
-                        'Der Strukturwandel bringt neue Gewerbe- und Wohnprojekte nach Bergheim. Neue Büros und Empfänge erhalten oft neue '
+                        'Mit dem Strukturwandel entstehen in Bergheim neue Gewerbe- und Wohnprojekte. Neue Büros und Empfänge erhalten oft neue '
                         'Möbel. Wie oft gereinigt werden sollte, richtet sich nach Nutzung und Material.'],
               'ortsmodul': {'titel': 'Wo in Bergheim Polster gereinigt werden',
                             'raeume': [('Wartebereiche', 'Verwaltungsstandorte und Praxen, in denen Besucher längere Zeit sitzen.'),
@@ -547,7 +545,7 @@ INHALT = {'koeln': {'titel': 'Polsterreinigung Köln: Stühle und Sofas vor Ort'
                           ('Kommen Sie nach Spich und Sieglar?',
                            'Ja, in alle Troisdorfer Stadtteile. Liegen mehrere Objekte im selben Gewerbegebiet, verbinden wir sie auf '
                            'einen Tag.'),
-                          ('Wie fahren Sie nach Troisdorf?', 'Über die A3 und die A59, ohne Umweg über die Rheinbrücken.'),
+                          ('Wie fahren Sie nach Troisdorf?', 'Wir nehmen die A3 und die A59 und vermeiden so den Umweg über die Rheinbrücken.'),
                           ('Bekommen Sie Fett von Armlehnen heraus?',
                            'Oft ja, mit geeignetem Reiniger. Ältere Flecken brauchen manchmal mehrere Durchgänge, das sagen wir vorab.'),
                           ('Reinigen Sie Sitzmöbel in Läden der Kölner Straße vor Öffnung?',
@@ -573,11 +571,11 @@ INHALT = {'koeln': {'titel': 'Polsterreinigung Köln: Stühle und Sofas vor Ort'
                'lokal_titel': 'Polster in den Häusern der Talachse',
                'lokal': ['Geschäftshäuser aus früherer Zeit prägen die Bürolagen in Elberfeld und Barmen. In jeder Etage stehen eigene '
                          'Bürostühle und Besprechungsmöbel.',
-                         'Die Einkaufsstraßen in Elberfeld und Barmen ziehen täglich viele Menschen an. Wer dort Gäste bewirtet oder '
+                         'In Elberfeld und Barmen sind die Einkaufsstraßen täglich gut besucht. Wer dort Gäste bewirtet oder '
                          'berät, hat Sitzmöbel, die oft benutzt werden und nach einiger Zeit gepflegt werden müssen.',
                          'Wuppertal liegt weiter von Köln entfernt, deshalb planen wir hier regelmäßige und gebündelte Einsätze. Haben Sie '
                          'mehrere Stücke in einem Haus oder mehrere Objekte in einem Stadtteil, legen wir sie auf einen Termin.',
-                         'Viele alte Häuser werden Stück für Stück saniert, vom Dachausbau bis zur Kernsanierung. Möbel, die währenddessen '
+                         'Alte Häuser werden Schritt für Schritt saniert, vom Dachausbau bis zur Kernsanierung. Möbel, die währenddessen '
                          'im Haus bleiben, nehmen Staub auf. Nach Abschluss der Arbeiten reinigen wir sie vor Ort, bevor der Betrieb '
                          'wieder voll läuft.'],
                'ortsmodul': {'titel': 'Wo in Wuppertal Polster gereinigt werden',
