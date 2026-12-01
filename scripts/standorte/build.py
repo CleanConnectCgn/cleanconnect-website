@@ -179,6 +179,8 @@ CSS_EXTRA = """
 .fall img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:12px;display:block}
 .fall.quer img{aspect-ratio:4/3}
 .fall .bilder.drei{grid-template-columns:repeat(3,1fr)}
+.fall .bilder.eins{grid-template-columns:minmax(0,1fr);max-width:50%}
+@media(max-width:600px){.fall .bilder.eins{max-width:none}}
 @media(max-width:600px){.fall .bilder.drei{grid-template-columns:1fr 1fr}}
 .fall figure.einsatz figcaption{background:#fff;color:#111}
 .fall figcaption{position:absolute;left:8px;top:8px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:rgba(0,0,0,.65);color:#fff;padding:3px 8px;border-radius:6px}
@@ -486,7 +488,7 @@ def fall_html(f, prefix="", h="h3"):
     klassen = "fall" + (" quer" if f["format"] == "quer" else "")
     return (f'  <div class="{klassen}">\n    <{h}>{e(f["titel"])}</{h}>\n    <p>{zeile}</p>\n'
             f'    <p><strong>Vorher:</strong> {e(f["aufgabe"])} <strong>{e(f.get("ergebnis_label", "Nachher"))}:</strong> {e(f["ergebnis"])}</p>\n'
-            f'    <div class="bilder{" drei" if len(bilder) == 3 else ""}">{html}</div>\n  </div>')
+            f'    <div class="bilder{" drei" if len(bilder) == 3 else (" eins" if len(bilder) == 1 else "")}">{html}</div>\n  </div>')
 
 
 BILD_ART = {"vorher": "Vorher", "nachher": "Nachher", "einsatz": "Im Einsatz"}
@@ -546,7 +548,7 @@ def rechner_seite(basis_css, geaendert):
             arten.append((lk, art))
     namen = {"unterhaltsreinigung": "Unterhalts- und Büroreinigung"}
     kurz = ("Eine Büroreinigung von 200 m² zweimal pro Woche braucht rund eine Stunde je Einsatz zu 32 € netto, das sind "
-            "rund 277 € im Monat. Weil das unter unserem Mindestpreis liegt, berechnen wir dafür 280 € netto im Monat. Ein Treppenhaus mit vier Etagen, wöchentlich gereinigt, liegt bei rund 195 € netto im Monat. "
+            "rund 277 € im Monat. Weil das unter unserem Mindestpreis liegt, berechnen wir dafür 300 € netto im Monat. Ein Treppenhaus mit vier Etagen, wöchentlich gereinigt, liegt bei rund 195 € netto im Monat. "
             "Die Anfahrt ist immer inklusive.")
     schema = {
         "@context": "https://schema.org",
@@ -731,7 +733,7 @@ def preisspiegel_seite(basis_css, geaendert):
     a('<section class="text">\n  <h2>Was im Preis enthalten ist</h2>')
     a('  <p>Alle Preise sind netto. Reinigungsmittel, Wasseraufbereitung und die Anfahrt sind enthalten, Verbrauchsmaterial wie '
       'Toilettenpapier, Seife und Handtücher stellt in der Regel der Kunde. Seit November 2026 nehmen wir Unterhaltsreinigung '
-      'erst ab 280 € netto im Monat je Objekt an. Einige ältere Angebote in der Auswertung liegen darunter.</p>\n</section>')
+      'erst ab 300 € netto im Monat je Objekt an. Einige ältere Angebote in der Auswertung liegen darunter.</p>\n</section>')
     a('<section class="text">\n  <h2>So haben wir gerechnet</h2>\n  <ul>')
     for punkt in [
         f"Grundlage sind alle Angebote aus unserer Buchhaltung (sevDesk) von {zeitraum}, ohne Entwürfe.",
@@ -818,8 +820,11 @@ def vorher_nachher_seite(basis_css, geaendert):
     meta = (f"{len(PRAXIS)} Vorher/Nachher-Beispiele aus eigenen Einsätzen: Entrümpelung, Bauend-, Grund-, Glas- und "
             "Sanitärreinigung. Echte Fotos, keine Bilddatenbank.")
     gruppen = {}
-    for f in PRAXIS:
+    # Fälle ohne Nachher-Foto (nur „Im Einsatz“) stehen gesammelt ganz unten
+    for f in [x for x in PRAXIS if any(k == "nachher" for _, k in fall_bilder(x))]:
         gruppen.setdefault(f["leistung"], []).append(f)
+    for f in [x for x in PRAXIS if not any(k == "nachher" for _, k in fall_bilder(x))]:
+        gruppen.setdefault("Im Einsatz", []).append(f)
     bilder = [{"@type": "ImageObject", "contentUrl": f"{BASE}/images/praxis/{datei}", "name": f"{f['titel']} ({BILD_ART[k]})",
                "caption": f"{BILD_ART[k]}: {f['bildtext']}", "creator": {"@id": f"{BASE}/#business"},
                "copyrightHolder": {"@id": f"{BASE}/#business"}} for f in PRAXIS for datei, k in fall_bilder(f)]
@@ -835,7 +840,7 @@ def vorher_nachher_seite(basis_css, geaendert):
     a = teile.append
     teile += hero("Aus unserer Arbeit", "Vorher und <em>nachher</em>",
                   "Diese Fotos haben unsere Teams bei eigenen Einsätzen gemacht. Kundennamen und Adressen zeigen wir nicht, "
-                  "die Fotos sind unbearbeitet und nur verkleinert.")
+                  "die Fotos sind nur zugeschnitten und verkleinert, nicht bearbeitet.")
     a('<section>\n  <div class="chips">' + "".join(f'<a href="#{anker(g)}">{e(g)}</a>' for g in gruppen) + "</div>\n</section>")
     for g, faelle in gruppen.items():
         a(f'<section id="{anker(g)}">\n  <h2>{e(g)}</h2>')

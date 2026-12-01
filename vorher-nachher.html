@@ -88,54 +88,6 @@
     },
     {
      "@type": "ImageObject",
-     "contentUrl": "https://cleanconnect.de/images/praxis/entruempelung-wohnung-flur-nachher.webp",
-     "name": "Wohnzimmer voller Flaschen und Müll (Nachher)",
-     "caption": "Nachher: Wohnung mit Laminatboden, vorher voller Flaschen und Müll, nachher geräumt und gereinigt",
-     "creator": {
-      "@id": "https://cleanconnect.de/#business"
-     },
-     "copyrightHolder": {
-      "@id": "https://cleanconnect.de/#business"
-     }
-    },
-    {
-     "@type": "ImageObject",
-     "contentUrl": "https://cleanconnect.de/images/praxis/grundreinigung-cafe-boden-vorher.webp",
-     "name": "Grundreinigung im Café (Vorher)",
-     "caption": "Vorher: Café-Boden in Betonoptik, vorher fleckig, dann bei der Grundreinigung mit Einscheibenmaschine und Nasssauger",
-     "creator": {
-      "@id": "https://cleanconnect.de/#business"
-     },
-     "copyrightHolder": {
-      "@id": "https://cleanconnect.de/#business"
-     }
-    },
-    {
-     "@type": "ImageObject",
-     "contentUrl": "https://cleanconnect.de/images/praxis/grundreinigung-cafe-boden-einscheibenmaschine.webp",
-     "name": "Grundreinigung im Café (Im Einsatz)",
-     "caption": "Im Einsatz: Café-Boden in Betonoptik, vorher fleckig, dann bei der Grundreinigung mit Einscheibenmaschine und Nasssauger",
-     "creator": {
-      "@id": "https://cleanconnect.de/#business"
-     },
-     "copyrightHolder": {
-      "@id": "https://cleanconnect.de/#business"
-     }
-    },
-    {
-     "@type": "ImageObject",
-     "contentUrl": "https://cleanconnect.de/images/praxis/grundreinigung-cafe-boden-nasssauger.webp",
-     "name": "Grundreinigung im Café (Im Einsatz)",
-     "caption": "Im Einsatz: Café-Boden in Betonoptik, vorher fleckig, dann bei der Grundreinigung mit Einscheibenmaschine und Nasssauger",
-     "creator": {
-      "@id": "https://cleanconnect.de/#business"
-     },
-     "copyrightHolder": {
-      "@id": "https://cleanconnect.de/#business"
-     }
-    },
-    {
-     "@type": "ImageObject",
      "contentUrl": "https://cleanconnect.de/images/praxis/bauendreinigung-bueroflur-vorher.webp",
      "name": "Bürofläche nach dem Umbau (Vorher)",
      "caption": "Vorher: Büroflur mit Glaswänden, vorher mit Abdeckvlies und Bauresten, nachher leer und gesaugt",
@@ -353,8 +305,8 @@
     {
      "@type": "ImageObject",
      "contentUrl": "https://cleanconnect.de/images/praxis/fassadenreinigung-klinkerfassade-vorher.webp",
-     "name": "Klinkerfassade mit dunklen Verfärbungen (Vorher)",
-     "caption": "Vorher: Klinkerwand neben einem Tor, vorher schwarz verfärbt, nachher rot",
+     "name": "Klinkerfassade nach einem Brand (Vorher)",
+     "caption": "Vorher: Klinkerwand neben einem Tor, vorher schwarz vom Ruß nach einem Brand, nachher rot",
      "creator": {
       "@id": "https://cleanconnect.de/#business"
      },
@@ -365,8 +317,20 @@
     {
      "@type": "ImageObject",
      "contentUrl": "https://cleanconnect.de/images/praxis/fassadenreinigung-klinkerfassade-nachher.webp",
-     "name": "Klinkerfassade mit dunklen Verfärbungen (Nachher)",
-     "caption": "Nachher: Klinkerwand neben einem Tor, vorher schwarz verfärbt, nachher rot",
+     "name": "Klinkerfassade nach einem Brand (Nachher)",
+     "caption": "Nachher: Klinkerwand neben einem Tor, vorher schwarz vom Ruß nach einem Brand, nachher rot",
+     "creator": {
+      "@id": "https://cleanconnect.de/#business"
+     },
+     "copyrightHolder": {
+      "@id": "https://cleanconnect.de/#business"
+     }
+    },
+    {
+     "@type": "ImageObject",
+     "contentUrl": "https://cleanconnect.de/images/praxis/grundreinigung-cafe-boden-einscheibenmaschine.webp",
+     "name": "Grundreinigung im Café (Im Einsatz)",
+     "caption": "Im Einsatz: Mitarbeiter reinigt den Café-Boden in Betonoptik mit der Einscheibenmaschine",
      "creator": {
       "@id": "https://cleanconnect.de/#business"
      },
@@ -471,6 +435,8 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var
 .fall img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:12px;display:block}
 .fall.quer img{aspect-ratio:4/3}
 .fall .bilder.drei{grid-template-columns:repeat(3,1fr)}
+.fall .bilder.eins{grid-template-columns:minmax(0,1fr);max-width:50%}
+@media(max-width:600px){.fall .bilder.eins{max-width:none}}
 @media(max-width:600px){.fall .bilder.drei{grid-template-columns:1fr 1fr}}
 .fall figure.einsatz figcaption{background:#fff;color:#111}
 .fall figcaption{position:absolute;left:8px;top:8px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:rgba(0,0,0,.65);color:#fff;padding:3px 8px;border-radius:6px}
@@ -562,7 +528,7 @@ ol.steps li::before{content:counter(s);position:absolute;left:14px;top:50%;trans
 <div class="wrap hero">
   <div class="kicker"><span style="width:6px;height:6px;border-radius:50%;background:var(--teal);display:inline-block"></span>Aus unserer Arbeit</div>
   <h1>Vorher und <em>nachher</em></h1>
-  <p class="lead">Diese Fotos haben unsere Teams bei eigenen Einsätzen gemacht. Kundennamen und Adressen zeigen wir nicht, die Fotos sind unbearbeitet und nur verkleinert.</p>
+  <p class="lead">Diese Fotos haben unsere Teams bei eigenen Einsätzen gemacht. Kundennamen und Adressen zeigen wir nicht, die Fotos sind nur zugeschnitten und verkleinert, nicht bearbeitet.</p>
   <div class="cta-row">
     <a href="./#kontakt" class="btn btn-p">Kostenloses Angebot &rarr;</a>
     <a href="tel:+4922195490625" class="btn btn-g">0221 95490625</a>
@@ -570,7 +536,7 @@ ol.steps li::before{content:counter(s);position:absolute;left:14px;top:50%;trans
 </div>
 <div class="wrap">
 <section>
-  <div class="chips"><a href="#entruempelung">Entrümpelung</a><a href="#grundreinigung">Grundreinigung</a><a href="#bauendreinigung">Bauendreinigung</a><a href="#sanitaerreinigung">Sanitärreinigung</a><a href="#bueroreinigung">Büroreinigung</a><a href="#glasreinigung">Glasreinigung</a><a href="#fassadenreinigung">Fassadenreinigung</a></div>
+  <div class="chips"><a href="#entruempelung">Entrümpelung</a><a href="#bauendreinigung">Bauendreinigung</a><a href="#grundreinigung">Grundreinigung</a><a href="#sanitaerreinigung">Sanitärreinigung</a><a href="#bueroreinigung">Büroreinigung</a><a href="#glasreinigung">Glasreinigung</a><a href="#fassadenreinigung">Fassadenreinigung</a><a href="#im-einsatz">Im Einsatz</a></div>
 </section>
 <section id="entruempelung">
   <h2>Entrümpelung</h2>
@@ -583,23 +549,8 @@ ol.steps li::before{content:counter(s);position:absolute;left:14px;top:50%;trans
   <div class="fall">
     <h3>Wohnzimmer voller Flaschen und Müll</h3>
     <p>Wohnbereich in derselben Wohnung &middot; Entrümpelung</p>
-    <p><strong>Vorher:</strong> Leere Flaschen, Müllsäcke und Verpackungen auf Boden, Sofa und Tisch. <strong>Nachher:</strong> Flaschen und Müll geräumt und entsorgt, Laminat gereinigt. Die Nachher-Fotos zeigen den geräumten Wohnbereich und den Flur derselben Wohnung, nicht genau denselben Blickwinkel.</p>
-    <div class="bilder drei"><figure class="vorher"><img src="images/praxis/entruempelung-wohnung-wohnzimmer-vorher.webp" alt="Entrümpelung, Vorher: Wohnung mit Laminatboden, vorher voller Flaschen und Müll, nachher geräumt und gereinigt" loading="lazy" width="800" height="1067"><figcaption>Vorher</figcaption></figure><figure class="nachher"><img src="images/praxis/entruempelung-wohnung-wohnzimmer-nachher.webp" alt="Entrümpelung, Nachher: Wohnung mit Laminatboden, vorher voller Flaschen und Müll, nachher geräumt und gereinigt" loading="lazy" width="800" height="1067"><figcaption>Nachher</figcaption></figure><figure class="nachher"><img src="images/praxis/entruempelung-wohnung-flur-nachher.webp" alt="Entrümpelung, Nachher: Wohnung mit Laminatboden, vorher voller Flaschen und Müll, nachher geräumt und gereinigt" loading="lazy" width="800" height="1067"><figcaption>Nachher</figcaption></figure></div>
-  </div>
-</section>
-<section id="grundreinigung">
-  <h2>Grundreinigung</h2>
-  <div class="fall">
-    <h3>Grundreinigung im Café</h3>
-    <p>Gastraum eines Cafés mit Boden in Betonoptik &middot; Grundreinigung</p>
-    <p><strong>Vorher:</strong> Flecken, Laufspuren und ein grauer Schmutzfilm auf dem ganzen Boden im Gastraum. <strong>Im Einsatz:</strong> Boden mit der Einscheibenmaschine geschrubbt, Schmutzwasser mit dem Nasssauger aufgenommen. Ein Nachher-Foto gibt es von diesem Einsatz nicht.</p>
-    <div class="bilder drei"><figure class="vorher"><img src="images/praxis/grundreinigung-cafe-boden-vorher.webp" alt="Grundreinigung, Vorher: Café-Boden in Betonoptik, vorher fleckig, dann bei der Grundreinigung mit Einscheibenmaschine und Nasssauger" loading="lazy" width="800" height="1067"><figcaption>Vorher</figcaption></figure><figure class="einsatz"><img src="images/praxis/grundreinigung-cafe-boden-einscheibenmaschine.webp" alt="Grundreinigung, Im Einsatz: Café-Boden in Betonoptik, vorher fleckig, dann bei der Grundreinigung mit Einscheibenmaschine und Nasssauger" loading="lazy" width="800" height="1067"><figcaption>Im Einsatz</figcaption></figure><figure class="einsatz"><img src="images/praxis/grundreinigung-cafe-boden-nasssauger.webp" alt="Grundreinigung, Im Einsatz: Café-Boden in Betonoptik, vorher fleckig, dann bei der Grundreinigung mit Einscheibenmaschine und Nasssauger" loading="lazy" width="800" height="1067"><figcaption>Im Einsatz</figcaption></figure></div>
-  </div>
-  <div class="fall">
-    <h3>Fliesenboden in einer Gewerbeküche</h3>
-    <p>Spülküche eines Gastronomiebetriebs &middot; Grundreinigung</p>
-    <p><strong>Vorher:</strong> Grauer Schmutzfilm auf den Fliesen, dunkle Fugen, Essensreste unter den Regalen. <strong>Nachher:</strong> Boden gründlich gereinigt, auch unter den Regalen. Die Fugen sind wieder hell.</p>
-    <div class="bilder"><figure class="vorher"><img src="images/praxis/grundreinigung-gewerbekueche-fliesenboden-vorher.webp" alt="Grundreinigung, Vorher: Rutschhemmender Fliesenboden einer Küche, vorher verschmutzt, nachher frisch gereinigt" loading="lazy" width="800" height="1067"><figcaption>Vorher</figcaption></figure><figure class="nachher"><img src="images/praxis/grundreinigung-gewerbekueche-fliesenboden-nachher.webp" alt="Grundreinigung, Nachher: Rutschhemmender Fliesenboden einer Küche, vorher verschmutzt, nachher frisch gereinigt" loading="lazy" width="800" height="1067"><figcaption>Nachher</figcaption></figure></div>
+    <p><strong>Vorher:</strong> Leere Flaschen, Müllsäcke und Verpackungen auf Boden, Sofa und Tisch. <strong>Nachher:</strong> Flaschen und Müll geräumt und entsorgt, Laminat gereinigt.</p>
+    <div class="bilder"><figure class="vorher"><img src="images/praxis/entruempelung-wohnung-wohnzimmer-vorher.webp" alt="Entrümpelung, Vorher: Wohnung mit Laminatboden, vorher voller Flaschen und Müll, nachher geräumt und gereinigt" loading="lazy" width="800" height="1067"><figcaption>Vorher</figcaption></figure><figure class="nachher"><img src="images/praxis/entruempelung-wohnung-wohnzimmer-nachher.webp" alt="Entrümpelung, Nachher: Wohnung mit Laminatboden, vorher voller Flaschen und Müll, nachher geräumt und gereinigt" loading="lazy" width="800" height="1067"><figcaption>Nachher</figcaption></figure></div>
   </div>
 </section>
 <section id="bauendreinigung">
@@ -627,6 +578,15 @@ ol.steps li::before{content:counter(s);position:absolute;left:14px;top:50%;trans
     <p>Atrium eines Bürogebäudes mit grünem Bodenbelag &middot; Bauendreinigung</p>
     <p><strong>Vorher:</strong> Folienreste, Klebeband, Papier und Kleinteile verteilt über die ganze Fläche. <strong>Nachher:</strong> Alles aufgesammelt und entsorgt, Belag gesaugt. Die Fotos sind zu unterschiedlichen Tageszeiten entstanden.</p>
     <div class="bilder"><figure class="vorher"><img src="images/praxis/bauendreinigung-atrium-buerogebaeude-vorher.webp" alt="Bauendreinigung, Vorher: Großes Atrium mit grünem Belag, vorher mit Abfall, nachher leer" loading="lazy" width="800" height="1067"><figcaption>Vorher</figcaption></figure><figure class="nachher"><img src="images/praxis/bauendreinigung-atrium-buerogebaeude-nachher.webp" alt="Bauendreinigung, Nachher: Großes Atrium mit grünem Belag, vorher mit Abfall, nachher leer" loading="lazy" width="800" height="1067"><figcaption>Nachher</figcaption></figure></div>
+  </div>
+</section>
+<section id="grundreinigung">
+  <h2>Grundreinigung</h2>
+  <div class="fall">
+    <h3>Fliesenboden in einer Gewerbeküche</h3>
+    <p>Spülküche eines Gastronomiebetriebs &middot; Grundreinigung</p>
+    <p><strong>Vorher:</strong> Grauer Schmutzfilm auf den Fliesen, dunkle Fugen, Essensreste unter den Regalen. <strong>Nachher:</strong> Boden gründlich gereinigt, auch unter den Regalen. Die Fugen sind wieder hell.</p>
+    <div class="bilder"><figure class="vorher"><img src="images/praxis/grundreinigung-gewerbekueche-fliesenboden-vorher.webp" alt="Grundreinigung, Vorher: Rutschhemmender Fliesenboden einer Küche, vorher verschmutzt, nachher frisch gereinigt" loading="lazy" width="800" height="1067"><figcaption>Vorher</figcaption></figure><figure class="nachher"><img src="images/praxis/grundreinigung-gewerbekueche-fliesenboden-nachher.webp" alt="Grundreinigung, Nachher: Rutschhemmender Fliesenboden einer Küche, vorher verschmutzt, nachher frisch gereinigt" loading="lazy" width="800" height="1067"><figcaption>Nachher</figcaption></figure></div>
   </div>
 </section>
 <section id="sanitaerreinigung">
@@ -665,10 +625,19 @@ ol.steps li::before{content:counter(s);position:absolute;left:14px;top:50%;trans
 <section id="fassadenreinigung">
   <h2>Fassadenreinigung</h2>
   <div class="fall">
-    <h3>Klinkerfassade mit dunklen Verfärbungen</h3>
+    <h3>Klinkerfassade nach einem Brand</h3>
     <p>Wohnhaus mit Klinkerfassade &middot; Fassadenreinigung</p>
-    <p><strong>Vorher:</strong> Großflächige schwarze Verfärbungen auf dem Klinker. <strong>Nachher:</strong> Fassade gereinigt, der rote Klinker ist wieder sichtbar. Das Nachher-Foto zeigt dieselbe Wand aus einem etwas anderen Winkel.</p>
-    <div class="bilder"><figure class="vorher"><img src="images/praxis/fassadenreinigung-klinkerfassade-vorher.webp" alt="Fassadenreinigung, Vorher: Klinkerwand neben einem Tor, vorher schwarz verfärbt, nachher rot" loading="lazy" width="800" height="1067"><figcaption>Vorher</figcaption></figure><figure class="nachher"><img src="images/praxis/fassadenreinigung-klinkerfassade-nachher.webp" alt="Fassadenreinigung, Nachher: Klinkerwand neben einem Tor, vorher schwarz verfärbt, nachher rot" loading="lazy" width="800" height="1067"><figcaption>Nachher</figcaption></figure></div>
+    <p><strong>Vorher:</strong> Nach einem Brand großflächig schwarzer Ruß auf dem Klinker. <strong>Nachher:</strong> Ruß entfernt, der rote Klinker ist wieder sichtbar. Das Nachher-Foto zeigt dieselbe Wand aus einem etwas anderen Winkel.</p>
+    <div class="bilder"><figure class="vorher"><img src="images/praxis/fassadenreinigung-klinkerfassade-vorher.webp" alt="Fassadenreinigung, Vorher: Klinkerwand neben einem Tor, vorher schwarz vom Ruß nach einem Brand, nachher rot" loading="lazy" width="800" height="1067"><figcaption>Vorher</figcaption></figure><figure class="nachher"><img src="images/praxis/fassadenreinigung-klinkerfassade-nachher.webp" alt="Fassadenreinigung, Nachher: Klinkerwand neben einem Tor, vorher schwarz vom Ruß nach einem Brand, nachher rot" loading="lazy" width="800" height="1067"><figcaption>Nachher</figcaption></figure></div>
+  </div>
+</section>
+<section id="im-einsatz">
+  <h2>Im Einsatz</h2>
+  <div class="fall">
+    <h3>Grundreinigung im Café</h3>
+    <p>Gastraum eines Cafés mit Boden in Betonoptik &middot; Grundreinigung</p>
+    <p><strong>Vorher:</strong> Flecken, Laufspuren und ein grauer Schmutzfilm auf dem ganzen Boden im Gastraum. <strong>Im Einsatz:</strong> Boden mit der Einscheibenmaschine geschrubbt, Schmutzwasser mit dem Nasssauger aufgenommen. Von diesem Einsatz gibt es nur ein Foto während der Arbeit.</p>
+    <div class="bilder eins"><figure class="einsatz"><img src="images/praxis/grundreinigung-cafe-boden-einscheibenmaschine.webp" alt="Grundreinigung, Im Einsatz: Mitarbeiter reinigt den Café-Boden in Betonoptik mit der Einscheibenmaschine" loading="lazy" width="800" height="1067"><figcaption>Im Einsatz</figcaption></figure></div>
   </div>
 </section>
 <section>

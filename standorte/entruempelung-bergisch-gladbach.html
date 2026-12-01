@@ -185,6 +185,8 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var
 .fall img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:12px;display:block}
 .fall.quer img{aspect-ratio:4/3}
 .fall .bilder.drei{grid-template-columns:repeat(3,1fr)}
+.fall .bilder.eins{grid-template-columns:minmax(0,1fr);max-width:50%}
+@media(max-width:600px){.fall .bilder.eins{max-width:none}}
 @media(max-width:600px){.fall .bilder.drei{grid-template-columns:1fr 1fr}}
 .fall figure.einsatz figcaption{background:#fff;color:#111}
 .fall figcaption{position:absolute;left:8px;top:8px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:rgba(0,0,0,.65);color:#fff;padding:3px 8px;border-radius:6px}
@@ -290,8 +292,8 @@ ol.steps li::before{content:counter(s);position:absolute;left:14px;top:50%;trans
   <div class="fall">
     <h3>Wohnzimmer voller Flaschen und Müll</h3>
     <p>Wohnbereich in derselben Wohnung &middot; Entrümpelung</p>
-    <p><strong>Vorher:</strong> Leere Flaschen, Müllsäcke und Verpackungen auf Boden, Sofa und Tisch. <strong>Nachher:</strong> Flaschen und Müll geräumt und entsorgt, Laminat gereinigt. Die Nachher-Fotos zeigen den geräumten Wohnbereich und den Flur derselben Wohnung, nicht genau denselben Blickwinkel.</p>
-    <div class="bilder drei"><figure class="vorher"><img src="../images/praxis/entruempelung-wohnung-wohnzimmer-vorher.webp" alt="Entrümpelung, Vorher: Wohnung mit Laminatboden, vorher voller Flaschen und Müll, nachher geräumt und gereinigt" loading="lazy" width="800" height="1067"><figcaption>Vorher</figcaption></figure><figure class="nachher"><img src="../images/praxis/entruempelung-wohnung-wohnzimmer-nachher.webp" alt="Entrümpelung, Nachher: Wohnung mit Laminatboden, vorher voller Flaschen und Müll, nachher geräumt und gereinigt" loading="lazy" width="800" height="1067"><figcaption>Nachher</figcaption></figure><figure class="nachher"><img src="../images/praxis/entruempelung-wohnung-flur-nachher.webp" alt="Entrümpelung, Nachher: Wohnung mit Laminatboden, vorher voller Flaschen und Müll, nachher geräumt und gereinigt" loading="lazy" width="800" height="1067"><figcaption>Nachher</figcaption></figure></div>
+    <p><strong>Vorher:</strong> Leere Flaschen, Müllsäcke und Verpackungen auf Boden, Sofa und Tisch. <strong>Nachher:</strong> Flaschen und Müll geräumt und entsorgt, Laminat gereinigt.</p>
+    <div class="bilder"><figure class="vorher"><img src="../images/praxis/entruempelung-wohnung-wohnzimmer-vorher.webp" alt="Entrümpelung, Vorher: Wohnung mit Laminatboden, vorher voller Flaschen und Müll, nachher geräumt und gereinigt" loading="lazy" width="800" height="1067"><figcaption>Vorher</figcaption></figure><figure class="nachher"><img src="../images/praxis/entruempelung-wohnung-wohnzimmer-nachher.webp" alt="Entrümpelung, Nachher: Wohnung mit Laminatboden, vorher voller Flaschen und Müll, nachher geräumt und gereinigt" loading="lazy" width="800" height="1067"><figcaption>Nachher</figcaption></figure></div>
   </div>
   <p class="fall-mehr"><a href="../vorher-nachher.html">Alle Vorher/Nachher-Fotos ansehen &rarr;</a></p>
 </section>

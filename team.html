@@ -141,6 +141,8 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var
 .fall img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:12px;display:block}
 .fall.quer img{aspect-ratio:4/3}
 .fall .bilder.drei{grid-template-columns:repeat(3,1fr)}
+.fall .bilder.eins{grid-template-columns:minmax(0,1fr);max-width:50%}
+@media(max-width:600px){.fall .bilder.eins{max-width:none}}
 @media(max-width:600px){.fall .bilder.drei{grid-template-columns:1fr 1fr}}
 .fall figure.einsatz figcaption{background:#fff;color:#111}
 .fall figcaption{position:absolute;left:8px;top:8px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:rgba(0,0,0,.65);color:#fff;padding:3px 8px;border-radius:6px}
@@ -272,14 +274,14 @@ ol.steps li::before{content:counter(s);position:absolute;left:14px;top:50%;trans
   <div class="fall">
     <h3>Wohnzimmer voller Flaschen und Müll</h3>
     <p>Wohnbereich in derselben Wohnung &middot; Entrümpelung</p>
-    <p><strong>Vorher:</strong> Leere Flaschen, Müllsäcke und Verpackungen auf Boden, Sofa und Tisch. <strong>Nachher:</strong> Flaschen und Müll geräumt und entsorgt, Laminat gereinigt. Die Nachher-Fotos zeigen den geräumten Wohnbereich und den Flur derselben Wohnung, nicht genau denselben Blickwinkel.</p>
-    <div class="bilder drei"><figure class="vorher"><img src="images/praxis/entruempelung-wohnung-wohnzimmer-vorher.webp" alt="Entrümpelung, Vorher: Wohnung mit Laminatboden, vorher voller Flaschen und Müll, nachher geräumt und gereinigt" loading="lazy" width="800" height="1067"><figcaption>Vorher</figcaption></figure><figure class="nachher"><img src="images/praxis/entruempelung-wohnung-wohnzimmer-nachher.webp" alt="Entrümpelung, Nachher: Wohnung mit Laminatboden, vorher voller Flaschen und Müll, nachher geräumt und gereinigt" loading="lazy" width="800" height="1067"><figcaption>Nachher</figcaption></figure><figure class="nachher"><img src="images/praxis/entruempelung-wohnung-flur-nachher.webp" alt="Entrümpelung, Nachher: Wohnung mit Laminatboden, vorher voller Flaschen und Müll, nachher geräumt und gereinigt" loading="lazy" width="800" height="1067"><figcaption>Nachher</figcaption></figure></div>
+    <p><strong>Vorher:</strong> Leere Flaschen, Müllsäcke und Verpackungen auf Boden, Sofa und Tisch. <strong>Nachher:</strong> Flaschen und Müll geräumt und entsorgt, Laminat gereinigt.</p>
+    <div class="bilder"><figure class="vorher"><img src="images/praxis/entruempelung-wohnung-wohnzimmer-vorher.webp" alt="Entrümpelung, Vorher: Wohnung mit Laminatboden, vorher voller Flaschen und Müll, nachher geräumt und gereinigt" loading="lazy" width="800" height="1067"><figcaption>Vorher</figcaption></figure><figure class="nachher"><img src="images/praxis/entruempelung-wohnung-wohnzimmer-nachher.webp" alt="Entrümpelung, Nachher: Wohnung mit Laminatboden, vorher voller Flaschen und Müll, nachher geräumt und gereinigt" loading="lazy" width="800" height="1067"><figcaption>Nachher</figcaption></figure></div>
   </div>
   <div class="fall">
-    <h3>Grundreinigung im Café</h3>
-    <p>Gastraum eines Cafés mit Boden in Betonoptik &middot; Grundreinigung</p>
-    <p><strong>Vorher:</strong> Flecken, Laufspuren und ein grauer Schmutzfilm auf dem ganzen Boden im Gastraum. <strong>Im Einsatz:</strong> Boden mit der Einscheibenmaschine geschrubbt, Schmutzwasser mit dem Nasssauger aufgenommen. Ein Nachher-Foto gibt es von diesem Einsatz nicht.</p>
-    <div class="bilder drei"><figure class="vorher"><img src="images/praxis/grundreinigung-cafe-boden-vorher.webp" alt="Grundreinigung, Vorher: Café-Boden in Betonoptik, vorher fleckig, dann bei der Grundreinigung mit Einscheibenmaschine und Nasssauger" loading="lazy" width="800" height="1067"><figcaption>Vorher</figcaption></figure><figure class="einsatz"><img src="images/praxis/grundreinigung-cafe-boden-einscheibenmaschine.webp" alt="Grundreinigung, Im Einsatz: Café-Boden in Betonoptik, vorher fleckig, dann bei der Grundreinigung mit Einscheibenmaschine und Nasssauger" loading="lazy" width="800" height="1067"><figcaption>Im Einsatz</figcaption></figure><figure class="einsatz"><img src="images/praxis/grundreinigung-cafe-boden-nasssauger.webp" alt="Grundreinigung, Im Einsatz: Café-Boden in Betonoptik, vorher fleckig, dann bei der Grundreinigung mit Einscheibenmaschine und Nasssauger" loading="lazy" width="800" height="1067"><figcaption>Im Einsatz</figcaption></figure></div>
+    <h3>Bürofläche nach dem Umbau</h3>
+    <p>Bürofläche mit Teppichboden &middot; Bauendreinigung</p>
+    <p><strong>Vorher:</strong> Nach den Malerarbeiten lagen Abdeckvlies, Bauschutt, Werkzeug und Putzreste auf dem Teppich. <strong>Nachher:</strong> Fläche geräumt, Reste entsorgt, Teppich gründlich gesaugt. Die Räume waren danach bezugsfertig.</p>
+    <div class="bilder"><figure class="vorher"><img src="images/praxis/bauendreinigung-bueroflur-vorher.webp" alt="Bauendreinigung, Vorher: Büroflur mit Glaswänden, vorher mit Abdeckvlies und Bauresten, nachher leer und gesaugt" loading="lazy" width="800" height="1067"><figcaption>Vorher</figcaption></figure><figure class="nachher"><img src="images/praxis/bauendreinigung-bueroflur-nachher.webp" alt="Bauendreinigung, Nachher: Büroflur mit Glaswänden, vorher mit Abdeckvlies und Bauresten, nachher leer und gesaugt" loading="lazy" width="800" height="1067"><figcaption>Nachher</figcaption></figure></div>
   </div>
   <p class="fall-mehr"><a href="vorher-nachher.html">Alle 13 Vorher/Nachher-Beispiele ansehen &rarr;</a></p>
 </section>

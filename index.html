@@ -410,6 +410,12 @@ nav.s{background:rgba(17,17,17,.93);backdrop-filter:blur(20px);-webkit-backdrop-
 .stag{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--br2);color:var(--mu2);font-size:11px;font-weight:600;padding:4px 10px;border-radius:100px;margin-bottom:12px}
 .scopy p{font-size:14px;color:var(--mu2);line-height:1.8;margin-bottom:10px}
 .scopy p:first-of-type{font-size:15px;color:var(--tx);font-weight:500}
+.lst-karten{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:28px}
+.lst-k{display:block;background:rgba(0,197,196,.07);border:1px solid rgba(0,197,196,.15);border-radius:12px;padding:14px;text-decoration:none;transition:border-color .2s,transform .2s}
+.lst-k:hover{border-color:var(--teal);transform:translateY(-2px)}
+.lst-k b{display:block;font-size:13px;font-weight:700;color:#f0f0f0;margin-bottom:4px}
+.lst-k b::after{content:" \2192";color:var(--teal);font-weight:600}
+.lst-k span{display:block;font-size:12px;color:var(--mu2);line-height:1.5}
 .sseite{display:flex;flex-direction:column;gap:20px}
 @media(max-width:767px){.sseite{display:contents}#storyImg{order:1}.scopy{order:2}.sseite .fynn-card{order:3}.sseite .rsv-karte{order:4}}
 @media(min-width:680px){.sgrid{grid-template-columns:1fr 1fr}.simg img{height:100%;min-height:320px}}
@@ -572,7 +578,7 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
 .sonder-list li::before{content:"";position:absolute;left:0;top:7px;width:7px;height:7px;border-radius:2px;background:var(--teal)}
 .sonder-cta{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;background:var(--teal);color:#000;font-weight:700;font-size:14px;border-radius:100px;text-decoration:none;transition:transform .2s}
 .sonder-cta:hover{transform:translateX(3px)}
-@media(min-width:768px){.sonder-grid{grid-template-columns:1fr 1fr;gap:40px}.sonder-img{align-self:start;margin-top:6px}}
+@media(min-width:768px){.sonder-grid{grid-template-columns:1fr 1fr;gap:40px}.sonder-img{align-self:start;margin-top:6px;position:sticky;top:110px}}
 @media(max-width:768px){.sec{padding:48px 18px!important}}
 /* ── Mobile spacing & layout fixes ── */
 @media(max-width:767px){
@@ -745,7 +751,7 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
       "name": "Was kostet Gebäudereinigung in Köln?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Unterhaltsreinigung und Büroreinigung berechnen wir mit 32 € netto pro Stunde, mindestens 280 € netto im Monat je Objekt. Treppenhausreinigung läuft als monatliche Pauschale, meist zwischen 120 und 300 € netto pro Treppenhaus, je nach Stockwerken, Parteien und Turnus. Für Grundreinigung berechnen wir 38 € und für Glasreinigung 45 € netto pro Stunde, jeweils mindestens 150 € netto pro Auftrag. Bauendreinigung kalkulieren wir nach Aufwand. Nach einer kostenlosen Begehung oder einer Erstreinigung erhalten Sie ein individuelles Angebot ohne versteckte Kosten."
+        "text": "Unterhaltsreinigung und Büroreinigung berechnen wir mit 32 € netto pro Stunde, mindestens 300 € netto im Monat je Objekt. Treppenhausreinigung läuft als monatliche Pauschale, meist zwischen 120 und 300 € netto pro Treppenhaus, je nach Stockwerken, Parteien und Turnus. Für Grundreinigung berechnen wir 38 € und für Glasreinigung 45 € netto pro Stunde, jeweils mindestens 150 € netto pro Auftrag. Bauendreinigung kalkulieren wir nach Aufwand. Nach einer kostenlosen Begehung oder einer Erstreinigung erhalten Sie ein individuelles Angebot ohne versteckte Kosten."
       }
     },
     {
@@ -1141,7 +1147,7 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
       <h3>Was Reinigung bei uns kostet: Beispiele</h3>
       <p class="sp" style="max-width:640px">Gerechnet mit unserem <a href="rechner.html">Rechner</a>: 32 € netto pro Stunde, Anfahrt inklusive, typische Reinigungsleistung je Nutzung. Netto pro Monat. Den genauen Umfang legen wir nach einer kostenlosen Besichtigung fest.</p>
       <div class="vg-preistab vg-beispiele">
-        <div><span>Kleines Büro, 150 m²</span><em>1× pro Woche</em><b>280 €</b><small>Mindestpreis je Objekt</small></div>
+        <div><span>Kleines Büro, 150 m²</span><em>1× pro Woche</em><b>300 €</b><small>Mindestpreis je Objekt</small></div>
         <div><span>Büro, 400 m²</span><em>1× pro Woche</em><b>ca. 310 €</b><small>2,25 Std. pro Einsatz</small></div>
         <div><span>Büro, 300 m²</span><em>2× pro Woche</em><b>ca. 480 €</b><small>1,75 Std. pro Einsatz</small></div>
         <div><span>Laden oder Showroom, 200 m²</span><em>3× pro Woche</em><b>ca. 420 €</b><small>1 Std. pro Einsatz</small></div>
@@ -1195,38 +1201,23 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
       <div class="sonder-img"><img src="images/clean-connect-firmenwagen-gewerbeobjekt-koeln.webp" width="540" height="380" alt="Clean Connect Teamleiter für Grund- und Sonderreinigung in Köln" title="Gewerbliche Reinigung Köln" loading="lazy"></div>
       <div class="sonder-text">
 
-        <div class="lst-karten" style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:28px;">
-          <div style="background:rgba(0,197,196,.07);border:1px solid rgba(0,197,196,.15);border-radius:12px;padding:16px 14px;">
-            <div style="font-size:13px;font-weight:700;color:#f0f0f0;margin-bottom:4px">Unterhaltsreinigung</div>
-            <div style="font-size:12px;color:var(--mu2);line-height:1.5">Regelmäßige Pflegereinigung für Büros, Gewerbe und Wohnanlagen</div>
-          </div>
-          <div style="background:rgba(0,197,196,.07);border:1px solid rgba(0,197,196,.15);border-radius:12px;padding:16px 14px;">
-            <div style="font-size:13px;font-weight:700;color:#f0f0f0;margin-bottom:4px">Grund- und Bauendreinigung</div>
-            <div style="font-size:12px;color:var(--mu2);line-height:1.5">Intensive Tiefenreinigung, maschinell und manuell</div>
-          </div>
-          <div style="background:rgba(0,197,196,.07);border:1px solid rgba(0,197,196,.15);border-radius:12px;padding:16px 14px;">
-            <div style="font-size:13px;font-weight:700;color:#f0f0f0;margin-bottom:4px">Treppenhausreinigung</div>
-            <div style="font-size:12px;color:var(--mu2);line-height:1.5">Wöchentlich oder 14-täglich für Hausverwaltungen und WEGs</div>
-          </div>
-          <div style="background:rgba(0,197,196,.07);border:1px solid rgba(0,197,196,.15);border-radius:12px;padding:16px 14px;">
-            <div style="font-size:13px;font-weight:700;color:#f0f0f0;margin-bottom:4px">Glas- und Fassadenreinigung</div>
-            <div style="font-size:12px;color:var(--mu2);line-height:1.5">Schaufenster, Fassaden und schwer zugängliche Flächen</div>
-          </div>
-          <div style="background:rgba(0,197,196,.07);border:1px solid rgba(0,197,196,.15);border-radius:12px;padding:16px 14px;">
-            <div style="font-size:13px;font-weight:700;color:#f0f0f0;margin-bottom:4px">Industrie- und Sonderreinigung</div>
-            <div style="font-size:12px;color:var(--mu2);line-height:1.5">Individuelle Lösungen für besondere Anforderungen</div>
-          </div>
-          <div style="background:rgba(0,197,196,.07);border:1px solid rgba(0,197,196,.15);border-radius:12px;padding:16px 14px;">
-            <div style="font-size:13px;font-weight:700;color:#f0f0f0;margin-bottom:4px">Photovoltaik- und Winterdienst</div>
-            <div style="font-size:12px;color:var(--mu2);line-height:1.5">PV-Anlage reinigen, Streudienst und Schneeräumung</div>
-          </div>
+        <div class="lst-karten">
+          <a class="lst-k" href="unterhaltsreinigung-koeln.html"><b>Unterhaltsreinigung</b><span>Regelmäßige Reinigung für Gewerbe, Läden und Wohnanlagen</span></a>
+          <a class="lst-k" href="bueroreinigung-koeln.html"><b>Büroreinigung</b><span>Büros, Agenturen und Kanzleien außerhalb der Arbeitszeit</span></a>
+          <a class="lst-k" href="praxisreinigung-koeln.html"><b>Praxisreinigung</b><span>Arzt-, Zahnarzt- und Therapiepraxen nach der Sprechstunde</span></a>
+          <a class="lst-k" href="treppenhausreinigung-koeln.html"><b>Treppenhausreinigung</b><span>Wöchentlich oder 14-täglich für Hausverwaltungen und WEGs</span></a>
+          <a class="lst-k" href="standorte/grundreinigung-koeln.html"><b>Grundreinigung</b><span>Intensive Tiefenreinigung, maschinell und manuell</span></a>
+          <a class="lst-k" href="standorte/bauendreinigung-koeln.html"><b>Bauendreinigung</b><span>Nach Neubau, Umbau oder Sanierung vor der Übergabe</span></a>
+          <a class="lst-k" href="standorte/glasreinigung-koeln.html"><b>Glasreinigung</b><span>Fenster, Rahmen und Schaufenster, auch einmalig</span></a>
+          <a class="lst-k" href="standorte/fassadenreinigung-koeln.html"><b>Fassadenreinigung</b><span>Klinker, Putz und Fassaden, auch Ruß nach Brand</span></a>
+          <a class="lst-k" href="winterdienst-koeln.html"><b>Winterdienst</b><span>Räumen und Streuen nach der Kölner Satzung</span></a>
+          <a class="lst-k" href="standorte/photovoltaikreinigung-koeln.html"><b>Photovoltaikreinigung</b><span>PV-Anlagen schonend reinigen</span></a>
+          <a class="lst-k" href="standorte/entruempelung-koeln.html"><b>Entrümpelung</b><span>Räumen, entsorgen und danach reinigen</span></a>
+          <a class="lst-k" href="#kontakt"><b>Industrie- und Sonderreinigung</b><span>Individuelle Lösungen, sprechen Sie uns an</span></a>
         </div>
 
         <p style="font-size:14px;color:var(--mu2);line-height:1.7;margin-bottom:18px">Nicht jede Reinigung ist Routine. Unser Teamleiter für Grund- und Objektpflege koordiniert auch anspruchsvolle Einsätze mit klarem Plan, festen Ansprechpartnern und verlässlichem Ergebnis.</p>
         <a href="#kontakt" class="sonder-cta">Kostenloses Angebot anfordern &#8594;</a>
-        <div class="svc-links" aria-label="Leistungen im Detail">
-          <a href="bueroreinigung-koeln.html">Büroreinigung Köln</a><a href="praxisreinigung-koeln.html">Praxisreinigung Köln</a><a href="unterhaltsreinigung-koeln.html">Unterhaltsreinigung</a><a href="treppenhausreinigung-koeln.html">Treppenhausreinigung</a><a href="standorte/glasreinigung-koeln.html">Glasreinigung</a><a href="vorher-nachher.html">Vorher/Nachher</a><a href="standorte/grundreinigung-koeln.html">Grundreinigung</a><a href="winterdienst-koeln.html">Winterdienst</a><a href="preise.html">Preise</a>
-        </div>
       </div>
     </div>
   </div>
@@ -1396,7 +1387,7 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
 
       <details class="faq-item fu" open>
         <summary>Was kostet Gebäudereinigung in Köln?</summary>
-        <p>Unterhaltsreinigung und Büroreinigung berechnen wir mit 32 € netto pro Stunde, mindestens 280 € netto im Monat je Objekt. Treppenhausreinigung läuft als monatliche Pauschale, meist zwischen 120 und 300 € netto pro Treppenhaus, je nach Stockwerken, Parteien und Turnus. Für Grundreinigung berechnen wir 38 € und für Glasreinigung 45 € netto pro Stunde, jeweils mindestens 150 € netto pro Auftrag. Bauendreinigung kalkulieren wir nach Aufwand. Nach einer kostenlosen Begehung oder einer Erstreinigung erhalten Sie ein individuelles Angebot ohne versteckte Kosten. <a href="preise.html" style="color:var(--teal);text-decoration:underline">Alle Preise im Überblick &#8594;</a> <a href="rechner.html" style="color:var(--teal);text-decoration:underline">Preis selbst berechnen &#8594;</a></p>
+        <p>Unterhaltsreinigung und Büroreinigung berechnen wir mit 32 € netto pro Stunde, mindestens 300 € netto im Monat je Objekt. Treppenhausreinigung läuft als monatliche Pauschale, meist zwischen 120 und 300 € netto pro Treppenhaus, je nach Stockwerken, Parteien und Turnus. Für Grundreinigung berechnen wir 38 € und für Glasreinigung 45 € netto pro Stunde, jeweils mindestens 150 € netto pro Auftrag. Bauendreinigung kalkulieren wir nach Aufwand. Nach einer kostenlosen Begehung oder einer Erstreinigung erhalten Sie ein individuelles Angebot ohne versteckte Kosten. <a href="preise.html" style="color:var(--teal);text-decoration:underline">Alle Preise im Überblick &#8594;</a> <a href="rechner.html" style="color:var(--teal);text-decoration:underline">Preis selbst berechnen &#8594;</a></p>
       </details>
 
       <details class="faq-item fu">
