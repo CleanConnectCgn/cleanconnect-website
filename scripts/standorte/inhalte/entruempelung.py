@@ -86,7 +86,7 @@ INHALT = {
         "ortsmodul": {"titel": "Sperrmüll in Bergisch Gladbach: Abholung und Räumung",
                       "lead": "Eine komplette Räumung mit Entsorgung nach Abfallart übernehmen wir, vom Keller bis zum Dachboden.",
                       "karten": [
-                          ("Ihr Entsorger", "Anmeldung, Termin und zulässige Menge legt Ihr Entsorger fest. Fragen Sie dort nach, wenn es nur um einzelne Stücke geht."),
+                          ("Abfallwirtschaftsbetrieb", "Anmeldung, Termin und zulässige Menge legt der Entsorger fest. Fragen Sie dort nach, wenn es nur um einzelne Stücke geht."),
                           ("Unsere Räumung", "Ganze Häuser, Dachböden, Praxen und Büros. Wir tragen aus, trennen und fahren ab."),
                           ("Zugang am Hang", "Zufahrt, Stufen und Wendemöglichkeit nennen Sie uns vorab. Das entscheidet, wie das Fahrzeug steht."),
                           ("Vor der Sanierung", "Räumen wir ein Haus leer, bevor die Handwerker kommen, sprechen wir den Termin mit deren Beginn ab."),
@@ -97,7 +97,7 @@ INHALT = {
         "fragen_titel": "Fragen zur Entrümpelung in Bergisch Gladbach",
         "fragen": [
             ("Wie kommen Sie an ein Haus am Hang in Bensberg?", "Wir klären vorab, wo das Fahrzeug halten kann und wie viele Stufen es bis zur Haustür sind. Falls nötig, tragen wir länger und planen mehr Zeit ein."),
-            ("Wann lohnt sich eine Räumung statt einzelner Abholtermine?", "Wenn ein ganzes Haus mit Keller und Dachboden leer werden soll. Termin und Menge für Sperrmüll erfahren Sie bei Ihrem Entsorger, den Rest räumen und entsorgen wir aus einer Hand."),
+            ("Wann lohnt sich eine Räumung statt einzelner Abholtermine?", "Wenn ein ganzes Haus mit Keller und Dachboden leer werden soll. Termin und Menge für Sperrmüll erfahren Sie beim Abfallwirtschaftsbetrieb der Stadt, den Rest räumen und entsorgen wir aus einer Hand."),
             ("Räumen Sie auch den Nachlass einer Wohnung in Refrath?", "Ja. Was Sie behalten möchten, markieren Sie vorher. Wertsachen und Dokumente legen wir beiseite und geben sie Ihnen."),
             ("Können Sie Praxen und Kanzleien in Bensberg räumen?", "Ja. Möbel, Akten und Geräte trennen wir nach Material. Was mit Akten und Datenträgern geschieht, legen wir vorher schriftlich mit Ihnen fest."),
             ("Reinigen Sie das Haus nach der Räumung?", "Auf Wunsch ja. Dann übergeben wir nicht nur besenrein, sondern grundgereinigt, zum Beispiel für die Schlüsselübergabe an Käufer."),
@@ -120,7 +120,7 @@ INHALT = {
         "ortsmodul": {"titel": "Sperrmüll in Frechen: Abholung und Räumung",
                       "lead": "Bei einer komplett zu räumenden Wohnung oder einem Lager übernehmen wir Räumung und Entsorgung.",
                       "karten": [
-                          ("Ihr Entsorger", "Anmeldung, Termin und zulässige Menge legt Ihr Entsorger fest. Fragen Sie dort nach, wenn es nur um einzelne Stücke geht."),
+                          ("Stadtbetrieb Frechen", "Anmeldung, Termin und zulässige Menge legt der Entsorger fest. Fragen Sie dort nach, wenn es nur um einzelne Stücke geht."),
                           ("Bei uns", "Komplette Wohnungen, Keller, Läden und Lagerflächen. Wir räumen an einem mit Ihnen vereinbarten Tag."),
                           ("Läden an der Hauptstraße", "Regale, Theken und Lagerware tragen wir aus. Fragen zum Halten vor dem Geschäft klären wir vorab."),
                           ("Wohnungsübergabe", "Auf Wunsch reinigen wir im Anschluss grundlegend, damit die Wohnung für den nächsten Einzug bereit ist."),
@@ -131,7 +131,7 @@ INHALT = {
         "fragen_titel": "Fragen zur Entrümpelung in Frechen",
         "fragen": [
             ("Räumen Sie Wohnungen in Königsdorf kurzfristig?", "Wenn der Terminkalender es zulässt, ja. Rufen Sie uns an, nennen Sie Etage und Umfang, dann sagen wir Ihnen, wann wir kommen können."),
-            ("Wie melde ich Sperrmüll in Frechen an?", "Termin und Menge erfahren Sie bei Ihrem Entsorger. Soll eine ganze Wohnung leer werden, übernehmen wir Räumung und Entsorgung mit Festpreis nach der Besichtigung."),
+            ("Wie melde ich Sperrmüll in Frechen an?", "Termin und Menge erfahren Sie beim Stadtbetrieb Frechen. Soll eine ganze Wohnung leer werden, übernehmen wir Räumung und Entsorgung mit Festpreis nach der Besichtigung."),
             ("Können Sie ein kleines Lager in einem Frechener Gewerbegebiet räumen?", "Ja. Wir trennen Metall, Holz, Elektro und Papier und fahren alles in einer Tour ab. Was nach der Besichtigung im Angebot steht, räumen wir."),
             ("Kann ich Dinge zum Verschenken oder Behalten markieren?", "Ja. Markieren Sie, was bleiben soll. Wertsachen und Dokumente legen wir beiseite."),
             ("Reinigen Sie die Wohnung nach der Räumung für die Übergabe?", "Auf Wunsch, ja. Wir übergeben dann grundgereinigt statt nur besenrein."),
@@ -154,7 +154,7 @@ INHALT = {
         "ortsmodul": {"titel": "Sperrmüll in Hürth: Abholung und Räumung",
                       "lead": "Wenn ein ganzes Objekt leer werden soll, übernehmen wir Räumung und Entsorgung nach Abfallart.",
                       "karten": [
-                          ("Ihr Entsorger", "Anmeldung, Termin und zulässige Menge legt Ihr Entsorger fest. Fragen Sie dort nach, wenn es nur um einzelne Stücke geht."),
+                          ("Stadtwerke Hürth", "Anmeldung, Termin und zulässige Menge legt der Entsorger fest. Fragen Sie dort nach, wenn es nur um einzelne Stücke geht."),
                           ("Komplette Räumung", "Wohnung, Keller und Dachboden in einem Einsatz, mit Trennung nach Abfallart und besenreiner Übergabe."),
                           ("Büros und Hallen", "Möbel, Regale und Technik aus Büroflächen oder Hallenlagern holen wir ab. Was mit Akten und Datenträgern geschieht, legen wir vorher schriftlich mit Ihnen fest."),
                           ("Wohnanlagen", "In Mehrfamilienhäusern sprechen wir mit der Verwaltung ab, wo wir laden dürfen und wann der Aufzug frei ist."),
@@ -166,7 +166,7 @@ INHALT = {
         "fragen": [
             ("Kommen Sie auch nach Gleuel, Kendenich oder Knapsack?", "Ja, in alle Hürther Stadtteile. Fahrzeit und Zugang besprechen wir bei der Besichtigung."),
             ("Räumen Sie in Hermülheim komplett leer, auch den Keller?", "Ja. Wohnung, Kellerabteil und Dachboden räumen wir in einem Einsatz, wenn Sie uns alle Schlüssel geben."),
-            ("Wie plane ich die Räumung, wenn die Wohnung zu einem Stichtag leer sein muss?", "Termin und Menge für Sperrmüll erfahren Sie bei Ihrem Entsorger. Für eine komplette Räumung planen wir den Tag rückwärts vom Stichtag und legen ihn mit Ihnen fest."),
+            ("Wie plane ich die Räumung, wenn die Wohnung zu einem Stichtag leer sein muss?", "Termin und Menge für Sperrmüll erfahren Sie bei den Stadtwerken Hürth. Für eine komplette Räumung planen wir den Tag rückwärts vom Stichtag und legen ihn mit Ihnen fest."),
             ("Können Sie Büros im Umfeld der Medienproduktionen räumen?", "Ja. Möbel, Technik und Papier trennen wir nach Material. Was mit Akten und Datenträgern geschieht, legen wir vorher schriftlich mit Ihnen fest."),
             ("Wie lange dauert es, eine volle Wohnung zu räumen?", "Eine sehr volle Zweizimmerwohnung mit Keller ist meist an einem Tag erledigt. Bei mehr Räumen oder einem Hallenlager können es zwei Tage werden."),
         ],
@@ -188,7 +188,7 @@ INHALT = {
         "ortsmodul": {"titel": "Sperrmüll in Pulheim: Abholung und Räumung",
                       "lead": "Wenn ein ganzes Haus oder ein kleiner Betrieb leer werden soll, übernehmen wir Räumung und Entsorgung.",
                       "karten": [
-                          ("Ihr Entsorger", "Anmeldung, Termin und zulässige Menge legt Ihr Entsorger fest. Fragen Sie dort nach, wenn es nur um einzelne Stücke geht."),
+                          ("Abfallberatungszentrum", "Anmeldung, Termin und zulässige Menge legt der Entsorger fest. Fragen Sie dort nach, wenn es nur um einzelne Stücke geht."),
                           ("Haus komplett", "Wohnräume, Keller und Garage in einem Einsatz. Wir fahren das Material getrennt ab."),
                           ("Kleine Betriebe", "Ladenlokale, Werkstätten und Lager im Ortskern oder im Gewerbegebiet räumen wir nach Absprache."),
                           ("Umbau im Ortskern", "Räumen wir vor einem Umbau, sprechen wir den Tag mit dem Beginn der Handwerker ab."),
@@ -222,7 +222,7 @@ INHALT = {
         "ortsmodul": {"titel": "Sperrmüll in Brühl: Abholung und Räumung",
                       "lead": "Soll ein ganzes Haus oder eine Wohnung leer werden, übernehmen wir Räumung und Entsorgung nach Abfallart.",
                       "karten": [
-                          ("Ihr Entsorger", "Anmeldung, Termin und zulässige Menge legt Ihr Entsorger fest. Fragen Sie dort nach, wenn es nur um einzelne Stücke geht."),
+                          ("Stadtservice Brühl", "Anmeldung, Termin und zulässige Menge legt der Entsorger fest. Fragen Sie dort nach, wenn es nur um einzelne Stücke geht."),
                           ("Komplette Wohnung", "Wohnung, Keller und Abstellraum in einem Zug, besenrein oder auf Wunsch grundgereinigt übergeben."),
                           ("Praxen und Kanzleien", "Möbel, Geräte und Akten trennen wir nach Material. Was mit Akten und Datenträgern geschieht, legen wir vorher schriftlich mit Ihnen fest."),
                           ("Gewerbegebiet Ost", "Hallen und Lager räumen wir in einem Einsatz, Metall und Holz getrennt."),
@@ -256,7 +256,7 @@ INHALT = {
         "ortsmodul": {"titel": "Sperrmüll in Wesseling: Abholung und Räumung",
                       "lead": "Kurze Wege, aber dieselbe Frage nach der Menge. Eine komplette Räumung übernehmen wir.",
                       "karten": [
-                          ("Ihr Entsorger", "Anmeldung, Termin und zulässige Menge legt Ihr Entsorger fest. Fragen Sie dort nach, wenn es nur um einzelne Stücke geht."),
+                          ("Entsorgungsbetriebe", "Anmeldung, Termin und zulässige Menge legt der Entsorger fest. Fragen Sie dort nach, wenn es nur um einzelne Stücke geht."),
                           ("Unser Einsatz", "Ganze Wohnungen, Kellerabteile und Büros in einem Zug. Wir laden selbst und entsorgen getrennt."),
                           ("Wohnanlagen", "In Anlagen mit gemeinsamem Hof stimmen wir Ladeplatz und Zeit mit der Verwaltung ab."),
                           ("Verwaltung und Technik", "Büros im Umfeld der großen Unternehmen räumen wir nach Material. Vertrauliches klären wir vorab."),
@@ -268,7 +268,7 @@ INHALT = {
         "fragen": [
             ("Können Sie die Wohnung und den Keller in Keldenich am selben Tag räumen?", "Oft ja. Wesseling ist überschaubar, und wir verbinden die Wege. Liegen Wohnung und Keller im selben Haus, ist das meist kein Problem."),
             ("Brauche ich für die Wohnanlage eine Genehmigung der Verwaltung?", "Oft ja, zum Beispiel für den Ladeplatz im Hof. Wir klären das mit Ihnen vor dem Termin."),
-            ("Wann ist eine Räumung sinnvoll statt einzelner Sperrmülltermine?", "Wenn Wohnungen, Büros oder Lager komplett leer werden sollen. Termin und Menge für Sperrmüll erfahren Sie bei Ihrem Entsorger. Wir geben nach der Besichtigung einen Festpreis."),
+            ("Wann ist eine Räumung sinnvoll statt einzelner Sperrmülltermine?", "Wenn Wohnungen, Büros oder Lager komplett leer werden sollen. Termin und Menge für Sperrmüll erfahren Sie bei den Entsorgungsbetrieben Wesseling. Wir geben nach der Besichtigung einen Festpreis."),
             ("Nehmen Sie auch Elektrogeräte mit?", "Ja. Wir trennen Elektro, Metall, Holz, Papier und Restmüll und entsorgen jeweils passend."),
             ("Wie erreiche ich Sie, wenn ich in Wesseling kurzfristig einen Termin brauche?", "Telefonisch unter 0221 95490625, Mo–Fr 8–18 Uhr und Sa 8–16 Uhr. Per Mail antworten wir innerhalb von 24 Stunden."),
         ],
@@ -290,7 +290,7 @@ INHALT = {
         "ortsmodul": {"titel": "Sperrmüll in Bergheim: Abholung und Räumung im Vergleich",
                       "lead": "Eine Siedlung mit vielen Kellern braucht mehr Planung als ein einzelner Termin. Die Räumung übernehmen wir komplett.",
                       "karten": [
-                          ("Ihr Entsorger", "Anmeldung, Termin und zulässige Menge legt Ihr Entsorger fest. Fragen Sie dort nach, wenn es nur um einzelne Stücke geht."),
+                          ("Stadtwerke Bergheim", "Anmeldung, Termin und zulässige Menge legt der Entsorger fest. Fragen Sie dort nach, wenn es nur um einzelne Stücke geht."),
                           ("Räumung bei uns", "Elternhaus, Wohnung, Keller und Dachboden meist an einem Tag, bei sehr vollen Haushalten an zwei, getrennt nach Abfallart."),
                           ("Siedlungshäuser", "In Siedlungen aus der Zeit der Revierbeschäftigten sind Zufahrt und Hof oft eng. Wir planen den Ladeplatz vorab."),
                           ("Büros und Verwaltung", "Möbel und Technik trennen wir nach Material. Was mit Akten und Datenträgern geschieht, legen wir vorher schriftlich mit Ihnen fest."),
