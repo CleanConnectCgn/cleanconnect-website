@@ -17,6 +17,10 @@ Ausgangswerte 25.11.2026 (Search Console):
 Auswerten ab ca. 07.01.2027 (6 Wochen): dieselben Werte erneut ablesen.
 Zurueckdrehen: TESTGRUPPE leeren, build.py laufen lassen, deployen.
 
+ABGEBROCHEN 01.12.2026: Auftrag, alle Standortseiten individuell neu zu bauen (eigenes Design je Leistung,
+eigene Texte je Seite). Die 68 Seiten sind danach wieder indexierbar. Die Auswertung am 06.01.2027 vergleicht
+stattdessen den Stand vor dem Umbau (Ausgangswerte oben) mit dem Stand danach.
+
 Stoerfaktoren waehrend des Tests (beim Auswerten beachten):
 - 10.-24.11.2026 Google Core Update (vor dem Teststart, Startseite fiel bei Koeln-Begriffen von Pos. ~15 auf ~27).
 - 30.11.2026 (PR hebel-bewertungen): alle Standortseiten bekommen in der Angebotsbox den Hinweis
@@ -27,7 +31,9 @@ Stoerfaktoren waehrend des Tests (beim Auswerten beachten):
   (Test- und Kontrollgruppe gleichermassen) bekommen oben einen Link auf die Koeln-Hauptseite.
 """
 
-TESTGRUPPE = {
+# 01.12.2026: Test abgebrochen, alle Standortseiten werden neu gebaut (docs/plan-umland-seiten.md) und sind
+# wieder indexierbar. Die Liste bleibt als TESTGRUPPE_25_11 für den Vorher/Nachher-Vergleich erhalten.
+TESTGRUPPE_25_11 = {
     ("bauendreinigung", "frechen"),
     ("bauendreinigung", "leverkusen"),
     ("bauendreinigung", "pulheim"),
@@ -97,3 +103,5 @@ TESTGRUPPE = {
     ("unterhaltsreinigung", "pulheim"),
     ("unterhaltsreinigung", "troisdorf"),
 }
+
+TESTGRUPPE = set()
