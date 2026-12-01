@@ -202,8 +202,6 @@
     <image:image><image:loc>https://cleanconnect.de/images/praxis/entruempelung-wohnung-wohnzimmer-nachher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-bueroflur-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-bueroflur-nachher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-teppichboden-buero-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-teppichboden-buero-nachher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-granittreppe-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-granittreppe-nachher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-atrium-buerogebaeude-vorher.webp</image:loc></image:image>
@@ -263,9 +261,6 @@
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/reinigung-verkaufsraum-harley-davidson-koeln.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-nachher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bueroreinigung-teekueche-spuele-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bueroreinigung-teekueche-spuele-nachher.webp</image:loc></image:image>
   </url>
@@ -274,31 +269,46 @@
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/unterhaltsreinigung-harley-davidson-store-koeln.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-nachher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/bueroreinigung-teekueche-spuele-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/bueroreinigung-teekueche-spuele-nachher.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/unterhaltsreinigung-frechen.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/oberflaechenreinigung-verkaufstheke-koeln.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-nachher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bueroreinigung-teekueche-spuele-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bueroreinigung-teekueche-spuele-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/unterhaltsreinigung-huerth.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/unterhaltsreinigung-pulheim.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bueroreinigung-teekueche-spuele-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bueroreinigung-teekueche-spuele-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/unterhaltsreinigung-bruehl.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-nachher.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/unterhaltsreinigung-wesseling.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/reinigung-verkaufsraum-harley-davidson-koeln.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-nachher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bueroreinigung-teekueche-spuele-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bueroreinigung-teekueche-spuele-nachher.webp</image:loc></image:image>
   </url>
@@ -307,9 +317,14 @@
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/unterhaltsreinigung-harley-davidson-store-koeln.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/unterhaltsreinigung-troisdorf.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bueroreinigung-teekueche-spuele-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bueroreinigung-teekueche-spuele-nachher.webp</image:loc></image:image>
   </url>
@@ -318,31 +333,38 @@
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/reinigung-verkaufsraum-harley-davidson-koeln.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-nachher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/bueroreinigung-teekueche-spuele-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/bueroreinigung-teekueche-spuele-nachher.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/bueroreinigung-leverkusen.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/reinigung-verkaufsraum-harley-davidson-koeln.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-nachher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/bueroreinigung-teekueche-spuele-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/bueroreinigung-teekueche-spuele-nachher.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/bueroreinigung-bergisch-gladbach.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/unterhaltsreinigung-harley-davidson-store-koeln.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bueroreinigung-teekueche-spuele-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bueroreinigung-teekueche-spuele-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/bueroreinigung-frechen.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/bueroreinigung-huerth.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bueroreinigung-teekueche-spuele-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bueroreinigung-teekueche-spuele-nachher.webp</image:loc></image:image>
   </url>
@@ -351,9 +373,46 @@
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/unterhaltsreinigung-harley-davidson-store-koeln.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/bueroreinigung-bruehl.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bueroreinigung-teekueche-spuele-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bueroreinigung-teekueche-spuele-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/bueroreinigung-wesseling.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/bueroreinigung-bergheim.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bueroreinigung-teekueche-spuele-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bueroreinigung-teekueche-spuele-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/bueroreinigung-troisdorf.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/bueroreinigung-wuppertal.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bueroreinigung-teekueche-spuele-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bueroreinigung-teekueche-spuele-nachher.webp</image:loc></image:image>
   </url>
@@ -362,9 +421,14 @@
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/glasreinigung-schaufenster-koeln.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/glasdachreinigung-eingang-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/glasdachreinigung-eingang-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/glasreinigung-leverkusen.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/fensterreinigung-buerofenster-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/fensterreinigung-buerofenster-nachher.webp</image:loc></image:image>
   </url>
@@ -373,42 +437,46 @@
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/glasreinigung-schaufenster-koeln.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/glasdachreinigung-eingang-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/glasdachreinigung-eingang-nachher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/fensterreinigung-buerofenster-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/fensterreinigung-buerofenster-nachher.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/glasreinigung-frechen.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/glasreinigung-schaufenster-koeln.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/glasdachreinigung-eingang-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/glasdachreinigung-eingang-nachher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/fensterreinigung-buerofenster-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/fensterreinigung-buerofenster-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/glasreinigung-huerth.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/glasdachreinigung-eingang-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/glasdachreinigung-eingang-nachher.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/glasreinigung-pulheim.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/glasreinigung-schaufenster-koeln.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/glasdachreinigung-eingang-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/glasdachreinigung-eingang-nachher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/fensterreinigung-buerofenster-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/fensterreinigung-buerofenster-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/glasreinigung-bruehl.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/glasdachreinigung-eingang-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/glasdachreinigung-eingang-nachher.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/glasreinigung-wesseling.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/glasreinigung-schaufenster-koeln.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/glasdachreinigung-eingang-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/glasdachreinigung-eingang-nachher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/fensterreinigung-buerofenster-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/fensterreinigung-buerofenster-nachher.webp</image:loc></image:image>
   </url>
@@ -417,20 +485,14 @@
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/glasreinigung-schaufenster-koeln.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/glasdachreinigung-eingang-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/glasdachreinigung-eingang-nachher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/fensterreinigung-buerofenster-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/fensterreinigung-buerofenster-nachher.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/glasreinigung-troisdorf.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/glasreinigung-schaufenster-koeln.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/glasdachreinigung-eingang-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/glasdachreinigung-eingang-nachher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/fensterreinigung-buerofenster-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/fensterreinigung-buerofenster-nachher.webp</image:loc></image:image>
   </url>
@@ -439,18 +501,14 @@
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/glasreinigung-schaufenster-koeln.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/glasdachreinigung-eingang-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/glasdachreinigung-eingang-nachher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/fensterreinigung-buerofenster-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/fensterreinigung-buerofenster-nachher.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/grundreinigung-koeln.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/reinigung-verkaufsraum-harley-davidson-koeln.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-nachher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-vorher.webp</image:loc></image:image>
@@ -461,29 +519,80 @@
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/teppichreinigung-verkaufsraum-koeln.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-nachher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-nachher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-cafe-boden-einscheibenmaschine.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/grundreinigung-bergisch-gladbach.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/showroom-reinigung-harley-davidson-koeln.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-cafe-boden-einscheibenmaschine.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/grundreinigung-frechen.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-nachher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-nachher.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://cleanconnect.de/standorte/grundreinigung-huerth.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-nachher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-cafe-boden-einscheibenmaschine.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://cleanconnect.de/standorte/grundreinigung-pulheim.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/showroom-reinigung-harley-davidson-koeln.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-cafe-boden-einscheibenmaschine.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/grundreinigung-bruehl.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-nachher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/grundreinigung-wesseling.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-nachher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-cafe-boden-einscheibenmaschine.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/grundreinigung-bergheim.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-cafe-boden-einscheibenmaschine.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/grundreinigung-troisdorf.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-nachher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-vorher.webp</image:loc></image:image>
@@ -494,18 +603,33 @@
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/teppichreinigung-verkaufsraum-koeln.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-nachher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-nachher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-cafe-boden-einscheibenmaschine.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/treppenhausreinigung-leverkusen.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/treppenhausreinigung-bergisch-gladbach.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/treppenhausreinigung-frechen.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/treppenhausreinigung-wohnanlage-koeln.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/treppenhausreinigung-huerth.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-granittreppe-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-granittreppe-nachher.webp</image:loc></image:image>
   </url>
@@ -514,219 +638,352 @@
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/treppenhausreinigung-wohnanlage-koeln.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-granittreppe-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-granittreppe-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/treppenhausreinigung-bruehl.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/treppenhausreinigung-wesseling.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/treppenhausreinigung-wohnanlage-koeln.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/treppenhausreinigung-bergheim.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-granittreppe-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-granittreppe-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/treppenhausreinigung-troisdorf.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/treppenhausreinigung-wuppertal.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/treppenhausreinigung-wohnanlage-koeln.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-granittreppe-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-granittreppe-nachher.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/bauendreinigung-koeln.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/clean-connect-firmenwagen-gewerbeobjekt-koeln.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-bueroflur-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-bueroflur-nachher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-teppichboden-buero-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-teppichboden-buero-nachher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-granittreppe-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-granittreppe-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/bauendreinigung-leverkusen.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-granittreppe-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-granittreppe-nachher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-atrium-buerogebaeude-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-atrium-buerogebaeude-nachher.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/bauendreinigung-bergisch-gladbach.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/kundenobjekt-harley-davidson-koeln-bonn.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-atrium-buerogebaeude-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-atrium-buerogebaeude-nachher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-bueroflur-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-bueroflur-nachher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-teppichboden-buero-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-teppichboden-buero-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/bauendreinigung-frechen.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-bueroflur-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-bueroflur-nachher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-granittreppe-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-granittreppe-nachher.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/bauendreinigung-huerth.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/clean-connect-mitarbeiterin-firmenfahrzeug-koeln.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-granittreppe-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-granittreppe-nachher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-atrium-buerogebaeude-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-atrium-buerogebaeude-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/bauendreinigung-pulheim.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-atrium-buerogebaeude-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-atrium-buerogebaeude-nachher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-bueroflur-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-bueroflur-nachher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-teppichboden-buero-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-teppichboden-buero-nachher.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/bauendreinigung-bruehl.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/clean-connect-firmenwagen-gewerbeobjekt-koeln.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-bueroflur-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-bueroflur-nachher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-teppichboden-buero-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-teppichboden-buero-nachher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-granittreppe-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-granittreppe-nachher.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/bauendreinigung-wesseling.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/clean-connect-mitarbeiterin-firmenfahrzeug-koeln.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-bueroflur-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-bueroflur-nachher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-teppichboden-buero-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-teppichboden-buero-nachher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-granittreppe-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-granittreppe-nachher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-atrium-buerogebaeude-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-atrium-buerogebaeude-nachher.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/bauendreinigung-bergheim.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/kundenobjekt-harley-davidson-koeln-bonn.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-atrium-buerogebaeude-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-atrium-buerogebaeude-nachher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-bueroflur-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-bueroflur-nachher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-teppichboden-buero-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-teppichboden-buero-nachher.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/bauendreinigung-troisdorf.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/clean-connect-firmenwagen-gewerbeobjekt-koeln.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-bueroflur-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-bueroflur-nachher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-teppichboden-buero-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-teppichboden-buero-nachher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-granittreppe-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-granittreppe-nachher.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/bauendreinigung-wuppertal.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/clean-connect-mitarbeiterin-firmenfahrzeug-koeln.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-bueroflur-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-bueroflur-nachher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-teppichboden-buero-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-teppichboden-buero-nachher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-granittreppe-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-granittreppe-nachher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-atrium-buerogebaeude-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-atrium-buerogebaeude-nachher.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/winterdienst-leverkusen.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/clean-connect-firmenwagen-gewerbeobjekt-koeln.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/winterdienst-bergisch-gladbach.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/clean-connect-mitarbeiterin-firmenfahrzeug-koeln.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/winterdienst-frechen.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/clean-connect-firmenwagen-gewerbeobjekt-koeln.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/winterdienst-huerth.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/clean-connect-mitarbeiterin-firmenfahrzeug-koeln.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/winterdienst-pulheim.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/clean-connect-firmenwagen-gewerbeobjekt-koeln.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/winterdienst-bruehl.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/clean-connect-mitarbeiterin-firmenfahrzeug-koeln.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/winterdienst-wesseling.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/clean-connect-firmenwagen-gewerbeobjekt-koeln.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/winterdienst-bergheim.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/clean-connect-mitarbeiterin-firmenfahrzeug-koeln.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/winterdienst-troisdorf.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/clean-connect-firmenwagen-gewerbeobjekt-koeln.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/winterdienst-wuppertal.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/clean-connect-mitarbeiterin-firmenfahrzeug-koeln.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/photovoltaikreinigung-koeln.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/clean-connect-mitarbeiterin-firmenfahrzeug-koeln.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/photovoltaikreinigung-leverkusen.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/photovoltaikreinigung-bergisch-gladbach.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/clean-connect-mitarbeiterin-firmenfahrzeug-koeln.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/photovoltaikreinigung-frechen.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/photovoltaikreinigung-huerth.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/photovoltaikreinigung-pulheim.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/photovoltaikreinigung-bruehl.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/photovoltaikreinigung-wesseling.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/photovoltaikreinigung-bergheim.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/photovoltaikreinigung-troisdorf.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/photovoltaikreinigung-wuppertal.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/entruempelung-koeln.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/clean-connect-mitarbeiterin-firmenfahrzeug-koeln.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/entruempelung-wohnung-bad-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/entruempelung-wohnung-bad-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/entruempelung-leverkusen.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/entruempelung-wohnung-wohnzimmer-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/entruempelung-wohnung-wohnzimmer-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/entruempelung-bergisch-gladbach.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/entruempelung-wohnung-bad-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/entruempelung-wohnung-bad-nachher.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/entruempelung-frechen.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/clean-connect-firmenwagen-gewerbeobjekt-koeln.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/entruempelung-wohnung-wohnzimmer-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/entruempelung-wohnung-wohnzimmer-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/entruempelung-huerth.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/entruempelung-wohnung-bad-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/entruempelung-wohnung-bad-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/entruempelung-pulheim.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/entruempelung-wohnung-wohnzimmer-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/entruempelung-wohnung-wohnzimmer-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/entruempelung-bruehl.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/entruempelung-wohnung-bad-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/entruempelung-wohnung-bad-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/entruempelung-wesseling.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/entruempelung-wohnung-wohnzimmer-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/entruempelung-wohnung-wohnzimmer-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/entruempelung-bergheim.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/entruempelung-wohnung-bad-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/entruempelung-wohnung-bad-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/entruempelung-troisdorf.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/entruempelung-wohnung-wohnzimmer-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/entruempelung-wohnung-wohnzimmer-nachher.webp</image:loc></image:image>
   </url>
@@ -735,18 +992,22 @@
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/clean-connect-mitarbeiterin-firmenfahrzeug-koeln.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/entruempelung-wohnung-bad-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/entruempelung-wohnung-bad-nachher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/entruempelung-wohnung-wohnzimmer-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/entruempelung-wohnung-wohnzimmer-nachher.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/fassadenreinigung-koeln.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/kundenobjekt-harley-davidson-koeln-bonn.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/fassadenreinigung-klinkerfassade-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/fassadenreinigung-klinkerfassade-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/fassadenreinigung-leverkusen.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/fassadenreinigung-klinkerfassade-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/fassadenreinigung-klinkerfassade-nachher.webp</image:loc></image:image>
   </url>
@@ -755,7 +1016,22 @@
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/kundenobjekt-harley-davidson-koeln-bonn.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/fassadenreinigung-klinkerfassade-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/fassadenreinigung-klinkerfassade-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/fassadenreinigung-frechen.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/fassadenreinigung-klinkerfassade-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/fassadenreinigung-klinkerfassade-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/fassadenreinigung-huerth.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/fassadenreinigung-klinkerfassade-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/fassadenreinigung-klinkerfassade-nachher.webp</image:loc></image:image>
   </url>
@@ -764,7 +1040,22 @@
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/clean-connect-firmenwagen-gewerbeobjekt-koeln.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/fassadenreinigung-klinkerfassade-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/fassadenreinigung-klinkerfassade-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/fassadenreinigung-bruehl.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/fassadenreinigung-klinkerfassade-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/fassadenreinigung-klinkerfassade-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/fassadenreinigung-wesseling.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/fassadenreinigung-klinkerfassade-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/fassadenreinigung-klinkerfassade-nachher.webp</image:loc></image:image>
   </url>
@@ -773,12 +1064,34 @@
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/kundenobjekt-harley-davidson-koeln-bonn.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/fassadenreinigung-klinkerfassade-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/fassadenreinigung-klinkerfassade-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/fassadenreinigung-troisdorf.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/fassadenreinigung-klinkerfassade-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/fassadenreinigung-klinkerfassade-nachher.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/fassadenreinigung-wuppertal.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/fassadenreinigung-klinkerfassade-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/fassadenreinigung-klinkerfassade-nachher.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/teppichreinigung-koeln.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/teppichreinigung-verkaufsraum-koeln.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/teppichreinigung-leverkusen.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -792,7 +1105,56 @@
     <image:image><image:loc>https://cleanconnect.de/images/teppichreinigung-verkaufsraum-koeln.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://cleanconnect.de/standorte/teppichreinigung-frechen.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/teppichreinigung-verkaufsraum-koeln.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/teppichreinigung-huerth.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/teppichreinigung-verkaufsraum-koeln.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/teppichreinigung-pulheim.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/teppichreinigung-verkaufsraum-koeln.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/teppichreinigung-bruehl.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/teppichreinigung-verkaufsraum-koeln.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/teppichreinigung-wesseling.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/teppichreinigung-verkaufsraum-koeln.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://cleanconnect.de/standorte/teppichreinigung-bergheim.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/teppichreinigung-verkaufsraum-koeln.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/teppichreinigung-troisdorf.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/teppichreinigung-verkaufsraum-koeln.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/teppichreinigung-wuppertal.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -803,27 +1165,65 @@
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/unterhaltsreinigung-harley-davidson-store-koeln.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/polsterreinigung-leverkusen.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/polsterreinigung-bergisch-gladbach.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/unterhaltsreinigung-harley-davidson-store-koeln.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/polsterreinigung-frechen.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/polsterreinigung-huerth.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/polsterreinigung-pulheim.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/clean-connect-mitarbeiterin-firmenfahrzeug-koeln.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/polsterreinigung-bruehl.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/polsterreinigung-wesseling.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/polsterreinigung-bergheim.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/standorte/polsterreinigung-troisdorf.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/polsterreinigung-wuppertal.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/unterhaltsreinigung-harley-davidson-store-koeln.webp</image:loc></image:image>
   </url>
 </urlset>

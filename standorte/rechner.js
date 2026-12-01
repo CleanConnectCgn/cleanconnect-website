@@ -128,12 +128,12 @@
       felder: [
         ['breite', 'Breite in m', 'number', 15, 1, 1000],
         ['hoehe', 'Höhe in m', 'number', 8, 1, 120],
-        ['material', 'Material', 'select', [['putz', 'Putz'], ['klinker', 'Klinker / Stein'], ['glas', 'Glas / Metall']]]
+        ['material', 'Material', 'select', [['putz', 'Putz'], ['klinker', 'Klinker'], ['stein', 'Naturstein'], ['glas', 'Glas / Metall']]]
       ],
       rechne: function (v) {
         var m2 = v.breite * v.hoehe;
-        var technik = v.hoehe > 6 ? 'Hebebühne nötig' : 'vom Boden / Leiter';
-        var verfahren = v.material === 'putz' ? 'Niederdruck + Reiniger' : v.material === 'glas' ? 'Reinwasser' : 'Heißwasser / Niederdruck';
+        var technik = v.hoehe > 6 ? 'Hebebühne oder Gerüst' : 'vom Boden mit Teleskoplanze';
+        var verfahren = v.material === 'putz' ? 'Niederdruck + Reiniger' : v.material === 'glas' ? 'Reinwasser' : v.material === 'stein' ? 'nur nach Probefläche, niedriger Druck' : 'Heißwasser / Niederdruck';
         return [['Fläche', 'ca. ' + fmt(m2) + ' m²'], ['Technik', technik], ['Verfahren', verfahren]];
       },
       fuss: 'Vor der ganzen Fläche reinigen wir eine Probefläche. Den Preis nennen wir nach Besichtigung.'
