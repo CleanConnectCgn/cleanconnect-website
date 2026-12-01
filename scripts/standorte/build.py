@@ -803,7 +803,7 @@ def team_seite(basis_css, geaendert):
     a('<section class="text">\n  <h2>Standort, Kunden und Engagement</h2>')
     a('  <p>Unser Büro und Lager liegen in der <strong>Forststraße 33, 51107 Köln</strong> (Rath/Heumar). Firmensitz laut '
       '<a href="impressum.html">Impressum</a> ist die Berliner Straße 957 in Köln, eingetragen beim Amtsgericht Köln unter HRB 119725.</p>')
-    a(f'  <p>Zu unseren Kunden zählen {e(", ".join(REFERENZEN[:-1]))} und {e(REFERENZEN[-1])}. {e(BEW.SATZ[:-1])}, '
+    a(f'  <p>Zu unseren Kunden zählen {e(", ".join(REFERENZEN[:-1]))} und {e(REFERENZEN[-1])}. {e(BEW.SATZ.rstrip('.').rstrip(')'))}, laut '
       f'<a href="{BEW.PROFIL}">Google-Profil</a>).</p>')
     a('  <p>Wir unterstützen den Jugendfußball beim RSV Rath/Heumar 1920 e.V.</p>\n</section>')
     a(cta_box().replace("Ihre Frage war nicht dabei?", "Lernen Sie uns kennen"))

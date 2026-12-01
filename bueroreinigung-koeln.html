@@ -31,8 +31,51 @@
       "@id": "https://cleanconnect.de/bueroreinigung-koeln.html#service",
       "serviceType": "Büroreinigung",
       "name": "Büroreinigung Köln",
-      "provider": {"@id": "https://cleanconnect.de/#business"},
-      "areaServed": {"@type": "City", "name": "Köln"},
+      "provider": {
+        "@id": "https://cleanconnect.de/#business"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Köln"
+        },
+        {
+          "@type": "City",
+          "name": "Leverkusen"
+        },
+        {
+          "@type": "City",
+          "name": "Bergisch Gladbach"
+        },
+        {
+          "@type": "City",
+          "name": "Pulheim"
+        },
+        {
+          "@type": "City",
+          "name": "Frechen"
+        },
+        {
+          "@type": "City",
+          "name": "Hürth"
+        },
+        {
+          "@type": "City",
+          "name": "Brühl"
+        },
+        {
+          "@type": "City",
+          "name": "Wesseling"
+        },
+        {
+          "@type": "City",
+          "name": "Troisdorf"
+        },
+        {
+          "@type": "City",
+          "name": "Bergheim"
+        }
+      ],
       "description": "Büroreinigung in Köln von Clean Connect: festes, deutschsprachiges Team, fester Ansprechpartner, Reinigung außerhalb der Geschäftszeiten und unangekündigte Kontrollgänge.",
       "offers": {
         "@type": "Offer",
@@ -49,23 +92,87 @@
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Clean Connect", "item": "https://cleanconnect.de/"},
-        {"@type": "ListItem", "position": 2, "name": "Büroreinigung Köln", "item": "https://cleanconnect.de/bueroreinigung-koeln.html"}
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Clean Connect",
+          "item": "https://cleanconnect.de/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Büroreinigung Köln",
+          "item": "https://cleanconnect.de/bueroreinigung-koeln.html"
+        }
       ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {"@type": "Question", "name": "Was kostet Büroreinigung in Köln?",
-         "acceptedAnswer": {"@type": "Answer", "text": "Wir berechnen die Büroreinigung mit 32 Euro netto pro Stunde, mindestens 280 Euro netto im Monat. Ein Büro mit 240 m² und drei Einsätzen pro Woche liegt bei rund 520 Euro netto im Monat. Den genauen Umfang legen wir nach einer kostenlosen Begehung oder einer Erstreinigung fest."}},
-        {"@type": "Question", "name": "Wie oft sollte ein Büro gereinigt werden?",
-         "acceptedAnswer": {"@type": "Answer", "text": "Entscheidend sind Mitarbeiterzahl und Kundenverkehr. Ein kleines Büro ohne Publikum kommt oft mit ein bis zwei Terminen pro Woche aus, Büros mit Empfang und Besprechungsräumen eher mit mehreren. Sanitärräume und Teeküche brauchen öfter Aufmerksamkeit als die Arbeitsplätze."}},
-        {"@type": "Question", "name": "Wie wechsle ich die Reinigungsfirma ohne Lücke?",
-         "acceptedAnswer": {"@type": "Answer", "text": "Kündigungsfrist der bisherigen Firma prüfen, Leistungsverzeichnis übernehmen oder neu aufstellen, vor Vertragsende eine Erstreinigung mit der neuen Firma machen, Schlüssel und Codes geordnet übergeben und den Starttermin auf den Tag nach dem Vertragsende legen."}},
-        {"@type": "Question", "name": "Muss jemand anwesend sein?",
-         "acceptedAnswer": {"@type": "Answer", "text": "Nein. Die meisten Büros übergeben uns einen Schlüssel oder Zugangscode, danach reinigen wir eigenständig, auch wenn niemand im Haus ist. Unser Team arbeitet diskret, und alle Mitarbeiter sind haftpflichtversichert."}},
-        {"@type": "Question", "name": "Wie lange läuft der Vertrag?",
-         "acceptedAnswer": {"@type": "Answer", "text": "Üblich ist eine Kündigungsfrist von drei Monaten. Auf Wunsch geht es auch ohne Mindestlaufzeit oder mit längerer Laufzeit, das wirkt sich leicht auf den Preis aus. Was für Sie gilt, steht in Ihrem Angebot."}}
+        {
+          "@type": "Question",
+          "name": "Was kostet Büroreinigung in Köln?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Wir berechnen die Büroreinigung mit 32 Euro netto pro Stunde, mindestens 280 Euro netto im Monat. Ein Büro mit rund 230 m² und drei Einsätzen pro Woche liegt bei rund 520 Euro netto im Monat. Den genauen Umfang legen wir nach einer kostenlosen Begehung oder einer Erstreinigung fest."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie oft sollte ein Büro gereinigt werden?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Entscheidend sind Mitarbeiterzahl und Kundenverkehr. Ein kleines Büro ohne Publikum kommt oft mit ein bis zwei Terminen pro Woche aus, Büros mit Empfang und Besprechungsräumen eher mit mehreren. Sanitärräume und Teeküche brauchen öfter Aufmerksamkeit als die Arbeitsplätze."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was ist die Erstreinigung und was kostet sie?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Die Erstreinigung ist eine einmalige, unverbindliche Reinigung Ihres Büros zum regulären Stundensatz von 32 Euro netto, Anfahrt inklusive und ohne Vertragsbindung. Danach erstellen wir ein passgenaues Angebot. Sie kann vor oder nach der Angebotserstellung stattfinden."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Reinigen Sie außerhalb der Geschäftszeiten?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja, das ist bei Büros der Normalfall. Wir kommen vor Arbeitsbeginn, nach Feierabend oder am Wochenende, damit niemand am Schreibtisch gestört wird und Telefonate und Meetings ungestört bleiben."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Muss jemand anwesend sein?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Die meisten Büros übergeben uns einen Schlüssel oder Zugangscode, danach reinigen wir eigenständig, auch wenn niemand im Haus ist. Unser Team arbeitet diskret, und alle Mitarbeiter sind haftpflichtversichert."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie wechsle ich die Reinigungsfirma ohne Lücke?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kündigungsfrist der bisherigen Firma prüfen, Leistungsverzeichnis übernehmen oder neu aufstellen, vor Vertragsende eine Erstreinigung mit uns machen, Schlüssel geordnet übergeben und den Start auf den Tag nach dem Vertragsende legen. Die sechs Schritte stehen oben auf dieser Seite."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie lange läuft der Vertrag?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Üblich ist eine Kündigungsfrist von drei Monaten. Auf Wunsch geht es auch ohne Mindestlaufzeit oder mit längerer Laufzeit, das wirkt sich leicht auf den Preis aus. Was für Sie gilt, steht in Ihrem Angebot. Zum Kennenlernen können Sie vorab eine Erstreinigung ohne Vertragsbindung buchen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Reinigen Sie auch Praxen und Kanzleien?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Kanzleien und Agenturen reinigen wir wie Büros. Für Arzt- und Therapiepraxen gibt es eine eigene Seite mit Reinigungsplan: Praxisreinigung in Köln."
+          }
+        }
       ]
     }
   ]
@@ -222,7 +329,7 @@ footer a{color:var(--leise)}
   <div class="huelle">
     <p class="ort">Büroreinigung · Köln</p>
     <h1>Büroreinigung in Köln. <span>Zeichnen Sie Ihr Büro, wir sagen Ihnen, was es kostet.</span></h1>
-    <p class="unter">Wechselnde Reinigungskräfte, vergessene Mülleimer, niemand erreichbar: Viele Büros in Köln kennen das. Clean Connect reinigt mit einem festen, deutschsprachigen Team, außerhalb Ihrer Arbeitszeiten und zu 32 € netto pro Stunde.</p>
+    <p class="unter">Wechselnde Reinigungskräfte, nicht geleerte Mülleimer und niemand, den man erreicht, sind die häufigsten Gründe, die Reinigungsfirma zu wechseln. Clean Connect reinigt mit einem festen, deutschsprachigen Team, außerhalb Ihrer Arbeitszeiten und zu 32 € netto pro Stunde.</p>
     <div class="knoepfe">
       <a class="knopf knopf-haupt" href="#rechner">Kosten für mein Büro berechnen</a>
       <a class="knopf" href="tel:+4922195490625">0221 95490625</a>
@@ -233,7 +340,7 @@ footer a{color:var(--leise)}
 <section class="rechner" id="rechner" aria-labelledby="rechner-titel">
   <div class="huelle">
     <div class="rahmen">
-      <div class="rahmen-kopf"><h2 id="rechner-titel">Ihr Büro als Grundriss</h2><span id="g-flaeche-kopf">ca. 240 m² · 3 Einsätze pro Woche</span></div>
+      <div class="rahmen-kopf"><h2 id="rechner-titel">Ihr Büro als Grundriss</h2><span id="g-flaeche-kopf">ca. 230 m² · 3 Einsätze pro Woche</span></div>
       <div class="rahmen-raster">
         <form class="steuer" id="gform" aria-label="Angaben zum Büro" onsubmit="return false">
           <div class="feld"><label for="g-plaetze">Arbeitsplätze <output id="o-plaetze">14</output></label><input id="g-plaetze" name="plaetze" type="range" min="2" max="80" value="14"></div>
@@ -247,7 +354,7 @@ footer a{color:var(--leise)}
           </div>
           <div class="feld">
             <label for="g-qm">Fläche in m², falls bekannt</label>
-            <input id="g-qm" name="qm" type="number" min="20" max="5000" step="5" placeholder="geschätzt: 240" inputmode="numeric">
+            <input id="g-qm" name="qm" type="number" min="20" max="5000" step="5" placeholder="geschätzt: 230" inputmode="numeric">
             <p class="hinweis" style="margin-top:6px">Ohne Angabe schätzen wir rund 12 m² je Arbeitsplatz plus Räume.</p>
           </div>
         </form>
@@ -255,7 +362,7 @@ footer a{color:var(--leise)}
           <svg id="g-plan" viewBox="0 0 640 380" role="img" aria-label="Grundriss Ihres Büros"></svg>
           <div class="legende" aria-hidden="true"><span><i style="background:#00C5C4"></i>viel Aufwand je Einsatz (WC, Küche)</span><span><i style="background:#1f8f8e"></i>mittlerer Aufwand</span><span><i style="background:#22403e"></i>Arbeitsplätze</span></div>
           <div class="zahlen" aria-live="polite">
-            <div><span>Fläche</span><b id="z-flaeche">240 m²</b></div>
+            <div><span>Fläche</span><b id="z-flaeche">230 m²</b></div>
             <div><span>Zeit je Einsatz</span><b id="z-zeit">1,25 Std.</b></div>
             <div><span>Pro Einsatz</span><b id="z-einsatz">40 €</b></div>
             <div><span>Pro Monat, netto</span><b id="z-monat">520 €</b></div>
@@ -293,7 +400,7 @@ footer a{color:var(--leise)}
       <div><h3>Teeküche und Sanitär</h3><ul><li>Arbeitsflächen und Spüle</li><li>Kühlschrank außen</li><li>WC, Waschbecken, Spiegel</li><li>Seife und Papier auffüllen</li></ul></div>
       <div><h3>Bei Bedarf</h3><ul><li>Fenster innen</li><li><a href="standorte/glasreinigung-koeln.html">Glasreinigung</a> innen und außen</li><li><a href="standorte/grundreinigung-koeln.html">Grundreinigung</a> der Böden</li><li>Teppichreinigung</li></ul></div>
     </div>
-    <p class="klein">Wir arbeiten mit Reinigungsmitteln mit dem Umweltzeichen Blauer Engel. Gereinigt wird früh morgens, abends oder am Wochenende.</p>
+    <p class="klein">Wir arbeiten mit Reinigungsmitteln mit dem Umweltzeichen Blauer Engel. Gereinigt wird früh morgens, abends oder am Wochenende. Abends und samstags berechnen wir keinen Zuschlag, nur Einsätze nachts sowie an Sonn- und Feiertagen kosten mehr. Das steht vorher im Angebot.</p>
   </div>
 </section>
 
@@ -333,7 +440,7 @@ footer a{color:var(--leise)}
   <div class="huelle">
     <h2>Häufige Fragen zur Büroreinigung in Köln</h2>
     <div class="fragen">
-      <details><summary>Was kostet Büroreinigung in Köln?</summary><p>Wir berechnen die Büroreinigung mit 32 Euro netto pro Stunde, mindestens 280 Euro netto im Monat. Ein Büro mit 240 m² und drei Einsätzen pro Woche liegt bei rund 520 Euro netto im Monat. Den genauen Umfang legen wir nach einer kostenlosen Begehung oder einer Erstreinigung fest.</p></details>
+      <details><summary>Was kostet Büroreinigung in Köln?</summary><p>Wir berechnen die Büroreinigung mit 32 Euro netto pro Stunde, mindestens 280 Euro netto im Monat. Ein Büro mit rund 230 m² und drei Einsätzen pro Woche liegt bei rund 520 Euro netto im Monat. Den genauen Umfang legen wir nach einer kostenlosen Begehung oder einer Erstreinigung fest.</p></details>
       <details><summary>Wie oft sollte ein Büro gereinigt werden?</summary><p>Entscheidend sind Mitarbeiterzahl und Kundenverkehr. Ein kleines Büro ohne Publikum kommt oft mit ein bis zwei Terminen pro Woche aus, Büros mit Empfang und Besprechungsräumen eher mit mehreren. Sanitärräume und Teeküche brauchen öfter Aufmerksamkeit als die Arbeitsplätze.</p></details>
       <details><summary>Was ist die Erstreinigung und was kostet sie?</summary><p>Die Erstreinigung ist eine einmalige, unverbindliche Reinigung Ihres Büros zum regulären Stundensatz von 32 Euro netto, Anfahrt inklusive und ohne Vertragsbindung. Danach erstellen wir ein passgenaues Angebot. Sie kann vor oder nach der Angebotserstellung stattfinden.</p></details>
       <details><summary>Reinigen Sie außerhalb der Geschäftszeiten?</summary><p>Ja, das ist bei Büros der Normalfall. Wir kommen vor Arbeitsbeginn, nach Feierabend oder am Wochenende, damit niemand am Schreibtisch gestört wird und Telefonate und Meetings ungestört bleiben.</p></details>
