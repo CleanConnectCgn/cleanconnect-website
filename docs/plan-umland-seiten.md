@@ -100,3 +100,30 @@ Regeln für die Agenten: nur die eigenen Dateien anfassen (`seiten/<lk>.py`, `in
 - **Doorway-Pages:** Viele Ortsseiten derselben Leistung bleiben ein Risiko, auch wenn sie individuell sind. Entscheidend ist echter Ortsnutzen (Satzung, Entsorger, Bestand, Wege). Deshalb Ortsmodul Pflicht.
 - **Fakten:** Agenten neigen zum Erfinden. Gegenmittel: Quellenpflicht, Prüfskript, unabhängige Prüfagenten.
 - **Index-Test:** endet ohne Ergebnis. Ausgangswerte vom 25.11. bleiben in `indextest.py`, Auswertung am 06.01. vergleicht dann vorher/nachher Umbau.
+
+## 8. Stand 01.12.2026 (umgesetzt)
+
+| Leistung | Ähnlichkeit Ø / max (vorher) | Wörter |
+|---|---|---|
+| Unterhaltsreinigung | 13 % / 16 % (36 % / 43 %) | 609–659 |
+| Büroreinigung | 13 % / 14 % (35 % / 42 %) | 603–685 |
+| Glasreinigung | 11 % / 16 % (34 % / 43 %) | 600–681 |
+| Grundreinigung | 10 % / 17 % (34 % / 41 %) | 644–715 |
+| Treppenhausreinigung | 14 % / 19 % (34 % / 41 %) | 759–844 |
+| Bauendreinigung | 12 % / 15 % (35 % / 41 %) | 617–685 |
+| Winterdienst | 12 % / 17 % (28 % / 33 %) | 828–965 |
+| Photovoltaikreinigung | 8 % / 10 % (29 % / 37 %) | 605–675 |
+| Entrümpelung | 11 % / 16 % (35 % / 42 %) | 617–690 |
+| Fassadenreinigung | 11 % / 12 % (33 % / 39 %) | 609–675 |
+| Teppichreinigung | 12 % / 20 % (29 % / 37 %) | 642–700 |
+| Polsterreinigung | 13 % / 17 % (29 % / 36 %) | 606–657 |
+
+Gleiche Stadt, andere Leistung: Ø 5 % (vorher 19 %). Wortgleiche Sätze je Stadt: 0 (`doppelte_saetze.py`).
+Prüfrunde: Satzungen aller 10 Winterdienst-Städte im Wortlaut gegengelesen (alle Zahlen korrekt, Formulierungen zur
+Pflichtübertragung, städtisch geräumte Abschnitte in Pulheim/Brühl und Leverkusen-Gehwege korrigiert); zwei Faktenprüfer
+über alle Leistungen (unbelegte Orts-/Belagsangaben, Termin-/Anfahrtszusagen, fachlich riskante Sätze entfernt).
+Index-Test beendet, alle 128 Seiten indexierbar.
+
+Offen zur Klärung: Waschwasser bei der Fassadenreinigung (auffangen/entsorgen?) nicht erwähnt; „Anfahrt inklusive“ bei
+38 €/45 € nicht behauptet; Sperrmüll-Zuständigkeit in 7 Umlandstädten neutral formuliert; Satzungen Frechen (2014),
+Bergheim (2025), Troisdorf (2025) gelegentlich auf neuere Fassung prüfen.
