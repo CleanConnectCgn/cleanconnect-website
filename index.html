@@ -425,6 +425,46 @@ nav.s{background:rgba(17,17,17,.93);backdrop-filter:blur(20px);-webkit-backdrop-
 .lst-k b{display:block;font-size:13px;font-weight:700;color:#f0f0f0;margin-bottom:4px}
 .lst-k b::after{content:" \2192";color:var(--teal);font-weight:600}
 .lst-k span{display:block;font-size:12px;color:var(--mu2);line-height:1.5}
+.ref-weitere{max-width:1100px;margin:34px auto 0;padding:0 20px}
+.ref-wt{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin-bottom:12px}
+.ref-weitere ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.ref-weitere li{background:rgba(0,197,196,.06);border:1px solid rgba(0,197,196,.14);border-radius:12px;padding:14px 16px}
+.ref-weitere b{display:block;font-size:14px;color:#f0f0f0;margin-bottom:4px}
+.ref-weitere span{display:block;font-size:13px;color:var(--mu2);line-height:1.5}
+.lq-grid{display:grid;gap:24px;margin-top:32px}
+@media(min-width:768px){.lq-grid{grid-template-columns:5fr 6fr;gap:32px;align-items:stretch}}
+.lq-bild{border-radius:14px;overflow:hidden;border:1px solid var(--br);min-height:260px}
+.lq-bild img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:767px){.lq-bild{display:none}}
+.lq{background:var(--s1);border:1px solid rgba(0,197,196,.18);border-radius:16px;padding:26px 24px;display:flex;flex-direction:column;min-height:340px}
+#lq-inhalt{display:flex;flex-direction:column;flex:1}
+.lq-kopf{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:10px}
+.lq-titel{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+.lq-schritt{font-size:12px;color:var(--mu2)}
+.lq-balken{height:3px;background:rgba(255,255,255,.08);border-radius:3px;overflow:hidden;margin-bottom:26px}
+.lq-balken span{display:block;height:100%;width:20%;background:var(--teal);transition:width .35s}
+.lq-frage{font-family:'Plus Jakarta Sans',sans-serif;font-size:22px;font-weight:700;color:#f0f0f0;line-height:1.35;margin:0 0 24px}
+.lq-wahl{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.lq-btn{flex:1 1 120px;padding:14px 18px;border-radius:12px;border:1px solid rgba(0,197,196,.35);background:rgba(0,197,196,.08);color:#f0f0f0;font-family:inherit;font-weight:600;font-size:15px;line-height:1;cursor:pointer;transition:background .2s,border-color .2s,transform .15s}
+.lq-btn:hover,.lq-btn:focus-visible{background:rgba(0,197,196,.2);border-color:var(--teal);transform:translateY(-1px)}
+.lq-btn-leise{border-color:rgba(255,255,255,.15);background:transparent;color:var(--mu2)}
+.lq-zurueck{margin-top:auto;align-self:flex-start;background:none;border:0;color:var(--mu2);font-family:inherit;font-size:13px;padding:18px 0 0;cursor:pointer}
+.lq-zurueck:hover{color:var(--teal)}
+.lq-ende{align-items:center;margin-top:10px}
+.lq-ende .lq-zurueck{margin-top:0;padding:0 8px}
+.lq-hinweis{font-size:14px;color:var(--mu2);margin:0 0 12px}
+.lq-erg{display:block;background:rgba(0,197,196,.07);border:1px solid rgba(0,197,196,.2);border-radius:12px;padding:14px 16px;margin-bottom:10px;text-decoration:none;transition:border-color .2s}
+.lq-erg:hover{border-color:var(--teal)}
+.lq-erg b{display:block;color:#f0f0f0;font-size:16px;margin-bottom:4px}
+.lq-erg b::after{content:" \2192";color:var(--teal)}
+.lq-erg span{display:block;color:var(--mu2);font-size:13px;line-height:1.5}
+.lq-cta{display:inline-flex;align-items:center;padding:12px 22px;background:var(--teal);color:#000;font-weight:700;font-size:14px;border-radius:100px;text-decoration:none}
+.lst-alle{display:grid;gap:18px;margin-top:28px;padding-top:24px;border-top:1px solid rgba(0,197,196,.1)}
+@media(min-width:900px){.lst-alle{grid-template-columns:1fr 1.5fr 1fr;gap:28px}}
+.lst-alle .lst-gruppe{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
+.lst-alle .lst-gt{flex-basis:100%;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin-bottom:2px}
+.lst-alle a{font-size:13px;color:#e6e6e6;text-decoration:none;padding:7px 12px;border:1px solid rgba(255,255,255,.12);border-radius:100px;transition:border-color .2s,color .2s}
+.lst-alle a:hover{border-color:var(--teal);color:var(--teal)}
 .sseite{display:flex;flex-direction:column;gap:20px}
 @media(max-width:767px){.sseite{display:contents}#storyImg{order:1}.scopy{order:2}.sseite .fynn-card{order:3}.sseite .rsv-karte{order:4}}
 @media(min-width:680px){.sgrid{grid-template-columns:1fr 1fr}.simg img{height:100%;min-height:320px}}
@@ -520,7 +560,7 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
     .card-photo-fade-bg::after{content:'';position:absolute;left:-75px;bottom:0;width:calc(100% + 75px);height:35%;background:linear-gradient(to top,var(--bg),transparent);pointer-events:none}
 
     /* Video cards */
-    .vid-scroll{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-height:420px}
+    .vid-scroll{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;max-height:420px}
 .vid-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.05) 45%,rgba(0,0,0,.78) 100%);z-index:1;transition:background .3s}
 .vid-card:hover .vid-overlay{background:linear-gradient(180deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,.15) 45%,rgba(0,0,0,.8) 100%)}
 .vid-card .vid-play{position:relative;z-index:2;background:rgba(0,197,196,.32);border:1.5px solid rgba(255,255,255,.55);box-shadow:0 4px 20px rgba(0,0,0,.4)}
@@ -623,7 +663,7 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
       .social-einblicke{display:grid;grid-template-columns:220px 1fr;grid-template-rows:auto 1fr auto;column-gap:40px;align-items:start}
       .social-einblicke>:nth-child(1){grid-column:1;grid-row:1}
       .social-einblicke>:nth-child(2){grid-column:1;grid-row:2}
-      .social-einblicke>.vid-scroll{grid-column:2;grid-row:1/4;max-height:none;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+      .social-einblicke>.vid-scroll{grid-column:2;grid-row:1/4;max-height:none;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
       .social-einblicke>:last-child{grid-column:1;grid-row:3;padding-top:16px}
     }
 .rv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:22px}
@@ -997,6 +1037,15 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
     <button class="carousel-nav cnav-next" onclick="carouselNext()">&#8594;</button>
     <div class="carousel-dots"><div class="cdot active" onclick="carouselGoTo(0)"></div><div class="cdot" onclick="carouselGoTo(1)"></div><div class="cdot" onclick="carouselGoTo(2)"></div><div class="cdot" onclick="carouselGoTo(3)"></div><div class="cdot" onclick="carouselGoTo(4)"></div><div class="cdot" onclick="carouselGoTo(5)"></div></div>
   </div>
+  <div class="ref-weitere fu d1">
+    <div class="ref-wt">Weitere Einsätze aus der Praxis</div>
+    <ul>
+      <li><b>Modegeschäft in der Kölner Innenstadt</b><span>Grundreinigung mit Glas vor der Neueröffnung</span></li>
+      <li><b>Bäckereifilialen in Bergisch Gladbach und Leverkusen</b><span>Unterhaltsreinigung fünf- bis sechsmal pro Woche</span></li>
+      <li><b>Wohnhochhaus in Köln-Mülheim</b><span>Bauendreinigung vor dem Einzug</span></li>
+      <li><b>Fahrschule in Köln</b><span>Regelmäßige Reinigung der Schulungsräume</span></li>
+    </ul>
+  </div>
   <script>
   (function(){
     var idx = 0, n = 6, auto;
@@ -1051,6 +1100,10 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
         <figure class="vn-paar">
           <div class="vn-paar-bilder"><div><img src="images/praxis/grundreinigung-gewerbekueche-fliesenboden-vorher.webp" alt="Fliesenboden in einer Gewerbeküche, vorher: Fliesenboden einer Küche, vorher verschmutzt, nachher sauber" width="800" height="1067" loading="lazy"><span class="vn-tag">Vorher</span></div><div><img src="images/praxis/grundreinigung-gewerbekueche-fliesenboden-nachher.webp" alt="Fliesenboden in einer Gewerbeküche, nachher: Fliesenboden einer Küche, vorher verschmutzt, nachher sauber" width="800" height="1067" loading="lazy"><span class="vn-tag vn-tag-n">Nachher</span></div></div>
           <figcaption><strong>Fliesenboden in einer Gewerbeküche</strong> Grauer Schmutzfilm und dunkle Fugen, danach grundgereinigt.</figcaption>
+        </figure>
+        <figure class="vn-paar">
+          <div class="vn-paar-bilder"><div><img src="images/praxis/grundreinigung-bad-ecke-schrank-vorher.webp" alt="Schmale Ecke zwischen Holzschrank und gefliester Wand im Bad, vorher mit Staub, Haaren und dunklen Ablagerungen" width="800" height="1067" loading="lazy"><span class="vn-tag">Vorher</span></div><div><img src="images/praxis/grundreinigung-bad-ecke-schrank-nachher.webp" alt="Dieselbe Ecke zwischen Schrank und Wand nach der Grundreinigung, Fliesen und Sockel sauber" width="800" height="1067" loading="lazy"><span class="vn-tag vn-tag-n">Nachher</span></div></div>
+          <figcaption><strong>Ecke hinter dem Badschrank</strong> Staub und Haare dort, wo man im Alltag nicht hinkommt, danach gründlich gereinigt.</figcaption>
         </figure>
         <a class="rv-link" href="vorher-nachher.html">Alle Vorher/Nachher-Beispiele ansehen &rarr;</a>
       </div>
@@ -1204,33 +1257,85 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
   <div class="wrap">
     <div class="snum fu">09 / Leistungen</div>
     <div class="lw"><h2 class="sh">Unsere Leistungen</h2></div>
-    <p class="sp fu d1">Von der regelmäßigen Unterhaltsreinigung bis zur anspruchsvollen Sonderreinigung: Wir decken das gesamte Spektrum gewerblicher Gebäudereinigung ab.</p>
+    <p class="sp fu d1">Von der regelmäßigen Unterhaltsreinigung bis zur anspruchsvollen Sonderreinigung: Wir decken das gesamte Spektrum gewerblicher Gebäudereinigung ab. Nicht sicher, was Sie brauchen? Ein paar kurze Fragen genügen.</p>
 
-    <div class="sonder-grid fu d1">
-      <div class="sonder-img"><img src="images/clean-connect-firmenwagen-gewerbeobjekt-koeln.webp" width="540" height="380" alt="Clean Connect Teamleiter für Grund- und Sonderreinigung in Köln" title="Gewerbliche Reinigung Köln" loading="lazy"></div>
-      <div class="sonder-text">
+    <div class="lq-grid fu d1">
+      <div class="lq-bild"><img src="images/clean-connect-firmenwagen-gewerbeobjekt-koeln.webp" width="560" height="448" alt="Clean Connect Teamleiter für Grund- und Sonderreinigung in Köln" title="Gewerbliche Reinigung Köln" loading="lazy"></div>
 
-        <div class="lst-karten">
-          <a class="lst-k" href="unterhaltsreinigung-koeln.html"><b>Unterhaltsreinigung</b><span>Regelmäßige Reinigung für Gewerbe, Läden und Wohnanlagen</span></a>
-          <a class="lst-k" href="bueroreinigung-koeln.html"><b>Büroreinigung</b><span>Büros, Agenturen und Kanzleien außerhalb der Arbeitszeit</span></a>
-          <a class="lst-k" href="praxisreinigung-koeln.html"><b>Praxisreinigung</b><span>Arzt-, Zahnarzt- und Therapiepraxen nach der Sprechstunde</span></a>
-          <a class="lst-k" href="treppenhausreinigung-koeln.html"><b>Treppenhausreinigung</b><span>Wöchentlich oder 14-täglich für Hausverwaltungen und WEGs</span></a>
-          <a class="lst-k" href="standorte/grundreinigung-koeln.html"><b>Grundreinigung</b><span>Intensive Tiefenreinigung, maschinell und manuell</span></a>
-          <a class="lst-k" href="standorte/bauendreinigung-koeln.html"><b>Bauendreinigung</b><span>Nach Neubau, Umbau oder Sanierung vor der Übergabe</span></a>
-          <a class="lst-k" href="standorte/glasreinigung-koeln.html"><b>Glasreinigung</b><span>Fenster, Rahmen und Schaufenster, auch einmalig</span></a>
-          <a class="lst-k" href="standorte/fassadenreinigung-koeln.html"><b>Fassadenreinigung</b><span>Klinker, Putz und Fassaden, auch Ruß nach Brand</span></a>
-          <a class="lst-k" href="winterdienst-koeln.html"><b>Winterdienst</b><span>Räumen und Streuen nach der Kölner Satzung</span></a>
-          <a class="lst-k" href="standorte/photovoltaikreinigung-koeln.html"><b>Photovoltaikreinigung</b><span>PV-Anlagen schonend reinigen</span></a>
-          <a class="lst-k" href="hausmeisterservice-koeln.html"><b>Hausmeisterservice</b><span>Kontrollgänge, Mülltonnen und kleine Reparaturen</span></a>
-          <a class="lst-k" href="standorte/entruempelung-koeln.html"><b>Entrümpelung</b><span>Räumen, entsorgen und danach reinigen</span></a>
-          <a class="lst-k breit" href="#kontakt"><b>Industrie- und Sonderreinigung</b><span>Individuelle Lösungen, sprechen Sie uns an</span></a>
+      <div class="lq" id="lq" aria-live="polite">
+        <div class="lq-kopf"><span class="lq-titel">Welche Reinigung passt zu Ihnen?</span><span class="lq-schritt" id="lq-schritt"></span></div>
+        <div class="lq-balken"><span id="lq-balken"></span></div>
+        <div id="lq-inhalt">
+          <noscript><p class="lq-frage">Alle Leistungen finden Sie direkt unter diesem Kasten.</p></noscript>
         </div>
+      </div>
+    </div>
 
-        <p style="font-size:14px;color:var(--mu2);line-height:1.7;margin-bottom:18px">Nicht jede Reinigung ist Routine. Unser Teamleiter für Grund- und Objektpflege koordiniert auch anspruchsvolle Einsätze mit klarem Plan, festen Ansprechpartnern und verlässlichem Ergebnis.</p>
-        <a href="#kontakt" class="sonder-cta">Kostenloses Angebot anfordern &#8594;</a>
+    <div class="lst-alle fu d1" role="navigation" aria-label="Alle Leistungen">
+      <div class="lst-gruppe"><span class="lst-gt">Regelmäßig</span>
+        <a href="unterhaltsreinigung-koeln.html">Unterhaltsreinigung</a><a href="bueroreinigung-koeln.html">Büroreinigung</a><a href="praxisreinigung-koeln.html">Praxisreinigung</a><a href="treppenhausreinigung-koeln.html">Treppenhausreinigung</a>
+      </div>
+      <div class="lst-gruppe"><span class="lst-gt">Einmalig und Sonderreinigung</span>
+        <a href="standorte/grundreinigung-koeln.html">Grundreinigung</a><a href="standorte/bauendreinigung-koeln.html">Bauendreinigung</a><a href="standorte/glasreinigung-koeln.html">Glasreinigung</a><a href="standorte/fassadenreinigung-koeln.html">Fassadenreinigung</a><a href="standorte/photovoltaikreinigung-koeln.html">Photovoltaikreinigung</a><a href="standorte/entruempelung-koeln.html">Entrümpelung</a>
+      </div>
+      <div class="lst-gruppe"><span class="lst-gt">Rund ums Objekt</span>
+        <a href="hausmeisterservice-koeln.html">Hausmeisterservice</a><a href="winterdienst-koeln.html">Winterdienst</a><a href="#kontakt">Industrie- und Sonderreinigung</a>
       </div>
     </div>
   </div>
+  <script>
+  (function(){
+    var L={
+      unterhalt:["Unterhaltsreinigung","unterhaltsreinigung-koeln.html","Regelmäßige Reinigung für Gewerbe, Läden und Wohnanlagen, im festen Turnus mit festem Team."],
+      buero:["Büroreinigung","bueroreinigung-koeln.html","Büros, Agenturen und Kanzleien, außerhalb Ihrer Arbeitszeit."],
+      praxis:["Praxisreinigung","praxisreinigung-koeln.html","Arzt-, Zahnarzt- und Therapiepraxen nach der Sprechstunde, mit Hygieneplan."],
+      treppe:["Treppenhausreinigung","treppenhausreinigung-koeln.html","Wöchentlich oder 14-täglich für Hausverwaltungen und WEGs."],
+      haus:["Hausmeisterservice","hausmeisterservice-koeln.html","Kontrollgänge, Mülltonnen und kleine Reparaturen."],
+      winter:["Winterdienst","winterdienst-koeln.html","Räumen und Streuen nach der Kölner Satzung."],
+      grund:["Grundreinigung","standorte/grundreinigung-koeln.html","Intensive Tiefenreinigung, maschinell und manuell, zum Beispiel vor einer Eröffnung oder nach dem Auszug."],
+      bau:["Bauendreinigung","standorte/bauendreinigung-koeln.html","Nach Neubau, Umbau oder Sanierung, damit die Räume bezugsfertig übergeben werden."],
+      glas:["Glasreinigung","standorte/glasreinigung-koeln.html","Fenster, Rahmen und Schaufenster, auch einmalig."],
+      fassade:["Fassadenreinigung","standorte/fassadenreinigung-koeln.html","Klinker, Putz und Fassaden, auch Ruß nach einem Brand."],
+      pv:["Photovoltaikreinigung","standorte/photovoltaikreinigung-koeln.html","PV-Anlagen schonend reinigen, damit sie wieder mehr Strom liefern."],
+      raeumen:["Entrümpelung","standorte/entruempelung-koeln.html","Räumen, entsorgen und danach gründlich reinigen."]
+    };
+    // Frage: [Text, Ziel bei Ja, Ziel bei Nein, Ziel bei Weiß nicht]; Ziel = nächste Frage oder Ergebnis-Liste
+    var F={
+      start:["Soll regelmäßig gereinigt werden, zum Beispiel jede Woche?","objekt","bau",["unterhalt","grund"]],
+      objekt:["Geht es um Büro- oder Praxisräume?","praxisQ","treppeQ",["unterhalt","buero"]],
+      praxisQ:["Ist es eine Arzt-, Zahnarzt- oder Therapiepraxis?",["praxis"],["buero"],["buero","praxis"]],
+      treppeQ:["Geht es um das Treppenhaus eines Wohnhauses?","extraQ",["unterhalt"],["unterhalt","treppe"]],
+      extraQ:["Brauchen Sie zusätzlich Hausmeister oder Winterdienst?",["treppe","haus","winter"],["treppe"],["treppe","haus"]],
+      bau:["Wurde gerade gebaut, umgebaut oder renoviert?",["bau"],"aussen",["bau","grund"]],
+      aussen:["Geht es vor allem um Fenster, Fassade oder eine Solaranlage?","glasQ","raeumenQ",["grund","glas"]],
+      glasQ:["Geht es um Fenster und Glasflächen?",["glas"],"pvQ",["glas","fassade"]],
+      pvQ:["Geht es um eine Solaranlage?",["pv"],["fassade"],["fassade","pv"]],
+      raeumenQ:["Muss vorher geräumt oder entsorgt werden?",["raeumen"],["grund"],["grund","raeumen"]]
+    };
+    var box=document.getElementById('lq-inhalt'), schritt=document.getElementById('lq-schritt'), balken=document.getElementById('lq-balken'), verlauf=[];
+    function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.textContent=h;return e;}
+    function frage(k){
+      var f=F[k]; box.innerHTML=''; schritt.textContent='Frage '+(verlauf.length+1); balken.style.width=Math.min(20+verlauf.length*20,85)+'%';
+      box.appendChild(el('p','lq-frage',f[0]));
+      var w=el('div','lq-wahl');
+      [['Ja',1],['Nein',2],['Weiß nicht',3]].forEach(function(o){var b=el('button','lq-btn'+(o[1]===3?' lq-btn-leise':''),o[0]);b.type='button';b.onclick=function(){verlauf.push(k);weiter(f[o[1]]);};w.appendChild(b);});
+      box.appendChild(w);
+      if(verlauf.length){var z=el('button','lq-zurueck','← Zurück');z.type='button';z.onclick=function(){frage(verlauf.pop());};box.appendChild(z);}
+    }
+    function weiter(z){ if(typeof z==='string') frage(z); else ergebnis(z); }
+    function ergebnis(keys){
+      box.innerHTML=''; schritt.textContent='Ergebnis'; balken.style.width='100%';
+      box.appendChild(el('p','lq-hinweis',keys.length>1?'Diese Leistungen passen zu Ihnen:':'Diese Leistung passt zu Ihnen:'));
+      keys.forEach(function(k){var l=L[k],a=el('a','lq-erg');a.href=l[1];a.appendChild(el('b',null,l[0]));a.appendChild(el('span',null,l[2]));box.appendChild(a);});
+      var w=el('div','lq-wahl lq-ende');
+      var c=el('a','lq-cta','Kostenloses Angebot anfordern →'); c.href='#kontakt';
+      c.onclick=function(){var t=document.getElementById('f-nachricht'); if(t&&!t.value) t.value='Interesse an: '+keys.map(function(k){return L[k][0];}).join(', ')+'. ';};
+      var n=el('button','lq-zurueck','Neu starten'); n.type='button'; n.onclick=function(){verlauf=[];frage('start');};
+      w.appendChild(c); w.appendChild(n); box.appendChild(w);
+    }
+    frage('start');
+  })();
+  </script>
 </section>
 
 <section class="sec" id="kontakt">
@@ -1244,7 +1349,7 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
         <div style="display:flex;align-items:stretch;background:var(--s1);border:1px solid rgba(0,197,196,.12);border-radius:16px;overflow:hidden;margin-bottom:24px;position:relative;">
 
           <div style="width:130px;min-width:130px;flex-shrink:0;position:relative;overflow:hidden;background:#0a1a2a;">
-            <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="#00C5C4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><path d="M21 15a2 2 0 0 1-2 2h-1v-6h1a2 2 0 0 1 2 2z"/><path d="M3 15a2 2 0 0 0 2 2h1v-6H5a2 2 0 0 0-2 2z"/><path d="M18 17v1a3 3 0 0 1-3 3h-3"/></svg></div>
+            <img src="images/ansprechpartnerin-kundenbetreuung-clean-connect.webp" width="400" height="500" alt="Ansprechpartnerin der Kundenbetreuung von Clean Connect" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%">
           </div>
           <div style="flex:1;padding:22px 18px;">
             <div style="font-size:9px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin-bottom:8px">Kundenbetreuung</div>
@@ -1341,17 +1446,21 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
       <div style="font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin-bottom:8px">Einblicke</div>
       <h3 style="font-family:'Plus Jakarta Sans',sans-serif;font-size:20px;font-weight:700;color:#f0f0f0;margin-bottom:20px;line-height:1.3">Echte Objekte, echte Ergebnisse</h3>
       <div class="vid-scroll">
-        <a href="https://www.instagram.com/p/DTe9Pq_iEEz/" target="_blank" rel="noopener" class="vid-card" style="background-image:url('images/teppichreinigung-verkaufsraum-koeln.webp');background-size:cover;background-position:center">
-          <div class="vid-overlay"></div><div class="vid-play"><svg viewBox="0 0 24 24" width="42" height="42" fill="white" opacity=".95"><polygon points="6,4 20,12 6,20"/></svg></div>
-          <div class="vid-info"><div class="vid-badge">Referenz</div><div class="vid-title">Harley-Davidson Köln-Bonn</div><div class="vid-sub">Unterhaltsreinigung</div></div>
-        </a>
         <a href="https://www.instagram.com/p/DSJiheFiI90/" target="_blank" rel="noopener" class="vid-card" style="background-image:url('images/kundenobjekt-harley-davidson-koeln-bonn.webp');background-size:cover;background-position:center">
           <div class="vid-overlay"></div><div class="vid-play"><svg viewBox="0 0 24 24" width="42" height="42" fill="white" opacity=".95"><polygon points="6,4 20,12 6,20"/></svg></div>
-          <div class="vid-info"><div class="vid-badge">Referenz</div><div class="vid-title">Harley-Davidson Köln-Bonn</div><div class="vid-sub">Glasreinigung</div></div>
+          <div class="vid-info"><div class="vid-badge">Referenz</div><div class="vid-title">Harley-Davidson Köln-Bonn</div><div class="vid-sub">Glasreinigung mit Osmose</div></div>
+        </a>
+        <a href="https://www.instagram.com/reel/DRjrr1JiMR-/" target="_blank" rel="noopener" class="vid-card" style="background-image:url('images/bueroreinigung-fahrschule-koeln.webp');background-size:cover;background-position:center">
+          <div class="vid-overlay"></div><div class="vid-play"><svg viewBox="0 0 24 24" width="42" height="42" fill="white" opacity=".95"><polygon points="6,4 20,12 6,20"/></svg></div>
+          <div class="vid-info"><div class="vid-badge">Referenz</div><div class="vid-title">Fahrschule Rettig</div><div class="vid-sub">Unterhaltsreinigung</div></div>
         </a>
         <a href="https://www.instagram.com/p/DSan3W2AAF9/" target="_blank" rel="noopener" class="vid-card" style="background-image:url('images/glasreinigung-schaufenster-koeln.webp');background-size:cover;background-position:center">
           <div class="vid-overlay"></div><div class="vid-play"><svg viewBox="0 0 24 24" width="42" height="42" fill="white" opacity=".95"><polygon points="6,4 20,12 6,20"/></svg></div>
-          <div class="vid-info"><div class="vid-badge">Projekt</div><div class="vid-title">Grundreinigung inkl. Glas</div><div class="vid-sub">Showroom Köln</div></div>
+          <div class="vid-info"><div class="vid-badge">Referenz</div><div class="vid-title">John Doe Köln</div><div class="vid-sub">Unterhalts- und Glasreinigung</div></div>
+        </a>
+        <a href="https://www.instagram.com/p/DTe9Pq_iEEz/" target="_blank" rel="noopener" class="vid-card" style="background-image:url('images/teppichreinigung-verkaufsraum-koeln.webp');background-size:cover;background-position:center">
+          <div class="vid-overlay"></div><div class="vid-play"><svg viewBox="0 0 24 24" width="42" height="42" fill="white" opacity=".95"><polygon points="6,4 20,12 6,20"/></svg></div>
+          <div class="vid-info"><div class="vid-badge">Referenz</div><div class="vid-title">Showroom-Reinigung</div><div class="vid-sub">Unterhaltsreinigung bei Harley-Davidson</div></div>
         </a>
       </div>
       <div style="display:flex;gap:12px;margin-top:24px;flex-wrap:wrap">

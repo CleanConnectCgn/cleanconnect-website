@@ -174,7 +174,7 @@
   </url>
   <url>
     <loc>https://cleanconnect.de/team.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://cleanconnect.de/images/fynn-laubkermeier-geschaeftsfuehrer-clean-connect.webp</image:loc></image:image>
@@ -193,7 +193,7 @@
   </url>
   <url>
     <loc>https://cleanconnect.de/vorher-nachher.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/entruempelung-wohnung-bad-vorher.webp</image:loc></image:image>
@@ -208,6 +208,8 @@
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bauendreinigung-atrium-buerogebaeude-nachher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-nachher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-bad-ecke-schrank-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-bad-ecke-schrank-nachher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-nachher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/bueroreinigung-teekueche-spuele-vorher.webp</image:loc></image:image>
@@ -253,6 +255,12 @@
   <url>
     <loc>https://cleanconnect.de/blog/reinigungskraft-oder-reinigungsfirma.html</loc>
     <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cleanconnect.de/blog/unterhaltsreinigung-oder-grundreinigung.html</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -506,95 +514,97 @@
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/grundreinigung-koeln.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-nachher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-nachher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-bad-ecke-schrank-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-bad-ecke-schrank-nachher.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/grundreinigung-leverkusen.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-bad-ecke-schrank-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-bad-ecke-schrank-nachher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-nachher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-cafe-boden-einscheibenmaschine.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/grundreinigung-bergisch-gladbach.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-nachher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-cafe-boden-einscheibenmaschine.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-nachher.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/grundreinigung-frechen.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-cafe-boden-einscheibenmaschine.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-nachher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-nachher.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/grundreinigung-huerth.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-nachher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-cafe-boden-einscheibenmaschine.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-nachher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-bad-ecke-schrank-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-bad-ecke-schrank-nachher.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/grundreinigung-pulheim.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-cafe-boden-einscheibenmaschine.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-nachher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-bad-ecke-schrank-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-bad-ecke-schrank-nachher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-nachher.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/grundreinigung-bruehl.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-nachher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-nachher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-cafe-boden-einscheibenmaschine.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/grundreinigung-wesseling.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-nachher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-cafe-boden-einscheibenmaschine.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-nachher.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/grundreinigung-bergheim.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-cafe-boden-einscheibenmaschine.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-nachher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-bad-ecke-schrank-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-bad-ecke-schrank-nachher.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://cleanconnect.de/standorte/grundreinigung-troisdorf.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-vorher.webp</image:loc></image:image>
-    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-gewerbekueche-fliesenboden-nachher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-bad-ecke-schrank-vorher.webp</image:loc></image:image>
+    <image:image><image:loc>https://cleanconnect.de/images/praxis/grundreinigung-bad-ecke-schrank-nachher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-vorher.webp</image:loc></image:image>
     <image:image><image:loc>https://cleanconnect.de/images/praxis/sanitaerreinigung-wc-buero-nachher.webp</image:loc></image:image>
   </url>
@@ -1225,11 +1235,5 @@
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://cleanconnect.de/blog/unterhaltsreinigung-oder-grundreinigung.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
   </url>
 </urlset>
