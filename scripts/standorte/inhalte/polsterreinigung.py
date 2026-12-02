@@ -48,8 +48,8 @@ INHALT = {'koeln': {'titel': 'Polsterreinigung Köln: Stühle und Sofas vor Ort'
                        'Ja, Bänke und Polsterstühle lassen sich vor dem Öffnen reinigen. Nach zwei bis vier Stunden Trocknung sind sie '
                        'wieder nutzbar.'),
                       ('Wie schnell sind Sie rechts des Rheins vor Ort?',
-                       'In wenigen Minuten, denn unser Büro liegt in Rath/Heumar im Stadtbezirk Kalk. Die Anfahrt planen wir beim Termin '
-                       'gleich mit.'),
+                       'In wenigen Minuten, denn unser Büro liegt in Rath/Heumar im Stadtbezirk Kalk. Die Anfahrt ist '
+                       'inklusive.'),
                       ('Welche Materialien reinigen Sie?',
                        'Stoff, Mikrofaser und Leder. Das Material prüfen wir vorab, damit Reiniger und Verfahren passen.'),
                       ('Lässt sich die Polsterreinigung mit der Unterhaltsreinigung verbinden?',
@@ -478,8 +478,8 @@ INHALT = {'koeln': {'titel': 'Polsterreinigung Köln: Stühle und Sofas vor Ort'
                           'Bei wiederkehrenden Aufträgen vereinbaren wir feste Wochentage. Einmalige Aufträge planen wir nach Ihrem '
                           'Wunschtermin.'),
                          ('Ist Bergheim für Sie gut erreichbar?',
-                          'Ja, die A61 und die A4 bringen uns von Köln aus schnell dorthin. Die Anfahrt planen wir beim Terminieren mit '
-                          'ein.'),
+                          'Ja, die A61 und die A4 bringen uns von Köln aus schnell dorthin. Die Anfahrt ist '
+                          'inklusive.'),
                          ('Können Sie Stühle in Ämtern außerhalb der Öffnungszeiten reinigen?',
                           'Ja, wir reinigen nach Absprache vor oder nach den Öffnungszeiten, damit die Möbel bis zum nächsten Tag trocken '
                           'sind.'),

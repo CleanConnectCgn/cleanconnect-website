@@ -145,7 +145,7 @@ SKRIPT = r"""
       k3.textContent = 'Wählen Sie mindestens einen Tag.';
       return;
     }
-    if (qm > MAXQM) {
+    if (qm >= MAXQM) {
       o1.textContent = '–'; o2.textContent = '–'; o3.textContent = '–';
       k3.textContent = 'Ab 600 m² erstellen wir ein individuelles Angebot nach Besichtigung.';
       return;

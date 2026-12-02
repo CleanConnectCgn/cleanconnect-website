@@ -474,7 +474,7 @@ def seite(lk, ort, basis_css):
 
 
 # Bei neuen Stundensaetzen hier und auf preise.html nachziehen.
-PREISSTAND = ("2026-11-04", "November 2026")
+PREISSTAND = ("2026-12-02", "Dezember 2026")
 
 
 def fall_html(f, prefix="", h="h3"):
@@ -760,14 +760,14 @@ def preisspiegel_seite(basis_css, geaendert):
     a("  </ul>\n  <p>Wir aktualisieren den Preisspiegel, wenn genug neue Angebote dazugekommen sind. Wer die Zahlen zitiert, "
       "nennt bitte Clean Connect und den Stand.</p>\n</section>")
     a('<section>\n  <div class="cta-box">\n    <h2>Was kostet es für Ihr Objekt?</h2>\n    <p>Mit Fläche, Nutzung und Rhythmus '
-      'schreiben wir Ihnen innerhalb von 24 Stunden an Werktagen ein Angebot, auf Wunsch nach einer kostenlosen Besichtigung.</p>\n'
+      'melden wir uns innerhalb von 24 Stunden an Werktagen. Das feste Angebot folgt nach einer kostenlosen Besichtigung oder anhand von Fotos.</p>\n'
       '    <a href="./#kontakt" class="btn btn-p">Kostenloses Angebot &rarr;</a>\n  </div>\n</section>')
     teile += fuss()
     schreibe(os.path.join(ROOT, "preisspiegel.html"), "\n".join(teile), geaendert)
 
 
 REFERENZEN = ["Harley-Davidson Köln-Bonn", "Stadt Köln", "Kraus Bäckereien", "Rettig GmbH", "SAE Institute", "Magna Properties", "Blueprint Media",
-              "Los Medien", "Marketing Connect", "Seiler Assistenz", "Iceberg Studios", "Kuchem Technik", "Ferma"]
+              "Los! Medien", "Marketing Connect", "Seiler Assistenz", "Iceberg Studios", "Kuchem Technik", "Ferma"]
 
 
 def team_seite(basis_css, geaendert):
@@ -884,7 +884,7 @@ def aktualisiere_hub(geaendert):
     assert n == 1, "hub-grid nicht gefunden"
     s = re.sub(r"Gebäudereinigung UG(?! \(haftungsbeschränkt\))", "Gebäudereinigung UG (haftungsbeschränkt)", s)
     n_orte = len(ORT_REIHENFOLGE)
-    s = re.sub(r"mit \S+ Leistungen in \S+ Städten in Köln und NRW", f"mit {len(LEISTUNG_REIHENFOLGE)} Leistungen in {ZAHLWORT[n_orte]} Städten rund um Köln", s)
+    s = re.sub(r"mit \S+ Leistungen in \S+ Städten in Köln und Umgebung", f"mit {len(LEISTUNG_REIHENFOLGE)} Leistungen in {ZAHLWORT[n_orte]} Städten rund um Köln", s)
     s = re.sub(r"mit \S+ Leistungen in \S+ Städten rund um Köln", f"mit {len(LEISTUNG_REIHENFOLGE)} Leistungen in {ZAHLWORT[n_orte]} Städten rund um Köln", s)
     s = re.sub(r"Köln und \d+ Nachbarstädten", f"Köln und {n_orte - 1} Nachbarstädten", s)
     s = s.replace("Köln und NRW | Clean Connect", "Köln und Umgebung | Clean Connect").replace("Gebäudereinigung Köln &amp; NRW", "Gebäudereinigung Köln und Umgebung")

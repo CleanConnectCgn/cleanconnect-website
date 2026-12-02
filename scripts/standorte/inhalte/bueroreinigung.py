@@ -29,7 +29,7 @@ INHALT = {
         "fragen_titel": "Fragen zur Büroreinigung in Leverkusen",
         "fragen": [
             ("Reinigen Sie Büros von Zulieferern des Chemparks?", "Ja, wenn es um Büros, Küchen und Sanitärräume geht. Zutrittsregeln und Schlüsselübergabe klären wir vor dem ersten Einsatz mit Ihnen."),
-            ("Wie genau ist die Zeitschätzung oben?", "Sie ist ein Richtwert aus 120 m² je Stunde plus einer halben Stunde je Einsatz. Nach der Begehung legen wir den Stundenumfang verbindlich fest."),
+            ("Wie genau ist die Zeitschätzung oben?", "Sie ist ein Richtwert aus 120 m² je Stunde plus einer halben Stunde je Einsatz. Nach der Besichtigung legen wir den Stundenumfang verbindlich fest."),
             ("Reinigen Sie in Opladen auch am Abend?", "Ja. Abends fällt kein Zuschlag an, nur nachts sowie an Sonn- und Feiertagen."),
             ("Kann ich Fenster und Teppiche dazunehmen?", "Ja, Glasreinigung und Teppichreinigung können Sie ins selbe Angebot aufnehmen."),
             ("Wie lange läuft der Vertrag?", "Üblich sind drei Monate Kündigungsfrist, auf Wunsch auch ohne Mindestlaufzeit oder länger."),
@@ -56,7 +56,7 @@ INHALT = {
             ("Refrath", "Kleine Büros, kurze Wege zu unserem Büro", "Bündelung mit weiteren Objekten, kurze Wege"),
             ("Gewerbegebiete am Stadtrand", "Büro im Handwerks- oder Handelsbetrieb", "Büro regelmäßig, Lager nach Absprache"),
         ]},
-        "achten": ['Nicht jedes Haus hat einen Hausmeister. Wir fragen bei der Begehung, wer Müll, Treppenhaus und Eingang übernimmt, und tragen es in den Plan ein. Dann bleibt keine Lücke zwischen Ihnen und den Nachbarn.', 'Bei mehreren Etagen rechnen wir den Weg zwischen den Räumen mit ein. Er steckt in der halben Stunde je Einsatz, die wir für Vorbereitung und Wege im Objekt ansetzen.'],
+        "achten": ['Nicht jedes Haus hat einen Hausmeister. Wir fragen bei der Besichtigung, wer Müll, Treppenhaus und Eingang übernimmt, und tragen es in den Plan ein. Dann bleibt keine Lücke zwischen Ihnen und den Nachbarn.', 'Bei mehreren Etagen rechnen wir den Weg zwischen den Räumen mit ein. Er steckt in der halben Stunde je Einsatz, die wir für Vorbereitung und Wege im Objekt ansetzen.'],
         "beispiel_titel": "Ein Büro mit zwei Einsätzen",
         "beispiel": {"ap": 18, "m2_je": 12, "takt": 2,
                      "text": "Angenommen, eine Kanzlei in Bensberg hat 18 Arbeitsplätze mit je 12 m² und verteilt sich auf zwei Etagen."},
@@ -95,7 +95,7 @@ INHALT = {
                      "text": "Angenommen, eine Firmenverwaltung in einem Frechener Gewerbegebiet hat 28 Arbeitsplätze mit je 12 m² samt Besprechungsraum und Küche."},
         "fragen_titel": "Fragen zur Büroreinigung in Frechen",
         "fragen": [
-            ("Wie komme ich in Frechen zu einem Termin?", "Fragen Sie an, wir melden uns binnen 24 Stunden an Werktagen. Nach einer kostenlosen Begehung erhalten Sie ein festes Angebot."),
+            ("Wie komme ich in Frechen zu einem Termin?", "Fragen Sie an, wir melden uns binnen 24 Stunden an Werktagen. Nach einer kostenlosen Besichtigung erhalten Sie ein festes Angebot."),
             ("Reinigen Sie auch außerhalb der Arbeitszeit?", "Ja, vor Arbeitsbeginn oder am Abend. Abends und samstags gibt es keinen Zuschlag."),
 ("Lohnt sich die Reinigung für ein Büro mit sechs Arbeitsplätzen?", "Ja, es gilt der Mindestpreis von 300 € netto im Monat. Größere Büros rechnen sich nach Stunden."),
             ("Wie erreichen Sie Frechen?", "Über die A4. Frechen liegt direkt westlich von Köln-Lindenthal."),
@@ -127,7 +127,7 @@ INHALT = {
                      "text": 'Angenommen, eine Verwaltung in Hürth hat 46 Arbeitsplätze mit je 11 m² und rechnet täglich mit Gästen im Haus.'},
         "fragen_titel": "Fragen zur Büroreinigung in Hürth",
         "fragen": [
-("Wie viele Quadratmeter plane ich je Arbeitsplatz?", "Das hängt von Ihrem Büro ab. Wir rechnen mit einem Regler von 8 bis 25 m², den Sie selbst einstellen. Nach der Begehung messen wir nach."),
+("Wie viele Quadratmeter plane ich je Arbeitsplatz?", "Das hängt von Ihrem Büro ab. Wir rechnen mit einem Regler von 8 bis 25 m², den Sie selbst einstellen. Nach der Besichtigung messen wir nach."),
             ("Wie erreichen Sie Hürth?", "Wir fahren über den Kölner Ring und die A4. Efferen und Kalscheuren liegen direkt hinter der Kölner Stadtgrenze."),
             ("Wer reinigt bei Krankheit?", "Eine eingearbeitete Vertretung. Bei Gästen im Haus kennen unsere Leute die Abläufe."),
             ("Kann ich mehrere Standorte in Hürth zusammenlegen?", "Ja. Mehrere Standorte können Sie in einem Angebot zusammenfassen."),
@@ -135,7 +135,7 @@ INHALT = {
         "gebiet_titel": "Alle Stadtteile von Hürth",
         "stadtteile": ["Hermülheim", "Efferen", "Fischenich", "Gleuel", "Kendenich", "Knapsack", "Alstädten-Burbach", "Alt-Hürth", "Kalscheuren", "Stotzheim", "Berrenrath", "Sielsdorf"],
         "kontakt_titel": "Büroreinigung in Hürth anfragen",
-        "kontakt_text": "Sagen Sie uns, wie viele Arbeitsplätze Sie haben. Binnen 24 Stunden an Werktagen melden wir uns, die Begehung ist kostenlos.",
+        "kontakt_text": "Sagen Sie uns, wie viele Arbeitsplätze Sie haben. Binnen 24 Stunden an Werktagen melden wir uns, die Besichtigung ist kostenlos.",
     },
     "pulheim": {
         "titel": "Büroreinigung Pulheim: Zeit und Preis | 32 €/Std.",

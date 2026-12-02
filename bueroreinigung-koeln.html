@@ -114,7 +114,7 @@
           "name": "Was kostet Büroreinigung in Köln?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Wir berechnen die Büroreinigung mit 32 Euro netto pro Stunde, mindestens 300 Euro netto im Monat. Ein Büro mit rund 230 m² und drei Einsätzen pro Woche liegt bei rund 940 bis 1.200 Euro netto im Monat. Den genauen Umfang legen wir nach einer kostenlosen Begehung oder einer Erstreinigung fest."
+            "text": "Wir berechnen die Büroreinigung mit 32 Euro netto pro Stunde, mindestens 300 Euro netto im Monat. Ein Büro mit rund 230 m² und drei Einsätzen pro Woche liegt bei rund 940 bis 1.200 Euro netto im Monat. Den genauen Umfang legen wir nach einer kostenlosen Besichtigung oder einer Erstreinigung fest."
           }
         },
         {
@@ -146,7 +146,7 @@
           "name": "Muss jemand anwesend sein?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Nein. Die meisten Büros übergeben uns einen Schlüssel oder Zugangscode, danach reinigen wir eigenständig, auch wenn niemand im Haus ist. Unser Team arbeitet diskret, und alle Mitarbeiter sind haftpflichtversichert."
+            "text": "Nein. Die meisten Büros übergeben uns einen Schlüssel oder Zugangscode, danach reinigen wir eigenständig, auch wenn niemand im Haus ist. Unser Team arbeitet diskret, und wir sind betriebshaftpflichtversichert."
           }
         },
         {
@@ -440,11 +440,11 @@ footer a{color:var(--leise)}
   <div class="huelle">
     <h2>Häufige Fragen zur Büroreinigung in Köln</h2>
     <div class="fragen">
-      <details><summary>Was kostet Büroreinigung in Köln?</summary><p>Wir berechnen die Büroreinigung mit 32 Euro netto pro Stunde, mindestens 300 Euro netto im Monat. Ein Büro mit rund 230 m² und drei Einsätzen pro Woche liegt bei rund 940 bis 1.200 Euro netto im Monat. Den genauen Umfang legen wir nach einer kostenlosen Begehung oder einer Erstreinigung fest.</p></details>
+      <details><summary>Was kostet Büroreinigung in Köln?</summary><p>Wir berechnen die Büroreinigung mit 32 Euro netto pro Stunde, mindestens 300 Euro netto im Monat. Ein Büro mit rund 230 m² und drei Einsätzen pro Woche liegt bei rund 940 bis 1.200 Euro netto im Monat. Den genauen Umfang legen wir nach einer kostenlosen Besichtigung oder einer Erstreinigung fest.</p></details>
       <details><summary>Wie oft sollte ein Büro gereinigt werden?</summary><p>Entscheidend sind Mitarbeiterzahl und Kundenverkehr. Ein kleines Büro ohne Publikum kommt oft mit ein bis zwei Terminen pro Woche aus, Büros mit Empfang und Besprechungsräumen eher mit mehreren. Sanitärräume und Teeküche brauchen öfter Aufmerksamkeit als die Arbeitsplätze.</p></details>
       <details><summary>Was ist die Erstreinigung und was kostet sie?</summary><p>Die Erstreinigung ist eine einmalige, unverbindliche Reinigung Ihres Büros zum regulären Stundensatz von 32 Euro netto, Anfahrt inklusive und ohne Vertragsbindung. Danach erstellen wir ein passgenaues Angebot. Sie kann vor oder nach der Angebotserstellung stattfinden.</p></details>
       <details><summary>Reinigen Sie außerhalb der Geschäftszeiten?</summary><p>Ja, das ist bei Büros der Normalfall. Wir kommen vor Arbeitsbeginn, nach Feierabend oder am Wochenende, damit niemand am Schreibtisch gestört wird und Telefonate und Meetings ungestört bleiben.</p></details>
-      <details><summary>Muss jemand anwesend sein?</summary><p>Nein. Die meisten Büros übergeben uns einen Schlüssel oder Zugangscode, danach reinigen wir eigenständig, auch wenn niemand im Haus ist. Unser Team arbeitet diskret, und alle Mitarbeiter sind haftpflichtversichert.</p></details>
+      <details><summary>Muss jemand anwesend sein?</summary><p>Nein. Die meisten Büros übergeben uns einen Schlüssel oder Zugangscode, danach reinigen wir eigenständig, auch wenn niemand im Haus ist. Unser Team arbeitet diskret, und wir sind betriebshaftpflichtversichert.</p></details>
       <details><summary>Wie wechsle ich die Reinigungsfirma ohne Lücke?</summary><p>Kündigungsfrist der bisherigen Firma prüfen, Leistungsverzeichnis übernehmen oder neu aufstellen, vor Vertragsende eine Erstreinigung mit uns machen, Schlüssel geordnet übergeben und den Start auf den Tag nach dem Vertragsende legen. Die sechs Schritte stehen oben auf dieser Seite.</p></details>
       <details><summary>Wie lange läuft der Vertrag?</summary><p>Üblich ist eine Kündigungsfrist von drei Monaten. Auf Wunsch geht es auch ohne Mindestlaufzeit oder mit längerer Laufzeit, das wirkt sich leicht auf den Preis aus. Was für Sie gilt, steht in Ihrem Angebot. Zum Kennenlernen können Sie vorab eine Erstreinigung ohne Vertragsbindung buchen.</p></details>
       <details><summary>Reinigen Sie auch Praxen und Kanzleien?</summary><p>Ja. Kanzleien und Agenturen reinigen wir wie Büros. Für Arzt- und Therapiepraxen gibt es eine eigene Seite mit Reinigungsplan: <a href="praxisreinigung-koeln.html">Praxisreinigung in Köln</a>.</p></details>
@@ -573,7 +573,7 @@ footer a{color:var(--leise)}
     document.getElementById('g-flaeche-kopf').textContent = 'ca. ' + fmt(flaeche) + ' m² · ' + v.einsaetze + (v.einsaetze === 1 ? ' Einsatz' : ' Einsätze') + ' pro Woche';
     document.getElementById('z-flaeche').textContent = fmt(flaeche) + ' m²';
     document.getElementById('z-zeit').textContent = fmt(h, h % 1 ? 2 : 0) + ' Std.';
-    var gross = flaeche > 600, u = Math.max(MINDEST, Math.round(monat * 0.9 / 10) * 10), o = Math.round(monat * 1.15 / 10) * 10;
+    var gross = flaeche >= 600, u = Math.max(MINDEST, Math.round(monat * 0.9 / 10) * 10), o = Math.round(monat * 1.15 / 10) * 10;
     document.getElementById('z-einsatz').textContent = gross ? 'individuell' : 'ca. ' + fmt(Math.round(h * STUNDE)) + ' €';
     document.getElementById('z-monat').textContent = gross ? 'individuelles Angebot' : (o <= MINDEST ? fmt(MINDEST) + ' €' : fmt(u) + '–' + fmt(o) + ' €');
     var namen = {wc: 'WCs', kueche: 'Teeküche', empfang: 'Empfang', bespr: 'Besprechungsräume', platz: 'Arbeitsplätze und Flure'};
@@ -585,7 +585,7 @@ footer a{color:var(--leise)}
     });
     html += '<tr><td>Vorbereitung und Wege im Objekt</td><td>≈ ' + Math.round(ANFAHRT * 60) + ' Min.</td></tr>';
     document.getElementById('z-vert').innerHTML = html;
-    document.getElementById('z-fuss').textContent = 'Richtwert: 32 € netto pro Stunde, rund 120 m² Bürofläche pro Stunde plus eine halbe Stunde je Einsatz für Vorbereitung und Wege im Objekt, ' + (mindest ? 'hier gilt der Mindestpreis von 300 € netto im Monat.' : 'mindestens 300 € netto im Monat.') + ' Die Minuten je Bereich sind eine Schätzung.' + (gross ? ' Ab 600 m² erstellen wir ein individuelles Angebot nach Besichtigung.' : ' Unverbindliche Annäherung. Den festen Preis nennen wir nach Besichtigung, Rücksprache oder anhand von Fotos.');
+    document.getElementById('z-fuss').textContent = 'Richtwert: 32 € netto pro Stunde, rund 120 m² Bürofläche pro Stunde plus eine halbe Stunde je Einsatz für Vorbereitung und Wege im Objekt, ' + (o <= MINDEST ? 'hier gilt der Mindestpreis von 300 € netto im Monat.' : 'mindestens 300 € netto im Monat.') + ' Die Minuten je Bereich sind eine Schätzung.' + (gross ? ' Ab 600 m² erstellen wir ein individuelles Angebot nach Besichtigung.' : ' Unverbindliche Annäherung. Den festen Preis nennen wir nach Besichtigung, Rücksprache oder anhand von Fotos.');
     svg.setAttribute('aria-label', 'Grundriss: ' + v.plaetze + ' Arbeitsplätze, ' + v.bespr + ' Besprechungsräume, ' + v.wc + ' WCs' + (v.kueche ? ', Teeküche' : '') + (v.empfang ? ', Empfang' : ''));
   }
   form.addEventListener('input', rechnen);

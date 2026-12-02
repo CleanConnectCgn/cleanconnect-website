@@ -366,7 +366,7 @@ INHALT = {'koeln': {'titel': 'Teppichreinigung Köln: Flecken und Laufstraßen',
                         'Ja. In Räumen mit vielen Teilnehmern sind Laufwege und Flecken die Regel. Wir reinigen sie gesammelt an einem '
                         'Termin.'),
                        ('Wie kommen Sie von Köln nach Brühl?',
-                        'Über die A4 und die A553 oder die Bonner Straße. Die Anfahrt planen wir beim Terminieren gleich mit.'),
+                        'Über die A4 und die A553 oder die Bonner Straße. Die Anfahrt ist inklusive.'),
                        ('Wird der Teppich bei der Reinigung zu nass?',
                         'Wir dosieren das Wasser so, dass die Faser feucht, aber nicht durchnässt ist, und saugen Schmutz und Wasser '
                         'direkt wieder ab.'),
@@ -457,7 +457,7 @@ INHALT = {'koeln': {'titel': 'Teppichreinigung Köln: Flecken und Laufstraßen',
               'fragen': [('Gibt es feste Reinigungstage für Bergheim?',
                           'Für regelmäßige Aufträge legen wir feste Tage fest. Einmalige Reinigungen planen wir nach Ihrem Wunschtermin.'),
                          ('Wie kommen Sie von Köln nach Bergheim?',
-                          'Über die A61 und die A4. Die Anfahrt planen wir beim Terminieren gleich mit ein.'),
+                          'Über die A61 und die A4. Die Anfahrt ist inklusive.'),
 ('Reinigen Sie auch Teppichböden in Praxen mit Publikumsverkehr?',
                           'Ja, am liebsten außerhalb der Sprechzeiten. Wo das nicht geht, reinigen wir in Abschnitten und sperren nur den '
                           'jeweiligen Bereich.'),

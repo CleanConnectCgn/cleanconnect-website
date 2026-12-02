@@ -122,7 +122,7 @@ SKRIPT = r"""
     document.getElementById('b-je-aus').textContent = je + ' m²';
     document.getElementById('b-qm').textContent = de(qm) + ' m²';
     document.getElementById('b-qm-klein').textContent = ap + ' × ' + je + ' m² Arbeitsplatz, Flure, Küche und Sanitär eingerechnet';
-    if (qm > MAXQM) {
+    if (qm >= MAXQM) {
       ['b-std', 'b-einsatz', 'b-woche', 'b-monat'].forEach(function (id) { document.getElementById(id).textContent = '–'; });
       document.getElementById('b-mindest').textContent = 'Ab 600 m² erstellen wir ein individuelles Angebot nach Besichtigung.';
       return;

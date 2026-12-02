@@ -88,7 +88,7 @@
      "name": "Wie genau ist die Zeitschätzung oben?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Sie ist ein Richtwert aus 120 m² je Stunde plus einer halben Stunde je Einsatz. Nach der Begehung legen wir den Stundenumfang verbindlich fest."
+      "text": "Sie ist ein Richtwert aus 120 m² je Stunde plus einer halben Stunde je Einsatz. Nach der Besichtigung legen wir den Stundenumfang verbindlich fest."
      }
     },
     {
@@ -245,7 +245,7 @@ h1 span{display:block;margin-top:12px;font-size:.45em;line-height:1.3;letter-spa
 <section class="block"><div class="huelle"><h2>Worauf es hier ankommt</h2><div class="text"><p>Büros mit Industriekunden haben oft Besprechungsräume mit wechselnden Gästen. Hier lohnt eine feste Reihenfolge. Der Empfang kommt zuerst, dann die Besprechung, danach die Arbeitsplätze. So sehen Gäste zuerst den sauberen Teil Ihres Büros.</p><p>Teeküchen sind in langen Fluren oft die am meisten genutzten Räume. Wir setzen sie auf jeden Einsatztag, auch wenn die Arbeitsplätze nur zweimal die Woche drankommen.</p></div></div></section>
 <section class="block"><div class="huelle"><h2>Wann gereinigt wird, entscheiden Sie</h2><div class="bsp"><div class="zahl"><small>Rechenbeispiel</small>1.400–1.790 € netto</div><p>Angenommen, ein Dienstleister in Leverkusen hat 32 Arbeitsplätze mit je 12 m² samt Flur, Küche und Sanitär. Das ergibt rund 3,75 Stunden je Einsatz, also etwa 120 € netto pro Einsatz. Bei 3× pro Woche sind das rund 1.400–1.790 € netto im Monat.</p><p class="rechenhinweis">Unverbindliche Annäherung. Den festen Preis nennen wir nach Besichtigung, Rücksprache oder anhand von Fotos.</p></div><div class="zeitstrahl"><div><b>Vor Arbeitsbeginn</b><span>Die Räume sind fertig, wenn das Team kommt.</span></div><div><b>Am Abend</b><span>Nach Feierabend, ohne Zuschlag.</span></div><div><b>Samstag</b><span>Ohne Zuschlag.</span></div><div><b>Nachts, Sonn- und Feiertag</b><span>Mit Zuschlag, die Höhe nennen wir im Angebot.</span></div></div></div></section>
 <section class="block"><div class="huelle"><h2>Fragen zur Büroreinigung in Leverkusen</h2><div class="fragen"><details><summary>Reinigen Sie Büros von Zulieferern des Chemparks?</summary><p>Ja, wenn es um Büros, Küchen und Sanitärräume geht. Zutrittsregeln und Schlüsselübergabe klären wir vor dem ersten Einsatz mit Ihnen.</p></details>
-<details><summary>Wie genau ist die Zeitschätzung oben?</summary><p>Sie ist ein Richtwert aus 120 m² je Stunde plus einer halben Stunde je Einsatz. Nach der Begehung legen wir den Stundenumfang verbindlich fest.</p></details>
+<details><summary>Wie genau ist die Zeitschätzung oben?</summary><p>Sie ist ein Richtwert aus 120 m² je Stunde plus einer halben Stunde je Einsatz. Nach der Besichtigung legen wir den Stundenumfang verbindlich fest.</p></details>
 <details><summary>Reinigen Sie in Opladen auch am Abend?</summary><p>Ja. Abends fällt kein Zuschlag an, nur nachts sowie an Sonn- und Feiertagen.</p></details>
 <details><summary>Kann ich Fenster und Teppiche dazunehmen?</summary><p>Ja, Glasreinigung und Teppichreinigung können Sie ins selbe Angebot aufnehmen.</p></details>
 <details><summary>Wie lange läuft der Vertrag?</summary><p>Üblich sind drei Monate Kündigungsfrist, auf Wunsch auch ohne Mindestlaufzeit oder länger.</p></details></div><div class="cc-vn"><h3>WC mit Ablagerungen</h3><div class="cc-vn-bilder"><figure><img src="../images/praxis/sanitaerreinigung-wc-buero-vorher.webp" alt="Sanitärreinigung, Vorher: Wand-WC von oben, vorher mit dunklen Streifen in der Spülrinne, nachher sauber" width="800" height="1067" loading="lazy"><figcaption>Vorher</figcaption></figure><figure><img src="../images/praxis/sanitaerreinigung-wc-buero-nachher.webp" alt="Sanitärreinigung, Nachher: Wand-WC von oben, vorher mit dunklen Streifen in der Spülrinne, nachher sauber" width="800" height="1067" loading="lazy"><figcaption>Nachher</figcaption></figure></div></div></div></section>
@@ -280,7 +280,7 @@ h1 span{display:block;margin-top:12px;font-size:.45em;line-height:1.3;letter-spa
     document.getElementById('b-je-aus').textContent = je + ' m²';
     document.getElementById('b-qm').textContent = de(qm) + ' m²';
     document.getElementById('b-qm-klein').textContent = ap + ' × ' + je + ' m² Arbeitsplatz, Flure, Küche und Sanitär eingerechnet';
-    if (qm > MAXQM) {
+    if (qm >= MAXQM) {
       ['b-std', 'b-einsatz', 'b-woche', 'b-monat'].forEach(function (id) { document.getElementById(id).textContent = '–'; });
       document.getElementById('b-mindest').textContent = 'Ab 600 m² erstellen wir ein individuelles Angebot nach Besichtigung.';
       return;

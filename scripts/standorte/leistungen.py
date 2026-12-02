@@ -14,7 +14,7 @@ LEISTUNGEN = {
         "name": "Unterhaltsreinigung",
         "kicker": "Laufende Reinigung",
         "bild": ["oberflaechenreinigung-verkaufstheke-koeln", "reinigung-verkaufsraum-harley-davidson-koeln", "unterhaltsreinigung-harley-davidson-store-koeln"],
-        "meta": "Unterhaltsreinigung {in} für Büros, Praxen und Gewerbe: feste Zeiten, feste Ansprechpartner, 32 € netto pro Stunde. Kostenlose Begehung von Clean Connect.",
+        "meta": "Unterhaltsreinigung {in} für Büros, Praxen und Gewerbe: feste Zeiten, feste Ansprechpartner, 32 € netto pro Stunde. Kostenlose Besichtigung von Clean Connect.",
         "lead": "Saubere Arbeitsplätze, gepflegte Sanitärräume und ein Empfang, der morgens wieder einladend aussieht: Die Unterhaltsreinigung {in} übernehmen wir zu festen Zeiten und mit einem festen Team.",
         "themen": ["buero", "wohnen", "lage"],
         "bezug": {
@@ -30,11 +30,11 @@ LEISTUNGEN = {
             ("Transparenter Stundensatz", "32 € netto pro Stunde, der Stundenumfang wird für Ihr Objekt fest vereinbart."),
         ],
         "umfang": ["Arbeitsplätze und Oberflächen", "Böden saugen und wischen", "Sanitärräume und Küchen", "Papierkörbe leeren und Müll trennen", "Türen, Griffe und Lichtschalter", "Eingangsbereiche und Treppen"],
-        "ablauf": ["Kostenlose Begehung vor Ort", "Leistungsverzeichnis mit Intervallen", "Festes Angebot nach Stundenumfang", "Start mit Einweisung des Teams", "Regelmäßige Qualitätskontrolle"],
-        "preis": "Die Unterhaltsreinigung kostet 32 € netto pro Stunde, mindestens 300 € netto im Monat je Objekt. Wie viele Stunden Ihr Objekt braucht, legen wir nach der Begehung oder einer Erstreinigung verbindlich fest.",
+        "ablauf": ["Kostenlose Besichtigung vor Ort", "Leistungsverzeichnis mit Intervallen", "Festes Angebot nach Stundenumfang", "Start mit Einweisung des Teams", "Regelmäßige Qualitätskontrolle"],
+        "preis": "Die Unterhaltsreinigung kostet 32 € netto pro Stunde, mindestens 300 € netto im Monat je Objekt. Wie viele Stunden Ihr Objekt braucht, legen wir nach der Besichtigung oder einer Erstreinigung verbindlich fest.",
         "rechner": "unterhalt",
         "faq": [
-            ("Wie oft sollte eine Unterhaltsreinigung stattfinden?", "Das hängt von der Nutzung ab. Büros mit wenigen Mitarbeitenden kommen oft mit ein bis zwei Terminen pro Woche aus, Praxen und Räume mit Publikumsverkehr brauchen meist tägliche Reinigung. Wir legen den Turnus bei der Begehung gemeinsam fest."),
+            ("Wie oft sollte eine Unterhaltsreinigung stattfinden?", "Das hängt von der Nutzung ab. Büros mit wenigen Mitarbeitenden kommen oft mit ein bis zwei Terminen pro Woche aus, Praxen und Räume mit Publikumsverkehr brauchen meist tägliche Reinigung. Wir legen den Turnus bei der Besichtigung gemeinsam fest."),
             ("Bringen Sie Reinigungsmittel und Geräte mit?", "Ja. Reinigungsmittel, Geräte und die Anfahrt sind im Preis enthalten. Hygienematerial wie Seife und Papierhandtücher stellen Sie, wenn nichts anderes vereinbart ist."),
             ("Wie lange läuft der Vertrag?", "Üblich sind 3 Monate Kündigungsfrist, auf Wunsch auch ohne Mindestlaufzeit oder länger. die Erstreinigung können Sie ohne Vertragsbindung testen."),
         ],
@@ -43,7 +43,7 @@ LEISTUNGEN = {
         "name": "Büroreinigung",
         "kicker": "Büro & Verwaltung",
         "bild": ["oberflaechenreinigung-verkaufstheke-koeln", "reinigung-verkaufsraum-harley-davidson-koeln", "unterhaltsreinigung-harley-davidson-store-koeln"],
-        "meta": "Büroreinigung {in}: Arbeitsplätze, Küchen und Sanitär regelmäßig gereinigt, auch abends oder am Wochenende. 32 € netto pro Stunde, Begehung kostenlos.",
+        "meta": "Büroreinigung {in}: Arbeitsplätze, Küchen und Sanitär regelmäßig gereinigt, auch abends oder am Wochenende. 32 € netto pro Stunde, Besichtigung kostenlos.",
         "lead": "Ein aufgeräumtes, sauberes Büro merkt man vor allem dann, wenn es fehlt. Wir übernehmen die Büroreinigung {in} so, dass Ihr Team morgens an saubere Schreibtische kommt und nichts davon mitbekommt.",
         "themen": ["buero", "handel", "besonders"],
         "bezug": {
@@ -59,7 +59,7 @@ LEISTUNGEN = {
             ("Erstreinigung zum Testen", "Ein Einsatz zum regulären Stundensatz, danach das feste Angebot."),
         ],
         "umfang": ["Schreibtische und Arbeitsflächen", "Teeküche und Kühlschrank außen", "Sanitärräume", "Böden in Büros und Fluren", "Besprechungsräume und Empfang", "Papierkörbe und Mülltrennung"],
-        "ablauf": ["Begehung und Bestandsaufnahme", "Reinigungsplan je Raum", "Schlüsselübergabe mit Protokoll", "Regelmäßige Reinigung", "Rückmeldung nach den ersten Wochen"],
+        "ablauf": ["Besichtigung und Bestandsaufnahme", "Reinigungsplan je Raum", "Schlüsselübergabe mit Protokoll", "Regelmäßige Reinigung", "Rückmeldung nach den ersten Wochen"],
         "preis": "Büroreinigung rechnen wir wie die Unterhaltsreinigung ab: 32 € netto pro Stunde, mit fest vereinbartem Stundenumfang je Einsatz und mindestens 300 € netto im Monat.",
         "rechner": "unterhalt",
         "faq": [

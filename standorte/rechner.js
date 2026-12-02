@@ -1,7 +1,7 @@
 /* Rechner auf den Standortseiten (13.10.2026).
    Ein Skript fuer alle Leistungen; die Art steht in data-rechner, Stundensaetze
    nur wie auf preise.html veroeffentlicht. Alles ist eine grobe Schaetzung -
-   das verbindliche Angebot gibt es nach Begehung oder Fotos. */
+   das verbindliche Angebot gibt es nach Besichtigung oder Fotos. */
 (function () {
   var STUNDE = { unterhalt: 32, grund: 38, glas: 45 };
   // Untergrenzen (04.11.2026): laufende Unterhaltsreinigung je Objekt und Monat,
@@ -33,7 +33,7 @@
         ['einsaetze', 'Einsätze pro Woche', 'select', [['1', '1×'], ['2', '2×'], ['3', '3×'], ['5', '5× (werktäglich)']]]
       ],
       rechne: function (v) {
-        if (v.flaeche > MAX_QM) return [['Ab 600 m²', 'individuelles Angebot nach Besichtigung']];
+        if (v.flaeche >= MAX_QM) return [['Ab 600 m²', 'individuelles Angebot nach Besichtigung']];
         var h = viertel(0.5 + v.flaeche / v.nutzung * v.last); // eine halbe Stunde je Einsatz für Vorbereitung und Wege im Objekt
         var monat = h * v.einsaetze * 4.33 * STUNDE.unterhalt;
         return [['Zeit pro Einsatz', 'ca. ' + fmt(h, 2) + ' Std.'], ['Pro Monat', spanne(monat, MINDEST.unterhalt_monat, 'Mindestpreis')]];

@@ -120,7 +120,7 @@ def beispiel_unterhalt(qm, nutzung, takt, beanspruchung="normal"):
     nutzung: buero | praxis | kita | laden; takt: Einsätze pro Woche; beanspruchung: normal | hoch | sehr_hoch.
     std = max(1, viertel(0,5 + qm / Leistung × Beanspruchung)); Monat = std × takt × 4,33 × 32 € als Spanne.
     Über 600 m² gibt es keinen Preis (zu_gross=True)."""
-    if qm > MAX_QM:
+    if qm >= MAX_QM:
         return {"zu_gross": True, "satz": AB_600_TEXT, "monat": None, "unten": None, "oben": None, "mindest": False}
     std = max(1, viertel(VORBEREITUNG_STD + qm / LEISTUNG_M2[nutzung] * BEANSPRUCHUNG[beanspruchung]))
     roh = std * takt * WOCHEN * STUNDE["unterhalt"]

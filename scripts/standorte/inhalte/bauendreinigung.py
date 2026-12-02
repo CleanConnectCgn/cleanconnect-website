@@ -210,7 +210,7 @@ INHALT = {
             ("Reinigen Sie in denkmalgeschützten Häusern?", "Das hängt von den Auflagen ab. Wir klären bei der Besichtigung, was geschützt werden muss, und reinigen dann in Absprache mit Bauleitung oder Eigentümer."),
             ("Wie lange dauert die Endreinigung eines Ladens in der Fußgängerzone?", "Bei 90 m² und normalem Zustand rechnen wir mit rund zehn Arbeitsstunden. Ein kleines Team schafft das an einem Tag."),
             ("Kann ich die Reinigung vor einer Neueröffnung terminieren?", "Ja, wir planen rückwärts vom Eröffnungstag. Ein bis zwei Tage Puffer nach der Reinigung sind sinnvoll, damit Einrichtung und Dekoration noch Platz haben."),
-            ("Kommen Sie auch nach Schwadorf?", "Ja, nach Absprache. Wir klären bei der Besichtigung, wie wir hinkommen, und planen die Anfahrt mit ein."),
+            ("Kommen Sie auch nach Schwadorf?", "Ja, nach Absprache. Wir klären bei der Besichtigung, wie wir hinkommen, die Anfahrt ist inklusive."),
             ("Reinigen Sie auch Treppenhäuser nach der Sanierung?", "Ja. Wir prüfen zuerst den Belag. Stein und Fliesen reinigen wir nass, Holz nur mit wenig Feuchtigkeit."),
         ],
         "stadtteile": ["Brühl-Mitte", "Badorf", "Pingsdorf", "Vochem", "Kierberg", "Heide", "Schwadorf", "Brühl-Ost", "Brühl-West"],
