@@ -26,15 +26,22 @@ e = html.escape
 # ---------------------------------------------------------------- Fakten (nur hier pflegen)
 TELEFON = "0221 95490625"
 TELEFON_LINK = "tel:+4922195490625"
-MAIL = "jm@cleanconnect.de"
+MAIL = "service@cleanconnect.de"
 ZEITEN = "Mo–Fr 8–18 Uhr, Sa 8–16 Uhr"
 ADRESSE = "Forststraße 33, 51107 Köln"
 STUNDE = {"unterhalt": 32, "grund": 38, "glas": 45, "hausmeister": 45}
 MINDEST_MONAT = 300          # laufende Unterhalts-/Büroreinigung je Objekt
 MINDEST_AUFTRAG = 150        # Grund- und Glasreinigung je Auftrag
-TREPPENHAUS = (120, 300)     # € netto im Monat je Treppenhaus
+TREPPENHAUS = (150, 300)     # € netto im Monat je Treppenhaus
 LEISTUNG_M2 = {"buero": 120, "praxis": 100, "kita": 110, "laden": 130}   # m² pro Stunde
-ANFAHRT_STD = 0.5            # je Einsatz für Anfahrt und Vorbereitung
+VORBEREITUNG_STD = 0.5       # je Einsatz für Vorbereitung und Wege im Objekt
+BEANSPRUCHUNG = {"normal": 1.0, "hoch": 1.3, "sehr_hoch": 1.6}   # Faktor auf die Reinigungszeit
+MAX_QM = 600                 # darüber kein Preis, individuelles Angebot nach Besichtigung
+SPANNE_UNTEN, SPANNE_OBEN = 0.9, 1.15
+RECHEN_HINWEIS = "Unverbindliche Annäherung. Den festen Preis nennen wir nach Besichtigung, Rücksprache oder anhand von Fotos."
+AB_600_TEXT = "Ab 600 m² erstellen wir ein individuelles Angebot nach Besichtigung."
+ZUSCHLAG_TEXT = "Zuschlag nur nachts sowie an Sonn- und Feiertagen, samstags und abends ohne Zuschlag. Die Höhe nennen wir im Angebot."
+KUENDIGUNG_TEXT = "üblich 3 Monate Kündigungsfrist, auf Wunsch auch ohne Mindestlaufzeit oder länger"
 WOCHEN = 4.33
 
 # Köln-Hauptseiten statt Standortseite
@@ -85,35 +92,69 @@ def nachbarn(ort, n=3):
     return sorted([o for o in ORT_REIHENFOLGE if o != ort], key=lambda o: km(g, ORTE[o]["geo"]))[:n]
 
 
-def beispiel_unterhalt(qm, nutzung, takt):
-    """Rechenbeispiel Unterhalts-/Büroreinigung nach dem öffentlichen Modell (wie rechner.js).
-    nutzung: buero | praxis | kita | laden; takt: Einsätze pro Woche.
-    Gibt dict mit std, einsatz, monat (gerundet auf 10 €), mindest (bool) und einem fertigen Satz zurück."""
-    std = max(1, round((ANFAHRT_STD + qm / LEISTUNG_M2[nutzung]) * 4) / 4)
+def r10(x):
+    """Auf volle 10 € gerundet (kaufmännisch, wie Math.round im Browser)."""
+    return int(x / 10 + 0.5) * 10
+
+
+def viertel(x):
+    """Auf Viertelstunden gerundet (kaufmännisch)."""
+    return int(x * 4 + 0.5) / 4
+
+
+def spanne(roh, mindest=MINDEST_MONAT):
+    """Monatsbetrag als Spanne (unten ×0,9, oben ×1,15, je auf 10 € gerundet).
+    Liefert (unten, oben, nur_mindest). Unten mindestens `mindest`; liegt oben darunter, gilt nur der Mindestpreis."""
+    unten, oben = r10(roh * SPANNE_UNTEN), r10(roh * SPANNE_OBEN)
+    if oben < mindest:
+        return mindest, mindest, True
+    return max(mindest, unten), oben, False
+
+
+def spanne_txt(unten, oben):
+    return f"{eur(unten).replace(' €', '')}–{eur(oben)}"
+
+
+def beispiel_unterhalt(qm, nutzung, takt, beanspruchung="normal"):
+    """Rechenbeispiel Unterhalts-/Büroreinigung nach dem öffentlichen Modell (wie rechner.js), Regeln R1/R5.
+    nutzung: buero | praxis | kita | laden; takt: Einsätze pro Woche; beanspruchung: normal | hoch | sehr_hoch.
+    std = max(1, viertel(0,5 + qm / Leistung × Beanspruchung)); Monat = std × takt × 4,33 × 32 € als Spanne.
+    Über 600 m² gibt es keinen Preis (zu_gross=True)."""
+    if qm > MAX_QM:
+        return {"zu_gross": True, "satz": AB_600_TEXT, "monat": None, "unten": None, "oben": None, "mindest": False}
+    std = max(1, viertel(VORBEREITUNG_STD + qm / LEISTUNG_M2[nutzung] * BEANSPRUCHUNG[beanspruchung]))
     roh = std * takt * WOCHEN * STUNDE["unterhalt"]
-    mindest = roh < MINDEST_MONAT
-    monat = MINDEST_MONAT if mindest else int(roh / 10 + 0.5) * 10
+    unten, oben, mindest = spanne(roh)
     std_txt = zahl(std, 2).rstrip("0").rstrip(",")
     einsatz = round(std * STUNDE["unterhalt"])
-    satz = (f"rund {std_txt} Stunden je Einsatz mit Anfahrt, also {eur(einsatz)} netto pro Einsatz"
-            + (f". Bei {takt}× pro Woche ergäbe das weniger als {MINDEST_MONAT} €, deshalb gilt der Mindestpreis von {MINDEST_MONAT} € netto im Monat."
-               if mindest else f" und rund {eur(monat)} netto im Monat bei {takt}× pro Woche."))
-    return {"std": std, "std_txt": std_txt, "einsatz": einsatz, "monat": monat, "mindest": mindest, "satz": satz}
+    if mindest:
+        monat_txt = (f"Bei {takt}× pro Woche ergäbe das weniger als {MINDEST_MONAT} €, deshalb gilt der Mindestpreis von "
+                     f"{MINDEST_MONAT} € netto im Monat.")
+    else:
+        monat_txt = f"Bei {takt}× pro Woche sind das rund {spanne_txt(unten, oben)} netto im Monat."
+    satz = (f"rund {std_txt} Stunden je Einsatz, also etwa {eur(einsatz)} netto pro Einsatz. "
+            + monat_txt)
+    return {"zu_gross": False, "std": std, "std_txt": std_txt, "einsatz": einsatz, "monat": roh, "unten": unten, "oben": oben,
+            "mindest": mindest, "monat_txt": (f"{MINDEST_MONAT} € netto (Mindestpreis)" if mindest else f"{spanne_txt(unten, oben)} netto"),
+            "satz": satz}
 
 
 def beispiel_treppenhaus(etagen, takt_woechentlich=True, keller=False, wohnungen=None):
-    """Pauschale wie rechner.js: clamp(120, 300, (95 + Etagen × 25) × Turnus + Keller 20)."""
+    """Pauschale (R3): min(300, max(150, (95 + Etagen × 25) × Turnus + Keller 20)); Turnus wöchentlich 1, zweiwöchentlich 0,6."""
     p = min(TREPPENHAUS[1], max(TREPPENHAUS[0], (95 + etagen * 25) * (1 if takt_woechentlich else 0.6) + (20 if keller else 0)))
-    out = {"netto": round(p)}
+    out = {"netto": round(p), "unten": max(TREPPENHAUS[0], r10(p * SPANNE_UNTEN)), "oben": min(TREPPENHAUS[1], r10(p * SPANNE_OBEN))}
+    out["txt"] = spanne_txt(out["unten"], out["oben"])
     if wohnungen:
         out["je_wohnung_brutto"] = round(p * 1.19 / wohnungen, 2)
     return out
 
 
 def beispiel_stunden(stunden, art):
-    """Grund- oder Glasreinigung: Stunden × Satz, mindestens 150 € je Auftrag."""
-    p = stunden * STUNDE[art]
-    return max(MINDEST_AUFTRAG, round(p))
+    """Grund- oder Glasreinigung (R2): Stunden × Satz als Spanne (×0,9 bis ×1,15, auf 10 € gerundet), mindestens 150 € je Auftrag.
+    Gibt (unten, oben) zurück; sind beide gleich, gilt der Mindestauftrag."""
+    roh = stunden * STUNDE[art]
+    unten, oben, _ = spanne(roh, MINDEST_AUFTRAG)
+    return unten, oben
 
 
 # ---------------------------------------------------------------- Seitenteile
@@ -203,6 +244,13 @@ def hauptseite_hinweis(lk, ort):
         f'Mehr Details stehen auf der Seite {link}. {e(HAUPTSEITE_TEXT[lk])} {e(o["name"])} rechnen wir genauso ab.',
         f'Unsere Hauptseite zum Thema ist {link}. {e(HAUPTSEITE_TEXT[lk])} Für {e(o["name"])} gelten dieselben Preise.',
     ]
+    if lk == "winterdienst":
+        ab = "Abrechnung wie in Köln: Bereitschaft plus Einsätze, Preis nach Besichtigung."
+        varianten = [
+            f'Ausführlich auf unserer Köln-Seite: {link}. {e(HAUPTSEITE_TEXT[lk])} {ab}',
+            f'Mehr Details stehen auf der Seite {link}. {e(HAUPTSEITE_TEXT[lk])} {ab}',
+            f'Unsere Hauptseite zum Thema ist {link}. {e(HAUPTSEITE_TEXT[lk])} {ab}',
+        ]
     return f'<p class="cc-hauptseite">{varianten[ORT_REIHENFOLGE.index(ort) % len(varianten)]}</p>'
 
 
@@ -217,10 +265,10 @@ def kontakt(lk, ort, ueberschrift=None, text=None):
     ueberschrift = ueberschrift or f"{l['name']} {o['in']} anfragen"
     if not text:
         varianten = [
-            "Schreiben Sie uns kurz, um welches Objekt es geht. Sie bekommen innerhalb von 24 Stunden eine Rückmeldung, die Besichtigung ist kostenlos.",
-            "Eine kurze Nachricht zu Objekt und Anliegen genügt. Wir antworten innerhalb von 24 Stunden und kommen auf Wunsch kostenlos vorbei.",
-            "Nennen Sie uns Adresse und Art des Objekts. Innerhalb von 24 Stunden hören Sie von uns, eine Besichtigung kostet nichts.",
-            "Beschreiben Sie in zwei, drei Sätzen, was ansteht. Wir melden uns binnen 24 Stunden, ein Termin vor Ort ist kostenlos.",
+            "Schreiben Sie uns kurz, um welches Objekt es geht. Sie bekommen innerhalb von 24 Stunden an Werktagen eine Rückmeldung, die Besichtigung ist kostenlos.",
+            "Eine kurze Nachricht zu Objekt und Anliegen genügt. Wir antworten innerhalb von 24 Stunden an Werktagen und kommen auf Wunsch kostenlos vorbei.",
+            "Nennen Sie uns Adresse und Art des Objekts. Innerhalb von 24 Stunden an Werktagen hören Sie von uns, eine Besichtigung kostet nichts.",
+            "Beschreiben Sie in zwei, drei Sätzen, was ansteht. Wir melden uns binnen 24 Stunden an Werktagen, ein Termin vor Ort ist kostenlos.",
         ]
         text = varianten[(LEISTUNG_REIHENFOLGE.index(lk) + ORT_REIHENFOLGE.index(ort)) % len(varianten)]
     return (f'<div class="cc-kontakt"><div><h2>{e(ueberschrift)}</h2><p>{e(text)}</p>'
@@ -268,10 +316,10 @@ def rechner_box(art):
 
 
 def fuss(mit_rechner=False, eigenes_skript=""):
-    return ('<footer class="cc-fuss"><a href="../">Clean Connect Gebäudereinigung UG</a> &middot; <a href="../standorte.html">Leistungen &amp; Orte</a> &middot; '
+    return ('<footer class="cc-fuss"><a href="../">Clean Connect Gebäudereinigung UG (haftungsbeschränkt)</a> &middot; <a href="../standorte.html">Leistungen &amp; Orte</a> &middot; '
             '<a href="../preise.html">Preise</a> &middot; <a href="../impressum.html">Impressum</a> &middot; <a href="../datenschutz.html">Datenschutz</a> &middot; '
             '<a href="../agb.html">AGB</a>'
-            f'<div>&copy; 2026 Clean Connect Gebäudereinigung UG</div><div>{ADRESSE} &middot; <a href="{TELEFON_LINK}">{TELEFON}</a> &middot; {ZEITEN}</div></footer>\n'
+            f'<div>&copy; 2026 Clean Connect Gebäudereinigung UG (haftungsbeschränkt)</div><div>{ADRESSE} &middot; <a href="{TELEFON_LINK}">{TELEFON}</a> &middot; {ZEITEN}</div></footer>\n'
             '<script src="../maps-consent.js" defer></script>\n'
             + ('<script src="rechner.js" defer></script>\n' if mit_rechner else "")
             + (f"<script>\n{eigenes_skript}\n</script>\n" if eigenes_skript else "")

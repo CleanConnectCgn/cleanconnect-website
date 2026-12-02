@@ -7,6 +7,7 @@ import json
 
 from seiten.gemeinsam import (ORTE, LEISTUNGEN, ORT_REIHENFOLGE, e, zahl, kopf, nav, fragen_html, kontakt, karte,
                               nachbar_links, weitere_leistungen, fuss, km_buero, pruefe_inhalt)
+from seiten.gemeinsam import RECHEN_HINWEIS
 from inhalte.teppichreinigung import INHALT
 
 LK = "teppichreinigung"
@@ -273,7 +274,7 @@ def render(ort):
         f'<section class="beispiel gewebe"><div class="huelle"><h2>{e(i["beispiel_titel"])}</h2>'
         f'<div class="bahn"><div><span>Fläche</span><b>{zahl(b["flaeche"])} m²</b></div><div><span>Arbeitszeit</span><b>ca. {fmt1(h)} Std.</b></div>'
         '<div><span>Trocknung</span><b>ca. 4–6 Std.</b></div><div><span>Begehbar</span><b>am selben Tag</b></div></div>'
-        f'<p class="text">{e(b["text"].replace("{std}", fmt1(h)))}</p>'
+        f'<p class="text">{e(b["text"].replace("{std}", fmt1(h)))} {e(RECHEN_HINWEIS)}</p>'
         '<ol class="ablauf">' + "".join(f"<li>{e(s)}</li>" for s in l["ablauf"]) + "</ol></div></section>",
         # Fragen
         f'<section class="hell"><div class="huelle fragen-raster"><h2>{e(i["fragen_titel"])}</h2><div class="fragen">{fragen_html(i["fragen"])}</div></div></section>',

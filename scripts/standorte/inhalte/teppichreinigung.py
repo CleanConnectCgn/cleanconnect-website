@@ -123,9 +123,7 @@ INHALT = {'koeln': {'titel': 'Teppichreinigung Köln: Flecken und Laufstraßen',
                                'Flecken gezielt. Fleckenkarte und Zeitschätzung.',
                        'h1': 'Teppichreinigung in Bergisch Gladbach<span>für Kanzleien in der Stadtmitte, Praxen in Bensberg und '
                              'Treppenteppiche in Wohnhäusern.</span>',
-                       'einstieg': 'Nur der Königsforst trennt unser Büro von Bergisch Gladbach. Wir reinigen '
-                                   'Teppichböden vor Ort mit Sprühextraktion. Die Zeitschätzung unter der Fleckenkarte zeigt, wie lange '
-                                   'Ihre Kanzlei oder Praxis dauert.',
+                       'einstieg': 'Wir reinigen Teppichböden vor Ort mit Sprühextraktion. Die Zeitschätzung unter der Fleckenkarte zeigt, wie lange Ihre Kanzlei oder Praxis dauert.',
                        'lokal_titel': 'Teppiche in Häusern mit mehreren Etagen',
                        'lokal': ['In der Stadtmitte und in Bensberg sitzen viele kleinere Büros, Kanzleien und Praxen, oft in umgebauten '
                                  'Wohnhäusern mit mehreren Etagen. Dort liegt Teppich nicht nur im Büro, sondern auch auf der Treppe und '
@@ -158,10 +156,7 @@ INHALT = {'koeln': {'titel': 'Teppichreinigung Köln: Flecken und Laufstraßen',
                        'fragen': [('Reinigen Sie auch Treppenteppiche in Wohnhäusern und Kanzleien?',
                                    'Ja, Treppenteppiche gehören zu unserem Umfang. Wir arbeiten abschnittsweise, damit Mitarbeiter und '
                                    'Besucher das Haus weiter nutzen können.'),
-                                  ('Wie weit ist es von Ihrem Büro nach Refrath und Bensberg?',
-                                   'Nur wenige Minuten. Unser Büro in Rath/Heumar liegt am Rand des Königsforsts, auf der anderen Seite '
-                                   'beginnt Refrath.'),
-                                  ('Können Sie während des Praxisbetriebs reinigen?',
+('Können Sie während des Praxisbetriebs reinigen?',
                                    'Das hängt vom Bereich ab. Meist reinigen wir Wartebereich und Flur vor oder nach den Sprechzeiten, '
                                    'damit der Boden bis zur nächsten Nutzung trocken ist.'),
                                   ('Wie oft sollte ich den Teppich im Eingangsbereich reinigen lassen?',
@@ -180,15 +175,12 @@ INHALT = {'koeln': {'titel': 'Teppichreinigung Köln: Flecken und Laufstraßen',
                                       'Gronau'],
                        'kontakt_titel': 'Teppichreinigung in Bergisch Gladbach anfragen'},
  'frechen': {'titel': 'Teppichreinigung Frechen: Büros und Läden',
-             'meta': 'Teppichreinigung in Frechen für Büros, Läden und Empfangsbereiche: Sprühextraktion vor Ort, Staub und Flecken '
-                     'gezielt entfernt. Zeitschätzung online.',
-             'h1': 'Teppichreinigung in Frechen<span>für Büros am Kölner Rand, Läden an der Hauptstraße und Eingangsbereiche mit viel '
-                   'Staub.</span>',
+             'meta': 'Teppichreinigung in Frechen für Büros, Läden und Empfangsbereiche: Sprühextraktion vor Ort, Flecken gezielt entfernt. Zeitschätzung online.',
+             'h1': 'Teppichreinigung in Frechen<span>für Büros am Kölner Rand, Läden an der Hauptstraße und Eingangsbereiche mit viel Laufverkehr.</span>',
              'einstieg': 'Im Westen grenzt Frechen an Köln-Lindenthal, die A4 bringt uns zu Ihnen. Wir reinigen Teppichböden vor '
                          'Ort mit Sprühextraktion. Wie viel Zeit Ihre Fläche in Frechen braucht, sehen Sie unter der Fleckenkarte.',
-             'lokal_titel': 'Staub am Rand des Reviers, Teppiche im Eingang',
-             'lokal': ['Frechen liegt am Rand des Rheinischen Braunkohlereviers. Staub aus der Umgebung setzt sich nicht nur an Fenstern '
-                       'fest, er wird auch an den Schuhen hereingetragen und bleibt im Teppichboden hängen.',
+             'lokal_titel': 'Eingangsbereiche, Büros und Läden',
+             'lokal': ['Teppichböden in Eingängen nehmen Schmutz von den Schuhen auf, der sich tief in den Fasern festsetzt.',
                        'In den Gewerbegebieten am Kölner Rand haben viele Firmen ihre Büros und Verwaltungen. Dort liegen Teppichböden in '
                        'Fluren und Besprechungsräumen, und der Eingang ist der Bereich, der zuerst grau wird.',
                        'An der Hauptstraße in Frechen-Mitte, der Einkaufsmeile der Stadt, sitzen viele inhabergeführte Läden. Ein Läufer '
@@ -214,10 +206,7 @@ INHALT = {'koeln': {'titel': 'Teppichreinigung Köln: Flecken und Laufstraßen',
              'fragen': [('Wie kommen Sie nach Frechen?',
                          'Frechen grenzt an Köln-Lindenthal, wir fahren über die A4. Auch Königsdorf, Bachem und Buschbell liegen in '
                          'unserem Einsatzgebiet.'),
-                        ('Lässt sich Staub aus dem Eingangsbereich entfernen?',
-                         'Ja, mit Absaugen und Sprühextraktion. Bei sehr trockenem Staub saugen wir zuerst gründlich, damit der Schmutz '
-                         'nicht in die Reinigungslösung gerät.'),
-                        ('Reinigen Sie auch Teppiche in kleinen Läden an der Hauptstraße?',
+('Reinigen Sie auch Teppiche in kleinen Läden an der Hauptstraße?',
                          'Ja, die Fläche muss nicht groß sein. Läufer und Teppichböden in Läden reinigen wir vor Ort, auf Wunsch vor '
                          'Ladenöffnung.'),
                         ('Wie lange dauert es, bis man wieder darauf gehen kann?',
@@ -229,17 +218,11 @@ INHALT = {'koeln': {'titel': 'Teppichreinigung Köln: Flecken und Laufstraßen',
              'stadtteile': ['Frechen-Mitte', 'Königsdorf', 'Bachem', 'Buschbell', 'Habbelrath', 'Grefrath', 'Hücheln', 'Benzelrath'],
              'kontakt_titel': 'Teppichreinigung in Frechen anfragen'},
  'huerth': {'titel': 'Teppichreinigung Hürth: Büros und Empfang',
-            'meta': 'Teppichreinigung in Hürth für Büros, Medienstandorte und Läden: Sprühextraktion vor Ort, Flecken gezielt behandelt. '
-                    'Fleckenkarte und Zeitschätzung.',
-            'h1': 'Teppichreinigung in Hürth<span>für Büros rund um den Hürth Park, Medienstandorte in Kalscheuren und Läden in '
-                  'Hermülheim.</span>',
-            'einstieg': 'Hürth grenzt im Südwesten an Köln, über Kölner Ring und A4 sind wir von Rath/Heumar aus gut dort. Wir reinigen '
-                        'Teppichböden vor Ort mit Sprühextraktion. Ob Studio oder Büro in Hürth, die Zeitschätzung unter der Fleckenkarte '
-                        'gibt eine erste Orientierung.',
+            'meta': 'Teppichreinigung in Hürth für Büros und Läden: Sprühextraktion vor Ort, Flecken gezielt behandelt. Fleckenkarte und Zeitschätzung online.',
+            'h1': 'Teppichreinigung in Hürth<span>für Büros rund um den Hürth Park, Empfangsbereiche und Läden in Hermülheim.</span>',
+            'einstieg': 'Hürth grenzt im Südwesten an Köln, über Kölner Ring und A4 sind wir von Rath/Heumar aus gut dort. Wir reinigen Teppichböden vor Ort mit Sprühextraktion.',
             'lokal_titel': 'Teppichböden in Hürther Büros und Empfangsbereichen',
-            'lokal': ['Hürth ist eine der Medienstädte der Region. In Kalscheuren werden Fernsehsendungen produziert, und rund um den '
-                      'Hürth Park sitzen Dienstleister und Verwaltungen. Wo viele Menschen ein- und ausgehen, zeigen Teppichböden die '
-                      'Laufwege schnell.',
+            'lokal': ['Rund um den Hürth Park sitzen Dienstleister und Verwaltungen. Wo viele Menschen ein- und ausgehen, zeigen Teppichböden die Laufwege schnell.',
                       'Empfang, Gästebereich und Besprechungsraum sind in solchen Häusern der Teil, den Besucher zuerst sehen. Dort fällt '
                       'ein fleckiger Teppich eher auf als im hinteren Büro, und dort setzen wir bei Bedarf einen kürzeren Rhythmus an.',
                       'Efferen und Kalscheuren liegen direkt an der Stadtgrenze zu Köln, Hermülheim und Fischenich sind ebenfalls schnell '
@@ -248,10 +231,7 @@ INHALT = {'koeln': {'titel': 'Teppichreinigung Köln: Flecken und Laufstraßen',
             'ortsmodul': {'titel': 'Teppichbestand in Hürth',
                           'zeilen': [('Büros und Verwaltungen',
                                       'Der Umkreis des Hürth Park mit Dienstleistern, deren Empfang und Flur Teppichboden haben.'),
-                                     ('Medien und Gästebereiche',
-                                      'Standorte wie Kalscheuren, an denen Gäste in Foyers, Fluren und Besprechungsräumen empfangen '
-                                      'werden.'),
-                                     ('Läden und Praxen',
+('Läden und Praxen',
                                       'Kleinere Flächen in Hermülheim und Efferen, bei denen Eingang und Wartebereich den Eindruck '
                                       'prägen.')]},
             'beispiel_titel': 'Beispiel eines Bürostandorts in Hürth',
@@ -357,8 +337,7 @@ INHALT = {'koeln': {'titel': 'Teppichreinigung Köln: Flecken und Laufstraßen',
             'lokal': ['Neben dem Rathausumfeld gibt es in Brühl viele Kanzleien, Praxen und Verwaltungsstandorte, darunter '
                       'Bildungseinrichtungen des Bundes. In diesen Häusern liegt Teppich meist auf Fluren und in Seminar- oder '
                       'Besprechungsräumen.',
-                      'Rund um den Markt und in der Uhlstraße sind viele Besucher unterwegs, darunter Touristen mit Ziel Schloss. Wer dort Gäste empfängt, hat Eingang und Empfang oft im Blick der Straße. Ein gepflegter Teppich fällt in '
-                      'dieser Lage positiv auf.',
+                      'Wer dort Gäste empfängt, hat Eingang und Empfang oft im Blick der Straße. Ein gepflegter Teppich fällt in dieser Lage positiv auf.',
                       'Brühl liegt am Rand der Ville, viele Grundstücke grenzen an Parks. Laub und feuchter Boden gelangen im Herbst an '
                       'den Schuhen ins Haus. Danach lohnt sich eine Reinigung der Eingangsbereiche.'],
             'ortsmodul': {'titel': 'Teppichbestand in Brühl',
@@ -416,9 +395,7 @@ INHALT = {'koeln': {'titel': 'Teppichreinigung Köln: Flecken und Laufstraßen',
                                          'Büros im Umfeld der Industrie, mit Teppich auf Fluren und in Besprechungsräumen.'),
                                         ('Praxen im Zentrum',
                                          'Kleine Wartebereiche und Behandlungsflure, bei denen Eingang und Empfang zuerst Spuren zeigen.'),
-                                        ('Wohnanlagen',
-                                         'In Keldenich, Berzdorf und Wesseling-Mitte betreuen Verwaltungen Häuser aus den 60er- und '
-                                         '70er-Jahren, in denen teils Teppich im Flur liegt.')]},
+]},
                'beispiel_titel': 'Beispiel eines Büros in Wesseling',
                'beispiel': {'flaeche': 100,
                             'flecken': 'wenige',
@@ -446,8 +423,7 @@ INHALT = {'koeln': {'titel': 'Teppichreinigung Köln: Flecken und Laufstraßen',
                'stadtteile': ['Wesseling-Mitte', 'Berzdorf', 'Keldenich', 'Urfeld'],
                'kontakt_titel': 'Teppichreinigung in Wesseling anfragen'},
  'bergheim': {'titel': 'Teppichreinigung Bergheim: Verwaltung und Praxen',
-              'meta': 'Teppichreinigung in Bergheim für Verwaltungen, Praxen und Büros: Sprühextraktion vor Ort, Staub und Flecken gezielt '
-                      'entfernt. Fleckenkarte und Zeitschätzung.',
+              'meta': 'Teppichreinigung in Bergheim für Verwaltungen, Praxen und Büros: Sprühextraktion vor Ort, Flecken gezielt entfernt. Fleckenkarte und Zeitschätzung.',
               'h1': 'Teppichreinigung in Bergheim<span>für Verwaltungsstandorte der Kreisstadt, Praxen und Büros in '
                     'Quadrath-Ichendorf.</span>',
               'einstieg': 'Westlich von Köln liegt Bergheim an der Erft, unsere Teams fahren dafür über die A61 und die A4. Wir reinigen '
@@ -457,9 +433,7 @@ INHALT = {'koeln': {'titel': 'Teppichreinigung Köln: Flecken und Laufstraßen',
               'lokal': ['Als Kreisstadt hat Bergheim viele Verwaltungsstandorte, dazu Praxen, Kanzleien und Büros im Zentrum und in '
                         'Quadrath-Ichendorf. Dort laufen täglich viele Besucher über Flure und durch Wartebereiche, und Teppichboden zeigt '
                         'das nach einiger Zeit.',
-                        'Die Stadt an der Erft liegt mitten im Rheinischen Revier. Staub aus dem Revier lässt sich auf Fenstern, Fassaden '
-                        'und Solarmodulen sehen, und er gelangt auch an Schuhen in die Eingänge. Ein Teppich, der nur gesaugt wird, hält '
-                        'ihn in den Fasern fest.',
+                        'Teppichboden, der nur gesaugt wird, hält Schmutz von den Schuhen in den Fasern fest. Die Sprühextraktion löst ihn heraus.',
                         'Für regelmäßige Aufgaben legen wir feste Tage fest. So wissen Hausmeister und Verwaltung, wann der Teppich nass '
                         'ist, und können Besucher rechtzeitig umleiten.'],
               'ortsmodul': {'titel': 'Teppichbestand in Bergheim',
@@ -484,10 +458,7 @@ INHALT = {'koeln': {'titel': 'Teppichreinigung Köln: Flecken und Laufstraßen',
                           'Für regelmäßige Aufträge legen wir feste Tage fest. Einmalige Reinigungen planen wir nach Ihrem Wunschtermin.'),
                          ('Wie kommen Sie von Köln nach Bergheim?',
                           'Über die A61 und die A4. Die Anfahrt planen wir beim Terminieren gleich mit ein.'),
-                         ('Hilft die Reinigung gegen den Staub aus dem Revier?',
-                          'Sie holt ihn aus den Fasern, sofern er dort festsitzt. Gegen neuen Staub hilft eine Schmutzfangmatte am '
-                          'Eingang.'),
-                         ('Reinigen Sie auch Teppichböden in Praxen mit Publikumsverkehr?',
+('Reinigen Sie auch Teppichböden in Praxen mit Publikumsverkehr?',
                           'Ja, am liebsten außerhalb der Sprechzeiten. Wo das nicht geht, reinigen wir in Abschnitten und sperren nur den '
                           'jeweiligen Bereich.'),
                          ('Bleibt bei Kaffeeflecken ein Rand zurück?',
@@ -562,61 +533,4 @@ INHALT = {'koeln': {'titel': 'Teppichreinigung Köln: Flecken und Laufstraßen',
                               'Eschmar',
                               'Kriegsdorf'],
                'kontakt_titel': 'Teppichreinigung in Troisdorf anfragen'},
- 'wuppertal': {'titel': 'Teppichreinigung Wuppertal: Büros und Treppen',
-               'meta': 'Teppichreinigung in Wuppertal für Büros in Elberfeld und Barmen: Sprühextraktion vor Ort, Flecken gezielt '
-                       'behandelt. Fleckenkarte und Zeitschätzung.',
-               'h1': 'Teppichreinigung in Wuppertal<span>für Büros in den Geschäftshäusern von Elberfeld und Barmen und für Treppen und '
-                     'Flure im Altbau.</span>',
-               'einstieg': 'Wuppertal erreichen wir aus Köln über die A1. Wir reinigen Teppichböden vor Ort mit Sprühextraktion und '
-                           'bündeln Termine, damit die Anfahrt nicht ins Gewicht fällt. Mit der Zeitschätzung unter der Fleckenkarte '
-                           'planen Sie Ihre Etagen in Wuppertal vorab.',
-               'lokal_titel': 'Teppichböden in den Häusern der Talachse',
-               'lokal': ['In Elberfeld und Barmen liegen die meisten Büros, häufig in historischen Geschäftshäusern entlang der Talachse '
-                         'und auf mehrere Etagen verteilt. Teppich liegt in Fluren, auf Treppenabsätzen und in Besprechungsräumen.',
-                         'Viele der alten Häuser werden Stück für Stück saniert, vom Dachausbau bis zur Kernsanierung. Nach solchen '
-                         'Arbeiten setzt sich Staub tief in neue Teppichböden. Eine Sprühextraktion nach dem Umbau holt ihn aus den '
-                         'Fasern, bevor er sich festtritt.',
-                         'Wuppertal liegt etwas weiter von Köln entfernt, deshalb planen wir hier vor allem regelmäßige und gebündelte '
-                         'Einsätze. Haben Sie mehrere Etagen oder mehrere Büros, lohnt sich ein gemeinsamer Termin. Die Wege dazwischen '
-                         'sind kurz.'],
-               'ortsmodul': {'titel': 'Teppichbestand in Wuppertal',
-                             'zeilen': [('Geschäftshäuser in Elberfeld und Barmen',
-                                         'Büros über mehrere Etagen, mit Teppich in Fluren, auf Absätzen und in Besprechungsräumen.'),
-                                        ('Sanierte Altbauten',
-                                         'Nach Dachausbau oder Kernsanierung liegt Bauschmutz im neuen Belag. Eine Nachreinigung ist vor '
-                                         'dem Einzug sinnvoll.'),
-                                        ('Gästebereiche und Praxen',
-                                         'Wartebereiche und Empfänge in Stadtteilen wie Vohwinkel, Ronsdorf oder Cronenberg.')]},
-               'beispiel_titel': 'Beispiel einer Bürogruppe in Wuppertal',
-               'beispiel': {'flaeche': 160,
-                            'flecken': 'viele',
-                            'fleck': 'wasserraender',
-                            'fleck_hinweis': 'Wasserränder entstehen, wo ein Fleck beim Trocknen Schmutz nach außen zieht. Die Karte für '
-                                             'Wuppertal beginnt damit.',
-                            'text': 'Ein Geschäftshaus in Elberfeld hat auf drei Etagen zusammen 160 m² Teppichboden, mit Laufstraßen und '
-                                    'einigen Flecken. Dafür rechnen wir mit etwa {std} Stunden Arbeitszeit. Weil mehrere Etagen '
-                                    'zusammenhängen, ist es ein Termin, nicht drei.'},
-               'fragen_titel': 'Fragen zur Teppichreinigung in Wuppertal',
-               'fragen': [('Lohnt sich die Anfahrt nach Wuppertal für eine kleine Fläche?',
-                           'Besonders bei einzelnen kleinen Flächen bündeln wir Termine, damit die Fahrt nicht den Aufwand bestimmt. Ein '
-                           'Anruf klärt, ob ein Sammeltermin in Ihrer Nähe möglich ist.'),
-                          ('Reinigen Sie auch Teppich auf Treppen und Absätzen in Altbauten?',
-                           'Ja, Treppenteppiche gehören zu unserem Umfang. Wir arbeiten abschnittsweise, damit das Haus begehbar bleibt.'),
-                          ('Kommen Sie nach Barmen, Vohwinkel und Ronsdorf?',
-                           'Ja, in alle Wuppertaler Stadtteile. Die Fahrt über die A1 planen wir beim Termin gleich mit.'),
-                          ('Kann ein Wasserrand wieder verschwinden?',
-                           'Oft ja, wenn man den gesamten Bereich bis zur Kante gleichmäßig durchreinigt. Nach einem Wasserschaden sollte '
-                           'der Untergrund aber vorher trocken sein.'),
-                          ('Reinigen Sie nach einer Sanierung?',
-                           'Ja, Teppichböden nach Umbau und Sanierung reinigen wir mit Sprühextraktion. Für Bauschmutz auf Böden und '
-                           'Flächen allgemein bieten wir auch eine Bauendreinigung an.')],
-               'stadtteile': ['Elberfeld',
-                              'Barmen',
-                              'Vohwinkel',
-                              'Oberbarmen',
-                              'Ronsdorf',
-                              'Cronenberg',
-                              'Langerfeld',
-                              'Heckinghausen',
-                              'Uellendahl'],
-               'kontakt_titel': 'Teppichreinigung in Wuppertal anfragen'}}
+ }

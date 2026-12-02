@@ -9,7 +9,7 @@ vom 04.11.2026). Nur Fakten, die auch auf der Website oder in unseren Angeboten
 stehen. Neue Fragen hier eintragen und build.py laufen lassen.
 """
 
-STAND = ("2026-11-04", "November 2026")
+STAND = ("2026-12-02", "Dezember 2026")
 
 # (Gruppe, [(Frage, Antwort, (Link, Linktext) oder None, Quelle)])
 import bewertungen as BEW  # noqa: E402
@@ -17,23 +17,25 @@ FRAGEN = [
     ("Kosten und Preise", [
         ("Was kostet eine Reinigungsfirma pro Stunde in Köln?",
          "Bei uns kostet die Unterhalts- und Büroreinigung 32 € netto pro Stunde, die Grundreinigung 38 € und die "
-         "Glasreinigung 45 €. Die Anfahrt ist immer inklusive. Für Einsätze nachts sowie an Sonn- und Feiertagen gibt es "
-         "einen Zuschlag, der vorher im Angebot steht.",
+         "Glasreinigung 45 €. Die Anfahrt ist immer inklusive. Einen Zuschlag gibt es nur nachts sowie an Sonn- und "
+         "Feiertagen, samstags und abends rechnen wir ohne Zuschlag. Die Höhe nennen wir im Angebot.",
          ("preise.html", "Alle Preise"), "suche"),
         ("Was kostet Unterhaltsreinigung im Monat?",
          "Bei einer Reinigung pro Woche lag die Hälfte unserer Angebote zwischen 303 und 694 € netto im Monat, der Median "
          "bei 404 €. Bei zwei Terminen pro Woche lag der Median bei 971 €. Unter 300 € netto im Monat je Objekt nehmen wir "
-         "keine Unterhaltsreinigung an, weil Verwaltung, Material und Anfahrt sonst nicht gedeckt sind.",
+         "keine Unterhaltsreinigung an, weil Verwaltung und Material sonst nicht gedeckt sind.",
          ("preisspiegel.html", "Preisspiegel aus 113 Angeboten"), "mail"),
         ("Was kostet Treppenhausreinigung?",
-         "Für ein Treppenhaus berechnen wir eine feste Monatspauschale von 120 bis 300 € netto. Ein Treppenhaus mit vier "
-         "Etagen, wöchentlich gereinigt, liegt bei rund 195 € netto im Monat. Wo Ihr Haus in der Spanne liegt, hängt "
+         "Für ein Treppenhaus berechnen wir eine feste Monatspauschale von 150 bis 300 € netto. Ein Treppenhaus mit vier "
+         "Etagen, wöchentlich gereinigt, liegt bei rund 180–220 € netto im Monat. Wo Ihr Haus in der Spanne liegt, hängt "
          "von Etagen, Parteien und Rhythmus ab.",
          ("treppenhausreinigung-koeln.html", "Treppenhausreinigung in Köln"), "suche"),
         ("Was kostet Gebäudereinigung pro Quadratmeter?",
          "Wir rechnen nicht pro Quadratmeter, sondern nach Zeit. Unser Rechner geht bei Büros von rund 120 m² pro Stunde aus, "
-         "bei Praxen von rund 100 m², dazu kommt eine halbe Stunde je Einsatz für Anfahrt und Vorbereitung. Ein Büro mit "
-         "200 m² braucht also etwa 2,25 Stunden pro Einsatz, das sind 72 € netto.",
+         "bei Praxen von rund 100 m², dazu kommt eine halbe Stunde je Einsatz für Vorbereitung und Wege im Objekt. Bei "
+         "hoher Beanspruchung rechnen wir mit 30 %, bei sehr hoher mit 60 % mehr Zeit. Ein Büro mit 200 m² braucht also "
+         "etwa 2,25 Stunden pro Einsatz, das sind rund 72 € netto. Ab 600 m² erstellen wir ein individuelles Angebot "
+         "nach Besichtigung.",
          ("rechner.html", "Zum Rechner"), "suche"),
         ("Sind Reinigungsmittel und Anfahrt im Preis enthalten?",
          "Ja. Reinigungsmittel, Wasseraufbereitung und die Anfahrt sind im Preis enthalten. Verbrauchsmaterial wie "
@@ -57,18 +59,18 @@ FRAGEN = [
     ]),
     ("Angebot und Start", [
         ("Wie schnell bekomme ich ein Angebot?",
-         "Innerhalb von 24 Stunden nach Ihrer Anfrage melden wir uns. Für größere Objekte vereinbaren wir eine kostenlose "
+         "Innerhalb von 24 Stunden an Werktagen nach Ihrer Anfrage melden wir uns. Für größere Objekte vereinbaren wir eine kostenlose "
          "Besichtigung und schreiben danach ein Leistungsverzeichnis, in dem jede Leistung mit Rhythmus steht.",
          ("./#kontakt", "Angebot anfragen"), "mail"),
         ("Kann man die Reinigung erst einmal ausprobieren?",
-         "Ja, mit einer einmaligen Erstreinigung zum regulären Stundensatz von 32 € netto, Anfahrt inklusive und ohne "
+         "Ja, mit einer einmaligen Erstreinigung zum regulären Stundensatz von 32 € netto, Anfahrt inklusive, ohne Mindestauftrag und ohne "
          "Vertrag. Danach wissen beide Seiten, wie viel Zeit Ihr Objekt wirklich braucht, und das Angebot wird genauer.",
          None, "mail"),
         ("Wie lange gilt ein Angebot?",
          "Das Datum steht im Angebot, meist sind es vier bis sechs Wochen.",
          None, "mail"),
         ("Gibt es eine Mindestlaufzeit?",
-         "Nicht zwingend. Üblich ist eine Kündigungsfrist von drei Monaten zum Monatsende. Auf Wunsch geht es auch ohne "
+         "Nicht zwingend. Üblich sind drei Monate Kündigungsfrist zum Monatsende. Auf Wunsch geht es auch ohne "
          "Mindestlaufzeit oder mit längerer Laufzeit, das wirkt sich leicht auf den Preis aus.",
          None, "mail"),
         ("Kann man mit 14-täglich anfangen und später erhöhen?",
@@ -77,7 +79,7 @@ FRAGEN = [
          None, "mail"),
         ("Geht auch eine einmalige Reinigung ohne Vertrag?",
          "Ja, Glasreinigung, Grundreinigung und Bauendreinigung buchen Sie auch einmalig ohne Reinigungsvertrag. Der "
-         "Mindestauftrag für einmalige Reinigungen liegt bei 150 € netto.",
+         "Mindestauftrag für einmalige Reinigungen liegt bei 150 € netto (gilt nicht für die Erstreinigung).",
          None, "mail"),
     ]),
     ("Ablauf im Alltag", [
@@ -100,13 +102,14 @@ FRAGEN = [
         ("Was ist der Unterschied zwischen Unterhaltsreinigung und Grundreinigung?",
          "Die Unterhaltsreinigung hält den Alltag sauber und läuft regelmäßig. Die Grundreinigung ist eine gründliche "
          "Tiefenreinigung, bei der Böden maschinell gereinigt und Ablagerungen entfernt werden, etwa vor einer Eröffnung, "
-         "bei einem Mieterwechsel oder einmal im Quartal.",
+         "bei einem Mieterwechsel oder regelmäßig, je nach Objekt einmal im Jahr bis vierteljährlich.",
          ("blog/grundreinigung-wann-faellig.html", "Wann eine Grundreinigung fällig ist"), "suche"),
     ]),
     ("Leistungen", [
         ("Bieten Sie auch Hausmeisterservice an?",
          "Ja. Wir übernehmen Kontrollgänge, stellen die Mülltonnen zur Abholung raus und wieder zurück, tauschen "
-         "Leuchtmittel und erledigen kleine Reparaturen, für 45 € netto pro Stunde. Grünpflege bieten wir nicht an.",
+         "Leuchtmittel und erledigen kleine Reparaturen, für 45 € netto pro Stunde. Grünpflege bieten wir nicht an. Sperrmüll-Entsorgung "
+         "gehört nicht dazu, Entrümpelung bieten wir separat an.",
          ("hausmeisterservice-koeln.html", "Hausmeisterservice in Köln"), "mail"),
         ("Machen Sie auch reine Fenster- und Glasreinigung?",
          "Ja, auch ohne Reinigungsvertrag. Wir reinigen Fenster, Rahmen, Schaufenster und Glasfronten zu 45 € netto pro "
@@ -125,9 +128,10 @@ FRAGEN = [
          "In Mehrfamilienhäusern sind wöchentlich oder alle 14 Tage üblich. Wöchentlich lohnt sich bei vielen Parteien, "
          "Kindern, Haustieren oder Gewerbe im Haus, in kleinen, ruhigen Häusern reichen oft 14 Tage.",
          ("blog/treppenhausreinigung-wie-oft.html", "Wie oft das Treppenhaus reinigen?"), "suche"),
-        ("Bieten Sie auch Hausmeisterdienst und Grünpflege an?",
-         "Ja, zusätzlich zur Reinigung übernehmen wir Kontrollgänge, Reparaturen und den Winterdienst sowie Garten- und "
-         "Grünpflege mit Mähen, Heckenschnitt und Beetpflege.",
+        ("Übernehmen Sie auch Mähen, Heckenschnitt oder Beetpflege?",
+         "Nein, Grünpflege bieten wir nicht an. Zusätzlich zur Reinigung übernehmen wir Kontrollgänge, kleine Reparaturen "
+         "und den Winterdienst. Sperrmüll-Entsorgung gehört nicht zum Hausmeisterservice, Entrümpelung bieten wir "
+         "separat an.",
          ("broschuere.html", "Unsere Broschüre"), "mail"),
     ]),
     ("Hausverwaltung und Winterdienst", [
@@ -147,11 +151,11 @@ FRAGEN = [
     ]),
     ("Team und Vertrauen", [
         ("Arbeiten Sie mit Subunternehmern?",
-         "Nein. Alle Mitarbeitenden sind bei uns fest und sozialversicherungspflichtig angestellt und haftpflichtversichert. "
-         "Auch das Unternehmen selbst ist haftpflichtversichert.",
+         "Nein. Alle Mitarbeitenden sind bei uns angestellt, keine Selbstständigen. Wir sind betriebshaftpflichtversichert.",
          None, "mail"),
-        ("Sind alle Mitarbeitenden deutschsprachig?",
-         "Ja. Absprachen vor Ort, Schlüsselübergaben und Rückmeldungen laufen deshalb ohne Missverständnisse.",
+        ("Laufen die Absprachen auf Deutsch?",
+         "Ja. Absprachen vor Ort, Schlüsselübergaben und Rückmeldungen laufen auf Deutsch, und Sie haben einen festen "
+         "Ansprechpartner.",
          None, "mail"),
         ("Wer steht hinter Clean Connect?",
          "Clean Connect wurde 2024 von Fynn Laubkermeier in Köln gegründet, er führt das Unternehmen bis heute. Ein fester "
@@ -161,7 +165,7 @@ FRAGEN = [
          BEW.SATZ,
          (BEW.PROFIL, "Bewertungen bei Google"), "ki"),
         ("Woran erkenne ich eine gute Reinigungsfirma?",
-         "Fragen Sie nach einem festen Ansprechpartner, festem Personal und fest angestellten Mitarbeitenden ohne "
+         "Fragen Sie nach einem festen Ansprechpartner, festem Personal und angestellten Mitarbeitenden ohne "
          "Subunternehmer. Ein gutes Angebot hat ein Leistungsverzeichnis, und eine Probereinigung zeigt die Qualität, "
          "bevor Sie sich binden.",
          ("blog/reinigungsfirma-finden.html", "Reinigungsfirma finden: die richtigen Fragen"), "ki"),
@@ -172,9 +176,8 @@ FRAGEN = [
          "die Berliner Straße 957 in Köln.",
          ("impressum.html", "Impressum"), "mail"),
         ("In welchen Städten reinigen Sie?",
-         "In ganz Köln und im Umland, unter anderem in Leverkusen, Bergisch Gladbach, Pulheim, Frechen, Hürth, Brühl, "
-         "Wesseling, Troisdorf und Bergheim. Größere Objekte übernehmen wir auf Anfrage auch weiter weg, etwa in Wuppertal, "
-         "Bonn und Aachen. Deutschlandweit arbeiten wir nicht.",
+         "In ganz Köln und im Umland: Leverkusen, Bergisch Gladbach, Troisdorf, Wesseling, Brühl, Hürth, Frechen, "
+         "Pulheim und Bergheim. Größere Objekte darüber hinaus übernehmen wir auf Anfrage. Deutschlandweit arbeiten wir nicht.",
          ("standorte.html", "Alle Leistungen und Städte"), "mail"),
     ]),
 ]

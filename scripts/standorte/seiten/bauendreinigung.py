@@ -9,6 +9,7 @@ import math
 
 from seiten.gemeinsam import (ORTE, LEISTUNGEN, ORT_REIHENFOLGE, e, zahl, kopf, nav, fragen_html, kontakt, karte,
                               nachbar_links, weitere_leistungen, vorher_nachher, fuss, km_buero, pruefe_inhalt)
+from seiten.gemeinsam import RECHEN_HINWEIS
 from inhalte.bauendreinigung import INHALT
 
 LK = "bauendreinigung"
@@ -208,7 +209,7 @@ def render(ort):
         '<aside class="tafel" aria-label="Eckdaten"><h2>Baustellentafel</h2><dl>'
         '<div><dt>Preis</dt><dd>nach Besichtigung oder Fotos</dd></div>'
         '<div><dt>Besichtigung</dt><dd>kostenlos</dd></div>'
-        '<div><dt>Rückmeldung</dt><dd>innerhalb von 24 Stunden</dd></div>'
+        '<div><dt>Rückmeldung</dt><dd>innerhalb von 24 Stunden an Werktagen</dd></div>'
         f'<div><dt>Weg zu Ihnen</dt><dd>{e(weg)}</dd></div></dl></aside></div></section>',
         # Baulagen
         f'<section class="lage"><div class="huelle"><h2>{e(i["lokal_titel"])}</h2>'
@@ -230,7 +231,7 @@ def render(ort):
         f'<a href="../?quelle=bauend-{ort}#kontakt">Angebot anfragen</a></div></div></div></section>',
         # Rechenbeispiel Aufwand
         f'<section class="beispiel"><div class="huelle"><div><span class="l">Beispiel zur Planung</span><b>{zahl(von)}–{zahl(bis)} Std.</b></div>'
-        f'<p>{e(b["text"])} Bei {zahl(b["flaeche"])} m² ({e(dict(ZUSTAND)[str(b["zustand"])])}) sind es rund {zahl(h, 1)} Stunden, {e(team)}.</p></div></section>',
+        f'<p>{e(b["text"])} Bei {zahl(b["flaeche"])} m² ({e(dict(ZUSTAND)[str(b["zustand"])])}) sind es rund {zahl(h, 1)} Stunden, {e(team)}. {e(RECHEN_HINWEIS)}</p></div></section>',
         # Einsätze
         f'<section class="einsaetze"><div class="huelle"><h2>Aus unseren Einsätzen</h2><div class="vn-reihe">{vn_html}</div></div></section>',
         # Fragen

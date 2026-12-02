@@ -129,9 +129,7 @@ INHALT = {'koeln': {'titel': 'Polsterreinigung Köln: Stühle und Sofas vor Ort'
                                'Ort gereinigt. Stückliste und Zeitschätzung.',
                        'h1': 'Polsterreinigung in Bergisch Gladbach<span>für Wartezimmer in Bensberg, Kanzleien in der Stadtmitte und '
                              'Cafés in der Fußgängerzone.</span>',
-                       'einstieg': 'Unser Büro am Rand des Königsforsts liegt direkt neben der Stadtgrenze. Wir reinigen Polstermöbel vor '
-                                   'Ort, ohne Abholung. Ob Wartezimmer in Bensberg oder Kanzlei in der Stadtmitte, die Stückliste unten '
-                                   'zeigt Ihnen schnell, wie lange wir für Ihre Stücke brauchen.',
+                       'einstieg': 'Wir reinigen Polstermöbel vor Ort, ohne Abholung. Ob Wartezimmer in Bensberg oder Kanzlei in der Stadtmitte, die Stückliste unten zeigt Ihnen schnell, wie lange wir für Ihre Stücke brauchen.',
                        'lokal_titel': 'Polster in kleinen Büros und Praxen',
                        'lokal': ['Kleine Kanzleien und Praxen in Stadtmitte und Bensberg haben selten große Etagen. Meist stehen in '
                                  'mehreren Räumen eines umgebauten Wohnhauses wenige Stühle und eine Sitzgruppe.',
@@ -197,8 +195,7 @@ INHALT = {'koeln': {'titel': 'Polsterreinigung Köln: Stühle und Sofas vor Ort'
              'lokal_titel': 'Polster in Büros und Läden am Kölner Rand',
              'lokal': ['Aus dem früheren Industriestandort ist ein Dienstleistungsort geworden. In den Gewerbegebieten am Kölner Rand '
                        'haben Firmen ihre Büros und Verwaltungen, mit Bürostühlen und Besprechungsmöbeln in größerer Zahl.',
-                       'Am Rand des Rheinischen Braunkohlereviers gelangt Staub auch auf Sitzmöbel, besonders nahe dem Eingang, und der '
-                       'Staubsauger holt ihn nicht aus dem Gewebe.',
+                       'Am Eingang gelangt Straßenschmutz auch auf Sitzmöbel, und der Staubsauger holt ihn nicht immer aus dem Gewebe.',
                        'An der Hauptstraße in Frechen-Mitte liegen viele inhabergeführte Läden. Wer dort eine Sitzecke für Kunden bietet, '
                        'sollte die Polster im Blick haben. Gerade Beratungsmöbel brauchen ab und zu eine Auffrischung.',
                        'Frechen grenzt an Köln-Lindenthal. Auch kleine Termine passen deshalb gut in unsere Touren. Über die A4 sind wir '
@@ -225,10 +222,7 @@ INHALT = {'koeln': {'titel': 'Polsterreinigung Köln: Stühle und Sofas vor Ort'
                                   'Arbeitszeit, gerechnet mit 12 Minuten je Stuhl und 45 Minuten je Sofa.'},
              'fragen_titel': 'Fragen zur Polsterreinigung in Frechen',
              'fragen': [('Kommen Sie nach Königsdorf und Bachem?', 'Ja, in alle Frechener Ortsteile. Wir fahren über die A4 von Köln aus.'),
-                        ('Hilft die Reinigung gegen Staub aus dem Revier?',
-                         'Sie holt den Schmutz aus den Fasern, den der Staubsauger nicht erreicht. Gegen neuen Staub hilft regelmäßiges '
-                         'Absaugen.'),
-                        ('Wann sollte ich Bürostühle reinigen lassen?',
+('Wann sollte ich Bürostühle reinigen lassen?',
                          'Wenn die Sitzflächen Flecken, Glanzstellen oder einen Geruch zeigen. Wie oft das nötig ist, richtet sich nach '
                          'Nutzung und Material.'),
                         ('Riecht es nach der Reinigung nach Chemie?',
@@ -238,16 +232,14 @@ INHALT = {'koeln': {'titel': 'Polsterreinigung Köln: Stühle und Sofas vor Ort'
              'stadtteile': ['Frechen-Mitte', 'Königsdorf', 'Bachem', 'Buschbell', 'Habbelrath', 'Grefrath', 'Hücheln', 'Benzelrath'],
              'kontakt_titel': 'Polsterreinigung in Frechen anfragen'},
  'huerth': {'titel': 'Polsterreinigung Hürth: Büros und Sitzmöbel',
-            'meta': 'Polsterreinigung in Hürth für Büros, Medienstandorte und Gastronomie: Stühle, Sofas und Bänke vor Ort gereinigt. '
-                    'Stückliste ausfüllen und Zeit schätzen.',
-            'h1': 'Polsterreinigung in Hürth<span>für Bürostühle am Hürth Park, Sofas an Medienstandorten und Bänke in Gaststätten.</span>',
+            'meta': 'Polsterreinigung in Hürth für Büros und Gastronomie: Stühle, Sofas und Bänke vor Ort gereinigt. Stückliste ausfüllen und Zeit schätzen.',
+            'h1': 'Polsterreinigung in Hürth<span>für Bürostühle am Hürth Park, Sofas im Empfang und Bänke in Gaststätten.</span>',
             'einstieg': 'Über Kölner Ring und A4 sind wir in Hürth schnell vor Ort. Wir reinigen Polstermöbel vor Ort, ohne Abholung. Ob '
                         'Empfang in Kalscheuren oder Büro in Hermülheim, die Stückliste unten rechnet Ihnen die Arbeitszeit für Ihre Möbel '
                         'aus.',
-            'lokal_titel': 'Sitzmöbel an Medienstandorten und im Büro',
-            'lokal': ['Rund um den Hürth Park sitzen Dienstleister und Verwaltungen, und in Kalscheuren entstehen Fernsehproduktionen. '
-                      'Sofas im Empfang und Sitzgruppen für Gäste gehören dort zum ersten Eindruck.',
-                      'Zum Hürth Park, einem der großen Einkaufszentren der Region, kommen kleinere Läden in Hermülheim und Efferen. Wo Kunden verweilen, wird auch gesessen, und Polster sammeln Gebrauchsspuren schneller als Böden.',
+            'lokal_titel': 'Sitzmöbel im Empfang und im Büro',
+            'lokal': ['In Büros und Verwaltungen gehören Sofas im Empfang und Sitzgruppen für Gäste zum ersten Eindruck.',
+                      'Zum Hürth Park, einem großen Einkaufszentrum, kommen kleinere Läden in Hermülheim und Efferen. Wo Kunden verweilen, wird auch gesessen, und Polster sammeln Gebrauchsspuren schneller als Böden.',
                       'Efferen und Kalscheuren liegen direkt an der Stadtgrenze zu Köln, die übrigen Ortsteile sind über Ring und A4 '
                       'schnell zu erreichen. Das macht auch kleine Aufträge möglich.',
                       'Die Nähe zu Köln sorgt dafür, dass in Hürth laufend neue Wohnungen und Gewerbeflächen entstehen. Wer neue Räume mit '
@@ -263,7 +255,7 @@ INHALT = {'koeln': {'titel': 'Polsterreinigung Köln: Stühle und Sofas vor Ort'
                                       'Cafés und Gaststätten rund um die Einkaufsstandorte, mit Bänken und Polsterstühlen im Gastraum.'),
                                      ('Büros',
                                       'Dienstleister und Verwaltungen im Umfeld des Hürth Park mit Bürostühlen und Besprechungsmöbeln.')]},
-            'beispiel_titel': 'Beispiel eines Medienbüros in Hürth',
+            'beispiel_titel': 'Beispiel eines Büros in Hürth',
             'beispiel': {'buero': 18,
                          'warte': 6,
                          'sofas': 4,
@@ -360,8 +352,7 @@ INHALT = {'koeln': {'titel': 'Polsterreinigung Köln: Stühle und Sofas vor Ort'
                         'ohne Abholung. Ob Café an der Uhlstraße oder Kanzlei in Pingsdorf, die Stückliste unten zeigt, wie viel Zeit Ihre '
                         'Polster brauchen.',
             'lokal_titel': 'Sitzmöbel für Gäste zwischen Markt und Schloss',
-            'lokal': ['Zwischen Uhlstraße und Markt kommen viele Besucher vorbei, darunter Touristen auf dem Weg zum Schloss. Wer dort '
-                      'Gäste bewirtet oder berät, sieht an den Polstern, wie viel Betrieb im Haus ist.',
+            'lokal': ['Wer dort Gäste bewirtet oder berät, sieht an den Polstern, wie viel Betrieb im Haus ist.',
                       'Kanzleien, Praxen und Verwaltungen, darunter Bildungseinrichtungen des Bundes, prägen das Umfeld des Rathauses. Wo '
                       'Seminare und Besprechungen stattfinden, kommen schnell viele Stühle zusammen.',
                       'Aus Köln sind wir über die A4 und die A553 oder über die Bonner Straße schnell in Brühl. Mehrere Stücke in einem '
@@ -560,64 +551,4 @@ INHALT = {'koeln': {'titel': 'Polsterreinigung Köln: Stühle und Sofas vor Ort'
                               'Eschmar',
                               'Kriegsdorf'],
                'kontakt_titel': 'Polsterreinigung in Troisdorf anfragen'},
- 'wuppertal': {'titel': 'Polsterreinigung Wuppertal: Büros in Elberfeld',
-               'meta': 'Polsterreinigung in Wuppertal für Büros in Elberfeld und Barmen, Praxen und Gastronomie: Stühle, Sofas und Bänke '
-                       'vor Ort. Stückliste und Zeitschätzung.',
-               'h1': 'Polsterreinigung in Wuppertal<span>für Bürostühle in den Geschäftshäusern von Elberfeld und Barmen und Sitzmöbel in '
-                     'Praxen und Cafés.</span>',
-               'einstieg': 'Nach Wuppertal fahren wir von Köln aus über die A1. Wir reinigen Polstermöbel vor Ort, ohne Abholung, und '
-                           'bündeln Termine, damit die Anfahrt nicht ins Gewicht fällt. Ob Büro in Elberfeld oder Praxis in Barmen, die '
-                           'Stückliste unten zeigt, wie viel Zeit Ihre Möbel brauchen.',
-               'lokal_titel': 'Polster in den Häusern der Talachse',
-               'lokal': ['Geschäftshäuser aus früherer Zeit prägen die Bürolagen in Elberfeld und Barmen. In jeder Etage stehen eigene '
-                         'Bürostühle und Besprechungsmöbel.',
-                         'In Elberfeld und Barmen sind die Einkaufsstraßen täglich gut besucht. Wer dort Gäste bewirtet oder '
-                         'berät, hat Sitzmöbel, die oft benutzt werden und nach einiger Zeit gepflegt werden müssen.',
-                         'Wuppertal liegt weiter von Köln entfernt, deshalb planen wir hier regelmäßige und gebündelte Einsätze. Haben Sie '
-                         'mehrere Stücke in einem Haus oder mehrere Objekte in einem Stadtteil, legen wir sie auf einen Termin.',
-                         'Alte Häuser werden Schritt für Schritt saniert, vom Dachausbau bis zur Kernsanierung. Möbel, die währenddessen '
-                         'im Haus bleiben, nehmen Staub auf. Nach Abschluss der Arbeiten reinigen wir sie vor Ort, bevor der Betrieb '
-                         'wieder voll läuft.'],
-               'ortsmodul': {'titel': 'Wo in Wuppertal Polster gereinigt werden',
-                             'raeume': [('Wartebereiche',
-                                         'Praxen in Elberfeld, Barmen und Vohwinkel, mit Stuhlreihen und Sofas im Empfang.'),
-                                        ('Praxen',
-                                         'Wartezimmer- und Besucherstühle in Praxen der Stadtteile. Behandlungsmöbel reinigen wir nur nach '
-                                         'Absprache. Eine Desinfektion der Praxis gehört nicht zu unserer Leistung.'),
-                                        ('Gastronomie',
-                                         'Cafés und Gaststätten an den Einkaufsstraßen in Elberfeld und Barmen, mit Bänken und '
-                                         'Polsterstühlen.'),
-                                        ('Büros',
-                                         'Geschäftshäuser mit Büros über mehrere Etagen, deren Stühle wir gesammelt etagenweise '
-                                         'reinigen.')]},
-               'beispiel_titel': 'Beispiel eines Geschäftshauses in Elberfeld',
-               'beispiel': {'buero': 10,
-                            'warte': 8,
-                            'sofas': 2,
-                            'baenke': 0,
-                            'text': 'In einem Geschäftshaus stehen zehn Bürostühle, acht Besprechungsstühle und zwei Sofas. Das sind etwa '
-                                    '{std} Stunden Arbeitszeit in einem Termin. Weil alles im selben Haus steht, entfällt die mehrfache '
-                                    'Anfahrt.'},
-               'fragen_titel': 'Fragen zur Polsterreinigung in Wuppertal',
-               'fragen': [('Kommen Sie auch für wenige Stühle nach Wuppertal?',
-                           'Ja, bei kleineren Mengen bündeln wir Termine mit anderen Objekten in der Nähe. Ein Anruf klärt, ob das bei '
-                           'Ihnen möglich ist.'),
-                          ('Reinigen Sie Polster auf mehreren Etagen eines Altbaus?',
-                           'Ja. Wir reinigen etagenweise und stellen die Möbel danach wieder an ihren Platz.'),
-                          ('Fahren Sie auch nach Oberbarmen und Langerfeld?',
-                           'Ja, in alle Wuppertaler Stadtteile. Die Fahrt über die A1 planen wir beim Termin mit ein.'),
-                          ('Wie schnell trocknen Polster nach der Reinigung?',
-                           'In der Regel nach zwei bis vier Stunden. Gutes Lüften verkürzt die Zeit.'),
-                          ('Kann ich die Reinigung regelmäßig buchen?',
-                           'Ja, für Wuppertal planen wir vor allem regelmäßige Einsätze. Den Turnus legen wir nach Nutzung und Material '
-                           'fest.')],
-               'stadtteile': ['Elberfeld',
-                              'Barmen',
-                              'Vohwinkel',
-                              'Oberbarmen',
-                              'Ronsdorf',
-                              'Cronenberg',
-                              'Langerfeld',
-                              'Heckinghausen',
-                              'Uellendahl'],
-               'kontakt_titel': 'Polsterreinigung in Wuppertal anfragen'}}
+ }

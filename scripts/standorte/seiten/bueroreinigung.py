@@ -1,6 +1,7 @@
 """Büroreinigung je Ort (Umbau 01.12.2026). Design: dunkles Petrol, Werkzeug sitzt direkt im Kopfbereich.
 Signatur = Kurzrechner Arbeitsplätze → Fläche → Zeit. Rechenmodell wie beispiel_unterhalt() mit Leistung 120 m²/Std.:
-Std je Einsatz = Viertel(0,5 + m² / 120), mindestens 1 Std.; Monat = Std × Einsätze × 4,33 × 32 €, mindestens 300 € netto.
+Std je Einsatz = max(1, Viertel(0,5 + m² / 120 × Beanspruchung)); Monat = Std × Einsätze × 4,33 × 32 € als Spanne (×0,9 bis ×1,15,
+auf 10 € gerundet, mindestens 300 € netto). Ab 600 m² kein Preis, sondern individuelles Angebot.
 Fläche = Arbeitsplätze × m² je Arbeitsplatz. Der Wert je Arbeitsplatz ist eine einstellbare Annahme, kein Normwert.
 Texte: inhalte/bueroreinigung.py. Köln hat eine eigene Hauptseite, dorthin verweist hauptseite_hinweis().
 """
@@ -8,7 +9,7 @@ import re
 
 from seiten.gemeinsam import (ORTE, LEISTUNGEN, ORT_REIHENFOLGE, e, eur, kopf, nav, fragen_html, kontakt, karte,
                               nachbar_links, weitere_leistungen, vorher_nachher, fuss, km_buero, hauptseite_hinweis,
-                              beispiel_unterhalt, pruefe_inhalt, STUNDE)
+                              beispiel_unterhalt, pruefe_inhalt, STUNDE, RECHEN_HINWEIS, AB_600_TEXT, ZUSCHLAG_TEXT)
 from inhalte.bueroreinigung import INHALT
 
 LK = "bueroreinigung"
@@ -69,6 +70,8 @@ h1 span{display:block;margin-top:12px;font-size:.45em;line-height:1.3;letter-spa
 .bsp .zahl{font-family:'Plus Jakarta Sans',sans-serif;font-size:40px;font-weight:700;color:#fff;line-height:1.05;font-variant-numeric:tabular-nums}
 .bsp .zahl small{display:block;font-family:'Inter',sans-serif;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);font-weight:600;margin-bottom:4px}
 .bsp p{margin:0}
+.bsp .rechenhinweis{grid-column:1/-1;font-size:13px;color:var(--leise)}
+.bsp .zahl{font-size:clamp(24px,5vw,40px)}
 .cc-vn{margin-top:34px}
 .cc-vn h3{font-size:16px;color:#fff}
 .cc-vn-bilder{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:560px;margin-top:10px}
@@ -108,21 +111,28 @@ SKRIPT = r"""
 (function () {
   var f = document.getElementById('bform');
   if (!f) return;
-  var SATZ = 32, MIN = 300, WOCHEN = 4.33, LEIST = 120;
+  var SATZ = 32, MIN = 300, WOCHEN = 4.33, LEIST = 120, MAXQM = 600, BEANSPR = {normal: 1, hoch: 1.3, sehr_hoch: 1.6};
   var de = function (n, d) { return n.toLocaleString('de-DE', {minimumFractionDigits: d || 0, maximumFractionDigits: d || 0}); };
-  function viertel(h) { return Math.max(1, Math.round(h * 4) / 4); }
+  function viertel(h) { return Math.max(1, Math.floor(h * 4 + 0.5) / 4); }
+  function r10(x) { return Math.floor(x / 10 + 0.5) * 10; }
   function rechne() {
     var ap = Math.max(1, Math.min(300, Math.round(+f.elements.ap.value || 1))), je = +f.elements.je.value, takt = +f.elements.takt.value;
-    var qm = ap * je, std = viertel(0.5 + qm / LEIST), roh = std * takt * WOCHEN * SATZ, monat = roh < MIN ? MIN : Math.round(roh / 10) * 10;
+    var qm = ap * je, bf = BEANSPR[f.elements.bean.value] || 1;
     document.getElementById('b-ap-aus').textContent = ap;
     document.getElementById('b-je-aus').textContent = je + ' m²';
     document.getElementById('b-qm').textContent = de(qm) + ' m²';
     document.getElementById('b-qm-klein').textContent = ap + ' × ' + je + ' m² Arbeitsplatz, Flure, Küche und Sanitär eingerechnet';
+    if (qm > MAXQM) {
+      ['b-std', 'b-einsatz', 'b-woche', 'b-monat'].forEach(function (id) { document.getElementById(id).textContent = '–'; });
+      document.getElementById('b-mindest').textContent = 'Ab 600 m² erstellen wir ein individuelles Angebot nach Besichtigung.';
+      return;
+    }
+    var std = viertel(0.5 + qm / LEIST * bf), roh = std * takt * WOCHEN * SATZ, u = r10(roh * 0.9), o = r10(roh * 1.15), nur = o < MIN;
     document.getElementById('b-std').textContent = de(std, 2) + ' Std.';
     document.getElementById('b-einsatz').textContent = de(std * SATZ, 0) + ' €';
     document.getElementById('b-woche').textContent = de(std * takt, 2) + ' Std.';
-    document.getElementById('b-monat').textContent = monat.toLocaleString('de-DE') + ' €';
-    document.getElementById('b-mindest').textContent = roh < MIN ? 'Mindestpreis 300 € netto im Monat greift' : 'bei ' + takt + '× pro Woche, netto';
+    document.getElementById('b-monat').textContent = nur ? '300 € (Mindestpreis)' : de(Math.max(MIN, u)) + '–' + de(o) + ' €';
+    document.getElementById('b-mindest').textContent = nur ? 'Mindestpreis 300 € netto im Monat greift' : 'bei ' + takt + '× pro Woche, netto';
   }
   f.addEventListener('input', rechne); f.addEventListener('change', rechne);
   rechne();
@@ -140,9 +150,12 @@ def render(ort):
     i, o, l = INHALT[ort], ORTE[ort], LEISTUNGEN[LK]
     b = i["beispiel"]
     qm = b["ap"] * b["m2_je"]
-    bsp = beispiel_unterhalt(qm, "buero", b["takt"])
+    bsp = beispiel_unterhalt(qm, "buero", b["takt"], b.get("beanspruchung", "normal"))
+    assert not bsp["zu_gross"], f"{ort}: Beispiel über 600 m²"
     om = i["ortsmodul"]
     d = km_buero(ort)
+    bean_opt = "".join(f'<option value="{v}"{" selected" if v == b.get("beanspruchung", "normal") else ""}>{t}</option>' for v, t in (
+        ("normal", "Normal"), ("hoch", "Hoch: Gastronomie, Bar, Fitness, viel Publikum"), ("sehr_hoch", "Sehr hoch: stark verschmutzt")))
     takt_opt = "".join(f'<option value="{v}"{" selected" if v == b["takt"] else ""}>{t}</option>'
                        for v, t in ((1, "1× pro Woche"), (2, "2× pro Woche"), (3, "3× pro Woche"), (5, "5× (werktäglich)")))
     teile = [
@@ -160,7 +173,9 @@ def render(ort):
         f'<label for="b-ap">Anzahl <output id="b-ap-aus">{b["ap"]}</output></label>'
         f'<input id="b-ap" name="ap" type="range" min="1" max="120" value="{b["ap"]}">'
         '<label for="b-takt">Einsätze</label>'
-        f'<select id="b-takt" name="takt">{takt_opt}</select></div>'
+        f'<select id="b-takt" name="takt">{takt_opt}</select>'
+        '<label for="b-bean">Beanspruchung</label>'
+        f'<select id="b-bean" name="bean">{bean_opt}</select></div>'
         '<div class="pfeil" aria-hidden="true">&rarr;</div>'
         '<div class="stufe"><h3>2 · Fläche</h3>'
         f'<label for="b-je">Je Arbeitsplatz <output id="b-je-aus">{b["m2_je"]} m²</output></label>'
@@ -168,12 +183,13 @@ def render(ort):
         f'<span class="gross" id="b-qm">{qm} m²</span><span class="gross-klein" id="b-qm-klein"></span></div>'
         '<div class="pfeil" aria-hidden="true">&rarr;</div>'
         '<div class="stufe" aria-live="polite"><h3>3 · Zeit und Preis</h3>'
-        '<span class="gross" id="b-std">–</span><span class="gross-klein">je Einsatz, mit Anfahrt</span>'
+        '<span class="gross" id="b-std">–</span><span class="gross-klein">je Einsatz, inklusive Vorbereitung und Wege im Objekt</span>'
         '<div class="zeitreihe"><div><span>Pro Einsatz</span><b id="b-einsatz">–</b></div>'
         '<div><span>Pro Woche</span><b id="b-woche">–</b></div>'
         '<div><span>Pro Monat netto</span><b id="b-monat">–</b></div></div>'
         '<span class="gross-klein" id="b-mindest"></span></div></form>'
-        '<p class="rechner-fuss">Der Wert je Arbeitsplatz ist Ihre Annahme, kein Normwert. Gerechnet wird mit 120 m² pro Stunde plus einer halben Stunde je Einsatz zu 32 € netto. '
+        '<p class="rechner-fuss">Der Wert je Arbeitsplatz ist Ihre Annahme, kein Normwert. Gerechnet wird mit 120 m² pro Stunde plus einer halben Stunde je Einsatz für Vorbereitung und Wege im Objekt, zu 32 € netto. '
+        f'{e(RECHEN_HINWEIS)} '
         f'<a href="../?quelle={LK}-{ort}#kontakt">Verbindliches Angebot anfragen</a></p></div></section>',
         # Ort
         f'<section class="block"><div class="huelle"><h2>{e(i["lokal_titel"])}</h2><div class="text">'
@@ -188,13 +204,13 @@ def render(ort):
         + "".join(f"<p>{e(x)}</p>" for x in i["achten"]) + "</div></div></section>",
         # Zeitfenster + Beispiel
         f'<section class="block"><div class="huelle"><h2>{e(i["beispiel_titel"])}</h2>'
-        f'<div class="bsp"><div class="zahl"><small>Rechenbeispiel</small>{eur(bsp["monat"])}</div>'
-        + f'<p>{e(b["text"])} Das ergibt {e(bsp["satz"])}</p></div>'
+        f'<div class="bsp"><div class="zahl"><small>Rechenbeispiel</small>{e(bsp["monat_txt"])}</div>'
+        + f'<p>{e(b["text"])} Das ergibt {e(bsp["satz"])}</p><p class="rechenhinweis">{e(RECHEN_HINWEIS)}</p></div>'
         '<div class="zeitstrahl">'
         '<div><b>Vor Arbeitsbeginn</b><span>Die Räume sind fertig, wenn das Team kommt.</span></div>'
         '<div><b>Am Abend</b><span>Nach Feierabend, ohne Zuschlag.</span></div>'
         '<div><b>Samstag</b><span>Ohne Zuschlag.</span></div>'
-        '<div><b>Nachts, Sonn- und Feiertag</b><span>Mit Zuschlag.</span></div></div></div></section>',
+        '<div><b>Nachts, Sonn- und Feiertag</b><span>Mit Zuschlag, die Höhe nennen wir im Angebot.</span></div></div></div></section>',
         # Fragen
         f'<section class="block"><div class="huelle"><h2>{e(i["fragen_titel"])}</h2><div class="fragen">{fragen_html(i["fragen"])}</div>'
         + _vn(ort) + "</div></section>",

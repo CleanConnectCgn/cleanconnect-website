@@ -32,6 +32,7 @@ from bilder import BILDER  # noqa: E402
 from ratgeber import RATGEBER  # noqa: E402
 from fragen import FRAGEN, STAND as FRAGEN_STAND  # noqa: E402
 from praxis import PRAXIS  # noqa: E402
+from seiten.gemeinsam import beispiel_unterhalt, beispiel_treppenhaus, spanne_txt, RECHEN_HINWEIS  # noqa: E402
 import bewertungen as BEW  # noqa: E402
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 from statistik import einbauen as statistik_einbauen  # noqa: E402
@@ -155,7 +156,7 @@ def lokale_faq(lk, ort, li_index):
     )]
     if lk == "winterdienst":
         faq.append((f"Welche Regeln gelten für den Winterdienst {o['in']}?",
-                    f"{o['winter_satzung']} Mit dem Winterdienstvertrag übernehmen wir die Räum- und Streupflicht für die vereinbarte Fläche und dokumentieren jeden Einsatz."))
+                    f"{o['winter_satzung']} Mit dem Winterdienstvertrag übernehmen wir Durchführung und Haftung laut Vertrag für die vereinbarte Fläche und dokumentieren jeden Einsatz; als Eigentümer behalten Sie eine Kontrollpflicht."))
     elif lk == "entruempelung":
         faq.append((f"Wohin kommen die Sachen aus einer Entrümpelung {o['in']}?",
                     f"Wir trennen nach Holz, Metall, Elektrogeräten, Papier und Restmüll und bringen alles zu zugelassenen Annahmestellen. {o['sperrmuell']} Reicht Ihnen diese Abholung, sagen wir Ihnen das ehrlich."))
@@ -277,7 +278,7 @@ TITEL_ANREIZ = {
     "bueroreinigung": "32 €/Std. netto",
     "glasreinigung": "45 €/Std. netto",
     "grundreinigung": "38 €/Std. netto",
-    "treppenhausreinigung": "ab 120 €/Monat",
+    "treppenhausreinigung": "ab 150 €/Monat",
     "winterdienst": "Räumen nach Satzung",
     "bauendreinigung": "Angebot nach Fotos",
     "entruempelung": "Festpreis nach Besichtigung",
@@ -337,7 +338,7 @@ def seite(lk, ort, basis_css):
         fact_ort = ("Einsatzgebiet", f"{o['name']}, {o['kreis']}")
     preis_kurz = {
         "unterhalt": "32 € netto / Std.", "glas": "45 € netto / Std.", "grund": "38 € netto / Std.",
-        "treppenhaus": "120–300 € netto / Monat",
+        "treppenhaus": "150–300 € netto / Monat",
     }.get(l["rechner"], "Angebot nach Besichtigung")
 
     schema = {
@@ -371,7 +372,7 @@ def seite(lk, ort, basis_css):
     eco = "" if lk in ("winterdienst", "entruempelung", "photovoltaikreinigung") else (
         '<div class="eco-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">'
         '<path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>'
-        '<path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>Reinigungsmittel mit dem Umweltzeichen Blauer Engel</div>')
+        '<path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>Umweltschonende Reinigungsmittel, sparsam dosiert</div>')
 
     teile = []
     a = teile.append
@@ -405,7 +406,7 @@ def seite(lk, ort, basis_css):
     a('  <div class="facts">')
     a(f'    <div class="fact">{svg("ort")}<div><b>{e(fact_ort[0])}</b><span>{e(fact_ort[1])}</span></div></div>')
     a(f'    <div class="fact">{svg("euro")}<div><b>{e(preis_kurz)}</b><span>Anfahrt inklusive</span></div></div>')
-    a(f'    <div class="fact">{svg("uhr")}<div><b>Rückmeldung in 24 Std.</b><span>Besichtigung kostenlos</span></div></div>')
+    a(f'    <div class="fact">{svg("uhr")}<div><b>Rückmeldung in 24 Std. (werktags)</b><span>Besichtigung kostenlos</span></div></div>')
     a("  </div>\n</div>")
     a('<div class="wrap">')
     if hinweis:
@@ -464,10 +465,10 @@ def seite(lk, ort, basis_css):
         for slug, t in artikel:
             a(f'    <a href="../blog/{slug}.html">{e(t)}</a>')
         a("  </div>\n</section>")
-    a(f'<section>\n  <div class="cta-box">\n    <h2>Angebot für {e(l["name"])} {e(o["in"])} anfordern</h2>\n    <p>Eine kurze Nachricht mit Objekt und Anliegen genügt, Sie bekommen innerhalb von 24 Stunden eine Rückmeldung.</p>\n    <a href="../#kontakt" class="btn btn-p">Kostenloses Angebot &rarr;</a>\n'
+    a(f'<section>\n  <div class="cta-box">\n    <h2>Angebot für {e(l["name"])} {e(o["in"])} anfordern</h2>\n    <p>Eine kurze Nachricht mit Objekt und Anliegen genügt, Sie bekommen innerhalb von 24 Stunden an Werktagen eine Rückmeldung.</p>\n    <a href="../#kontakt" class="btn btn-p">Kostenloses Angebot &rarr;</a>\n'
       f'    <p class="g-badge"><span class="g-sterne" aria-hidden="true">★★★★★</span> {BEW.SCHNITT} von 5 aus <a href="{BEW.PROFIL}">{BEW.ANZAHL} Google-Bewertungen</a></p>\n  </div>\n</section>')
     a("</div>\n</main>")
-    a('<footer>\n  <a href="../">Clean Connect Gebäudereinigung UG</a> &middot;\n  <a href="../impressum.html">Impressum</a> &middot;\n  <a href="../datenschutz.html">Datenschutz</a> &middot;\n  <a href="../agb.html">AGB</a> &middot;\n  <a href="../widerruf.html">Widerruf</a>\n  <div style="margin-top:8px">&copy; 2026 Clean Connect Gebäudereinigung UG</div>\n  <div style="margin-top:8px">Forststraße 33, 51107 Köln &middot; <a href="tel:+4922195490625">0221 95490625</a> &middot; Mo–Fr 8–18 Uhr, Sa 8–16 Uhr</div>\n</footer>')
+    a('<footer>\n  <a href="../">Clean Connect Gebäudereinigung UG (haftungsbeschränkt)</a> &middot;\n  <a href="../impressum.html">Impressum</a> &middot;\n  <a href="../datenschutz.html">Datenschutz</a> &middot;\n  <a href="../agb.html">AGB</a> &middot;\n  <a href="../widerruf.html">Widerruf</a>\n  <div style="margin-top:8px">&copy; 2026 Clean Connect Gebäudereinigung UG (haftungsbeschränkt)</div>\n  <div style="margin-top:8px">Forststraße 33, 51107 Köln &middot; <a href="tel:+4922195490625">0221 95490625</a> &middot; Mo–Fr 8–18 Uhr, Sa 8–16 Uhr</div>\n</footer>')
     a('<script src="../maps-consent.js" defer></script>\n<script src="rechner.js" defer></script>\n</body>\n</html>\n')
     return "\n".join(teile)
 
@@ -492,6 +493,11 @@ def fall_html(f, prefix="", h="h3"):
 
 
 BILD_ART = {"vorher": "Vorher", "nachher": "Nachher", "einsatz": "Im Einsatz"}
+
+
+def anzahl_vorher_nachher():
+    """Fälle mit Vorher- UND Nachher-Foto (das Café-Foto ist nur ein Einsatzfoto und zählt nicht mit)."""
+    return sum(1 for f in PRAXIS if any(k == "nachher" for _, k in fall_bilder(f)))
 
 
 def fall_bilder(f):
@@ -529,7 +535,7 @@ def fuss(skript=None):
     teile = []
     a = teile.append
     a("</div>\n</main>")
-    a('<footer>\n  <a href="./">Clean Connect Gebäudereinigung UG</a> &middot;\n  <a href="impressum.html">Impressum</a> &middot;\n  <a href="datenschutz.html">Datenschutz</a> &middot;\n  <a href="agb.html">AGB</a> &middot;\n  <a href="widerruf.html">Widerruf</a> &middot;\n  <a href="fragen.html">Häufige Fragen</a> &middot;\n  <a href="team.html">Team</a>\n  <div style="margin-top:8px">&copy; 2026 Clean Connect Gebäudereinigung UG</div>\n  <div style="margin-top:8px">Forststraße 33, 51107 Köln &middot; <a href="tel:+4922195490625">0221 95490625</a> &middot; Mo–Fr 8–18 Uhr, Sa 8–16 Uhr</div>\n</footer>')
+    a('<footer>\n  <a href="./">Clean Connect Gebäudereinigung UG (haftungsbeschränkt)</a> &middot;\n  <a href="impressum.html">Impressum</a> &middot;\n  <a href="datenschutz.html">Datenschutz</a> &middot;\n  <a href="agb.html">AGB</a> &middot;\n  <a href="widerruf.html">Widerruf</a> &middot;\n  <a href="fragen.html">Häufige Fragen</a> &middot;\n  <a href="team.html">Team</a>\n  <div style="margin-top:8px">&copy; 2026 Clean Connect Gebäudereinigung UG (haftungsbeschränkt)</div>\n  <div style="margin-top:8px">Forststraße 33, 51107 Köln &middot; <a href="tel:+4922195490625">0221 95490625</a> &middot; Mo–Fr 8–18 Uhr, Sa 8–16 Uhr</div>\n</footer>')
     a((f'<script src="{skript}" defer></script>\n' if skript else "") + "</body>\n</html>\n")
     return teile
 
@@ -547,9 +553,12 @@ def rechner_seite(basis_css, geaendert):
         if art not in [x[1] for x in arten]:
             arten.append((lk, art))
     namen = {"unterhaltsreinigung": "Unterhalts- und Büroreinigung"}
-    kurz = ("Eine Büroreinigung von 200 m² zweimal pro Woche braucht mit Anfahrt und Vorbereitung rund 2,25 Stunden je Einsatz "
-            "zu 32 € netto, das sind rund 620 € netto im Monat. Kleine Objekte kosten mindestens 300 € netto im Monat. Ein Treppenhaus mit vier Etagen, wöchentlich gereinigt, liegt bei rund 195 € netto im Monat. "
-            "Die Anfahrt ist immer inklusive.")
+    bsp = beispiel_unterhalt(200, "buero", 2)
+    th = beispiel_treppenhaus(4, True, False)["txt"].replace(" €", "")
+    kurz = (f"Eine Büroreinigung von 200 m² zweimal pro Woche braucht inklusive Vorbereitung und Wege im Objekt rund {bsp['std_txt']} Stunden je Einsatz "
+            f"zu 32 € netto, das sind rund {spanne_txt(bsp['unten'], bsp['oben'])} netto im Monat. Kleine Objekte kosten mindestens 300 € netto im Monat, "
+            f"ab 600 m² erstellen wir ein individuelles Angebot nach Besichtigung. Ein Treppenhaus mit vier Etagen, wöchentlich gereinigt, liegt bei rund {th} € netto im Monat. "
+            f"Die Anfahrt ist immer inklusive. {RECHEN_HINWEIS}")
     schema = {
         "@context": "https://schema.org",
         "@graph": [
@@ -593,7 +602,7 @@ def rechner_seite(basis_css, geaendert):
         ziel = ziel[3:] if ziel.startswith("../") else f"standorte/{ziel}"
         a(f'  <p class="nachbar">Mehr dazu: <a href="{ziel}">{e(LEISTUNGEN[lk]["name"])} in Köln</a></p>\n</section>')
     a('<noscript><p class="rechner-fuss">Die Rechner brauchen JavaScript. Ein Angebot bekommen Sie auch ohne: einfach anfragen.</p></noscript>')
-    a('<section>\n  <div class="cta-box">\n    <h2>Lieber ein genaues Angebot?</h2>\n    <p>Eine kurze Nachricht mit Objekt und Anliegen genügt, Sie bekommen innerhalb von 24 Stunden eine Rückmeldung.</p>\n    <a href="./#kontakt" class="btn btn-p">Kostenloses Angebot &rarr;</a>\n  </div>\n</section>')
+    a('<section>\n  <div class="cta-box">\n    <h2>Lieber ein genaues Angebot?</h2>\n    <p>Eine kurze Nachricht mit Objekt und Anliegen genügt, Sie bekommen innerhalb von 24 Stunden an Werktagen eine Rückmeldung.</p>\n    <a href="./#kontakt" class="btn btn-p">Kostenloses Angebot &rarr;</a>\n  </div>\n</section>')
     teile += fuss("standorte/rechner.js")
     schreibe(os.path.join(ROOT, "rechner.html"), "\n".join(teile), geaendert)
 
@@ -621,7 +630,7 @@ def hero(kicker, h1, lead, stand=None):
 
 def cta_box():
     return ('<section>\n  <div class="cta-box">\n    <h2>Ihre Frage war nicht dabei?</h2>\n    <p>Schreiben Sie uns kurz, worum es geht. '
-            'Sie bekommen innerhalb von 24 Stunden eine Antwort, auf Wunsch mit Angebot.</p>\n'
+            'Sie bekommen innerhalb von 24 Stunden an Werktagen eine Antwort, auf Wunsch mit Angebot.</p>\n'
             '    <a href="./#kontakt" class="btn btn-p">Frage oder Anfrage senden &rarr;</a>\n  </div>\n</section>')
 
 
@@ -683,9 +692,11 @@ def preisspiegel_seite(basis_css, geaendert):
     u1, u2, u5 = z[("unterhalt", "1x")], z[("unterhalt", "2x")], z[("unterhalt", "5x")]
     canonical = f"{BASE}/preisspiegel.html"
     titel = f"Unterhaltsreinigung Preise Köln: Median aus {d['objekte']} Angeboten"
-    meta = (f"Was kostet Unterhaltsreinigung in Köln wirklich? Monatspreise aus {d['objekte']} Angeboten: "
+    meta = (f"Was haben wir für Unterhaltsreinigung in Köln angeboten? Monatspreise aus {d['objekte']} Angeboten: "
             f"Median {tausend(u1['median'])} netto bei einer Reinigung pro Woche.")
     zeitraum = f"{monat_de(d['von'])} bis {monat_de(d['bis'])}"
+    gezeigt = sum(r["anzahl"] for r in d["zeilen"])
+    z7 = z.get(("unterhalt", "7x"))
     kurz = (f"Bei einer Reinigung pro Woche lag die Hälfte unserer Angebote für Büros, Praxen und Gewerbeflächen zwischen "
             f"{tausend(u1['p25'])} und {tausend(u1['p75'])} netto im Monat, der Median bei {tausend(u1['median'])}. Bei zwei "
             f"Terminen pro Woche lag der Median bei {tausend(u2['median'])}, bei werktäglicher Reinigung bei {tausend(u5['median'])}. "
@@ -709,7 +720,7 @@ def preisspiegel_seite(basis_css, geaendert):
     a = teile.append
     teile += hero("Eigene Auswertung", "Was kostet <em>Unterhaltsreinigung</em> in Köln? Unser Preisspiegel",
                   f"Wir haben ausgewertet, welche Monatspreise wir in {d['objekte']} Angeboten genannt haben. Das zeigt, "
-                  "was Reinigung in Köln tatsächlich kostet, ohne Rechenbeispiel und ohne Lockpreis.",
+                  "was wir in Köln angeboten haben, ohne Beispielrechnung und ohne Lockpreis.",
                   f'Stand: {monat_de(d["stand"])} &middot; Auswertung: <a href="team.html">Clean Connect</a>')
     a(f'<section>\n  <div class="kurz">\n    <h2>Kurz gesagt</h2>\n    <p>{e(kurz)}</p>\n  </div>\n</section>')
     a('<section>\n  <h2>Monatspreise nach Reinigungsrhythmus</h2>\n  <div class="tabelle"><table>\n'
@@ -726,13 +737,15 @@ def preisspiegel_seite(basis_css, geaendert):
       f'lag in diesem Bereich, bei einer Reinigung pro Woche also zwischen {tausend(u1["p25"])} und {tausend(u1["p75"])}.</p>')
     a('  <p>Den größten Einfluss auf den Preis hat die Fläche, danach kommen Nutzung und Rhythmus. Ein kleines Büro mit '
       'einem Termin pro Woche liegt am unteren Rand, eine Praxis mit viel Publikumsverkehr eher am oberen.</p>')
+    if z7:
+        a(f'  <p>Die Zeile 7× pro Woche liegt unter der Zeile 5× pro Woche. Das sind andere, kleinere Objekte, und sie beruht nur auf {z7["anzahl"]} Angeboten.</p>')
     a('  <p>Dass zwei Termine pro Woche mehr als das Doppelte kosten, liegt nicht am Rhythmus selbst: Objekte, die öfter '
       'gereinigt werden, sind meist auch größer. In den Zeilen stecken also unterschiedliche Objekte, nicht dasselbe Büro '
       'mit mehr Terminen. Für Ihr Objekt rechnet unser <a href="rechner.html">Rechner</a> mit den Stundensätzen aus der '
       '<a href="preise.html">Preisliste</a>.</p>\n</section>')
     a('<section class="text">\n  <h2>Was im Preis enthalten ist</h2>')
     a('  <p>Alle Preise sind netto. Reinigungsmittel, Wasseraufbereitung und die Anfahrt sind enthalten, Verbrauchsmaterial wie '
-      'Toilettenpapier, Seife und Handtücher stellt in der Regel der Kunde. Seit November 2026 nehmen wir Unterhaltsreinigung '
+      'Toilettenpapier, Seife und Handtücher stellt in der Regel der Kunde. Seit Dezember 2026 nehmen wir Unterhaltsreinigung '
       'erst ab 300 € netto im Monat je Objekt an. Einige ältere Angebote in der Auswertung liegen darunter.</p>\n</section>')
     a('<section class="text">\n  <h2>So haben wir gerechnet</h2>\n  <ul>')
     for punkt in [
@@ -740,20 +753,21 @@ def preisspiegel_seite(basis_css, geaendert):
         "Gezählt haben wir nur monatliche Pauschalpreise der Hauptleistung, ohne Zusatz-, Bedarfs- und Optionspositionen.",
         f"Je Objekt zählt nur das neueste Angebot, insgesamt {d['objekte']} Objekte. Gezählt sind angebotene Preise, nicht nur beauftragte.",
         f"{d['plz_koeln_umland']} der {d['plz_mit_angabe']} Objekte mit Postleitzahl liegen im Raum Köln (PLZ 50 und 51), "
-        f"{d['plz_bonn']} im Raum Bonn (PLZ 53).",
-        "Rhythmen mit weniger als fünf Angeboten zeigen wir nicht. Kundennamen und Adressen stehen nicht in der Auswertung.",
+        f"{d['plz_bonn']} im PLZ-Bereich 53 (südlich und südöstlich von Köln).",
+        f"Die Tabelle zeigt {gezeigt} der {d['objekte']} Objekte. Rhythmen mit weniger als fünf Angeboten zeigen wir nicht. Kundennamen und Adressen stehen nicht in der Auswertung.",
     ]:
         a(f"    <li>{e(punkt)}</li>")
     a("  </ul>\n  <p>Wir aktualisieren den Preisspiegel, wenn genug neue Angebote dazugekommen sind. Wer die Zahlen zitiert, "
       "nennt bitte Clean Connect und den Stand.</p>\n</section>")
     a('<section>\n  <div class="cta-box">\n    <h2>Was kostet es für Ihr Objekt?</h2>\n    <p>Mit Fläche, Nutzung und Rhythmus '
-      'schreiben wir Ihnen innerhalb von 24 Stunden ein Angebot, auf Wunsch nach einer kostenlosen Besichtigung.</p>\n'
+      'schreiben wir Ihnen innerhalb von 24 Stunden an Werktagen ein Angebot, auf Wunsch nach einer kostenlosen Besichtigung.</p>\n'
       '    <a href="./#kontakt" class="btn btn-p">Kostenloses Angebot &rarr;</a>\n  </div>\n</section>')
     teile += fuss()
     schreibe(os.path.join(ROOT, "preisspiegel.html"), "\n".join(teile), geaendert)
 
 
-REFERENZEN = ["Harley-Davidson Köln-Bonn", "Rettig GmbH", "Kraus Bäckereien", "SAE Institute", "Novalis", "Bullhaus Köln"]
+REFERENZEN = ["Harley-Davidson Köln-Bonn", "Stadt Köln", "Kraus Bäckereien", "Rettig GmbH", "SAE Institute", "Magna Properties", "Blueprint Media",
+              "Los Medien", "Marketing Connect", "Seiler Assistenz", "Iceberg Studios", "Kuchem Technik", "Ferma"]
 
 
 def team_seite(basis_css, geaendert):
@@ -776,7 +790,7 @@ def team_seite(basis_css, geaendert):
     a = teile.append
     teile += hero("Über uns", "Wer hinter <em>Clean Connect</em> steht",
                   "Clean Connect ist ein inhabergeführter Reinigungsdienst aus Köln. Gegründet 2024 von Fynn Laubkermeier, "
-                  "heute mit mehr als 20 fest angestellten, deutschsprachigen Mitarbeitenden und einem Büro mit Lager in Köln-Rath/Heumar.")
+                  "heute mit mehr als 20 fest angestellten Mitarbeitenden, Absprachen auf Deutsch und einem Büro mit Lager in Köln-Rath/Heumar.")
     a('<section>\n  <h2>Geschäftsführung und Kundenbetreuung</h2>')
     a('  <div class="person" id="fynn-laubkermeier">\n    <img src="images/fynn-laubkermeier-geschaeftsfuehrer-clean-connect.webp" width="500" height="500" alt="Fynn Laubkermeier" loading="lazy">\n'
       '    <div><h3>Fynn Laubkermeier</h3><span class="rolle">Gründer und Geschäftsführer</span>\n'
@@ -789,19 +803,19 @@ def team_seite(basis_css, geaendert):
       '<path d="M18 17v1a3 3 0 0 1-3 3h-3"/></svg></div>\n    <div><h3>Kundenbetreuung</h3><span class="rolle">Angebote, Verträge, laufende Objekte</span>\n'
       '    <p>Von der ersten Anfrage bis zum laufenden Vertrag haben Sie einen festen Ansprechpartner im Büro. Er schreibt '
       'Ihr Angebot und das Leistungsverzeichnis und ist direkt erreichbar unter <a href="tel:+4915792492755">0157 92492755</a> '
-      'oder <a href="mailto:jm@cleanconnect.de">jm@cleanconnect.de</a>. Unsere <a href="blog/index.html">Ratgeber</a> '
+      'oder <a href="mailto:service@cleanconnect.de">service@cleanconnect.de</a>. Unsere <a href="blog/index.html">Ratgeber</a> '
       'und den <a href="preisspiegel.html">Preisspiegel</a> schreibt das Büroteam aus der eigenen Praxis.</p></div>\n  </div>\n</section>')
     a('<section class="text">\n  <h2>Das Team</h2>\n  <ul>')
-    for punkt in ["Mehr als 20 Mitarbeitende, alle fest und sozialversicherungspflichtig angestellt, keine Subunternehmer.",
-                  "Alle deutschsprachig und persönlich eingearbeitet.",
+    for punkt in ["Mehr als 20 Mitarbeitende. Alle Mitarbeitenden sind bei uns angestellt, keine Selbstständigen, keine Subunternehmer.",
+                  "Absprachen auf Deutsch, fester Ansprechpartner, persönliche Einarbeitung.",
                   "Jedes Objekt hat ein festes Team. Fällt jemand aus, übernimmt eine Vertretung aus demselben Team.",
-                  "Mitarbeitende und Unternehmen sind haftpflichtversichert."]:
+                  "Wir sind betriebshaftpflichtversichert."]:
         a(f"    <li>{e(punkt)}</li>")
     a("  </ul>\n</section>")
     if PRAXIS:
         a('<section id="praxis">\n  <h2>Aus der Praxis</h2>')
         a("\n".join(fall_html(f) for f in PRAXIS[:3]))
-        a(f'  <p class="fall-mehr"><a href="vorher-nachher.html">Alle {len(PRAXIS)} Vorher/Nachher-Beispiele ansehen &rarr;</a></p>\n</section>')
+        a(f'  <p class="fall-mehr"><a href="vorher-nachher.html">Alle {anzahl_vorher_nachher()} Vorher/Nachher-Beispiele ansehen &rarr;</a></p>\n</section>')
     a('<section class="text">\n  <h2>Standort, Kunden und Engagement</h2>')
     a('  <p>Unser Büro und Lager liegen in der <strong>Forststraße 33, 51107 Köln</strong> (Rath/Heumar). Firmensitz laut '
       '<a href="impressum.html">Impressum</a> ist die Berliner Straße 957 in Köln, eingetragen beim Amtsgericht Köln unter HRB 119725.</p>')
@@ -817,7 +831,7 @@ def vorher_nachher_seite(basis_css, geaendert):
     """vorher-nachher.html: alle Vorher/Nachher-Paare aus praxis.py, nach Leistung (06.11.2026)."""
     canonical = f"{BASE}/vorher-nachher.html"
     titel = "Vorher und nachher: Reinigung in Köln | Clean Connect"
-    meta = (f"{len(PRAXIS)} Vorher/Nachher-Beispiele aus eigenen Einsätzen: Entrümpelung, Bauend-, Grund-, Glas- und "
+    meta = (f"{anzahl_vorher_nachher()} Vorher/Nachher-Beispiele aus eigenen Einsätzen: Entrümpelung, Bauend-, Grund-, Glas-, Fassaden- und "
             "Sanitärreinigung. Echte Fotos, keine Bilddatenbank.")
     gruppen = {}
     # Fälle ohne Nachher-Foto (nur „Im Einsatz“) stehen gesammelt ganz unten
@@ -839,8 +853,8 @@ def vorher_nachher_seite(basis_css, geaendert):
     teile = kopf(titel, meta, canonical, schema, basis_css, zurueck=("./", "Startseite"))
     a = teile.append
     teile += hero("Aus unserer Arbeit", "Vorher und <em>nachher</em>",
-                  "Diese Fotos haben unsere Teams bei eigenen Einsätzen gemacht. Kundennamen und Adressen zeigen wir nicht, "
-                  "die Fotos sind nur zugeschnitten und verkleinert, nicht bearbeitet.")
+                  f"Diese Fotos haben unsere Teams bei eigenen Einsätzen gemacht, {anzahl_vorher_nachher()} Beispiele mit Vorher und Nachher, dazu ein Einsatzfoto. "
+                  "Kundennamen und Adressen zeigen wir nicht, die Fotos sind nur zugeschnitten und verkleinert, nicht bearbeitet.")
     a('<section>\n  <div class="chips">' + "".join(f'<a href="#{anker(g)}">{e(g)}</a>' for g in gruppen) + "</div>\n</section>")
     for g, faelle in gruppen.items():
         a(f'<section id="{anker(g)}">\n  <h2>{e(g)}</h2>')
@@ -849,6 +863,9 @@ def vorher_nachher_seite(basis_css, geaendert):
     a(cta_box().replace("Ihre Frage war nicht dabei?", "Wie sieht es bei Ihnen aus?"))
     teile += fuss()
     schreibe(os.path.join(ROOT, "vorher-nachher.html"), "\n".join(teile), geaendert)
+
+
+ZAHLWORT = {9: "neun", 10: "zehn", 11: "elf"}
 
 
 def aktualisiere_hub(geaendert):
@@ -865,7 +882,12 @@ def aktualisiere_hub(geaendert):
     neu = '<div class="wrap hub-grid">\n' + "\n".join(karten) + "\n</div>\n</main>\n<footer>"
     s, n = re.subn(r'<div class="wrap hub-grid">.*?</div>\s*</div>\s*(?:</main>\s*)?<footer>', lambda m: neu, s, count=1, flags=re.S)
     assert n == 1, "hub-grid nicht gefunden"
-    s = re.sub(r"mit \S+ Leistungen in elf Städten", f"mit {len(LEISTUNG_REIHENFOLGE)} Leistungen in elf Städten", s)
+    s = re.sub(r"Gebäudereinigung UG(?! \(haftungsbeschränkt\))", "Gebäudereinigung UG (haftungsbeschränkt)", s)
+    n_orte = len(ORT_REIHENFOLGE)
+    s = re.sub(r"mit \S+ Leistungen in \S+ Städten in Köln und NRW", f"mit {len(LEISTUNG_REIHENFOLGE)} Leistungen in {ZAHLWORT[n_orte]} Städten rund um Köln", s)
+    s = re.sub(r"mit \S+ Leistungen in \S+ Städten rund um Köln", f"mit {len(LEISTUNG_REIHENFOLGE)} Leistungen in {ZAHLWORT[n_orte]} Städten rund um Köln", s)
+    s = re.sub(r"Köln und \d+ Nachbarstädten", f"Köln und {n_orte - 1} Nachbarstädten", s)
+    s = s.replace("Köln und NRW | Clean Connect", "Köln und Umgebung | Clean Connect").replace("Gebäudereinigung Köln &amp; NRW", "Gebäudereinigung Köln und Umgebung")
     schreibe(p, s, geaendert)
 
 

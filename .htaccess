@@ -25,6 +25,19 @@ RewriteRule ^$ /cleanconnect/ [L,R=301]
 # Im Web-Verzeichnis liegt eine eigene .htaccess mit RewriteEngine, die die Rewrite-Regeln
 # dieser Datei verdraengt. Redirect-Regeln werden dagegen zusammengefuehrt (live geprueft 04.11.2026).
 # Neue Seiten hier ergaenzen, sonst liefert IONOS (mod_speling) "300 Multiple Choices".
+# Wuppertal gehört nicht mehr zum Einsatzgebiet (02.12.2026): alte Seiten per 301 auf die Köln-Entsprechung, vor den allgemeinen standorte-Regeln
+RedirectMatch 301 ^/standorte/unterhaltsreinigung-wuppertal(\.html)?/?$ /unterhaltsreinigung-koeln.html
+RedirectMatch 301 ^/standorte/bueroreinigung-wuppertal(\.html)?/?$ /bueroreinigung-koeln.html
+RedirectMatch 301 ^/standorte/glasreinigung-wuppertal(\.html)?/?$ /standorte/glasreinigung-koeln.html
+RedirectMatch 301 ^/standorte/grundreinigung-wuppertal(\.html)?/?$ /standorte/grundreinigung-koeln.html
+RedirectMatch 301 ^/standorte/treppenhausreinigung-wuppertal(\.html)?/?$ /treppenhausreinigung-koeln.html
+RedirectMatch 301 ^/standorte/bauendreinigung-wuppertal(\.html)?/?$ /standorte/bauendreinigung-koeln.html
+RedirectMatch 301 ^/standorte/winterdienst-wuppertal(\.html)?/?$ /winterdienst-koeln.html
+RedirectMatch 301 ^/standorte/photovoltaikreinigung-wuppertal(\.html)?/?$ /standorte/photovoltaikreinigung-koeln.html
+RedirectMatch 301 ^/standorte/entruempelung-wuppertal(\.html)?/?$ /standorte/entruempelung-koeln.html
+RedirectMatch 301 ^/standorte/fassadenreinigung-wuppertal(\.html)?/?$ /standorte/fassadenreinigung-koeln.html
+RedirectMatch 301 ^/standorte/teppichreinigung-wuppertal(\.html)?/?$ /standorte/teppichreinigung-koeln.html
+RedirectMatch 301 ^/standorte/polsterreinigung-wuppertal(\.html)?/?$ /standorte/polsterreinigung-koeln.html
 # Köln-Hauptseiten ersetzen die Vorlagenseiten (30.11.2026)
 RedirectMatch 301 ^/standorte/unterhaltsreinigung-koeln(\.html)?/?$ /unterhaltsreinigung-koeln.html
 RedirectMatch 301 ^/standorte/treppenhausreinigung-koeln(\.html)?/?$ /treppenhausreinigung-koeln.html

@@ -1,7 +1,7 @@
 # Leistungsdaten fuer die Standortseiten (13.10.2026).
 #
 # Preise NUR wie auf preise.html veroeffentlicht (Unterhalt/Buero 32 EUR/h,
-# Grund 38 EUR/h, Glas 45 EUR/h, Treppenhaus 120-300 EUR/Monat netto;
+# Grund 38 EUR/h, Glas 45 EUR/h, Treppenhaus 150-300 EUR/Monat netto;
 # Untergrenzen: Unterhalt/Buero 300 EUR/Monat je Objekt, Grund/Glas 150 EUR je Auftrag).
 # Fuer alle anderen Leistungen gibt es keinen veroeffentlichten Preis -> der
 # Rechner schaetzt dort nur Menge/Aufwand, keine Euro.
@@ -36,7 +36,7 @@ LEISTUNGEN = {
         "faq": [
             ("Wie oft sollte eine Unterhaltsreinigung stattfinden?", "Das hängt von der Nutzung ab. Büros mit wenigen Mitarbeitenden kommen oft mit ein bis zwei Terminen pro Woche aus, Praxen und Räume mit Publikumsverkehr brauchen meist tägliche Reinigung. Wir legen den Turnus bei der Begehung gemeinsam fest."),
             ("Bringen Sie Reinigungsmittel und Geräte mit?", "Ja. Reinigungsmittel, Geräte und die Anfahrt sind im Preis enthalten. Hygienematerial wie Seife und Papierhandtücher stellen Sie, wenn nichts anderes vereinbart ist."),
-            ("Wie lange läuft der Vertrag?", "Wir arbeiten mit kurzen Kündigungsfristen. Eine Mindestlaufzeit ist nicht nötig, die Erstreinigung können Sie ohne Vertragsbindung testen."),
+            ("Wie lange läuft der Vertrag?", "Üblich sind 3 Monate Kündigungsfrist, auf Wunsch auch ohne Mindestlaufzeit oder länger. die Erstreinigung können Sie ohne Vertragsbindung testen."),
         ],
     },
     "bueroreinigung": {
@@ -84,10 +84,10 @@ LEISTUNGEN = {
         "vorteile": [
             ("Streifenfrei", "Reinwasser-Technik und Abzieher statt Leder und Spülmittel."),
             ("Innen und außen", "Beide Seiten in einem Termin, auf Wunsch mit Rahmen und Fensterbänken."),
-            ("Für jede Höhe", "Teleskopstange für die meisten Fenster, Hebebühne nach Absprache."),
+            ("Für jede Höhe", "Teleskopstange für die meisten Fenster, gemietete Hebebühne nach Absprache."),
             ("Einmalig oder im Turnus", "Frühjahrsputz, quartalsweise oder monatlich."),
         ],
-        "umfang": ["Fensterscheiben innen und außen", "Schaufenster und Glasfronten", "Rahmen und Fensterbänke", "Glastüren und Trennwände", "Wintergärten und Oberlichter", "Hebebühne für hohe Flächen nach Absprache"],
+        "umfang": ["Fensterscheiben innen und außen", "Schaufenster und Glasfronten", "Rahmen und Fensterbänke", "Glastüren und Trennwände", "Wintergärten und Oberlichter", "Gemietete Hebebühne für hohe Flächen nach Absprache"],
         "ablauf": ["Fotos oder Besichtigung", "Zählung der Fensterflügel", "Angebot nach Stunden", "Termin nach Wetterlage", "Reinigung und Abnahme"],
         "preis": "Glasreinigung kostet 45 € netto pro Stunde, mindestens 150 € netto pro Auftrag. Wie lange es dauert, hängt von Anzahl, Größe und Erreichbarkeit der Fenster ab.",
         "rechner": "glas",
@@ -108,7 +108,7 @@ LEISTUNGEN = {
             "gewerbe": "In solchen Räumen setzen wir Einscheibenmaschine und passende Reiniger für Industrieböden, Fliesen oder Steinzeug ein.",
             "wohnen": "Bei Mieterwechseln oder vor dem Verkauf reinigen wir Wohnungen und Treppenhäuser grundlegend, damit die Übergabe ohne Diskussion läuft.",
             "bau": "Nach Umbauten folgt oft eine Grundreinigung, wenn der Boden neu eingepflegt werden soll.",
-            "buero": "In Büros lohnt sich die Grundreinigung meist einmal im Jahr, zum Beispiel in den Ferien.",
+            "buero": "Je nach Objekt lohnt sich die Grundreinigung einmal im Jahr bis vierteljährlich, in Büros zum Beispiel in den Ferien.",
         },
         "vorteile": [
             ("Maschinell und von Hand", "Einscheibenmaschine, Nasssauger und Handarbeit, je nach Fläche."),
@@ -130,7 +130,7 @@ LEISTUNGEN = {
         "name": "Treppenhausreinigung",
         "kicker": "Wohnanlagen & WEG",
         "bild": ["treppenhausreinigung-wohnanlage-koeln"],
-        "meta": "Treppenhausreinigung {in} für Hausverwaltungen und Eigentümergemeinschaften: feste Pauschale 120–300 € netto pro Monat, Nachweis jedes Einsatzes.",
+        "meta": "Treppenhausreinigung {in} für Hausverwaltungen und Eigentümergemeinschaften: feste Pauschale 150–300 € netto pro Monat, Nachweis jedes Einsatzes.",
         "lead": "Ein sauberes Treppenhaus ist das Erste, was Bewohner und Besucher sehen. Wir reinigen Treppenhäuser {in} für Hausverwaltungen und Eigentümergemeinschaften, zu einer festen monatlichen Pauschale.",
         "themen": ["wohnen", "bau", "besonders"],
         "bezug": {
@@ -140,14 +140,14 @@ LEISTUNGEN = {
             "lage": "Je nach Lage planen wir im Herbst und Winter mehr Zeit für Eingang und Schmutzfangmatten ein.",
         },
         "vorteile": [
-            ("Feste Pauschale", "120 bis 300 € netto pro Monat und Treppenhaus, keine Abrechnung nach Minuten."),
+            ("Feste Pauschale", "150 bis 300 € netto pro Monat und Treppenhaus, keine Abrechnung nach Minuten."),
             ("Nachweis je Einsatz", "Sie sehen, wann wir da waren, wichtig für die Nebenkostenabrechnung."),
             ("Mängel melden", "Defekte Lampen, Schäden oder Ablagerungen melden wir an die Verwaltung."),
             ("Staffelpreise", "Für mehrere Objekte einer Verwaltung sprechen wir über Staffelpreise."),
         ],
         "umfang": ["Stufen und Podeste kehren und wischen", "Handläufe und Geländer", "Briefkastenanlage und Klingel", "Eingangstür und Glas innen", "Kellerflure nach Absprache", "Spinnweben und Fensterbänke"],
         "ablauf": ["Besichtigung mit der Verwaltung", "Leistungsverzeichnis je Haus", "Monatliche Pauschale", "Reinigung nach Plan", "Nachweis und Mängelmeldung"],
-        "preis": "Treppenhäuser rechnen wir als monatliche Pauschale zwischen 120 und 300 € netto pro Treppenhaus ab, abhängig von Stockwerken, Parteien und Turnus.",
+        "preis": "Treppenhäuser rechnen wir als monatliche Pauschale zwischen 150 und 300 € netto pro Treppenhaus ab, abhängig von Stockwerken, Parteien und Turnus.",
         "rechner": "treppenhaus",
         "faq": [
             ("Können die Kosten auf die Mieter umgelegt werden?", "Treppenhausreinigung gehört zu den umlagefähigen Betriebskosten. Unsere Rechnungen weisen die Leistung dafür passend aus."),
@@ -188,7 +188,7 @@ LEISTUNGEN = {
         "name": "Winterdienst",
         "kicker": "Räumen & Streuen",
         "bild": ["clean-connect-mitarbeiterin-firmenfahrzeug-koeln", "clean-connect-firmenwagen-gewerbeobjekt-koeln"],
-        "meta": "Winterdienst {in}: Gehwege und Zugänge räumen und streuen nach Satzung, mit Übernahme der Verkehrssicherungspflicht und Einsatznachweis.",
+        "meta": "Winterdienst {in}: Gehwege und Zugänge räumen und streuen nach Satzung, mit Durchführung und Haftung laut Vertrag und Einsatznachweis.",
         "lead": "Bei Schnee und Glätte haften Eigentümer, wenn jemand vor ihrem Haus stürzt. Wir übernehmen den Winterdienst {in}: räumen, streuen und jeden Einsatz dokumentieren.",
         "themen": ["lage", "wohnen", "gewerbe"],
         "bezug": {
@@ -198,7 +198,7 @@ LEISTUNGEN = {
             "buero": "Für Bürogebäude sorgen wir dafür, dass Eingang und Parkplatz vor Arbeitsbeginn frei sind.",
         },
         "vorteile": [
-            ("Verkehrssicherungspflicht", "Wir übernehmen die Räum- und Streupflicht für die Vertragsfläche."),
+            ("Durchführung und Haftung", "Wir übernehmen Durchführung und Haftung laut Vertrag; als Eigentümer behalten Sie eine Kontrollpflicht."),
             ("Einsatznachweis", "Datum, Uhrzeit und Leistung werden bei jedem Einsatz dokumentiert."),
             ("Eigenständige Entscheidung", "Wir entscheiden selbst nach Wetterlage, Sie müssen nicht anrufen."),
             ("Saisonvertrag", "Feste Laufzeit für die Wintersaison, Bereitschaft und Einsätze klar getrennt."),
@@ -208,7 +208,7 @@ LEISTUNGEN = {
         "preis": "Winterdienst bieten wir als Saisonvertrag an: eine monatliche Bereitschaftspauschale plus Preis je Einsatz. Die Höhe hängt von der Fläche ab.",
         "rechner": "winter",
         "faq": [
-            ("Was passiert, wenn trotzdem jemand stürzt?", "Für die Vertragsfläche haben wir die Verkehrssicherungspflicht übernommen und sind dafür versichert. Unser Einsatznachweis zeigt, wann geräumt und gestreut wurde."),
+            ("Was passiert, wenn trotzdem jemand stürzt?", "Für die Vertragsfläche übernehmen wir Durchführung und Haftung laut Vertrag, wir sind betriebshaftpflichtversichert; als Eigentümer behalten Sie eine Kontrollpflicht. Unser Einsatznachweis zeigt, wann geräumt und gestreut wurde."),
             ("Streuen Sie mit Salz?", "Wir streuen mit Granulat, Splitt oder Sand. Salz setzen wir nur ein, wo die Kommune es erlaubt, zum Beispiel bei Eisregen."),
             ("Ab wann sollte man den Winterdienst beauftragen?", "Am besten im Herbst, damit die Fläche vor dem ersten Frost besichtigt und eingeplant ist."),
         ],
@@ -275,22 +275,22 @@ LEISTUNGEN = {
         "name": "Fassadenreinigung",
         "kicker": "Fassade & Außenflächen",
         "bild": ["kundenobjekt-harley-davidson-koeln-bonn", "clean-connect-firmenwagen-gewerbeobjekt-koeln"],
-        "meta": "Fassadenreinigung {in}: Algen, Grünbelag und Schmutz von Putz, Klinker, Glas und Metall entfernen, materialgerecht und mit Hebebühne nach Bedarf.",
+        "meta": "Fassadenreinigung {in}: Algen, Grünbelag und Schmutz von Putz, Klinker, Glas und Metall entfernen, materialgerecht und bei Bedarf mit gemieteter Hebebühne.",
         "lead": "Grünbelag, graue Schlieren und Verschmutzungen lassen auch gepflegte Gebäude alt wirken. Wir reinigen Fassaden {in} materialgerecht, von Putz und Klinker bis zu Glas- und Metallfassaden.",
         "themen": ["lage", "buero", "handel"],
         "bezug": {
             "lage": "Für die Fassade heißt das: Wetterseiten und Bereiche an der Straße verschmutzen zuerst, dort setzen wir an.",
-            "buero": "Bei Bürogebäuden verbinden wir die Fassadenreinigung gern mit der Glasreinigung, dann ist die Hebebühne nur einmal da.",
+            "buero": "Bei Bürogebäuden verbinden wir die Fassadenreinigung gern mit der Glasreinigung, dann ist die gemietete Hebebühne nur einmal da.",
             "handel": "Für Geschäftshäuser reinigen wir vor allem das Erdgeschoss mit Eingang und Werbeflächen.",
             "wohnen": "Bei Wohnhäusern reinigen wir Putzfassaden schonend, damit die Oberfläche nicht leidet.",
         },
         "vorteile": [
             ("Materialgerecht", "Putz, Klinker, Naturstein, Glas und Metall brauchen jeweils andere Verfahren."),
             ("Probefläche zuerst", "Wir testen an einer unauffälligen Stelle, bevor wir die ganze Fläche reinigen."),
-            ("Mit Hebebühne", "Für höhere Fassaden nach Absprache und mit Genehmigung, wo nötig."),
+            ("Mit gemieteter Hebebühne", "Für höhere Fassaden nach Absprache und mit Genehmigung, wo nötig."),
             ("Angebot nach Besichtigung", "Fläche, Material und Zugang bestimmen den Aufwand."),
         ],
-        "umfang": ["Algen und Grünbelag entfernen", "Putz- und Klinkerfassaden", "Glas- und Metallfassaden", "Sockel und Eingänge", "Werbeflächen und Schilder", "Hebebühne nach Absprache"],
+        "umfang": ["Algen und Grünbelag entfernen", "Putz- und Klinkerfassaden", "Glas- und Metallfassaden", "Sockel und Eingänge", "Werbeflächen und Schilder", "gemietete Hebebühne nach Absprache"],
         "ablauf": ["Besichtigung und Materialprüfung", "Probefläche", "Angebot", "Reinigung abschnittsweise", "Abnahme"],
         "preis": "Fassadenreinigungen kalkulieren wir nach Fläche, Material und Zugang. Das Angebot erhalten Sie nach einer Besichtigung.",
         "rechner": "fassade",

@@ -1,12 +1,12 @@
 """Treppenhausreinigung je Ort (Umbau 01.12.2026, 10 Orte ohne Köln). Design: Altbau-Grau (Putz, Anthrazit, wenig Messing),
 Signatur = Etagen-Leiste mit Umlage je Wohnung. Texte: inhalte/treppenhausreinigung.py.
-Rechenmodell wie standorte/rechner.js (treppenhaus): Pauschale = clamp(120, 300, (95 + Etagen × 25) × Turnus + Keller 20),
+Rechenmodell wie standorte/rechner.js (treppenhaus): Pauschale = clamp(150, 300, (95 + Etagen × 25) × Turnus + Keller 20), angezeigt als Spanne (×0,9 bis ×1,15, auf 10 € gerundet, unten mind. 150),
 Turnus 1 (wöchentlich) oder 0,6 (alle zwei Wochen). Umlage je Wohnung = Pauschale × 1,19 / Wohnungen (brutto, 19 % MwSt.).
 Umlagefähigkeit: § 2 Nr. 9 BetrKV, nur wenn der Mietvertrag es vorsieht.
 """
 from seiten.gemeinsam import (ORTE, LEISTUNGEN, ORT_REIHENFOLGE, e, eur, zahl, kopf, nav, hauptseite_hinweis, fragen_html, kontakt,
                               karte, nachbar_links, weitere_leistungen, vorher_nachher, fuss, km_buero, TREPPENHAUS,
-                              beispiel_treppenhaus, pruefe_inhalt)
+                              beispiel_treppenhaus, pruefe_inhalt, RECHEN_HINWEIS)
 from inhalte.treppenhausreinigung import INHALT
 
 LK = "treppenhausreinigung"
@@ -122,13 +122,14 @@ SKRIPT = r"""
     var wohnungen = etagen * je;
     document.getElementById('o-etagen').textContent = etagen;
     var roh = (95 + etagen * 25) * turnus + keller;
-    var p = Math.min(300, Math.max(120, roh));
+    var p = Math.min(300, Math.max(150, roh));
     var u = p * 1.19 / wohnungen;
-    document.getElementById('t-pauschale').textContent = fmt(Math.round(p), 0) + ' €';
+    var pu = Math.max(150, Math.floor(p * 0.9 / 10 + 0.5) * 10), po = Math.min(300, Math.floor(p * 1.15 / 10 + 0.5) * 10);
+    document.getElementById('t-pauschale').textContent = fmt(pu, 0) + '–' + fmt(po, 0) + ' €';
     document.getElementById('t-umlage').textContent = fmt(u, 2) + ' €';
     document.getElementById('t-wohn').textContent = wohnungen + ' Wohnungen, brutto mit 19 % MwSt.';
     var weg = '(95 + ' + etagen + ' × 25) × ' + (turnus === 1 ? '1' : '0,6') + (keller ? ' + 20' : '') + ' = ' + fmt(roh, 0) + ' €';
-    var rand = roh < 120 ? ', auf die Untergrenze von 120 € gesetzt' : (roh > 300 ? ', auf die Obergrenze von 300 € begrenzt' : '');
+    var rand = roh < 150 ? ', auf die Untergrenze von 150 € gesetzt' : (roh > 300 ? ', auf die Obergrenze von 300 € begrenzt' : '');
     document.getElementById('t-weg').textContent = 'Rechenweg: ' + weg + rand + '.';
     // Haus zeichnen
     while (svg.firstChild) svg.removeChild(svg.firstChild);
@@ -188,7 +189,7 @@ def render(ort):
         f'<h1>{i["h1"]}</h1><p class="unter">{e(i["einstieg"])}</p>'
         '<div class="knoepfe"><a class="knopf knopf-haupt" href="#leiste">Pauschale und Umlage berechnen</a>'
         f'<a class="knopf" href="tel:+4922195490625">0221 95490625</a></div></div>'
-        f'<aside class="schild" aria-label="Eckdaten"><p>Pauschale je Treppenhaus</p><b>120 bis 300 € netto im Monat</b>'
+        f'<aside class="schild" aria-label="Eckdaten"><p>Pauschale je Treppenhaus</p><b>150 bis 300 € netto im Monat</b>'
         f'<p>Luftlinie bis zu unserem Büro</p><b>{d} km</b></aside></div>'
         + hinweis + "</div></section>",
         # Etagen-Leiste
@@ -206,9 +207,10 @@ def render(ort):
         '<div class="feld"><label for="t-keller">Kellerflur</label>'
         f'<select id="t-keller" name="keller">{_opt([("0", "nicht mitreinigen"), ("20", "mitreinigen")], "20" if b["keller"] else "0")}</select></div></form>'
         '<div class="ergebnis" aria-live="polite">'
-        f'<div class="zahl"><span>Pauschale, netto</span><b id="t-pauschale">{eur(rechnung["netto"])}</b><small>pro Monat für das ganze Treppenhaus</small></div>'
+        f'<div class="zahl"><span>Pauschale, netto</span><b id="t-pauschale">{rechnung["txt"]}</b><small>pro Monat für das ganze Treppenhaus</small></div>'
         f'<div class="zahl"><span>Umlage je Wohnung</span><b id="t-umlage">{zahl(umlage, 2)} €</b><small id="t-wohn">{wohnungen} Wohnungen, brutto mit 19 % MwSt.</small></div>'
-        '<p class="weg-rechnung" id="t-weg"></p></div></div></div></section>',
+        '<p class="weg-rechnung" id="t-weg"></p>'
+        f'<p class="weg-rechnung">{e(RECHEN_HINWEIS)}</p></div></div></div></section>',
         # Bestand (Klingelbrett)
         f'<section class="abschnitt"><div class="huelle"><h2>{e(om["titel"])}</h2><ul class="klingel">'
         + "".join(f"<li><b>{e(n)}</b><span>{e(t)}</span></li>" for n, t in om["items"])
@@ -226,7 +228,8 @@ def render(ort):
         '<table class="beleg"><caption>Die Rechnung</caption><thead><tr><th scope="col">Etagen</th><th scope="col">Wohnungen</th>'
         '<th scope="col">Turnus</th><th scope="col">Keller</th><th scope="col">Pauschale netto</th><th scope="col">Umlage je Wohnung</th></tr></thead><tbody><tr>'
         f'<td data-l="Etagen">{b["etagen"]}</td><td data-l="Wohnungen">{wohnungen}</td><td data-l="Turnus">{"wöchentlich" if b["woechentlich"] else "alle zwei Wochen"}</td><td data-l="Keller">{"ja" if b["keller"] else "nein"}</td>'
-        f'<td data-l="Pauschale netto"><b>{eur(rechnung["netto"])}</b> im Monat</td><td data-l="Umlage je Wohnung"><b>{zahl(umlage, 2)} €</b> brutto im Monat</td></tr></tbody></table></div></section>',
+        f'<td data-l="Pauschale netto"><b>{rechnung["txt"]}</b> im Monat</td><td data-l="Umlage je Wohnung"><b>{zahl(umlage, 2)} €</b> brutto im Monat</td></tr></tbody></table>'
+        f'<p class="beispiel-text">{e(RECHEN_HINWEIS)}</p></div></section>',
         # Fragen
         f'<section class="abschnitt hell"><div class="huelle"><div class="fragen-gitter"><h2>{e(i["fragen_titel"])}</h2>'
         f'<div class="fragen">{fragen_html(i["fragen"])}</div></div>'
