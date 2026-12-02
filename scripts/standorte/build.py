@@ -767,7 +767,7 @@ def preisspiegel_seite(basis_css, geaendert):
 
 
 REFERENZEN = ["Harley-Davidson Köln-Bonn", "Stadt Köln", "Kraus Bäckereien", "Rettig GmbH", "SAE Institute", "Magna Properties", "Blueprint Media",
-              "Los! Medien", "Marketing Connect", "Seiler Assistenz", "Iceberg Studios", "Kuchem Technik", "Ferma"]
+              "Los! Medien", "Marketing Connect", "Seiler Assistenz", "Iceberg Studios", "Kuchem Technik"]
 
 
 def team_seite(basis_css, geaendert):
