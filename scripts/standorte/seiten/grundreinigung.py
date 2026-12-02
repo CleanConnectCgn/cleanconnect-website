@@ -1,12 +1,12 @@
 """Grundreinigung je Ort (Umbau 01.12.2026). Design: Stein/Sand, Signatur = Belagskarte.
 Rechenmodell wie standorte/rechner.js (grund): Std = Viertel(m² / Leistung je Belag × Faktor Verschmutzung), mindestens 1 Std.;
 Leistung PVC/Linoleum 25, Fliesen 30, Naturstein 20, Teppich 35 m² je Std.; normal ×1, stark ×1,4.
-Preis 38 € netto/Std., mindestens 150 € je Auftrag (beispiel_stunden). Neue Einpflege mit Schutzfilm ist nicht enthalten.
+Preis 38 € netto/Std. als Spanne (×0,9 bis ×1,15, auf 10 € gerundet), mindestens 150 € je Auftrag (beispiel_stunden). Neue Einpflege mit Schutzfilm ist nicht enthalten.
 Texte: inhalte/grundreinigung.py.
 """
 from seiten.gemeinsam import (ORTE, LEISTUNGEN, ORT_REIHENFOLGE, e, eur, zahl, kopf, nav, fragen_html, kontakt, karte,
                               nachbar_links, weitere_leistungen, vorher_nachher, fuss, km_buero, STUNDE, MINDEST_AUFTRAG,
-                              beispiel_stunden, pruefe_inhalt)
+                              beispiel_stunden, pruefe_inhalt, spanne_txt, RECHEN_HINWEIS)
 from inhalte.grundreinigung import INHALT
 
 LK = "grundreinigung"
@@ -95,7 +95,8 @@ legend{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--l
 .beispiel{background:var(--tief);color:#efe7d8;padding:46px 0}
 .beispiel .huelle{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 40px;align-items:center}
 .beispiel .l{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#cdbf9f}
-.beispiel b{font-family:'Plus Jakarta Sans',sans-serif;font-size:44px;color:#fff;font-variant-numeric:tabular-nums}
+.beispiel .rechenhinweis{font-size:13.5px;color:#cdbf9f;margin-top:8px}
+.beispiel b{font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(26px,5vw,44px);color:#fff;font-variant-numeric:tabular-nums}
 .beispiel p{max-width:720px}
 .weg{margin-top:18px;font-size:14px;color:var(--leise)}
 .weg b{font-family:'Plus Jakarta Sans',sans-serif;font-size:20px;color:var(--stein)}
@@ -153,11 +154,11 @@ SKRIPT = r"""
     if (!(fl >= 10)) fl = 10;
     if (fl > 5000) fl = 5000;
     var belag = f.elements.belag.value, zu = f.elements.zustand.value;
-    var h = Math.max(1, Math.round(fl / B[belag][0] * Z[zu] * 4) / 4);
-    var kosten = h * SATZ;
+    var h = Math.max(1, Math.floor(fl / B[belag][0] * Z[zu] * 4 + 0.5) / 4);
+    var kosten = h * SATZ, u = Math.floor(kosten * 0.9 / 10 + 0.5) * 10, o = Math.floor(kosten * 1.15 / 10 + 0.5) * 10;
     document.getElementById('b-zeit').textContent = 'rund ' + fmt(h) + ' Stunden';
-    document.getElementById('b-preis').textContent = kosten < MIN ? MIN.toLocaleString('de-DE') + ' € netto' : 'ca. ' + Math.round(kosten).toLocaleString('de-DE') + ' € netto';
-    document.getElementById('b-hinweis').textContent = kosten < MIN ? 'Mindestauftrag von 150 € netto, weil ' + fmt(h) + ' Stunden zu 38 € darunter liegen.' : fmt(fl) + ' m² ' + B[belag][1] + ', ' + zu + ' verschmutzt, zu 38 € netto je Stunde.';
+    document.getElementById('b-preis').textContent = o < MIN ? MIN.toLocaleString('de-DE') + ' € netto (Mindestauftrag)' : 'ca. ' + Math.max(MIN, u).toLocaleString('de-DE') + '–' + o.toLocaleString('de-DE') + ' € netto';
+    document.getElementById('b-hinweis').textContent = o < MIN ? 'Mindestauftrag von 150 € netto, weil ' + fmt(h) + ' Stunden zu 38 € darunter liegen.' : fmt(fl) + ' m² ' + B[belag][1] + ', ' + zu + ' verschmutzt, zu 38 € netto je Stunde.';
     document.getElementById('b-verfahren').textContent = V[belag];
   }
   f.addEventListener('input', rechne); f.addEventListener('change', rechne); rechne();
@@ -170,8 +171,8 @@ def render(ort):
     b = i["beispiel"]
     std = grund_std(b["flaeche"], b["belag"], b["zustand"])
     assert int(std * 4) % 2 == 0, f"{ort}: Beispiel auf halbe Stunden ausrichten (aktuell {std} Std.), sonst weichen Rundungen in Python und JS ab"
-    preis = beispiel_stunden(std, "grund")
-    mindest = std * STUNDE["grund"] < MINDEST_AUFTRAG
+    unten, oben = beispiel_stunden(std, "grund")
+    mindest = oben <= MINDEST_AUFTRAG and unten == oben
     std_txt = zahl(std, 2).rstrip("0").rstrip(",")
     d = km_buero(ort)
     verfahren = {k: v[2] for k, v in BELAG.items()}
@@ -193,7 +194,7 @@ def render(ort):
 
     belag_opts = optionen("belag", [(k, v[1], k) for k, v in BELAG.items()], b["belag"])
     zust_opts = optionen("zustand", [("normal", "normal", None), ("stark", "stark", None)], b["zustand"])
-    kosten_txt = (f"{MINDEST_AUFTRAG} € netto" if mindest else f"ca. {eur(preis)} netto")
+    kosten_txt = (f"{MINDEST_AUFTRAG} € netto (Mindestauftrag)" if mindest else f"ca. {spanne_txt(unten, oben)} netto")
     hinweis0 = (f"Mindestauftrag von 150 € netto, weil {std_txt} Stunden zu 38 € darunter liegen." if mindest
                 else f"{zahl(b['flaeche'])} m² {BELAG[b['belag']][1]}, {b['zustand']} verschmutzt, zu 38 € netto je Stunde.")
     teile = [
@@ -227,12 +228,13 @@ def render(ort):
         f'<span class="gross" id="b-preis">{kosten_txt}</span><span class="mitte" id="b-zeit">rund {std_txt} Stunden</span>'
         f'<span class="klein" id="b-hinweis">{e(hinweis0)}</span>'
         f'<p class="verfahren" id="b-verfahren">{e(BELAG[b["belag"]][2])}</p>'
-        '<span class="klein">Eine neue Einpflege mit Schutzfilm ist nicht enthalten. Verbindlich wird es nach Besichtigung oder Fotos.</span>'
+        '<span class="klein">Eine neue Einpflege mit Schutzfilm ist nicht enthalten. '
+        + e(RECHEN_HINWEIS) + '</span>'
         f'<a href="../?quelle=grund-{ort}#kontakt">Angebot anfragen</a></div></div></div></section>',
         # Rechenbeispiel
         f'<section class="beispiel"><div class="huelle"><div><span class="l">Rechenbeispiel</span><b>{kosten_txt.replace("ca. ", "")}</b></div>'
-        f'<p>{e(b["text"])} Das sind rund {std_txt} Stunden zu 38 € netto'
-        + (", also der Mindestauftrag." if mindest else f", zusammen {eur(preis)} netto.") + "</p></div></section>",
+        f'<div><p>{e(b["text"])} Das sind rund {std_txt} Stunden zu 38 € netto'
+        + (", also der Mindestauftrag." if mindest else f", zusammen {spanne_txt(unten, oben)} netto.") + f'</p><p class="rechenhinweis">{e(RECHEN_HINWEIS)}</p></div></div></section>',
         # Einsätze
         f'<section class="einsaetze"><div class="huelle"><h2>Aus unseren Einsätzen</h2><div class="vn-reihe">{vn_html}</div></div></section>',
         # Fragen

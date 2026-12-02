@@ -5,6 +5,7 @@ Texte: inhalte/fassadenreinigung.py.
 """
 from seiten.gemeinsam import (ORTE, LEISTUNGEN, e, zahl, kopf, nav, fragen_html, kontakt, karte,
                               nachbar_links, weitere_leistungen, fuss, km_buero, pruefe_inhalt, PRAXIS)
+from seiten.gemeinsam import RECHEN_HINWEIS
 from inhalte.fassadenreinigung import INHALT
 
 LK = "fassadenreinigung"
@@ -18,7 +19,7 @@ MATERIAL = {
 
 
 def technik(h):
-    return "Hebebühne oder Gerüst" if h > 6 else "vom Boden mit Teleskoplanze"
+    return "gemietete Hebebühne oder Gerüst" if h > 6 else "vom Boden mit Teleskoplanze"
 
 
 CSS = """
@@ -133,7 +134,7 @@ SKRIPT = r"""
   function rechne() {
     var b = wert(f.elements.breite), h = wert(f.elements.hoehe), m = f.elements.material.value;
     document.getElementById('f-flaeche').textContent = 'ca. ' + fmt(Math.round(b * h)) + ' m²';
-    document.getElementById('f-technik').textContent = h > 6 ? 'Hebebühne oder Gerüst' : 'vom Boden mit Teleskoplanze';
+    document.getElementById('f-technik').textContent = h > 6 ? 'gemietete Hebebühne oder Gerüst' : 'vom Boden mit Teleskoplanze';
     document.getElementById('f-verfahren').textContent = V[m];
     while (svg.firstChild) svg.removeChild(svg.firstChild);
     var W = 400, H = 280, ax = 44, ay = 16, aw = W - ax - 20, ah = H - ay - 50;
@@ -211,7 +212,7 @@ def render(ort):
         f'<div><dt>Technik</dt><dd id="f-technik">{tech}</dd></div>'
         f'<div><dt>Verfahren</dt><dd id="f-verfahren">{verfahren}</dd></div></dl></div></div>'
         f'<div class="beispiel"><div><small>Rechenbeispiel</small><b>{zahl(flaeche)} m²</b></div>'
-        f'<p>{e(b["text"])} Bei {zahl(b["breite"], 0 if b["breite"] % 1 == 0 else 1)} m Breite und {zahl(b["hoehe"], 0 if b["hoehe"] % 1 == 0 else 1)} m Höhe sind das etwa {zahl(flaeche)} m² {mat_name}, Verfahren {verfahren}, Technik: {tech}.</p></div>'
+        f'<p>{e(b["text"])} Bei {zahl(b["breite"], 0 if b["breite"] % 1 == 0 else 1)} m Breite und {zahl(b["hoehe"], 0 if b["hoehe"] % 1 == 0 else 1)} m Höhe sind das etwa {zahl(flaeche)} m² {mat_name}, Verfahren {verfahren}, Technik: {tech}. {e(RECHEN_HINWEIS)}</p></div>'
         "</div></section>",
         russ_html(),
         f'<section class="lokal"><div class="huelle"><h2>{e(i["lokal_titel"])}</h2><div>'

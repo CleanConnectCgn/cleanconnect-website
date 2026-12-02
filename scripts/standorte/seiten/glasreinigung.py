@@ -1,10 +1,11 @@
 """Glasreinigung je Ort (Pilot des Umbaus, 01.12.2026). Design: hell, Glas-Blau, Signatur = Fensterfront-Rechner.
 Texte: inhalte/glasreinigung.py. Rechenmodell wie standorte/rechner.js (glas): Std = Viertel(Flügel × 3 Min × Seiten
-× Rahmen 1,4 × Höhe 1,25 / 60), mindestens 1 Std.; Preis 45 € netto/Std., mindestens 150 € je Auftrag.
+× Rahmen 1,4 × Höhe 1,25 / 60), mindestens 1 Std.; Preis 45 € netto/Std. als Spanne (×0,9 bis ×1,15, auf 10 € gerundet),
+mindestens 150 € je Auftrag.
 """
 from seiten.gemeinsam import (ORTE, LEISTUNGEN, ORT_REIHENFOLGE, e, eur, zahl, kopf, nav, fragen_html, kontakt, karte,
                               nachbar_links, weitere_leistungen, vorher_nachher, fuss, km_buero, STUNDE, MINDEST_AUFTRAG,
-                              pruefe_inhalt)
+                              pruefe_inhalt, beispiel_stunden, spanne_txt, viertel, RECHEN_HINWEIS)
 from inhalte.glasreinigung import INHALT
 
 LK = "glasreinigung"
@@ -12,8 +13,9 @@ pruefe_inhalt(LK, INHALT)
 
 
 def glas_preis(fluegel, seiten=2, rahmen=False, oben=False):
-    std = max(1, round(fluegel * 3 * seiten * (1.4 if rahmen else 1) * (1.25 if oben else 1) / 60 * 4) / 4)
-    return std, max(MINDEST_AUFTRAG, round(std * STUNDE["glas"]))
+    std = max(1, viertel(fluegel * 3 * seiten * (1.4 if rahmen else 1) * (1.25 if oben else 1) / 60))
+    unten, oben_, = beispiel_stunden(std, "glas")
+    return std, unten, oben_
 
 
 CSS = """
@@ -72,6 +74,8 @@ h3{font-size:18px;line-height:1.3}
 .beispiel b{font-family:'Plus Jakarta Sans',sans-serif;font-size:34px;color:#fff}
 .beispiel span{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#8fb9cc}
 .beispiel p{color:#c6d8e0}
+.beispiel .rechenhinweis{font-size:13.5px;margin-top:8px}
+.beispiel b{font-size:clamp(24px,5vw,34px)}
 .cc-vn{margin-top:26px}
 .cc-vn p{color:var(--leise);margin:6px 0 12px;max-width:760px}
 .cc-vn-bilder{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:640px}
@@ -113,10 +117,10 @@ SKRIPT = r"""
   function rechne() {
     var fl = +f.elements.fluegel.value, seiten = +f.elements.seiten.value, rahmen = f.elements.rahmen.checked, oben = f.elements.hoehe.value === 'oben';
     document.getElementById('o-fluegel').textContent = fl;
-    var std = Math.max(1, Math.round(fl * 3 * seiten * (rahmen ? 1.4 : 1) * (oben ? 1.25 : 1) / 60 * 4) / 4);
-    var preis = Math.max(MIN, Math.round(std * SATZ));
-    document.getElementById('g-preis').textContent = preis.toLocaleString('de-DE') + ' €';
-    document.getElementById('g-zeit').textContent = 'rund ' + std.toLocaleString('de-DE') + (std === 1 ? ' Stunde' : ' Stunden') + ' zu 45 € netto' + (std * SATZ < MIN ? ', Mindestauftrag 150 €' : '');
+    var std = Math.max(1, Math.floor(fl * 3 * seiten * (rahmen ? 1.4 : 1) * (oben ? 1.25 : 1) / 60 * 4 + 0.5) / 4);
+    var roh = std * SATZ, u = Math.floor(roh * 0.9 / 10 + 0.5) * 10, o = Math.floor(roh * 1.15 / 10 + 0.5) * 10, nur = o < MIN;
+    document.getElementById('g-preis').textContent = nur ? '150 € (Mindestauftrag)' : Math.max(MIN, u).toLocaleString('de-DE') + '–' + o.toLocaleString('de-DE') + ' €';
+    document.getElementById('g-zeit').textContent = 'rund ' + std.toLocaleString('de-DE') + (std === 1 ? ' Stunde' : ' Stunden') + ' zu 45 € netto' + (nur ? ', Mindestauftrag 150 €' : '');
     // Fassade zeichnen: bis zu 48 Flügel sichtbar, Rest als Zahl
     while (svg.firstChild) svg.removeChild(svg.firstChild);
     var zeigen = Math.min(fl, 48), spalten = Math.min(8, Math.max(3, Math.ceil(Math.sqrt(zeigen * 1.6)))), reihen = Math.ceil(zeigen / spalten);
@@ -142,15 +146,17 @@ SKRIPT = r"""
 UMFANG = [
     ("Glasflächen", "Fenster, Schaufenster, Glastüren, Trennwände und Vordächer, innen und außen"),
     ("Rahmen und Bänke", "auf Wunsch mit, gerade an Straßen mit viel Verkehr sinnvoll"),
-    ("Erreichbarkeit", "vom Boden, mit Teleskopstange oder Leiter; Hebebühne nur nach Absprache"),
+    ("Erreichbarkeit", "vom Boden, mit Teleskopstange oder Leiter; gemietete Hebebühne nur nach Absprache"),
     ("Rhythmus", "einmalig, im festen Turnus oder zusammen mit der Unterhaltsreinigung"),
 ]
 
 def render(ort):
     i, o, l = INHALT[ort], ORTE[ort], LEISTUNGEN[LK]
     b = i["beispiel"]
-    std, preis = glas_preis(b["fluegel"], b.get("seiten", 2), b.get("rahmen", False), b.get("oben", False))
+    std, unten, oben_p = glas_preis(b["fluegel"], b.get("seiten", 2), b.get("rahmen", False), b.get("oben", False))
     std_txt = zahl(std, 2).rstrip("0").rstrip(",")
+    nur_min = unten == oben_p
+    preis_txt = "150 € (Mindestauftrag)" if nur_min else spanne_txt(unten, oben_p) + " netto"
     om = i["ortsmodul"]
     paar_index = ORT_REIHENFOLGE.index(ort) % 2
     vn = vorher_nachher(LK, 2).split("\n")
@@ -178,8 +184,8 @@ def render(ort):
         f'<div class="feld"><label for="g-hoehe">Lage</label><select id="g-hoehe" name="hoehe"><option value="unten"{"" if b.get("oben") else " selected"}>Erdgeschoss, mit Stange erreichbar</option><option value="oben"{" selected" if b.get("oben") else ""}>Obergeschosse</option></select></div>'
         f'<label class="haken"><input type="checkbox" name="rahmen"{" checked" if b.get("rahmen") else ""}> Rahmen und Fensterbänke mit</label></form>'
         '<div class="bild"><svg id="g-front" viewBox="0 0 440 320" role="img" aria-label="Skizze der Fensterfront"></svg></div>'
-        f'<div class="aus" aria-live="polite"><div class="gross"><span>geschätzt, netto</span><b id="g-preis">{eur(preis)}</b><small id="g-zeit">rund {std_txt} {"Stunde" if std == 1 else "Stunden"} zu 45 € netto</small></div>'
-        '<p>Gerechnet mit rund 3 Minuten je Flügel und Seite, Rahmen und Obergeschosse brauchen länger. Sehr große Scheiben oder eine Hebebühne kalkulieren wir gesondert.</p>'
+        f'<div class="aus" aria-live="polite"><div class="gross"><span>geschätzt, netto</span><b id="g-preis">{preis_txt.replace(" netto", "")}</b><small id="g-zeit">rund {std_txt} {"Stunde" if std == 1 else "Stunden"} zu 45 € netto</small></div>'
+        '<p>Gerechnet mit rund 3 Minuten je Flügel und Seite, Rahmen und Obergeschosse brauchen länger. Sehr große Scheiben oder eine gemietete Hebebühne kalkulieren wir gesondert. ' + e(RECHEN_HINWEIS) + '</p>'
         f'<a class="knopf knopf-haupt" href="../?quelle=glas-{ort}#kontakt">Angebot anfragen</a></div></div></div></section>',
         # Ort
         f'<section class="abschnitt weiss"><div class="huelle"><h2>{e(i["lokal_titel"])}</h2><div class="zwei"><div>'
@@ -188,8 +194,8 @@ def render(ort):
         f'<ul class="lagen" aria-label="{e(om["titel"])}">'
         + "".join(f"<li><b>{e(n)}</b><span>{e(t)}</span></li>" for n, t in om["lagen"])
         + "</ul></div>"
-        f'<div class="beispiel"><div><span>Rechenbeispiel</span><b>{eur(preis)}</b></div><p>{e(b["text"])} Das sind rund {std_txt} {"Stunde" if std == 1 else "Stunden"} zu 45 € netto'
-        + (f", also der Mindestauftrag von 150 €." if std * STUNDE["glas"] < MINDEST_AUFTRAG else f", zusammen {eur(preis)} netto.") + "</p></div></div></section>",
+        f'<div class="beispiel"><div><span>Rechenbeispiel</span><b>{preis_txt.replace(" netto", "")}</b></div><div><p>{e(b["text"])} Das sind rund {std_txt} {"Stunde" if std == 1 else "Stunden"} zu 45 € netto'
+        + (f", also der Mindestauftrag von 150 €." if nur_min else f", zusammen {spanne_txt(unten, oben_p)} netto.") + f'</p><p class="rechenhinweis">{e(RECHEN_HINWEIS)}</p></div></div></div></section>',
         # Vorher/Nachher + Fragen
         f'<section class="abschnitt weiss"><div class="huelle"><h2>{e(i["fragen_titel"])}</h2><div class="fragen">{fragen_html(i["fragen"])}</div>'
         + (f'<h3 style="margin-top:44px">Aus unseren Einsätzen</h3>{vn_html}' if vn_html else "")

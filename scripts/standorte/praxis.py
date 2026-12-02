@@ -61,6 +61,14 @@ PRAXIS = [
      "ergebnis": "Boden gründlich gereinigt, auch unter den Regalen. Die Fugen sind wieder hell.",
      "vorher": "grundreinigung-gewerbekueche-fliesenboden-vorher.webp", "nachher": "grundreinigung-gewerbekueche-fliesenboden-nachher.webp", "format": "hoch",
      "bildtext": "Rutschhemmender Fliesenboden einer Küche, vorher verschmutzt, nachher frisch gereinigt"},
+    # WhatsApp-Fotos vom 01.12.2026, von Julian am 02.12. geschickt. Nachher-Foto per Bildabgleich auf den
+    # Ausschnitt des Vorher-Fotos gedreht, damit beide gleich ausgerichtet sind. Kein Ort, keine Personen.
+    {"titel": "Ecke hinter dem Badschrank", "objekt": "Badezimmer mit Holzschrank", "leistung": "Grundreinigung",
+     "leistungen": ["grundreinigung"], "ort": None, "seit": None,
+     "aufgabe": "Staub, Haare und dunkle Ablagerungen in der schmalen Ecke zwischen Schrank und gefliester Wand.",
+     "ergebnis": "Ecke, Bodenfliesen und Sockel gründlich gereinigt, auch dort, wo man im Alltag nicht hinkommt.",
+     "vorher": "grundreinigung-bad-ecke-schrank-vorher.webp", "nachher": "grundreinigung-bad-ecke-schrank-nachher.webp", "format": "hoch",
+     "bildtext": "Schmale Ecke zwischen Holzschrank und gefliester Wand, vorher mit Staub und Haaren, nachher sauber"},
     {"titel": "WC mit Ablagerungen", "objekt": "Sanitärraum in einem Büro", "leistung": "Sanitärreinigung",
      "leistungen": ["grundreinigung", "unterhaltsreinigung", "bueroreinigung"], "ort": None, "seit": None,
      "aufgabe": "Dunkle Ablagerungen in der Spülrinne unter dem Rand.",

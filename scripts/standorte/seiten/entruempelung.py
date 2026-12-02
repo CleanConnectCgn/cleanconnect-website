@@ -8,6 +8,7 @@ import math
 from seiten.gemeinsam import (ORTE, LEISTUNGEN, e, zahl, kopf, nav, fragen_html, kontakt, karte,
                               nachbar_links, weitere_leistungen, vorher_nachher, fuss, km_buero, pruefe_inhalt,
                               ORT_REIHENFOLGE)
+from seiten.gemeinsam import RECHEN_HINWEIS
 from inhalte.entruempelung import INHALT
 
 LK = "entruempelung"
@@ -209,7 +210,7 @@ def render(ort):
         '<p class="annahme">Gerechnet mit 8 m³ je Zimmer und 5 m³ je Kellerraum, mal Füllgrad. Das ist eine grobe Schätzung, den Festpreis nennen wir nach der Besichtigung.</p>'
         f'<a class="e-knopf voll" href="../?quelle=entruempelung-{ort}#kontakt" style="justify-self:start">Besichtigung anfragen</a></div></div>'
         f'<div class="beispiel"><div><small>Rechenbeispiel</small><b>{zahl(rund)} m³</b></div>'
-        f'<p>{e(b["text"])} Bei „{FUELL[b["fuell"]]}“ ergibt das etwa {zahl(rund)} m³, also etwa {cont} Container à 7 m³ Volumen. Dauer: {dauer}.</p></div>'
+        f'<p>{e(b["text"])} Bei „{FUELL[b["fuell"]]}“ ergibt das etwa {zahl(rund)} m³, also etwa {cont} Container à 7 m³ Volumen. Dauer: {dauer}. {e(RECHEN_HINWEIS)}</p></div>'
         "</div></section>",
         # Ort
         f'<section class="lokal"><div class="huelle"><h2>{e(i["lokal_titel"])}</h2><div class="spalten">'

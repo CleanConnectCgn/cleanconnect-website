@@ -52,10 +52,10 @@ ORTE = {
         "winter_quelle": "https://www.leverkusen.de/service/veroeffentlichungen/satzungen-verordnungen/dez-3/5661-Strassenreinigungssatzung.pdf",
         "facetten": {
             "buero": "Neben dem Chempark prägen Verwaltungs- und Bürogebäude in Wiesdorf und Opladen die Stadt, dazu viele Dienstleister, die für die Industrie arbeiten.",
-            "wohnen": "In Schlebusch, Lützenkirchen und Steinbüchel stehen viele Mehrfamilienhäuser aus den 60er- und 70er-Jahren, die oft von Hausverwaltungen betreut werden.",
+            "wohnen": "In Schlebusch, Lützenkirchen und Steinbüchel stehen viele Mehrfamilienhäuser, die oft von Hausverwaltungen betreut werden.",
             "gewerbe": "Mit dem Chempark ist Leverkusen einer der großen Chemiestandorte in NRW. Rund um die Industrie gibt es Werkstätten, Labore und Lagerflächen mit eigenen Anforderungen an Sauberkeit.",
             "bau": "Rund um die Opladener Neue Bahnstadt sind in den letzten Jahren neue Wohn- und Gewerbebauten entstanden; Neubauten brauchen vor dem Einzug eine gründliche Endreinigung.",
-            "lage": "Leverkusen liegt zwischen Rhein und Bergischem Land, mit den Autobahnkreuzen von A1, A3 und A59 im Stadtgebiet. Der Verkehr hinterlässt an Fenstern und Fassaden schnell Spuren.",
+            "lage": "Leverkusen liegt zwischen Rhein und Bergischem Land, mit dem Leverkusener Kreuz von A1 und A3. Der Verkehr hinterlässt an Fenstern und Fassaden schnell Spuren.",
             "handel": "In der Wiesdorfer Fußgängerzone und in der Opladener Innenstadt treffen viele Kunden auf Ladenlokale, deren Glasfronten jeden Tag im Blick sind.",
             "besonders": "Leverkusen ist durch Bayer und die BayArena bekannt; als direkter Nachbar von Köln gehört es für uns zum täglichen Einsatzgebiet.",
         },
@@ -66,7 +66,7 @@ ORTE = {
         "kreis": "Kreisstadt des Rheinisch-Bergischen Kreises",
         "geo": (50.9918, 7.1366),
         "stadtteile": ["Stadtmitte", "Bensberg", "Refrath", "Paffrath", "Schildgen", "Hand", "Herkenrath", "Moitzfeld", "Frankenforst", "Gronau", "Heidkamp", "Hebborn"],
-        "anfahrt": "Bergisch Gladbach liegt gleich hinter dem Königsforst, an dessen Rand unser Büro in Rath/Heumar steht. Refrath und Bensberg sind nur wenige Minuten entfernt, die Stadtmitte und Paffrath über die A4 ebenfalls schnell erreichbar.",
+        "anfahrt": "Von unserem Büro in Rath/Heumar sind wir in Bergisch Gladbach in rund 10 bis 15 Minuten. Refrath und Bensberg liegen am nächsten, die Stadtmitte und Paffrath sind über die A4 ebenfalls schnell erreichbar.",
         "sperrmuell": "In Bergisch Gladbach holt der Abfallwirtschaftsbetrieb der Stadt Sperrmüll aus Privathaushalten nach Anmeldung per Telefon, E-Mail oder Formular ab.",
         "sperrmuell_quelle": "https://www.bergischgladbach.de/sperrmuellabfuhr.aspx",  # Quelle: offizielle Seite, gelesen 01.12.2026
         "winter_satzung": "Die Straßenreinigungssatzung von Bergisch Gladbach verlangt einen geräumten Streifen von 1,50 Metern auf dem Gehweg. Schnee, der zwischen 7 und 20 Uhr fällt (sonn- und feiertags ab 9 Uhr), muss sofort nach dem Ende des Schneefalls weg, späterer Schnee bis 7 Uhr am nächsten Werktag beziehungsweise bis 9 Uhr an Sonn- und Feiertagen. Salz und andere auftauende Mittel sind grundsätzlich verboten, erlaubt nur bei Eisregen und an gefährlichen Stellen wie Treppen und Rampen.",
@@ -78,28 +78,7 @@ ORTE = {
             "bau": "Auf dem früheren Zanders-Gelände in der Stadtmitte entsteht in den nächsten Jahren ein neues Stadtquartier, und in vielen Stadtteilen werden ältere Häuser saniert.",
             "lage": "Die Stadt liegt am Übergang zum Bergischen Land, mit Hanglagen in Bensberg, Herkenrath und Moitzfeld. Steigungen und schattige Gehwege machen den Winter hier anspruchsvoller als in der Rheinebene.",
             "handel": "Die Fußgängerzone in der Stadtmitte und das Zentrum von Bensberg leben von inhabergeführten Geschäften, bei denen das Schaufenster die Visitenkarte ist.",
-            "besonders": "Bergisch Gladbach ist für uns der nächste Ort überhaupt: Zwischen unserem Büro und Refrath liegt nur die Stadtgrenze.",
-        },
-    },
-    "wuppertal": {
-        "name": "Wuppertal",
-        "in": "in Wuppertal",
-        "kreis": "kreisfreie Stadt im Bergischen Land",
-        "geo": (51.2562, 7.1508),
-        "stadtteile": ["Elberfeld", "Barmen", "Vohwinkel", "Oberbarmen", "Ronsdorf", "Cronenberg", "Langerfeld", "Heckinghausen", "Uellendahl", "Katernberg", "Beyenburg", "Sonnborn"],
-        "anfahrt": "Wuppertal erreichen wir aus Köln über die A1. Für regelmäßige Einsätze bündeln wir die Termine, damit die Anfahrt den Preis nicht treibt.",
-        "sperrmuell": "In Wuppertal holt die AWG Abfallwirtschaftsgesellschaft Sperrmüll aus Privathaushalten ab, zu festen Terminen oder auf Anforderung über ihr Online-Formular.",
-        "sperrmuell_quelle": "https://awg-wuppertal.de/sperrmuell.html",  # Quelle: offizielle Seite, gelesen 01.12.2026
-        "winter_satzung": "In Wuppertal räumen die Anlieger die Gehwege in der Breite, die Fußgänger brauchen, in Fußgängerstraßen und verkehrsberuhigten Bereichen mindestens 1 Meter; ausgenommen sind Straßen der Reinigungsklassen D1 bis D3. Was zwischen 7 und 20 Uhr fällt, ist unverzüglich zu räumen, Schnee nach 20 Uhr bis 7 Uhr am nächsten Werktag, sonn- und feiertags bis 9 Uhr. Gestreut wird in der Regel nur mit abstumpfenden Stoffen, Salz nur, wo es zwingend nötig ist, etwa bei Eisregen oder an Treppen, Brücken und steilen Stellen, von denen es in Wuppertal viele gibt.",
-        "winter_quelle": "https://www.wuppertal.de/rathaus-buergerservice/verwaltung/politik/stadtrecht-dokumente/7-20.pdf",
-        "facetten": {
-            "buero": "Die Bürolagen konzentrieren sich in Elberfeld und Barmen, oft in historischen Geschäftshäusern entlang der Talachse, in denen Büros über mehrere Etagen verteilt sind.",
-            "wohnen": "Wuppertal hat einen der größten Bestände an Gründerzeithäusern in Deutschland, etwa im Ölberg-Viertel und im Briller Viertel. Hohe, verwinkelte Treppenhäuser mit alten Holzstufen sind hier eher die Regel als die Ausnahme.",
-            "gewerbe": "Textil- und Metallindustrie haben die Stadt groß gemacht; heute sitzen Produktion, Pharma und Handwerk in Gewerbegebieten in Vohwinkel, Langerfeld und Ronsdorf.",
-            "bau": "Viele der alten Häuser werden Stück für Stück saniert, vom Dachausbau bis zur kompletten Kernsanierung. Nach solchen Arbeiten liegt Staub bis in die letzte Treppenstufe.",
-            "lage": "Wuppertal liegt im engen Tal der Wupper mit steilen Hängen auf beiden Seiten. Viele Straßen haben starkes Gefälle, und im Winter wird es an den Hängen schneller glatt als im Tal.",
-            "handel": "Die Einkaufsstraßen in Elberfeld und Barmen ziehen täglich viele Menschen an; gepflegte Schaufenster fallen dort auf.",
-            "besonders": "Wahrzeichen ist die Schwebebahn, die über der Wupper durch die Stadt fährt. Wuppertal liegt etwas weiter von Köln entfernt, deshalb planen wir hier vor allem regelmäßige Einsätze.",
+            "besonders": "Bergisch Gladbach erreichen wir von unserem Büro in Rath/Heumar aus in rund 10 bis 15 Minuten.",
         },
     },
     "troisdorf": {
@@ -107,7 +86,7 @@ ORTE = {
         "in": "in Troisdorf",
         "kreis": "größte Stadt im Rhein-Sieg-Kreis",
         "geo": (50.8162, 7.1557),
-        "stadtteile": ["Troisdorf-Mitte", "Sieglar", "Spich", "Oberlar", "Friedrich-Wilhelms-Hütte", "Altenrath", "Bergheim", "Müllekoven", "Eschmar", "Kriegsdorf", "West"],
+        "stadtteile": ["Troisdorf-Mitte", "Sieglar", "Spich", "Oberlar", "Friedrich-Wilhelms-Hütte", "Altenrath", "Troisdorf-Bergheim", "Müllekoven", "Eschmar", "Kriegsdorf"],
         "anfahrt": "Troisdorf liegt südöstlich von Köln an der A59. Über die A3 und die A59 sind wir von Rath/Heumar aus ohne Umweg über die Rheinbrücken dort.",
         "sperrmuell": "In Troisdorf holt die RSAG Sperrmüll aus privaten Haushalten auf Anmeldung ab, online über die RSAG-Seite oder telefonisch über den Terminservice.",
         "sperrmuell_quelle": "https://www.rsag.de/richtig-entsorgen/abfall-trennen/sperrmuell",  # Quelle: offizielle Seite, gelesen 01.12.2026
@@ -130,13 +109,13 @@ ORTE = {
         "geo": (50.8268, 6.9759),
         "stadtteile": ["Wesseling-Mitte", "Berzdorf", "Keldenich", "Urfeld"],
         "anfahrt": "Wesseling liegt südlich von Köln direkt am Rhein, über die A555 schnell erreichbar.",
-        "sperrmuell": "In Wesseling holt Remondis im Auftrag der Entsorgungsbetriebe Wesseling Sperrgut aus Haushalten ab, die Anmeldung ist vorab per Formular nötig.",
+        "sperrmuell": "In Wesseling holt Remondis im Auftrag der Stadtwerke Wesseling Sperrgut aus Haushalten ab, die Anmeldung ist vorab per Formular nötig.",
         "sperrmuell_quelle": "https://www.stadtwerke-wesseling.de/entsorgung/abfall/abfallentsorgung/sperrgut/",  # Quelle: offizielle Seite, gelesen 01.12.2026
         "winter_satzung": "Die Straßenreinigungssatzung von Wesseling (Fassung vom 08.07.2025) schreibt 1,50 Meter geräumten Gehweg vor; in der Innenstadt übernimmt die Stadt den Winterdienst selbst, sonst die Anlieger laut Straßenverzeichnis. Schnee aus der Zeit von 7 bis 20 Uhr ist sofort zu räumen, Schnee nach 20 Uhr am Folgetag bis 7 Uhr, sonn- und feiertags bis 9 Uhr. Auftauende Mittel wie Salz sind grundsätzlich verboten, außer bei Eisregen und an gefährlichen Stellen.",
         "winter_quelle": "https://www.stadtwerke-wesseling.de/wp-content/uploads/2025/10/StrassenreinigungGebSatz.pdf",
         "facetten": {
             "buero": "In Wesseling arbeiten viele Menschen in Verwaltung, Technik und Dienstleistung rund um die großen Chemie- und Energieunternehmen; dazu kommen Praxen und kleinere Büros im Zentrum.",
-            "wohnen": "In Keldenich, Berzdorf und Wesseling-Mitte prägen Mehrfamilienhäuser und Wohnanlagen das Bild, viele davon aus den 60er- und 70er-Jahren.",
+            "wohnen": "In Keldenich, Berzdorf und Wesseling-Mitte bestimmen Mehrfamilienhäuser und Wohnanlagen das Bild.",
             "gewerbe": "Wesseling ist einer der großen Chemie- und Raffineriestandorte am Rhein. Werkstätten, Sozialräume und Verwaltungsgebäude in diesem Umfeld haben hohe Anforderungen an Ordnung und Sauberkeit.",
             "bau": "Neue Wohngebiete und die Sanierung älterer Mehrfamilienhäuser sorgen in Wesseling für regelmäßige Bauendreinigungen.",
             "lage": "Wesseling liegt flach am Rhein zwischen Köln und Bonn. Nebel und Feuchtigkeit vom Fluss lassen sich auf Glasflächen und Gehwegen deutlich sehen.",
@@ -158,10 +137,10 @@ ORTE = {
         "facetten": {
             "buero": "In Brühl gibt es neben dem Rathausumfeld viele Kanzleien, Praxen und Verwaltungsstandorte, darunter Bildungseinrichtungen des Bundes.",
             "wohnen": "Pingsdorf, Badorf und Vochem sind gewachsene Wohnviertel mit vielen Mehrfamilienhäusern und kleineren Eigentümergemeinschaften.",
-            "gewerbe": "Im Gewerbegebiet Brühl-Ost sitzen Handwerksbetriebe, Händler und Logistik mit Hallen und Lagerflächen.",
+            "gewerbe": "In den Gewerbegebieten von Brühl gibt es Betriebe mit Hallen, Werkstätten und Lagerflächen, die anders verschmutzen als ein Büro.",
             "bau": "In Brühl werden ältere Häuser im Zentrum laufend saniert; dazu kommen neue Wohnbauten am Stadtrand.",
             "lage": "Brühl liegt am Rand der Ville. Viele Grundstücke grenzen an Grünflächen und Parks, deren Laub im Herbst auf Wegen und Fensterbänken landet.",
-            "handel": "Die Uhlstraße und die Fußgängerzone rund um den Markt ziehen viele Besucher an, auch Touristen auf dem Weg zum Schloss.",
+            "handel": "Die Uhlstraße und die Fußgängerzone rund um den Markt ziehen viele Besucher an.",
             "besonders": "Brühl ist bekannt für die Schlösser Augustusburg und Falkenlust, die zum UNESCO-Welterbe gehören, und für das Phantasialand.",
         },
     },
@@ -177,13 +156,13 @@ ORTE = {
         "winter_satzung": "In Hürth hat die Satzung der Stadtwerke Hürth die Winterwartung der Gehwege ausnahmslos den Eigentümern der angrenzenden Grundstücke übertragen. Geräumt werden 1,50 Meter; Schnee zwischen 7 und 20 Uhr sofort, Schnee nach 20 Uhr bis 7 Uhr am nächsten Werktag und bis 9 Uhr an Sonn- und Feiertagen. Salz und andere auftauende Stoffe sind grundsätzlich verboten, erlaubt nur bei Eisregen und an gefährlichen Stellen.",
         "winter_quelle": "https://www.stadtwerke-huerth.de/de/Stadtwerke-Huerth/Jahresbericht-Satzungen/2026-Satzung-Strassenreinigung.pdf",
         "facetten": {
-            "buero": "In Hürth gibt es viele Büro- und Medienstandorte: In Kalscheuren werden Fernsehsendungen produziert, und rund um den Hürth Park sitzen Dienstleister und Verwaltungen.",
+            "buero": "In Hürth gibt es viele Büro- und Medienstandorte: Rund um den Hürth Park und in den Gewerbegebieten sitzen Dienstleister und Verwaltungen.",
             "wohnen": "Hermülheim, Efferen und Fischenich sind beliebte Wohnorte am Kölner Stadtrand mit vielen Mehrfamilienhäusern und Wohnanlagen.",
             "gewerbe": "Mit dem Chemiepark Knapsack ist Hürth ein Industriestandort; dazu kommen Gewerbegebiete mit Hallen, Werkstätten und Lagern.",
             "bau": "Durch die Nähe zu Köln entstehen in Hürth laufend neue Wohnungen und Gewerbeflächen.",
-            "lage": "Hürth liegt am Hang der Ville. Höher gelegene Stadtteile wie Gleuel oder Berrenrath bekommen im Winter oft früher Schnee als die Kölner Innenstadt.",
-            "handel": "Der Hürth Park ist eines der großen Einkaufszentren der Region; dazu kommen kleinere Läden in Hermülheim und Efferen.",
-            "besonders": "Hürth ist eine der Medienstädte der Region: Hier entstehen viele bekannte Fernsehproduktionen.",
+            "lage": "Hürth grenzt im Südwesten an Köln und zieht sich über viele Stadtteile. Die Wege zwischen den Objekten planen wir bei Terminen mit ein.",
+            "handel": "Der Hürth Park ist ein großes Einkaufszentrum; dazu kommen kleinere Läden in Hermülheim und Efferen.",
+            "besonders": "Hürth grenzt direkt an Köln; Efferen und Kalscheuren schließen unmittelbar an die Kölner Stadtteile an.",
         },
     },
     "frechen": {
@@ -198,11 +177,11 @@ ORTE = {
         "winter_satzung": "Die Straßenreinigungssatzung der Stadt Frechen überträgt den Winterdienst auf Gehwegen den Anliegern: 1,50 Meter Breite, Schnee und Glätte zwischen 7 und 20 Uhr unverzüglich beseitigen, später gefallenen Schnee bis 7 Uhr am nächsten Werktag, sonn- und feiertags bis 9 Uhr. Salz ist auf Gehwegen grundsätzlich verboten, Ausnahmen gibt es nur bei Eisregen und an Treppen, Rampen oder starkem Gefälle.",
         "winter_quelle": "https://www.stadt-frechen.de/vv/210424-703-Strassenreinigungssatzung.pdf",
         "facetten": {
-            "buero": "Frechen hat sich vom Industrie- zum Dienstleistungsstandort entwickelt; in den Gewerbegebieten am Kölner Rand haben viele Firmen ihre Büros und Verwaltungen.",
+            "buero": "In den Gewerbegebieten am Kölner Rand haben Firmen ihre Büros und Verwaltungen.",
             "wohnen": "In Königsdorf, Bachem und Frechen-Mitte wohnen viele Pendler, die in Köln arbeiten. Wohnanlagen und Mehrfamilienhäuser werden hier oft von Verwaltungen betreut.",
             "gewerbe": "Die Keramik- und Steinzeugherstellung hat Frechen bekannt gemacht; heute sitzen in den Gewerbegebieten Handel, Logistik und Handwerk.",
             "bau": "Rund um Frechen werden neue Wohngebiete erschlossen und ältere Gewerbeflächen umgenutzt. Vor dem Einzug steht jeweils die Bauendreinigung.",
-            "lage": "Frechen liegt am Rand des Rheinischen Braunkohlereviers. Staub aus der Umgebung setzt sich an Fenstern und Fassaden fest.",
+            "lage": "Frechen grenzt im Westen an Köln. Der Verkehr auf A4 und Hauptstraßen hinterlässt an Fenstern und Fassaden mit der Zeit einen grauen Film.",
             "handel": "Die Hauptstraße in Frechen-Mitte ist die Einkaufsmeile der Stadt mit vielen inhabergeführten Läden.",
             "besonders": "Frechen ist für seine Keramiktradition bekannt; bis heute gibt es dort das Keramion als Museum.",
         },
@@ -241,10 +220,10 @@ ORTE = {
         "winter_quelle": "https://www.bergheim.de/rathaus/ortsrecht/planen-bauen-umwelt/Strassenreinigungssatzung.pdf",
         "facetten": {
             "buero": "Als Kreisstadt hat Bergheim viele Verwaltungsstandorte, dazu Praxen, Kanzleien und Büros im Zentrum und in Quadrath-Ichendorf.",
-            "wohnen": "In Kenten, Quadrath-Ichendorf und Zieverich gibt es viele Mehrfamilienhäuser und Wohnanlagen; dazu kommen Siedlungen, die früher für die Beschäftigten im Revier gebaut wurden.",
+            "wohnen": "In Kenten, Quadrath-Ichendorf und Zieverich stehen viele Mehrfamilienhäuser und Wohnanlagen.",
             "gewerbe": "Das Rheinische Braunkohlerevier mit dem Kraftwerk Niederaußem hat Bergheim geprägt. Im Strukturwandel entstehen neue Gewerbeflächen für Handwerk, Logistik und Energie.",
             "bau": "Der Strukturwandel bringt neue Gewerbe- und Wohnprojekte nach Bergheim; wo gebaut wird, folgt eine gründliche Bauendreinigung.",
-            "lage": "Bergheim liegt an der Erft mitten im Rheinischen Revier. Staub aus dem Revier lässt sich auf Fenstern, Fassaden und Solarmodulen deutlich sehen.",
+            "lage": "Bergheim liegt an der Erft im Rheinischen Revier. Offene Lagen und Verkehr setzen mit der Zeit einen Film auf Fenster, Fassaden und Solarmodule.",
             "handel": "Die Hauptstraße in Bergheim-Mitte und die Einkaufsstraßen in Quadrath-Ichendorf leben von gepflegten Ladenlokalen.",
             "besonders": "Bergheim ist die Kreisstadt des Rhein-Erft-Kreises und liegt mitten im Strukturwandel vom Braunkohlerevier zu neuen Branchen.",
         },
@@ -252,4 +231,4 @@ ORTE = {
 }
 
 # Reihenfolge fuer Navigation und Uebersicht
-ORT_REIHENFOLGE = ["koeln", "leverkusen", "bergisch-gladbach", "frechen", "huerth", "pulheim", "bruehl", "wesseling", "bergheim", "troisdorf", "wuppertal"]
+ORT_REIHENFOLGE = ["koeln", "leverkusen", "bergisch-gladbach", "frechen", "huerth", "pulheim", "bruehl", "wesseling", "bergheim", "troisdorf"]

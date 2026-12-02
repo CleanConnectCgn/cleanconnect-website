@@ -102,5 +102,18 @@ jobs:
             rm -f $SFTP_DIR/standorte/unterhaltsreinigung-koeln.html;
             rm -f $SFTP_DIR/standorte/treppenhausreinigung-koeln.html;
             rm -f $SFTP_DIR/standorte/winterdienst-koeln.html;
+            # Wuppertal-Seiten (seit 02.12.2026 per 301 auf Köln) physisch entfernen
+            rm -f $SFTP_DIR/standorte/unterhaltsreinigung-wuppertal.html;
+            rm -f $SFTP_DIR/standorte/bueroreinigung-wuppertal.html;
+            rm -f $SFTP_DIR/standorte/glasreinigung-wuppertal.html;
+            rm -f $SFTP_DIR/standorte/grundreinigung-wuppertal.html;
+            rm -f $SFTP_DIR/standorte/treppenhausreinigung-wuppertal.html;
+            rm -f $SFTP_DIR/standorte/bauendreinigung-wuppertal.html;
+            rm -f $SFTP_DIR/standorte/winterdienst-wuppertal.html;
+            rm -f $SFTP_DIR/standorte/photovoltaikreinigung-wuppertal.html;
+            rm -f $SFTP_DIR/standorte/entruempelung-wuppertal.html;
+            rm -f $SFTP_DIR/standorte/fassadenreinigung-wuppertal.html;
+            rm -f $SFTP_DIR/standorte/teppichreinigung-wuppertal.html;
+            rm -f $SFTP_DIR/standorte/polsterreinigung-wuppertal.html;
             rm -f $SFTP_DIR/images/img_00.png $SFTP_DIR/images/img_02.jpg $SFTP_DIR/images/img_02.webp $SFTP_DIR/images/img_09.jpg $SFTP_DIR/images/img_09.webp $SFTP_DIR/images/img_11.jpg $SFTP_DIR/images/img_11.webp $SFTP_DIR/images/img_15.png $SFTP_DIR/images/img-001.webp;
           "

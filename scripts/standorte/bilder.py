@@ -18,4 +18,6 @@ BILDER = {
     "teppichreinigung-verkaufsraum-koeln": "Teppichläufer im Verkaufsraum von Harley-Davidson Köln-Bonn wird abgesaugt",
     "kundenobjekt-harley-davidson-koeln-bonn": "Außenansicht von Harley-Davidson Köln-Bonn, einem unserer Kundenobjekte",
     "glasreinigung-schaufenster-koeln": "Glasreinigung an einer großen Schaufensterscheibe mit Teleskopstange",
+    "ansprechpartnerin-kundenbetreuung-clean-connect": "Ansprechpartnerin der Kundenbetreuung von Clean Connect",
+    "bueroreinigung-fahrschule-koeln": "Mitarbeiterin von Clean Connect wischt einen Schreibtisch in den Räumen einer Fahrschule",
 }

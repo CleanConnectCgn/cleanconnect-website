@@ -1,16 +1,27 @@
 /* Rechner auf den Standortseiten (13.10.2026).
    Ein Skript fuer alle Leistungen; die Art steht in data-rechner, Stundensaetze
    nur wie auf preise.html veroeffentlicht. Alles ist eine grobe Schaetzung -
-   das verbindliche Angebot gibt es nach Begehung oder Fotos. */
+   das verbindliche Angebot gibt es nach Besichtigung oder Fotos. */
 (function () {
   var STUNDE = { unterhalt: 32, grund: 38, glas: 45 };
   // Untergrenzen (04.11.2026): laufende Unterhaltsreinigung je Objekt und Monat,
   // Grund- und Glasreinigung je Auftrag.
+  // Regelwerk 02.12.2026: Ergebnisse als Spanne (x 0,9 bis x 1,15), Treppenhaus ab 150 €,
+  // ab 600 m² kein Preis, Beanspruchung normal/hoch/sehr hoch.
   var MINDEST = { unterhalt_monat: 300, auftrag: 150 };
+  var MAX_QM = 600;
+  var HINWEIS = ' Unverbindliche Annäherung. Den festen Preis nennen wir nach Besichtigung, Rücksprache oder anhand von Fotos.';
   var fmt = function (n, d) { return n.toLocaleString('de-DE', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0 }); };
   var eur = function (n) { return fmt(Math.round(n), 0) + ' €'; };
+  var zehn = function (n) { return Math.round(n / 10) * 10; };
   var viertel = function (h) { return Math.max(1, Math.round(h * 4) / 4); };
-  var kosten = function (n) { return n < MINDEST.auftrag ? eur(MINDEST.auftrag) + ' netto (Mindestauftrag)' : 'ca. ' + eur(n) + ' netto'; };
+  // Spanne mit Untergrenze: unter der Untergrenze nur der Mindestbetrag
+  var spanne = function (n, min, wort) {
+    var u = Math.max(min, zehn(n * 0.9)), o = zehn(n * 1.15);
+    if (o <= min) return eur(min) + ' netto (' + wort + ')';
+    return fmt(u) + '–' + eur(o) + ' netto';
+  };
+  var kosten = function (n) { return spanne(n, MINDEST.auftrag, 'Mindestauftrag'); };
 
   var ARTEN = {
     unterhalt: {
@@ -18,17 +29,16 @@
       felder: [
         ['flaeche', 'Fläche in m²', 'number', 200, 20, 10000],
         ['nutzung', 'Nutzung', 'select', [['120', 'Büro'], ['100', 'Praxis'], ['110', 'Kita / Schule'], ['130', 'Laden / Showroom']]],
+        ['last', 'Beanspruchung', 'select', [['1', 'normal'], ['1.3', 'hoch (Gastronomie, Bar, Fitness, viel Publikum)'], ['1.6', 'sehr hoch (stark verschmutzt)']]],
         ['einsaetze', 'Einsätze pro Woche', 'select', [['1', '1×'], ['2', '2×'], ['3', '3×'], ['5', '5× (werktäglich)']]]
       ],
       rechne: function (v) {
-        var h = viertel(0.5 + v.flaeche / v.nutzung); // eine halbe Stunde je Einsatz für Anfahrt und Vorbereitung
+        if (v.flaeche >= MAX_QM) return [['Ab 600 m²', 'individuelles Angebot nach Besichtigung']];
+        var h = viertel(0.5 + v.flaeche / v.nutzung * v.last); // eine halbe Stunde je Einsatz für Vorbereitung und Wege im Objekt
         var monat = h * v.einsaetze * 4.33 * STUNDE.unterhalt;
-        if (monat < MINDEST.unterhalt_monat) {
-          return [['Zeit pro Einsatz', 'ca. ' + fmt(h, 2) + ' Std.'], ['Pro Monat', eur(MINDEST.unterhalt_monat) + ' netto (Mindestpreis)']];
-        }
-        return [['Zeit pro Einsatz', 'ca. ' + fmt(h, 2) + ' Std.'], ['Pro Einsatz', 'ca. ' + eur(h * STUNDE.unterhalt) + ' netto'], ['Pro Monat', 'ca. ' + eur(monat) + ' netto']];
+        return [['Zeit pro Einsatz', 'ca. ' + fmt(h, 2) + ' Std.'], ['Pro Monat', spanne(monat, MINDEST.unterhalt_monat, 'Mindestpreis')]];
       },
-      fuss: 'Grundlage: 32 € netto pro Stunde, typische Reinigungsleistung je Nutzung plus eine halbe Stunde je Einsatz für Anfahrt und Vorbereitung, mindestens 300 € netto im Monat je Objekt. Den genauen Stundenumfang legen wir nach der Begehung fest.'
+      fuss: 'Grundlage: 32 € netto pro Stunde, typische Reinigungsleistung je Nutzung plus eine halbe Stunde je Einsatz für Vorbereitung und Wege im Objekt, Anfahrt inklusive, mindestens 300 € netto im Monat je Objekt.' + HINWEIS
     },
     glas: {
       titel: 'Wie lange dauert die Glasreinigung?',
@@ -42,7 +52,7 @@
         var h = viertel(v.fluegel * 3 * v.seiten * v.rahmen * v.hoehe / 60);
         return [['Zeit', 'ca. ' + fmt(h, 2) + ' Std.'], ['Kosten', kosten(h * STUNDE.glas)]];
       },
-      fuss: 'Grundlage: 45 € netto pro Stunde, mindestens 150 € netto pro Auftrag. Sehr große Scheiben oder eine Hebebühne kalkulieren wir gesondert.'
+      fuss: 'Grundlage: 45 € netto pro Stunde, mindestens 150 € netto pro Auftrag. Sehr große Scheiben oder eine gemietete Hebebühne kalkulieren wir gesondert.' + HINWEIS
     },
     grund: {
       titel: 'Wie aufwendig ist die Grundreinigung?',
@@ -55,7 +65,7 @@
         var h = viertel(v.flaeche / v.belag * v.zustand);
         return [['Zeit', 'ca. ' + fmt(h, 2) + ' Std.'], ['Kosten', kosten(h * STUNDE.grund)]];
       },
-      fuss: 'Grundlage: 38 € netto pro Stunde, mindestens 150 € netto pro Auftrag. Eine neue Einpflege mit Schutzfilm ist nicht enthalten.'
+      fuss: 'Grundlage: 38 € netto pro Stunde, mindestens 150 € netto pro Auftrag. Eine neue Einpflege mit Schutzfilm ist nicht enthalten.' + HINWEIS
     },
     treppenhaus: {
       titel: 'Wo liegt Ihr Treppenhaus in unserer Preisspanne?',
@@ -65,10 +75,11 @@
         ['keller', 'Kellerflur', 'select', [['0', 'nein'], ['20', 'ja, mitreinigen']]]
       ],
       rechne: function (v) {
-        var p = Math.min(300, Math.max(120, (95 + v.etagen * 25) * v.turnus + v.keller));
-        return [['Einordnung', 'ca. ' + eur(p) + ' netto / Monat'], ['Spanne', '120–300 € netto / Monat']];
+        var p = Math.min(300, Math.max(150, (95 + v.etagen * 25) * v.turnus + v.keller));
+        var u = Math.max(150, zehn(p * 0.9)), o = Math.min(300, zehn(p * 1.15));
+        return [['Einordnung', (o <= 150 ? '150 € netto (Mindestpauschale)' : fmt(u) + '–' + eur(o) + ' netto') + ' / Monat'], ['Unsere Spanne', '150–300 € netto / Monat']];
       },
-      fuss: 'Unsere Pauschale liegt zwischen 120 und 300 € netto pro Treppenhaus und Monat. Wo genau, klären wir bei der Besichtigung.'
+      fuss: 'Unsere Pauschale liegt zwischen 150 und 300 € netto pro Treppenhaus und Monat. Wo genau, klären wir bei der Besichtigung.' + HINWEIS
     },
     bauend: {
       titel: 'Wie viel Arbeit steckt in der Endreinigung?',
@@ -132,7 +143,7 @@
       ],
       rechne: function (v) {
         var m2 = v.breite * v.hoehe;
-        var technik = v.hoehe > 6 ? 'Hebebühne oder Gerüst' : 'vom Boden mit Teleskoplanze';
+        var technik = v.hoehe > 6 ? 'gemietete Hebebühne oder Gerüst' : 'vom Boden mit Teleskoplanze';
         var verfahren = v.material === 'putz' ? 'Niederdruck + Reiniger' : v.material === 'glas' ? 'Reinwasser' : v.material === 'stein' ? 'nur nach Probefläche, niedriger Druck' : 'Heißwasser / Niederdruck';
         return [['Fläche', 'ca. ' + fmt(m2) + ' m²'], ['Technik', technik], ['Verfahren', verfahren]];
       },

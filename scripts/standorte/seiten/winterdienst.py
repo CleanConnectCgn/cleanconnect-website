@@ -237,7 +237,7 @@ def render(ort):
         f'<section class="abschnitt"><div class="huelle"><div class="zwei"><div><h2>{e(i["lokal_titel"])}</h2>'
         + "".join(f"<p>{e(x)}</p>" for x in i["lokal"])
         + f'<p class="klein">Von Köln-Rath/Heumar bis zur Ortsmitte sind es {d} km Luftlinie, das ist der Anfahrtsweg bei einem Räumeinsatz.</p></div>'
-        '<aside class="wer"><h3>Wer räumt?</h3><p><b>Die Pflicht liegt bei den Eigentümern.</b> Wir übernehmen die Ausführung per Vertrag. Die Pflicht selbst geht nur auf einen Dritten über, wenn die Stadt zustimmt.</p>'
+        '<aside class="wer"><h3>Wer räumt?</h3><p><b>Die Pflicht liegt bei den Eigentümern.</b> Wir übernehmen Durchführung und Haftung laut Vertrag; als Eigentümer behalten Sie eine Kontrollpflicht. Die Pflicht selbst geht nur auf einen Dritten über, wenn die Stadt zustimmt.</p>'
         f'<p>{e(s["dritte"])} ({e(s["p_dritte"])})</p></aside></div>'
         + buss + "</div></section>",
         # Fragen

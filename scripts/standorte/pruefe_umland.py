@@ -31,6 +31,9 @@ def sichtbar(s):
     return html.unescape(s)
 
 
+HINWEIS = "Unverbindliche Annäherung. Den festen Preis nennen wir nach Besichtigung, Rücksprache oder anhand von Fotos."  # Pflichtsatz R4, zählt nicht für die Ähnlichkeit
+
+
 def woerter(t):
     return re.findall(r"\w+", t.lower())
 
@@ -49,7 +52,7 @@ def pruefe(lk):
         s = open(p, encoding="utf-8").read()
         t = sichtbar(s)
         w = woerter(t)
-        texte[name], sh[name] = t, shingles(w)
+        texte[name], sh[name] = t, shingles(woerter(t.replace(HINWEIS, " ")))
         if len(w) < MIN_WOERTER:
             fehler.append(f"{name}: nur {len(w)} Wörter (mind. {MIN_WOERTER})")
         m = re.search(r"<title>(.*?)</title>", s, re.S)

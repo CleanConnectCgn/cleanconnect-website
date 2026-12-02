@@ -5,6 +5,7 @@ Texte: inhalte/photovoltaikreinigung.py.
 """
 from seiten.gemeinsam import (ORTE, LEISTUNGEN, e, zahl, kopf, nav, fragen_html, kontakt, karte,
                               nachbar_links, weitere_leistungen, fuss, km_buero, pruefe_inhalt)
+from seiten.gemeinsam import RECHEN_HINWEIS
 from inhalte.photovoltaikreinigung import INHALT
 
 LK = "photovoltaikreinigung"
@@ -176,7 +177,7 @@ def render(ort):
         f'<div><dt>Empfehlung</dt><dd id="p-turnus">{turnus}</dd></div></dl></div>'
         '<p class="annahme">Annahme: ca. 1,8 m² und 420 W je Modul. Das Angebot richtet sich nach Modulanzahl, Neigung und Zugang.</p></div>'
         f'<div class="beispiel"><div><small>Rechenbeispiel</small><b>{b["module"]} Module</b></div>'
-        f'<p>{e(b["text"])} Das sind etwa {zahl(flaeche)} m² Modulfläche und {kwp_text(kwp)} kWp, Empfehlung: {turnus}.</p></div>'
+        f'<p>{e(b["text"])} Das sind etwa {zahl(flaeche)} m² Modulfläche und {kwp_text(kwp)} kWp, Empfehlung: {turnus}. {e(RECHEN_HINWEIS)}</p></div>'
         "</div></section>",
         # Staubquellen
         f'<section class="quellen-abschnitt"><div class="huelle"><h2>{e(om["titel"])}</h2><p class="quellen-lead">{e(om["lead"])}</p><ul class="quellen">{quellen}</ul></div></section>',

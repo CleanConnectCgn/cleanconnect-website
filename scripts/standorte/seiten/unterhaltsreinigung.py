@@ -1,14 +1,15 @@
 """Unterhaltsreinigung je Ort (Umbau 01.12.2026). Design: Papierweiß mit Petrol, Aufbau wie ein Dienstplan-Blatt
 (Überschrift links, Inhalt rechts). Signatur = Wochenplan-Raster Mo–Fr.
-Rechenmodell wie standorte/rechner.js (unterhalt): Std je Einsatz = Viertel(0,5 + m² / Leistung), mindestens 1 Std.;
-Monat = Std × Einsätze × 4,33 × 32 €, mindestens 300 € netto. Beispiele rechnet beispiel_unterhalt().
+Rechenmodell wie standorte/rechner.js (unterhalt): Std je Einsatz = max(1, Viertel(0,5 + m² / Leistung × Beanspruchung));
+Monat = Std × Einsätze × 4,33 × 32 € als Spanne (×0,9 bis ×1,15, auf 10 € gerundet, mindestens 300 € netto). Ab 600 m² kein Preis.
+Beispiele rechnet beispiel_unterhalt().
 Texte: inhalte/unterhaltsreinigung.py. Köln hat eine eigene Hauptseite, dorthin verweist hauptseite_hinweis().
 """
 import re
 
 from seiten.gemeinsam import (ORTE, LEISTUNGEN, ORT_REIHENFOLGE, e, eur, kopf, nav, fragen_html, kontakt, karte,
                               nachbar_links, weitere_leistungen, vorher_nachher, fuss, km_buero, hauptseite_hinweis,
-                              beispiel_unterhalt, pruefe_inhalt, LEISTUNG_M2, STUNDE, MINDEST_MONAT, TELEFON, TELEFON_LINK)
+                              beispiel_unterhalt, pruefe_inhalt, LEISTUNG_M2, STUNDE, MINDEST_MONAT, TELEFON, TELEFON_LINK, RECHEN_HINWEIS, AB_600_TEXT)
 from inhalte.unterhaltsreinigung import INHALT
 
 LK = "unterhaltsreinigung"
@@ -118,12 +119,13 @@ SKRIPT = r"""
 (function () {
   var f = document.getElementById('wp');
   if (!f) return;
-  var SATZ = 32, MIN = 300, WOCHEN = 4.33;
+  var SATZ = 32, MIN = 300, WOCHEN = 4.33, MAXQM = 600, BEANSPR = {normal: 1, hoch: 1.3, sehr_hoch: 1.6};
   var zellen = [].slice.call(f.querySelectorAll('input[data-tag]'));
   var knoepfe = [].slice.call(f.querySelectorAll('button.tag'));
   var dauer = [].slice.call(f.querySelectorAll('[data-dauer]'));
   var de = function (n, d) { return n.toLocaleString('de-DE', {minimumFractionDigits: d || 0, maximumFractionDigits: d || 0}); };
-  function viertel(h) { return Math.max(1, Math.round(h * 4) / 4); }
+  function viertel(h) { return Math.max(1, Math.floor(h * 4 + 0.5) / 4); }
+  function r10(x) { return Math.floor(x / 10 + 0.5) * 10; }
   function setzeSpalte(t, an) { zellen.forEach(function (c) { if (+c.getAttribute('data-tag') === t) c.checked = an; }); }
   function aktiv() {
     var a = [0, 0, 0, 0, 0];
@@ -133,7 +135,8 @@ SKRIPT = r"""
   function rechne() {
     var qm = Math.max(10, +f.elements.qm.value || 10), leist = +f.elements.nutzung.value;
     var a = aktiv(), n = a[0] + a[1] + a[2] + a[3] + a[4];
-    var std = viertel(0.5 + qm / leist);
+    var bf = BEANSPR[f.elements.bean.value] || 1;
+    var std = viertel(0.5 + qm / leist * bf);
     knoepfe.forEach(function (k, t) { k.setAttribute('aria-pressed', a[t] ? 'true' : 'false'); });
     dauer.forEach(function (d, t) { d.textContent = a[t] ? de(std, 2) : '–'; });
     var o1 = document.getElementById('w-einsatz'), o2 = document.getElementById('w-stunden'), o3 = document.getElementById('w-monat'), k3 = document.getElementById('w-hinweis');
@@ -142,11 +145,16 @@ SKRIPT = r"""
       k3.textContent = 'Wählen Sie mindestens einen Tag.';
       return;
     }
-    var roh = std * n * WOCHEN * SATZ, monat = roh < MIN ? MIN : Math.round(roh / 10) * 10;
+    if (qm >= MAXQM) {
+      o1.textContent = '–'; o2.textContent = '–'; o3.textContent = '–';
+      k3.textContent = 'Ab 600 m² erstellen wir ein individuelles Angebot nach Besichtigung.';
+      return;
+    }
+    var roh = std * n * WOCHEN * SATZ, u = r10(roh * 0.9), o = r10(roh * 1.15), nur = o < MIN;
     o1.textContent = de(std, 2) + ' Std.';
     o2.textContent = 'rund ' + de(std * n * WOCHEN, 0) + ' Std.';
-    o3.textContent = monat.toLocaleString('de-DE') + ' €';
-    k3.textContent = n + '× pro Woche, ' + de(std * SATZ, 0) + ' € netto je Einsatz' + (roh < MIN ? ', Mindestpreis 300 € netto im Monat' : '');
+    o3.textContent = nur ? '300 € (Mindestpreis)' : de(Math.max(MIN, u)) + '–' + de(o) + ' €';
+    k3.textContent = n + '× pro Woche, ' + de(std * SATZ, 0) + ' € netto je Einsatz' + (nur ? ', Mindestpreis 300 € netto im Monat' : '');
   }
   knoepfe.forEach(function (k, t) {
     k.addEventListener('click', function () { var a = aktiv(); setzeSpalte(t, !a[t]); rechne(); });
@@ -192,12 +200,15 @@ def _vn(ort):
 def render(ort):
     i, o, l = INHALT[ort], ORTE[ort], LEISTUNGEN[LK]
     b = i["beispiel"]
-    bsp = beispiel_unterhalt(b["qm"], b["nutzung"], b["takt"])
+    bsp = beispiel_unterhalt(b["qm"], b["nutzung"], b["takt"], b.get("beanspruchung", "normal"))
+    assert not bsp["zu_gross"], f"{ort}: Beispiel über 600 m²"
     om = i["ortsmodul"]
     d = km_buero(ort)
     opt = "".join(f'<option value="{LEISTUNG_M2[k]}"{" selected" if k == b["nutzung"] else ""}>{n}</option>' for k, n in NUTZUNG)
     voreinst = "".join(f'<button type="button" data-takt="{",".join(map(str, TAKT_TAGE[t]))}">{n}</button>'
                        for t, n in ((1, "1× Woche"), (2, "2× Woche"), (3, "3× Woche"), (5, "Täglich")))
+    bean_opt = "".join(f'<option value="{v}"{" selected" if v == b.get("beanspruchung", "normal") else ""}>{t}</option>' for v, t in (
+        ("normal", "Normal"), ("hoch", "Hoch: Gastronomie, Bar, Fitness, viel Publikum"), ("sehr_hoch", "Sehr hoch: stark verschmutzt")))
     dauer = '<span>Std. je Einsatz</span>' + "".join(f'<b data-dauer>–</b>' for _ in range(5))
     takt_txt = {1: "einmal", 2: "zweimal", 3: "dreimal", 5: "an allen fünf Werktagen"}[b["takt"]]
     teile = [
@@ -211,7 +222,7 @@ def render(ort):
         '<div class="zettel"><dl>'
         '<div><dt>Stundensatz</dt><dd>32 € netto</dd></div>'
         '<div><dt>Mindestpreis je Objekt</dt><dd>300 € netto im Monat</dd></div>'
-        '<div><dt>Kündigung</dt><dd>üblich 3 Monate</dd></div>'
+        '<div><dt>Kündigung</dt><dd>üblich 3 Monate, auf Wunsch ohne Mindestlaufzeit oder länger</dd></div>'
         f'<div><dt>Luftlinie zu unserem Büro</dt><dd>{d} km</dd></div>'
         '</dl></div></div>'
         f'<div class="hinweis-zeile">{hauptseite_hinweis(LK, ort)}</div></div></section>',
@@ -220,7 +231,8 @@ def render(ort):
         '<form class="plan" id="wp" onsubmit="return false" aria-label="Wochenplan der Reinigung">'
         '<div class="plan-kopf">'
         f'<div class="feld"><label for="w-qm">Fläche in m²</label><input id="w-qm" name="qm" type="number" inputmode="numeric" min="10" max="10000" value="{b["qm"]}"></div>'
-        f'<div class="feld"><label for="w-nutzung">Nutzung</label><select id="w-nutzung" name="nutzung">{opt}</select></div></div>'
+        f'<div class="feld"><label for="w-nutzung">Nutzung</label><select id="w-nutzung" name="nutzung">{opt}</select></div>'
+        f'<div class="feld" style="grid-column:1/-1"><label for="w-bean">Beanspruchung</label><select id="w-bean" name="bean">{bean_opt}</select></div></div>'
         + _raster(b["takt"])
         + f'<div class="dauer" aria-hidden="true">{dauer}</div>'
         f'<div class="voreinst" role="group" aria-label="Vorlagen">{voreinst}</div>'
@@ -228,8 +240,8 @@ def render(ort):
         '<div><span>Zeit je Einsatz</span><b id="w-einsatz">–</b></div>'
         '<div><span>Stunden im Monat</span><b id="w-stunden">–</b></div>'
         '<div><span>Monat, netto</span><b id="w-monat">–</b><small id="w-hinweis"></small></div></div>'
-        '<p class="plan-fuss">Der Plan legt die Einsatztage fest, die Zeit je Einsatz folgt aus Fläche und Nutzung, plus eine halbe Stunde für Anfahrt. '
-        f'<a href="../?quelle={LK}-{ort}#kontakt">Verbindliches Angebot anfragen</a></p></form></div></section>',
+        '<p class="plan-fuss">Der Plan legt die Einsatztage fest, die Zeit je Einsatz folgt aus Fläche und Nutzung, plus eine halbe Stunde für Vorbereitung und Wege im Objekt. '
+        f'{e(RECHEN_HINWEIS)} <a href="../?quelle={LK}-{ort}#kontakt">Verbindliches Angebot anfragen</a></p></form></div></section>',
         # Ort
         f'<section class="zeile"><h2><small>{e(o["name"])}</small>{e(i["lokal_titel"])}</h2><div>'
         + "".join(f"<p>{e(x)}</p>" for x in i["lokal"]) + "</div></section>",
@@ -240,7 +252,7 @@ def render(ort):
         # Beispiel
         f'<section class="zeile"><h2><small>Rechenbeispiel</small>{e(i["beispiel_titel"])}</h2><div class="bsp">'
         f'<p>{e(b["text"])} Der Plan sieht {takt_txt} pro Woche einen Einsatz vor.</p>{_streifen(b["takt"])}'
-        f'<p>Das ergibt {e(bsp["satz"])}</p></div></section>',
+        f'<p>Das ergibt {e(bsp["satz"])}</p><p class="klein">{e(RECHEN_HINWEIS)}</p></div></section>',
         # Fragen
         f'<section class="zeile"><h2><small>Fragen</small>{e(i["fragen_titel"])}</h2><div class="fragen">{fragen_html(i["fragen"])}'
         + _vn(ort) + "</div></section>",

@@ -3,6 +3,7 @@ def text(p):
     s=open(p,encoding='utf-8').read()
     s=re.sub(r'(?is)<(script|style|head|nav|footer)[^>]*>.*?</\1>',' ',s)
     s=re.sub(r'(?s)<[^>]+>',' ',s); s=html.unescape(s)
+    s=s.replace('Unverbindliche Annäherung. Den festen Preis nennen wir nach Besichtigung, Rücksprache oder anhand von Fotos.',' ')  # Pflichtsatz R4
     return re.findall(r'\w+',s.lower())
 def sh(w,k=5): return set(tuple(w[i:i+k]) for i in range(len(w)-k+1))
 d=sys.argv[1]; files=sorted(glob.glob(d+'/*.html'))

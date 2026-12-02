@@ -5,6 +5,7 @@ Texte: inhalte/polsterreinigung.py.
 """
 from seiten.gemeinsam import (ORTE, LEISTUNGEN, ORT_REIHENFOLGE, e, zahl, kopf, nav, fragen_html, kontakt, karte,
                               nachbar_links, weitere_leistungen, fuss, km_buero, pruefe_inhalt)
+from seiten.gemeinsam import RECHEN_HINWEIS
 from inhalte.polsterreinigung import INHALT
 
 LK = "polsterreinigung"
@@ -209,7 +210,7 @@ def render(ort):
         f'<ul class="beleg" aria-label="Beispiel Stückliste">{beleg}'
         f'<li class="gesamt"><span class="pos">Arbeitszeit</span><span class="punkte"></span><span class="wert">ca. {fmt1(zeit)} Std.</span></li>'
         '<li><span class="pos">Trocknung danach</span><span class="punkte"></span><span class="wert">ca. 2–4 Std.</span></li></ul>'
-        f'<div class="beleg-text"><p>{e(b["text"].replace("{std}", fmt1(zeit)))}</p></div></div></div></section>',
+        f'<div class="beleg-text"><p>{e(b["text"].replace("{std}", fmt1(zeit)))} {e(RECHEN_HINWEIS)}</p></div></div></div></section>',
         # Ablauf + Fragen
         '<section class="unten"><div class="huelle unten-raster"><div><h2 style="font-size:24px">So läuft es ab</h2><ol class="schritte">'
         + "".join(f"<li>{e(s)}</li>" for s in l["ablauf"])

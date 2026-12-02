@@ -76,7 +76,7 @@
           "name": "Bergheim"
         }
       ],
-      "description": "Regelmäßige Reinigung von Büros, Praxen, Läden und Gewerbeflächen in Köln nach einem schriftlichen Leistungsverzeichnis, mit festem deutschsprachigem Team und unangekündigten Kontrollgängen.",
+      "description": "Regelmäßige Reinigung von Büros, Praxen, Läden und Gewerbeflächen in Köln nach einem schriftlichen Leistungsverzeichnis, mit festem Team, Absprachen auf Deutsch und unangekündigten Kontrollgängen.",
       "offers": {
         "@type": "Offer",
         "priceSpecification": {
@@ -396,7 +396,7 @@ footer a{color:#9fb0ad}
         <a class="knopf knopf-haupt" href="#baukasten">Leistungsverzeichnis zusammenstellen</a>
         <a class="knopf" href="tel:+4922195490625">0221 95490625</a>
       </div>
-      <p class="fakten"><span><b>32 €</b> netto pro Stunde</span><span><b>ab 300 €</b> netto im Monat</span><span><b>festes</b> deutschsprachiges Team</span><span><b>4,9</b> bei Google, 31 Bewertungen</span></p>
+      <p class="fakten"><span><b>32 €</b> netto pro Stunde</span><span><b>ab 300 €</b> netto im Monat</span><span><b>Absprachen</b> auf Deutsch</span><span><b>4,9</b> bei Google, 31 Bewertungen</span></p>
     </div>
     <div class="auszug" aria-hidden="true">
       <div class="auszug-kopf"><b>Leistungsverzeichnis</b><span>Büro · 240 m² · 3× pro Woche</span></div>
@@ -440,6 +440,14 @@ footer a{color:#9fb0ad}
           <option value="kita">Kita, Schule, Seminarräume</option>
         </select>
       </div>
+      <div class="feld">
+        <label for="f-last">Beanspruchung</label>
+        <select id="f-last" name="last">
+          <option value="1" selected>normal</option>
+          <option value="1.3">hoch (Gastronomie, Bar, Fitness, viel Publikum)</option>
+          <option value="1.6">sehr hoch (stark verschmutzt)</option>
+        </select>
+      </div>
       <div class="feld"><label for="f-flaeche">Fläche in m²</label><input id="f-flaeche" name="flaeche" type="number" min="30" max="10000" step="10" value="240" inputmode="numeric"></div>
       <div class="feld">
         <label for="f-einsaetze">Einsätze pro Woche</label>
@@ -464,11 +472,11 @@ footer a{color:#9fb0ad}
         <h3>Richtwert für Ihr Objekt</h3>
         <dl>
           <div><dt>Zeit pro Einsatz</dt><dd id="e-zeit">2,50 Std.</dd></div>
-          <div><dt>Pro Monat, netto</dt><dd id="e-monat">1.040 €<small>bei 3 Einsätzen pro Woche</small></dd></div>
+          <div><dt>Pro Monat, netto</dt><dd id="e-monat">940–1.200 €<small>bei 3 Einsätzen pro Woche</small></dd></div>
           <div><dt>Positionen</dt><dd id="e-pos">18<small>11 je Einsatz · 5 wöchentlich · 2 monatlich</small></dd></div>
         </dl>
-        <p id="e-fuss">32 € netto pro Stunde, dazu eine halbe Stunde je Einsatz für Anfahrt und Vorbereitung, mindestens 300 € netto im Monat. Den genauen Stundenumfang legen wir nach einer Begehung oder Erstreinigung fest.</p>
-        <a class="knopf knopf-haupt" id="e-mail" href="mailto:jm@cleanconnect.de">Verzeichnis per E-Mail an uns</a>
+        <p id="e-fuss">32 € netto pro Stunde, dazu eine halbe Stunde je Einsatz für Vorbereitung und Wege im Objekt, mindestens 300 € netto im Monat. Unverbindliche Annäherung. Den festen Preis nennen wir nach Besichtigung, Rücksprache oder anhand von Fotos.</p>
+        <a class="knopf knopf-haupt" id="e-mail" href="mailto:service@cleanconnect.de">Verzeichnis per E-Mail an uns</a>
         <button type="button" class="knopf" id="e-druck">Verzeichnis drucken</button>
       </aside>
     </div>
@@ -479,8 +487,8 @@ footer a{color:#9fb0ad}
   <div class="huelle">
     <h2>Vom Verzeichnis zum festen Team</h2>
     <ol class="schritte">
-      <li><h3>Anfrage</h3><p>Formular, Anruf oder Ihr Leistungsverzeichnis per E-Mail. Antwort innerhalb von 24 Stunden.</p></li>
-      <li><h3>Begehung oder Erstreinigung</h3><p>Wir sehen uns die Räume an oder reinigen einmal zur Probe. Die Reihenfolge bestimmen Sie.</p></li>
+      <li><h3>Anfrage</h3><p>Formular, Anruf oder Ihr Leistungsverzeichnis per E-Mail. Antwort innerhalb von 24 Stunden an Werktagen.</p></li>
+      <li><h3>Besichtigung oder Erstreinigung</h3><p>Wir sehen uns die Räume an oder reinigen einmal zur Probe. Die Reihenfolge bestimmen Sie.</p></li>
       <li><h3>Angebot mit Verzeichnis</h3><p>Fester Stundenumfang zu 32 € netto, das Leistungsverzeichnis liegt dem Angebot bei.</p></li>
       <li><h3>Start mit festem Team</h3><p>Ein festes Team und ein fester Ansprechpartner. Bei Krankheit oder Urlaub übernimmt eine Vertretung aus demselben Team.</p></li>
       <li><h3>Kontrolle und Anpassung</h3><p>Unangekündigte Kontrollgänge. Ändert sich Ihre Nutzung, passen wir das Verzeichnis an.</p></li>
@@ -568,7 +576,7 @@ footer a{color:#9fb0ad}
       </div>
       <ul>
         <li><a href="tel:+4922195490625">0221 95490625</a></li>
-        <li><a href="mailto:jm@cleanconnect.de">jm@cleanconnect.de</a></li>
+        <li><a href="mailto:service@cleanconnect.de">service@cleanconnect.de</a></li>
         <li>Mo–Fr 8–18 Uhr, Sa 8–16 Uhr</li>
         <li>Forststraße 33, 51107 Köln</li>
       </ul>
@@ -579,7 +587,7 @@ footer a{color:#9fb0ad}
 </main>
 
 <footer>
-  <a href="./">Clean Connect Gebäudereinigung UG</a> &middot;
+  <a href="./">Clean Connect Gebäudereinigung UG (haftungsbeschränkt)</a> &middot;
   <a href="standorte.html">Leistungen &amp; Standorte</a> &middot;
   <a href="preise.html">Preise</a> &middot;
   <a href="blog/index.html">Blog</a> &middot;
@@ -587,14 +595,14 @@ footer a{color:#9fb0ad}
   <a href="datenschutz.html">Datenschutz</a> &middot;
   <a href="agb.html">AGB</a> &middot;
   <a href="widerruf.html">Widerruf</a>
-  <div style="margin-top:8px">&copy; 2026 Clean Connect Gebäudereinigung UG</div>
+  <div style="margin-top:8px">&copy; 2026 Clean Connect Gebäudereinigung UG (haftungsbeschränkt)</div>
   <div style="margin-top:8px">Forststraße 33, 51107 Köln &middot; <a href="tel:+4922195490625">0221 95490625</a> &middot; Mo–Fr 8–18 Uhr, Sa 8–16 Uhr</div>
 </footer>
 
 <script>
 (function () {
   var STUNDE = 32, MINDEST = 300;
-  var QM = {buero: 120, praxis: 100, laden: 130, kita: 110}, ANFAHRT = 0.5; // m² pro Stunde, dazu Anfahrt und Vorbereitung je Einsatz
+  var QM = {buero: 120, praxis: 100, laden: 130, kita: 110}, ANFAHRT = 0.5; // m² pro Stunde, dazu Vorbereitung und Wege im Objekt je Einsatz
   var NAME = {buero: 'Büro', praxis: 'Praxis', laden: 'Laden / Showroom', kita: 'Kita / Schule'};
   var RAUM = {buero: 'Büro- und Arbeitsräume', praxis: 'Behandlungs- und Arbeitsräume', laden: 'Verkaufsfläche', kita: 'Gruppen- und Seminarräume'};
   var TAKT = {e: 'jeder Einsatz', w: '1× pro Woche', m: '1× pro Monat', '0': 'nicht'};
@@ -683,12 +691,17 @@ footer a{color:#9fb0ad}
     return liste;
   }
 
+  function monat0(h, e) { return h * e * 4.33 * STUNDE; }
+  function flaecheJetzt() { return Math.min(10000, Math.max(30, parseInt(form.elements.flaeche.value, 10) || 240)); }
+
   function rechnen() {
     if (art() !== aktuelleArt) tabelleBauen();
     var a = art();
     var flaeche = Math.min(10000, Math.max(30, parseInt(form.elements.flaeche.value, 10) || 240));
     var e = parseInt(form.elements.einsaetze.value, 10);
-    var h = Math.max(1, Math.round((ANFAHRT + flaeche / QM[a]) * 4) / 4);
+    var last = parseFloat(form.elements.last.value) || 1;
+    var h = Math.max(1, Math.round((ANFAHRT + flaeche / QM[a] * last) * 4) / 4);
+    var gross = flaeche >= 600, u = Math.max(MINDEST, Math.round(monat0(h, e) * 0.9 / 10) * 10), o = Math.round(monat0(h, e) * 1.15 / 10) * 10;
     var monat = h * e * 4.33 * STUNDE;
     var mindest = monat < MINDEST;
     var liste = auswahl();
@@ -699,14 +712,14 @@ footer a{color:#9fb0ad}
     document.getElementById('lv-titel').textContent = 'Leistungsverzeichnis ' + NAME[a];
     document.getElementById('lv-eck').textContent = fmt(flaeche) + ' m² · ' + e + (e === 1 ? ' Einsatz' : ' Einsätze') + ' pro Woche';
     document.getElementById('e-zeit').textContent = fmt(h, h % 1 ? 2 : 0) + ' Std.';
-    document.getElementById('e-monat').innerHTML = (mindest ? fmt(MINDEST) : fmt(Math.round(monat / 10) * 10)) + ' €<small>' + (mindest ? 'Mindestpreis je Objekt' : 'bei ' + e + (e === 1 ? ' Einsatz' : ' Einsätzen') + ' pro Woche') + '</small>';
+    document.getElementById('e-monat').innerHTML = gross ? 'individuell<small>ab 600 m² nach Besichtigung</small>' : (o <= MINDEST ? fmt(MINDEST) + ' €<small>Mindestpreis je Objekt</small>' : fmt(u) + '–' + fmt(o) + ' €<small>bei ' + e + (e === 1 ? ' Einsatz' : ' Einsätzen') + ' pro Woche</small>');
     document.getElementById('e-pos').innerHTML = (n.e + n.w + n.m) + '<small>' + n.e + ' je Einsatz · ' + n.w + ' wöchentlich · ' + n.m + ' monatlich</small>';
-    document.getElementById('e-fuss').textContent = '32 € netto pro Stunde, dazu eine halbe Stunde je Einsatz für Anfahrt und Vorbereitung, mindestens 300 € netto im Monat.' + (zusatz ? ' Gewählte Zusatzleistungen sind im Richtwert nicht enthalten.' : '') + ' Den genauen Stundenumfang legen wir nach einer Begehung oder Erstreinigung fest.';
+    document.getElementById('e-fuss').textContent = '32 € netto pro Stunde, dazu eine halbe Stunde je Einsatz für Vorbereitung und Wege im Objekt, mindestens 300 € netto im Monat.' + (zusatz ? ' Gewählte Zusatzleistungen sind im Richtwert nicht enthalten.' : '') + ' Unverbindliche Annäherung. Den festen Preis nennen wir nach Besichtigung, Rücksprache oder anhand von Fotos.';
 
     var text = 'Hallo Clean Connect,\n\nbitte um ein Angebot für die Unterhaltsreinigung.\n\nObjekt: ' + NAME[a] + ', ' + fmt(flaeche) + ' m², ' + e + '× pro Woche\nAdresse: \nAnsprechpartner und Telefon: \n\nLeistungsverzeichnis:\n';
     liste.forEach(function (x) { if (x[2] !== '0') text += x[0] + ' ' + x[1] + ': ' + TAKT[x[2]] + '\n'; });
-    text += '\nRichtwert laut Website: ' + document.getElementById('e-monat').firstChild.textContent + ' netto im Monat\n';
-    document.getElementById('e-mail').href = 'mailto:jm@cleanconnect.de?subject=' + encodeURIComponent('Unterhaltsreinigung: Leistungsverzeichnis ' + NAME[a] + ' ' + fmt(flaeche) + ' m²') + '&body=' + encodeURIComponent(text);
+    text += '\n' + (flaecheJetzt() >= 600 ? 'Fläche ab 600 m², bitte individuelles Angebot\n' : 'Richtwert laut Website: ' + document.getElementById('e-monat').firstChild.textContent + ' netto im Monat\n');
+    document.getElementById('e-mail').href = 'mailto:service@cleanconnect.de?subject=' + encodeURIComponent('Unterhaltsreinigung: Leistungsverzeichnis ' + NAME[a] + ' ' + fmt(flaeche) + ' m²') + '&body=' + encodeURIComponent(text);
   }
 
   form.addEventListener('input', rechnen);
