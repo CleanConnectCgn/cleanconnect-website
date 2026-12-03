@@ -24,6 +24,8 @@ Felder je Fall:
 PRAXIS = [
     # Entrümpelung einer stark vermüllten Wohnung, Fotos vom 28.11.2026 (WhatsApp). Zugeschnitten, damit keine Personen
     # und kein Spiegelbild zu sehen sind; Ort bleibt leer, damit die Wohnung nicht zuzuordnen ist.
+    # 03.12.2026: Vorher wieder unverzerrt (Ausschnitt des Originals), Nachher aus dem hochaufgelösten Original nur
+    # skaliert und leicht gedreht auf denselben Ausschnitt gelegt (Startseiten-Regler), keine Perspektivverzerrung.
     {"titel": "Bad in einer vermüllten Wohnung", "objekt": "Badezimmer in einer Wohnung", "leistung": "Entrümpelung",
      "leistungen": ["entruempelung"], "ort": None, "seit": None,
      "aufgabe": "Kleidung, Müll und Flaschen auf dem Boden, Toilette und Fliesen stark verschmutzt.",
@@ -55,11 +57,13 @@ PRAXIS = [
      "ergebnis": "Alles aufgesammelt und entsorgt, Belag gesaugt. Die Fotos sind zu unterschiedlichen Tageszeiten entstanden.",
      "vorher": "bauendreinigung-atrium-buerogebaeude-vorher.webp", "nachher": "bauendreinigung-atrium-buerogebaeude-nachher.webp", "format": "hoch",
      "bildtext": "Großes Atrium mit grünem Belag, vorher mit Abfall, nachher leer"},
+    # 03.12.2026: Nachher-Foto war um 90° gedreht. Jetzt 90° gegen den Uhrzeigersinn gedreht, beide im Querformat
+    # (Vorher als 4:3-Ausschnitt), damit Regale und dunkler Streifen auf beiden Fotos gleich liegen.
     {"titel": "Fliesenboden in einer Gewerbeküche", "objekt": "Spülküche eines Gastronomiebetriebs", "leistung": "Grundreinigung",
      "leistungen": ["grundreinigung"], "ort": None, "seit": None,
      "aufgabe": "Grauer Schmutzfilm auf den Fliesen, dunkle Fugen, Essensreste unter den Regalen.",
      "ergebnis": "Boden gründlich gereinigt, auch unter den Regalen. Die Fugen sind wieder hell.",
-     "vorher": "grundreinigung-gewerbekueche-fliesenboden-vorher.webp", "nachher": "grundreinigung-gewerbekueche-fliesenboden-nachher.webp", "format": "hoch",
+     "vorher": "grundreinigung-gewerbekueche-fliesenboden-vorher.webp", "nachher": "grundreinigung-gewerbekueche-fliesenboden-nachher.webp", "format": "quer",
      "bildtext": "Rutschhemmender Fliesenboden einer Küche, vorher verschmutzt, nachher frisch gereinigt"},
     # WhatsApp-Fotos vom 01.12.2026, von Julian am 02.12. geschickt. Nachher-Foto per Bildabgleich auf den
     # Ausschnitt des Vorher-Fotos gedreht, damit beide gleich ausgerichtet sind. Kein Ort, keine Personen.
@@ -104,8 +108,8 @@ PRAXIS = [
      "leistungen": ["grundreinigung"], "ort": None, "seit": None,
      "aufgabe": "Flecken, Laufspuren und ein grauer Schmutzfilm auf dem ganzen Boden im Gastraum.",
      "ergebnis_label": "Im Einsatz",
-     "ergebnis": "Boden mit der Einscheibenmaschine geschrubbt, Schmutzwasser mit dem Nasssauger aufgenommen. Von diesem Einsatz gibt es nur ein Foto während der Arbeit.",
-     "bilder": [("grundreinigung-cafe-boden-einscheibenmaschine.webp", "einsatz")],
+     "ergebnis": "Boden mit der Einscheibenmaschine geschrubbt, Schmutzwasser mit dem Nasssauger aufgenommen.",
+     "bilder": [("grundreinigung-cafe-boden-vorher.webp", "vorher"), ("grundreinigung-cafe-boden-einscheibenmaschine.webp", "einsatz")],
      "format": "hoch",
-     "bildtext": "Mitarbeiter reinigt den Café-Boden in Betonoptik mit der Einscheibenmaschine"},
+     "bildtext": "Café-Boden in Betonoptik, vorher mit Flecken und Laufspuren, dann bei der Reinigung mit der Einscheibenmaschine"},
 ]
