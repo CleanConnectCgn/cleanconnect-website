@@ -821,10 +821,81 @@ def team_seite(basis_css, geaendert):
       '<a href="impressum.html">Impressum</a>, eingetragen beim Amtsgericht Köln unter HRB 119725.</p>')
     a(f'  <p>Zu unseren Kunden zählen {e(", ".join(REFERENZEN[:-1]))} und {e(REFERENZEN[-1])}. {e(BEW.SATZ.rstrip('.').rstrip(')'))}, laut '
       f'<a href="{BEW.PROFIL}">Google-Profil</a>).</p>')
-    a('  <p>Wir unterstützen den Jugendfußball beim RSV Rath/Heumar 1920 e.V.</p>\n</section>')
+    a('  <p>Wir unterstützen den Jugendfußball beim '
+      f'<a href="{RSV_SEITE}">RSV Rath-Heumar 1920 e.V.</a>, unser Logo ist auf den Trikots der Jugend zu sehen.</p>\n</section>')
     a(cta_box().replace("Ihre Frage war nicht dabei?", "Lernen Sie uns kennen"))
     teile += fuss()
     schreibe(os.path.join(ROOT, "team.html"), "\n".join(teile), geaendert)
+
+
+RSV_SEITE = "sponsoring-rsv-rath-heumar.html"
+RSV_URL = "https://rsv-rath-heumar.de"
+RSV_FOTO = "images/engagement/rsv-rath-heumar-jugend-trikots.webp"
+CSS_RSV = """
+.rsv-foto{margin:0 0 28px}
+.rsv-foto img{width:100%;height:auto;border-radius:16px;border:1px solid var(--br);display:block}
+.rsv-foto figcaption{font-size:12.5px;color:var(--mu);margin-top:8px}
+.rsv-fakten{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:6px 0 10px}
+.rsv-fakten div{background:var(--s1);border:1px solid var(--br);border-radius:14px;padding:16px 18px}
+.rsv-fakten b{display:block;color:#fff;font-size:17px;margin-bottom:4px}
+.rsv-fakten span{color:var(--mu2);font-size:14px;line-height:1.5}
+"""
+
+
+def rsv_seite(basis_css, geaendert):
+    """sponsoring-rsv-rath-heumar.html: Trikotsponsoring Jugendfussball RSV Rath-Heumar (03.12.2026).
+    Bewusst nicht auf der Startseite verlinkt, nur ueber team.html. Das Foto erscheint erst,
+    wenn RSV_FOTO im Repo liegt (Einwilligung laut Julian am Fototag eingeholt)."""
+    canonical = f"{BASE}/{RSV_SEITE}"
+    titel = "Sponsoring RSV Rath-Heumar Jugendfußball | Clean Connect"
+    meta = ("Clean Connect aus Köln-Rath/Heumar unterstützt den Jugendfußball beim RSV Rath-Heumar 1920 e.V. "
+            "Unser Logo ist auf den Trikots der Jugend zu sehen.")
+    foto = os.path.isfile(os.path.join(ROOT, RSV_FOTO))
+    verein = {"@type": "SportsOrganization", "@id": f"{canonical}#rsv", "name": "RSV Rath-Heumar 1920 e.V.",
+              "url": RSV_URL, "sport": "Fußball", "foundingDate": "1920",
+              "address": {"@type": "PostalAddress", "addressLocality": "Köln", "addressRegion": "NRW", "addressCountry": "DE"},
+              "sponsor": {"@id": f"{BASE}/#business"}}
+    seite_schema = {"@type": "WebPage", "name": titel, "url": canonical, "inLanguage": "de-DE", "dateModified": "2026-12-03",
+                    "about": {"@id": f"{canonical}#rsv"}, "publisher": {"@id": f"{BASE}/#business"},
+                    "isPartOf": {"@type": "WebSite", "url": f"{BASE}/"}}
+    if foto:
+        seite_schema["primaryImageOfPage"] = {"@type": "ImageObject", "url": f"{BASE}/{RSV_FOTO}"}
+    schema = {"@context": "https://schema.org", "@graph": [
+        seite_schema, verein,
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Start", "item": f"{BASE}/"},
+            {"@type": "ListItem", "position": 2, "name": "Team", "item": f"{BASE}/team.html"},
+            {"@type": "ListItem", "position": 3, "name": "Sponsoring RSV Rath-Heumar", "item": canonical}]},
+    ]}
+    teile = kopf(titel, meta, canonical, schema, basis_css, zurueck=("team.html", "Über uns"), extra_css=CSS_SEITEN + CSS_RSV)
+    a = teile.append
+    teile += hero("Engagement im Veedel", "Wir unterstützen den <em>RSV Rath-Heumar</em>",
+                  "Clean Connect sitzt in der Forststraße in Köln-Rath/Heumar. Im selben Veedel spielt die Jugend des "
+                  "RSV Rath-Heumar 1920 e.V. Wir unterstützen den Jugendfußball des Vereins, auf den Trikots ist unser Logo zu sehen.")
+    if foto:
+        a(f'<figure class="rsv-foto">\n  <img src="{RSV_FOTO}" width="1200" height="734" alt="Jugendmannschaft des RSV Rath-Heumar in Trikots mit Clean-Connect-Logo" loading="lazy">\n'
+          '  <figcaption>Jugendmannschaft des RSV Rath-Heumar in den Trikots mit unserem Logo. Veröffentlicht mit Einverständnis der Familien.</figcaption>\n</figure>')
+    a('<section>\n  <div class="rsv-fakten">')
+    for kopfzeile, text in [("Seit 1920", "Der RSV Rath-Heumar wurde 1920 gegründet und ist ein Verein aus dem Veedel."),
+                            ("Jugendfußball", "Unsere Unterstützung geht an den Jugendfußball des Vereins."),
+                            ("Gleiches Veedel", "Büro und Lager von Clean Connect liegen in der Forststraße 35, Köln-Rath/Heumar.")]:
+        a(f"    <div><b>{e(kopfzeile)}</b><span>{e(text)}</span></div>")
+    a("  </div>\n</section>")
+    a('<section class="text">\n  <h2>Warum wir den Verein unterstützen</h2>')
+    a("  <p>Unsere Teams sind jeden Tag in Köln unterwegs, das Büro und das Lager stehen aber hier in Rath/Heumar. "
+      "Ein Sportverein, der seit über hundert Jahren Kinder und Jugendliche im Stadtteil zusammenbringt, gehört zu dem, "
+      "was ein Veedel ausmacht. Dafür geben wir gern etwas zurück.</p>")
+    a("  <p>Im Training und am Spieltag zählt dasselbe wie in unserer Arbeit: pünktlich da sein, sich aufeinander "
+      "verlassen können, Woche für Woche. Deshalb passt der Jugendfußball gut zu uns.</p>")
+    a(f'  <p>Mehr über den Verein, seine Abteilungen und Mannschaften finden Sie auf der Website des '
+      f'<a href="{RSV_URL}" rel="noopener" target="_blank">RSV Rath-Heumar 1920 e.V.</a></p>\n</section>')
+    a('<section class="text">\n  <h2>Clean Connect kennenlernen</h2>')
+    a('  <p>Clean Connect ist ein inhabergeführter Reinigungsdienst mit fest angestellten Mitarbeitenden. Wer hinter dem '
+      'Unternehmen steht, lesen Sie auf der Seite <a href="team.html">Über uns</a>, Beispiele aus unseren Objekten unter '
+      '<a href="vorher-nachher.html">Vorher und nachher</a>.</p>\n</section>')
+    a(cta_box().replace("Ihre Frage war nicht dabei?", "Lernen Sie uns kennen"))
+    teile += fuss()
+    schreibe(os.path.join(ROOT, RSV_SEITE), "\n".join(teile), geaendert)
 
 
 def vorher_nachher_seite(basis_css, geaendert):
@@ -901,7 +972,7 @@ def schreibe(pfad, inhalt, geaendert):
     geaendert.add(os.path.relpath(pfad, ROOT))
 
 
-EIGENE_SEITEN = ["rechner.html", "fragen.html", "preisspiegel.html", "team.html", "vorher-nachher.html"]
+EIGENE_SEITEN = ["rechner.html", "fragen.html", "preisspiegel.html", "team.html", "vorher-nachher.html", RSV_SEITE]
 
 
 def bilder_in_sitemap(s):
@@ -1005,6 +1076,7 @@ def main():
     fragen_seite(basis_css, geaendert)
     preisspiegel_seite(basis_css, geaendert)
     team_seite(basis_css, geaendert)
+    rsv_seite(basis_css, geaendert)
     vorher_nachher_seite(basis_css, geaendert)
     aktualisiere_hub(geaendert)
     aktualisiere_sitemap(heute, geaendert)
