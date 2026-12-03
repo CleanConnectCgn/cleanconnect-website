@@ -32,6 +32,7 @@ def sichtbar(s):
 
 
 HINWEIS = "Unverbindliche Annäherung. Den festen Preis nennen wir nach Besichtigung, Rücksprache oder anhand von Fotos."  # Pflichtsatz R4, zählt nicht für die Ähnlichkeit
+from seiten.gemeinsam import ZEITEN  # Kontaktzeile, auf jeder Seite gleich wie der Footer, zählt nicht für die Ähnlichkeit
 
 
 def woerter(t):
@@ -52,7 +53,7 @@ def pruefe(lk):
         s = open(p, encoding="utf-8").read()
         t = sichtbar(s)
         w = woerter(t)
-        texte[name], sh[name] = t, shingles(woerter(t.replace(HINWEIS, " ")))
+        texte[name], sh[name] = t, shingles(woerter(t.replace(HINWEIS, " ").replace(ZEITEN, " ")))
         if len(w) < MIN_WOERTER:
             fehler.append(f"{name}: nur {len(w)} Wörter (mind. {MIN_WOERTER})")
         m = re.search(r"<title>(.*?)</title>", s, re.S)
