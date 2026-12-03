@@ -62,6 +62,7 @@ jobs:
             put -O $SFTP_DIR fragen.html;
             put -O $SFTP_DIR preisspiegel.html;
             put -O $SFTP_DIR team.html;
+            put -O $SFTP_DIR sponsoring-rsv-rath-heumar.html;
             put -O $SFTP_DIR 404.html;
             put -O $SFTP_DIR bueroreinigung-koeln.html;
             put -O $SFTP_DIR praxisreinigung-koeln.html;
