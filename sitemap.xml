@@ -268,6 +268,13 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://cleanconnect.de/sponsoring-rsv-rath-heumar.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://cleanconnect.de/images/engagement/rsv-rath-heumar-jugend-trikots.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://cleanconnect.de/standorte/unterhaltsreinigung-leverkusen.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
@@ -1148,11 +1155,5 @@
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://cleanconnect.de/sponsoring-rsv-rath-heumar.html</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
 </urlset>

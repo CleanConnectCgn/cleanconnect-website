@@ -873,7 +873,7 @@ def rsv_seite(basis_css, geaendert):
                   "Clean Connect sitzt in der Forststraße in Köln-Rath/Heumar. Im selben Veedel spielt die Jugend des "
                   "RSV Rath-Heumar 1920 e.V. Wir unterstützen den Jugendfußball des Vereins, auf den Trikots ist unser Logo zu sehen.")
     if foto:
-        a(f'<figure class="rsv-foto">\n  <img src="{RSV_FOTO}" alt="Jugendmannschaft des RSV Rath-Heumar in Trikots mit Clean-Connect-Logo" loading="lazy">\n'
+        a(f'<figure class="rsv-foto">\n  <img src="{RSV_FOTO}" width="1200" height="734" alt="Jugendmannschaft des RSV Rath-Heumar in Trikots mit Clean-Connect-Logo" loading="lazy">\n'
           '  <figcaption>Jugendmannschaft des RSV Rath-Heumar in den Trikots mit unserem Logo. Veröffentlicht mit Einverständnis der Familien.</figcaption>\n</figure>')
     a('<section>\n  <div class="rsv-fakten">')
     for kopfzeile, text in [("Seit 1920", "Der RSV Rath-Heumar wurde 1920 gegründet und ist ein Verein aus dem Veedel."),
