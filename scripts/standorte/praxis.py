@@ -79,6 +79,13 @@ PRAXIS = [
      "ergebnis": "Ablagerungen entfernt, die Keramik ist wieder durchgehend weiß.",
      "vorher": "sanitaerreinigung-wc-buero-vorher.webp", "nachher": "sanitaerreinigung-wc-buero-nachher.webp", "format": "hoch",
      "bildtext": "Wand-WC von oben, vorher mit dunklen Streifen in der Spülrinne, nachher sauber"},
+    # Fotos vom 07.04.2026, von Julian am 03.12. geschickt (PHOTO-2026-04-07-13-04-28 und "… 2"). Kein Ort.
+    {"titel": "Waschbecken mit Ablagerungen", "objekt": "Waschbecken in einem Sanitärraum", "leistung": "Sanitärreinigung",
+     "leistungen": ["unterhaltsreinigung"], "ort": None, "seit": None,
+     "aufgabe": "Grünliche Reste und ein grauer Belag im Becken rund um den Abfluss.",
+     "ergebnis": "Becken und Abfluss gereinigt, die Keramik ist wieder durchgehend weiß.",
+     "vorher": "sanitaerreinigung-waschbecken-vorher.webp", "nachher": "sanitaerreinigung-waschbecken-nachher.webp", "format": "hoch",
+     "bildtext": "Weißes Waschbecken mit Abfluss, vorher mit grünlichen Resten und Belag, nachher sauber"},
     {"titel": "Spüle in der Teeküche", "objekt": "Teeküche in einem Büro", "leistung": "Büroreinigung",
      "leistungen": ["unterhaltsreinigung", "bueroreinigung"], "ort": None, "seit": None,
      "aufgabe": "Kalk- und Rostränder um den Abfluss, Ablagerungen im Becken.",
@@ -103,13 +110,23 @@ PRAXIS = [
      "ergebnis": "Ruß entfernt, der rote Klinker ist wieder sichtbar. Das Nachher-Foto zeigt dieselbe Wand aus einem etwas anderen Winkel.",
      "vorher": "fassadenreinigung-klinkerfassade-vorher.webp", "nachher": "fassadenreinigung-klinkerfassade-nachher.webp", "format": "hoch",
      "bildtext": "Klinkerwand neben einem Tor, vorher schwarz vom Ruß nach einem Brand, nachher rot"},
-    # Mitarbeitende auf den Fotos haben eingewilligt (laut Julian 06.11.2026, AV und Datenschutzerklärung unterschrieben)
+    # Mitarbeitende auf den Fotos haben eingewilligt (laut Julian 06.11.2026, AV und Datenschutzerklärung unterschrieben).
+    # Nachher-Foto vom 01.09.2026 (PHOTO-2026-09-01-10-03-20), von Julian am 03.12. geschickt.
     {"titel": "Grundreinigung im Café", "objekt": "Gastraum eines Cafés mit Boden in Betonoptik", "leistung": "Grundreinigung",
      "leistungen": ["grundreinigung"], "ort": None, "seit": None,
      "aufgabe": "Flecken, Laufspuren und ein grauer Schmutzfilm auf dem ganzen Boden im Gastraum.",
-     "ergebnis_label": "Im Einsatz",
-     "ergebnis": "Boden mit der Einscheibenmaschine geschrubbt, Schmutzwasser mit dem Nasssauger aufgenommen.",
-     "bilder": [("grundreinigung-cafe-boden-vorher.webp", "vorher"), ("grundreinigung-cafe-boden-einscheibenmaschine.webp", "einsatz")],
+     "ergebnis": "Boden mit der Einscheibenmaschine geschrubbt und Schmutzwasser aufgenommen. Der Boden ist wieder gleichmäßig und glänzt.",
+     "bilder": [("grundreinigung-cafe-boden-vorher.webp", "vorher"), ("grundreinigung-cafe-boden-einscheibenmaschine.webp", "einsatz"),
+                ("grundreinigung-cafe-boden-nachher.webp", "nachher")],
      "format": "hoch",
-     "bildtext": "Café-Boden in Betonoptik, vorher mit Flecken und Laufspuren, dann bei der Reinigung mit der Einscheibenmaschine"},
+     "bildtext": "Café-Boden in Betonoptik, vorher mit Flecken und Laufspuren, bei der Reinigung mit der Einscheibenmaschine und nachher glänzend"},
+    # Foto vom 09.04.2026 (PHOTO-2026-04-09-08-59-24), von Julian am 03.12. geschickt; Mitarbeiter mit Einwilligung, Ort leer.
+    {"titel": "Terrazzoboden im Sozialraum", "objekt": "Sozialraum mit Spinden und Terrazzoboden", "leistung": "Grundreinigung",
+     "leistungen": ["grundreinigung"], "ort": None, "seit": None,
+     "aufgabe": "Grauschleier und eingetretener Schmutz auf dem ganzen Terrazzoboden.",
+     "ergebnis_label": "Im Einsatz",
+     "ergebnis": "Boden mit Reinigungslösung eingeweicht und mit der Einscheibenmaschine geschrubbt, auch entlang der Spinde.",
+     "bilder": [("grundreinigung-terrazzo-sozialraum-einscheibenmaschine.webp", "einsatz")],
+     "format": "hoch",
+     "bildtext": "Mitarbeiter reinigt einen Terrazzoboden im Sozialraum mit der Einscheibenmaschine"},
 ]

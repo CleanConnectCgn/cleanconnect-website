@@ -297,10 +297,15 @@ def weitere_leistungen(lk, ort):
 
 def vorher_nachher(lk, n=2):
     """Bis zu n Vorher/Nachher-Fälle aus praxis.py als einfache Bildpaare (Klassen .cc-vn ...)."""
-    faelle = [f for f in PRAXIS if lk in f["leistungen"]][:n]
+    # Nur echte Paare: Fälle ohne Nachher-Foto (reine Einsatzfotos) bleiben auf vorher-nachher.html,
+    # und Einsatzfotos fallen hier weg, damit jede Karte genau ein Vorher und ein Nachher zeigt (03.12.2026).
+    def paar(f):
+        bilder = f.get("bilder") or [(f["vorher"], "vorher"), (f["nachher"], "nachher")]
+        return [(d, k) for d, k in bilder if k in ("vorher", "nachher")]
+    faelle = [f for f in PRAXIS if lk in f["leistungen"] and [k for _, k in paar(f)] == ["vorher", "nachher"]][:n]
     teile = []
     for f in faelle:
-        bilder = f.get("bilder") or [(f["vorher"], "vorher"), (f["nachher"], "nachher")]
+        bilder = paar(f)
         w, h = (800, 600) if f["format"] == "quer" else (800, 1067)
         imgs = "".join(
             f'<figure><img src="../images/praxis/{e(d)}" alt="{e(f["leistung"])}, {"Vorher" if k == "vorher" else ("Nachher" if k == "nachher" else "Im Einsatz")}: {e(f["bildtext"])}" '
