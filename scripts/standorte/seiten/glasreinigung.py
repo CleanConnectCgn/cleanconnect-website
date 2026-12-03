@@ -1,6 +1,6 @@
 """Glasreinigung je Ort (Pilot des Umbaus, 01.12.2026). Design: hell, Glas-Blau, Signatur = Fensterfront-Rechner.
-Texte: inhalte/glasreinigung.py. Rechenmodell wie standorte/rechner.js (glas), seit 03.12.2026: Std = Viertel(1,5 Std. Grundaufwand + Flügel × 7,5 Min
-(oder m² Glas × 5 Min) × Seiten × Rahmen 1,4 × Höhe 1,25 / 60), mindestens 1 Std. (vorher ohne Grundaufwand, 3 Min je Flügel); Preis 45 € netto/Std. als Spanne (×0,9 bis ×1,15, auf 10 € gerundet),
+Texte: inhalte/glasreinigung.py. Rechenmodell wie standorte/rechner.js (glas), seit 03.12.2026: Std = Viertel(1 Std. Grundaufwand + Flügel × 12 Min
+(oder m² Glas × 8 Min) × Seiten × Rahmen 1,4 × Höhe 1,25 / 60), mindestens 1 Std. (vorher ohne Grundaufwand, 3 Min je Flügel); Preis 45 € netto/Std. als Spanne (×0,9 bis ×1,15, auf 10 € gerundet),
 mindestens 150 € je Auftrag.
 """
 from seiten.gemeinsam import (gebiet_chips, ORTE, LEISTUNGEN, ORT_REIHENFOLGE, e, eur, zahl, kopf, nav, fragen_html, kontakt, karte,
@@ -12,9 +12,9 @@ LK = "glasreinigung"
 pruefe_inhalt(LK, INHALT)
 
 
-GRUND_STD = 1.5           # je Termin: Aufbau, Wasser, Abdecken
-MIN_FLUEGEL = 7.5         # Minuten je Flügel und Seite
-MIN_QM = 5                # Minuten je m² Glas und Seite
+GRUND_STD = 1             # je Termin: Aufbau, Wasser, Abdecken
+MIN_FLUEGEL = 12          # Minuten je Flügel und Seite
+MIN_QM = 8                # Minuten je m² Glas und Seite
 
 
 def glas_preis(fluegel, seiten=2, rahmen=False, oben=False, qm=False):
@@ -126,7 +126,7 @@ SKRIPT = r"""
     var fl = qm ? Math.max(1, Math.ceil(menge / 1.5)) : menge;
     document.getElementById('o-fluegel').textContent = menge;
     document.getElementById('l-menge').textContent = qm ? 'Glasfläche in m² ' : 'Fensterflügel ';
-    var std = Math.max(1, Math.floor((1.5 + menge * (qm ? 5 : 7.5) * seiten * (rahmen ? 1.4 : 1) * (oben ? 1.25 : 1) / 60) * 4 + 0.5) / 4);
+    var std = Math.max(1, Math.floor((1 + menge * (qm ? 8 : 12) * seiten * (rahmen ? 1.4 : 1) * (oben ? 1.25 : 1) / 60) * 4 + 0.5) / 4);
     var roh = std * SATZ, u = Math.floor(roh * 0.9 / 10 + 0.5) * 10, o = Math.floor(roh * 1.15 / 10 + 0.5) * 10, nur = o < MIN;
     document.getElementById('g-preis').textContent = nur ? '150 € (Mindestauftrag)' : Math.max(MIN, u).toLocaleString('de-DE') + '–' + o.toLocaleString('de-DE') + ' €';
     document.getElementById('g-zeit').textContent = 'rund ' + std.toLocaleString('de-DE') + (std === 1 ? ' Stunde' : ' Stunden') + ' zu 45 € netto' + (nur ? ', Mindestauftrag 150 €' : '');
@@ -195,7 +195,7 @@ def render(ort):
         f'<label class="haken"><input type="checkbox" name="rahmen"{" checked" if b.get("rahmen") else ""}> Rahmen und Fensterbänke mit</label></form>'
         '<div class="bild"><svg id="g-front" viewBox="0 0 440 320" role="img" aria-label="Skizze der Fensterfront"></svg></div>'
         f'<div class="aus" aria-live="polite"><div class="gross"><span>geschätzt, netto</span><b id="g-preis">{preis_txt.replace(" netto", "")}</b><small id="g-zeit">rund {std_txt} {"Stunde" if std == 1 else "Stunden"} zu 45 € netto</small></div>'
-        '<p>Gerechnet mit 1,5 Stunden Grundaufwand je Termin für Aufbau, Wasser und Abdecken, dazu rund 7,5 Minuten je Flügel und Seite oder 5 Minuten je m² Glas und Seite. Jede einzeln geputzte Scheibe zählt als Flügel. Rahmen und Obergeschosse brauchen länger. Sehr große Scheiben oder eine gemietete Hebebühne kalkulieren wir gesondert. ' + e(RECHEN_HINWEIS) + '</p>'
+        '<p>Gerechnet mit einer Stunde Grundaufwand je Termin für Aufbau, Wasser und Abdecken, dazu rund 12 Minuten je Flügel und Seite oder 8 Minuten je m² Glas und Seite. Jede einzeln geputzte Scheibe zählt als Flügel. Rahmen und Obergeschosse brauchen länger. Sehr große Scheiben oder eine gemietete Hebebühne kalkulieren wir gesondert. ' + e(RECHEN_HINWEIS) + '</p>'
         f'<a class="knopf knopf-haupt" href="../?quelle=glas-{ort}#kontakt">Angebot anfragen</a></div></div></div></section>',
         # Ort
         f'<section class="abschnitt weiss"><div class="huelle"><h2>{e(i["lokal_titel"])}</h2><div class="zwei"><div>'

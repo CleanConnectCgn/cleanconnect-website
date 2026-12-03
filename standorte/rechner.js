@@ -50,10 +50,10 @@
         ['hoehe', 'Höhe', 'select', [['1', 'Erdgeschoss / mit Stange erreichbar'], ['1.25', 'Obergeschosse']]]
       ],
       rechne: function (v) {
-        var h = viertel(1.5 + v.menge * (v.einheit === 'qm' ? 5 : 7.5) * v.seiten * v.rahmen * v.hoehe / 60);
+        var h = viertel(1 + v.menge * (v.einheit === 'qm' ? 8 : 12) * v.seiten * v.rahmen * v.hoehe / 60);
         return [['Zeit', 'ca. ' + fmt(h, 2) + ' Std.'], ['Kosten', kosten(h * STUNDE.glas)]];
       },
-      fuss: 'Grundlage: 45 € netto pro Stunde, mindestens 150 € netto pro Auftrag. Gerechnet mit 1,5 Stunden Grundaufwand je Termin, dazu rund 7,5 Minuten je Flügel und Seite oder 5 Minuten je m² Glas und Seite. Sehr große Scheiben oder eine gemietete Hebebühne kalkulieren wir gesondert.' + HINWEIS
+      fuss: 'Grundlage: 45 € netto pro Stunde, mindestens 150 € netto pro Auftrag. Gerechnet mit einer Stunde Grundaufwand je Termin, dazu rund 12 Minuten je Flügel und Seite oder 8 Minuten je m² Glas und Seite. Sehr große Scheiben oder eine gemietete Hebebühne kalkulieren wir gesondert.' + HINWEIS
     },
     grund: {
       titel: 'Wie aufwendig ist die Grundreinigung?',
