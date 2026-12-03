@@ -1,21 +1,22 @@
 """Bauendreinigung je Ort (Umbau 01.12.2026). Design: Beton-Grau, Signalgelb nur als schmaler Akzent,
 Signatur = Übergabe-Checkliste je Gewerk plus Aufwandsschätzung.
-Rechenmodell wie standorte/rechner.js (bauend): h = m² / Leistung (14 Feinstaub | 9 normal nach Ausbau | 6 stark), Spanne
+Rechenmodell wie standorte/rechner.js (bauend): h = m² / Leistung (16 Feinstaub | 11 normal nach Ausbau | 7 stark, seit 03.12.2026; vorher 14 | 9 | 6), Spanne
 floor(h × 0,85) bis ceil(h × 1,15) Arbeitsstunden; über 40 h mehrere Personen, 1–2 Tage, sonst kleines Team, 1 Tag.
-KEIN Preis: Angebot nach Besichtigung oder Fotos. Texte: inhalte/bauendreinigung.py.
+Richtpreis seit 03.12.2026: h × 38 € netto als Spanne (×0,9 bis ×1,15, mind. 150 €); fester Preis nach Besichtigung oder Fotos. Texte: inhalte/bauendreinigung.py.
 """
 import json
 import math
 
 from seiten.gemeinsam import (ORTE, LEISTUNGEN, ORT_REIHENFOLGE, e, zahl, kopf, nav, fragen_html, kontakt, karte,
                               nachbar_links, weitere_leistungen, vorher_nachher, fuss, km_buero, pruefe_inhalt)
-from seiten.gemeinsam import RECHEN_HINWEIS
+from seiten.gemeinsam import RECHEN_HINWEIS, MINDEST_AUFTRAG, spanne, spanne_txt
 from inhalte.bauendreinigung import INHALT
 
 LK = "bauendreinigung"
 pruefe_inhalt(LK, INHALT)
 
-ZUSTAND = [("14", "nur Feinstaub"), ("9", "normal nach Ausbau"), ("6", "stark: Farbe, Mörtel, Folien")]
+ZUSTAND = [("16", "nur Feinstaub"), ("11", "normal nach Ausbau"), ("7", "stark: Farbe, Mörtel, Folien")]
+SATZ = 38   # € netto je Stunde, Richtpreis im Rechner
 # Gewerk: (Schlüssel, Name, was bei der Übergabe geprüft und gereinigt wird)
 GEWERKE = [
     ("maler", "Maler und Lackierer", "Farbspritzer auf Glas, Fliesen und Rahmen materialgerecht lösen, Lackflächen nur nach Absprache"),
@@ -34,6 +35,12 @@ def aufwand(flaeche, zustand):
     von, bis = math.floor(h * 0.85), math.ceil(h * 1.15)
     team = "mehrere Personen, 1–2 Tage" if h > 40 else "kleines Team, 1 Tag"
     return h, von, bis, team
+
+
+def richtpreis(h):
+    """Wie das Skript: h × 38 € als Spanne, mindestens 150 € je Auftrag."""
+    unten, oben, mindest = spanne(h * SATZ, MINDEST_AUFTRAG)
+    return f"{MINDEST_AUFTRAG} € netto (Mindestauftrag)" if mindest else f"ca. {spanne_txt(unten, oben)} netto"
 
 
 CSS = """
@@ -94,6 +101,7 @@ legend{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--m
 .wz-rechts{background:var(--dunkel);color:#fff;padding:26px;display:grid;gap:16px;align-content:start}
 .wz-rechts .l{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--hell)}
 .wz-rechts .gross{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:clamp(26px,3vw,36px);line-height:1.1;font-variant-numeric:tabular-nums;border-bottom:4px solid var(--gelb);max-width:100%;overflow-wrap:anywhere;padding-bottom:6px;margin-top:4px}
+.wz-rechts .preis{display:block;font-size:19px;font-weight:700;color:#fff;font-variant-numeric:tabular-nums}
 .wz-rechts .team{font-size:16px;color:#e8eaeb}
 .wz-rechts .liste{list-style:none;display:grid;gap:8px;border-top:1px solid #4a4f53;padding-top:14px}
 .wz-rechts .liste li{display:grid;grid-template-columns:18px minmax(0,1fr);gap:10px;font-size:14.5px;color:#e8eaeb}
@@ -160,6 +168,8 @@ SKRIPT = r"""
     var von = Math.floor(h * 0.85), bis = Math.ceil(h * 1.15);
     document.getElementById('w-stunden').textContent = 'ca. ' + von.toLocaleString('de-DE') + '–' + bis.toLocaleString('de-DE') + ' Arbeitsstunden';
     document.getElementById('w-team').textContent = h > 40 ? 'mehrere Personen, 1–2 Tage' : 'kleines Team, 1 Tag';
+    var k = h * 38, u = Math.floor(k * 0.9 / 10 + 0.5) * 10, o = Math.floor(k * 1.15 / 10 + 0.5) * 10;
+    document.getElementById('w-preis').textContent = 'Richtpreis: ' + (o < 150 ? '150 € netto (Mindestauftrag)' : 'ca. ' + Math.max(150, u).toLocaleString('de-DE') + '–' + o.toLocaleString('de-DE') + ' € netto');
     var ul = document.getElementById('w-liste');
     while (ul.firstChild) ul.removeChild(ul.firstChild);
     function punkt(kopf, text) {
@@ -180,7 +190,7 @@ SKRIPT = r"""
 def render(ort):
     i, o, l = INHALT[ort], ORTE[ort], LEISTUNGEN[LK]
     b = i["beispiel"]
-    assert str(b["zustand"]) in {z for z, _ in ZUSTAND}, f"{ort}: Zustand 14, 9 oder 6"
+    assert str(b["zustand"]) in {z for z, _ in ZUSTAND}, f"{ort}: Zustand 16, 11 oder 7"
     h, von, bis, team = aufwand(b["flaeche"], str(b["zustand"]))
     d = km_buero(ort)
     om = i["ortsmodul"]
@@ -207,7 +217,7 @@ def render(ort):
         '<div class="knoepfe"><a class="knopf knopf-haupt" href="#uebergabe">Übergabeliste und Aufwand</a>'
         '<a class="knopf" href="tel:+4922195490625">0221 95490625</a></div></div>'
         '<aside class="tafel" aria-label="Eckdaten"><h2>Baustellentafel</h2><dl>'
-        '<div><dt>Preis</dt><dd>nach Besichtigung oder Fotos</dd></div>'
+        '<div><dt>Richtpreis</dt><dd>38 € netto je Stunde, fester Preis nach Besichtigung</dd></div>'
         '<div><dt>Besichtigung</dt><dd>kostenlos</dd></div>'
         '<div><dt>Rückmeldung</dt><dd>innerhalb von 24 Stunden an Werktagen</dd></div>'
         f'<div><dt>Weg zu Ihnen</dt><dd>{e(weg)}</dd></div></dl></aside></div></section>',
@@ -224,14 +234,15 @@ def render(ort):
         f'<fieldset><legend>Zustand</legend><div class="zustand">{zust}</div></fieldset></form>'
         '<div class="wz-rechts" aria-live="polite"><div><span class="l">Aufwand, geschätzt</span>'
         f'<span class="gross" id="w-stunden">ca. {zahl(von)}–{zahl(bis)} Arbeitsstunden</span></div>'
+        f'<span class="preis" id="w-preis">Richtpreis: {richtpreis(h)}</span>'
         f'<span class="team" id="w-team">{team}</span>'
         f'<span class="l" id="w-anzahl"></span>'
         f'<ul class="liste" id="w-liste">{liste}</ul>'
-        '<span class="klein">Preis nur nach Besichtigung oder Fotos.</span>'
+        '<span class="klein">Richtpreis zu 38 € netto je Stunde. Den festen Preis nennen wir nach Besichtigung oder anhand von Fotos.</span>'
         f'<a href="../?quelle=bauend-{ort}#kontakt">Angebot anfragen</a></div></div></div></section>',
         # Rechenbeispiel Aufwand
         f'<section class="beispiel"><div class="huelle"><div><span class="l">Beispiel zur Planung</span><b>{zahl(von)}–{zahl(bis)} Std.</b></div>'
-        f'<p>{e(b["text"])} Bei {zahl(b["flaeche"])} m² ({e(dict(ZUSTAND)[str(b["zustand"])])}) sind es rund {zahl(h, 1)} Stunden, {e(team)}. {e(RECHEN_HINWEIS)}</p></div></section>',
+        f'<p>{e(b["text"])} Bei {zahl(b["flaeche"])} m² ({e(dict(ZUSTAND)[str(b["zustand"])])}) sind es rund {zahl(h, 1)} Stunden, {e(team)}. Zu 38 € netto je Stunde ergibt das {e(richtpreis(h))}. {e(RECHEN_HINWEIS)}</p></div></section>',
         # Einsätze
         f'<section class="einsaetze"><div class="huelle"><h2>Aus unseren Einsätzen</h2><div class="vn-reihe">{vn_html}</div></div></section>',
         # Fragen

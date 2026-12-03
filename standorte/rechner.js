@@ -58,7 +58,7 @@
       titel: 'Wie aufwendig ist die Grundreinigung?',
       felder: [
         ['flaeche', 'Bodenfläche in m²', 'number', 100, 10, 5000],
-        ['belag', 'Bodenbelag', 'select', [['25', 'PVC / Linoleum'], ['30', 'Fliesen'], ['20', 'Naturstein'], ['35', 'Teppich (Sprühextraktion)']]],
+        ['belag', 'Bodenbelag', 'select', [['12', 'PVC / Linoleum'], ['14', 'Fliesen'], ['9', 'Naturstein'], ['18', 'Teppich (Sprühextraktion)']]],
         ['zustand', 'Verschmutzung', 'select', [['1', 'normal'], ['1.4', 'stark']]]
       ],
       rechne: function (v) {
@@ -85,13 +85,13 @@
       titel: 'Wie viel Arbeit steckt in der Endreinigung?',
       felder: [
         ['flaeche', 'Fläche in m²', 'number', 120, 10, 20000],
-        ['zustand', 'Zustand', 'select', [['14', 'nur Feinstaub'], ['9', 'normal nach Ausbau'], ['6', 'stark (Farbe, Mörtel, Folien)']]]
+        ['zustand', 'Zustand', 'select', [['16', 'nur Feinstaub'], ['11', 'normal nach Ausbau'], ['7', 'stark (Farbe, Mörtel, Folien)']]]
       ],
       rechne: function (v) {
         var h = v.flaeche / v.zustand;
-        return [['Aufwand', 'ca. ' + fmt(Math.floor(h * 0.85)) + '–' + fmt(Math.ceil(h * 1.15)) + ' Arbeitsstunden'], ['Team', h > 40 ? 'mehrere Personen, 1–2 Tage' : 'kleines Team, 1 Tag']];
+        return [['Aufwand', 'ca. ' + fmt(Math.floor(h * 0.85)) + '–' + fmt(Math.ceil(h * 1.15)) + ' Arbeitsstunden'], ['Richtpreis', kosten(h * STUNDE.grund)], ['Team', h > 40 ? 'mehrere Personen, 1–2 Tage' : 'kleines Team, 1 Tag']];
       },
-      fuss: 'Bauendreinigungen kalkulieren wir nach Aufwand. Die Schätzung hilft bei der Terminplanung; den Preis nennen wir nach Besichtigung oder Fotos.'
+      fuss: 'Grundlage: 38 € netto pro Stunde, mindestens 150 € netto pro Auftrag. Bauendreinigungen kalkulieren wir nach Aufwand, den festen Preis nennen wir nach Besichtigung oder Fotos.'
     },
     winter: {
       titel: 'Wie groß ist Ihre Winterdienst-Fläche?',
