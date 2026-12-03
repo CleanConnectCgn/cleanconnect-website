@@ -42,7 +42,7 @@ def xmp(t):
 ok = fehlt = 0
 for p in sorted(glob.glob("images/*.webp") + glob.glob("images/praxis/*.webp")):
     key = p[len("images/"):-5]
-    basis = key[:-4] if key.endswith("-560") else key
+    basis = key[:-4] if key.endswith(("-560", "-400")) else key
     if basis not in titel:
         print("ohne Titel (bleibt):", p); fehlt += 1; continue
     with tempfile.NamedTemporaryFile("w", suffix=".xmp", delete=False, encoding="utf-8") as tf:

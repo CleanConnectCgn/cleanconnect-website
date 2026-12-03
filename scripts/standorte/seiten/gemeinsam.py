@@ -308,7 +308,7 @@ def vorher_nachher(lk, n=2):
         bilder = paar(f)
         w, h = (800, 600) if f["format"] == "quer" else (800, 1067)
         imgs = "".join(
-            f'<figure><img src="../images/praxis/{e(d)}" alt="{e(f["leistung"])}, {"Vorher" if k == "vorher" else ("Nachher" if k == "nachher" else "Im Einsatz")}: {e(f["bildtext"])}" '
+            f'<figure><img src="../images/praxis/{e(d)}" srcset="../images/praxis/{e(d[:-5])}-400.webp 400w, ../images/praxis/{e(d)} 800w" sizes="(max-width: 700px) 70vw, 250px" alt="{e(f["leistung"])}, {"Vorher" if k == "vorher" else ("Nachher" if k == "nachher" else "Im Einsatz")}: {e(f["bildtext"])}" '
             f'width="{w}" height="{h}" loading="lazy"><figcaption>{"Vorher" if k == "vorher" else ("Nachher" if k == "nachher" else "Im Einsatz")}</figcaption></figure>'
             for d, k in bilder)
         teile.append(f'<div class="cc-vn"><h3>{e(f["titel"])}</h3><p>{e(f["aufgabe"])} {e(f["ergebnis"])}</p><div class="cc-vn-bilder">{imgs}</div></div>')
