@@ -468,7 +468,7 @@ def seite(lk, ort, basis_css):
     a(f'<section>\n  <div class="cta-box">\n    <h2>Angebot für {e(l["name"])} {e(o["in"])} anfordern</h2>\n    <p>Eine kurze Nachricht mit Objekt und Anliegen genügt, Sie bekommen innerhalb von 24 Stunden an Werktagen eine Rückmeldung.</p>\n    <a href="../#kontakt" class="btn btn-p">Kostenloses Angebot &rarr;</a>\n'
       f'    <p class="g-badge"><span class="g-sterne" aria-hidden="true">★★★★★</span> {BEW.SCHNITT} von 5 aus <a href="{BEW.PROFIL}">{BEW.ANZAHL} Google-Bewertungen</a></p>\n  </div>\n</section>')
     a("</div>\n</main>")
-    a('<footer>\n  <a href="../">Clean Connect Gebäudereinigung UG (haftungsbeschränkt)</a> &middot;\n  <a href="../impressum.html">Impressum</a> &middot;\n  <a href="../datenschutz.html">Datenschutz</a> &middot;\n  <a href="../agb.html">AGB</a> &middot;\n  <a href="../widerruf.html">Widerruf</a>\n  <div style="margin-top:8px">&copy; 2026 Clean Connect Gebäudereinigung UG (haftungsbeschränkt)</div>\n  <div style="margin-top:8px">Forststraße 33, 51107 Köln &middot; <a href="tel:+4922195490625">0221 95490625</a> &middot; Mo–Fr 8–18 Uhr, Sa 8–16 Uhr</div>\n</footer>')
+    a('<footer>\n  <a href="../">Clean Connect Gebäudereinigung UG (haftungsbeschränkt)</a> &middot;\n  <a href="../impressum.html">Impressum</a> &middot;\n  <a href="../datenschutz.html">Datenschutz</a> &middot;\n  <a href="../agb.html">AGB</a> &middot;\n  <a href="../widerruf.html">Widerruf</a>\n  <div style="margin-top:8px">&copy; 2026 Clean Connect Gebäudereinigung UG (haftungsbeschränkt)</div>\n  <div style="margin-top:8px">Forststraße 35, 51107 Köln &middot; <a href="tel:+4922195490625">0221 95490625</a> &middot; Mo–Fr 8–18 Uhr, Sa 8–16 Uhr</div>\n</footer>')
     a('<script src="../maps-consent.js" defer></script>\n<script src="rechner.js" defer></script>\n</body>\n</html>\n')
     return "\n".join(teile)
 
@@ -535,7 +535,7 @@ def fuss(skript=None):
     teile = []
     a = teile.append
     a("</div>\n</main>")
-    a('<footer>\n  <a href="./">Clean Connect Gebäudereinigung UG (haftungsbeschränkt)</a> &middot;\n  <a href="impressum.html">Impressum</a> &middot;\n  <a href="datenschutz.html">Datenschutz</a> &middot;\n  <a href="agb.html">AGB</a> &middot;\n  <a href="widerruf.html">Widerruf</a> &middot;\n  <a href="fragen.html">Häufige Fragen</a> &middot;\n  <a href="team.html">Team</a>\n  <div style="margin-top:8px">&copy; 2026 Clean Connect Gebäudereinigung UG (haftungsbeschränkt)</div>\n  <div style="margin-top:8px">Forststraße 33, 51107 Köln &middot; <a href="tel:+4922195490625">0221 95490625</a> &middot; Mo–Fr 8–18 Uhr, Sa 8–16 Uhr</div>\n</footer>')
+    a('<footer>\n  <a href="./">Clean Connect Gebäudereinigung UG (haftungsbeschränkt)</a> &middot;\n  <a href="impressum.html">Impressum</a> &middot;\n  <a href="datenschutz.html">Datenschutz</a> &middot;\n  <a href="agb.html">AGB</a> &middot;\n  <a href="widerruf.html">Widerruf</a> &middot;\n  <a href="fragen.html">Häufige Fragen</a> &middot;\n  <a href="team.html">Team</a>\n  <div style="margin-top:8px">&copy; 2026 Clean Connect Gebäudereinigung UG (haftungsbeschränkt)</div>\n  <div style="margin-top:8px">Forststraße 35, 51107 Köln &middot; <a href="tel:+4922195490625">0221 95490625</a> &middot; Mo–Fr 8–18 Uhr, Sa 8–16 Uhr</div>\n</footer>')
     a((f'<script src="{skript}" defer></script>\n' if skript else "") + "</body>\n</html>\n")
     return teile
 
@@ -817,8 +817,8 @@ def team_seite(basis_css, geaendert):
         a("\n".join(fall_html(f) for f in PRAXIS[:3]))
         a(f'  <p class="fall-mehr"><a href="vorher-nachher.html">Alle {anzahl_vorher_nachher()} Vorher/Nachher-Beispiele ansehen &rarr;</a></p>\n</section>')
     a('<section class="text">\n  <h2>Standort, Kunden und Engagement</h2>')
-    a('  <p>Unser Büro und Lager liegen in der <strong>Forststraße 33, 51107 Köln</strong> (Rath/Heumar). Firmensitz laut '
-      '<a href="impressum.html">Impressum</a> ist die Berliner Straße 957 in Köln, eingetragen beim Amtsgericht Köln unter HRB 119725.</p>')
+    a('  <p>Büro, Lager und Geschäftsanschrift liegen in der <strong>Forststraße 35, 51107 Köln</strong> (Rath/Heumar), siehe '
+      '<a href="impressum.html">Impressum</a>, eingetragen beim Amtsgericht Köln unter HRB 119725.</p>')
     a(f'  <p>Zu unseren Kunden zählen {e(", ".join(REFERENZEN[:-1]))} und {e(REFERENZEN[-1])}. {e(BEW.SATZ.rstrip('.').rstrip(')'))}, laut '
       f'<a href="{BEW.PROFIL}">Google-Profil</a>).</p>')
     a('  <p>Wir unterstützen den Jugendfußball beim RSV Rath/Heumar 1920 e.V.</p>\n</section>')
