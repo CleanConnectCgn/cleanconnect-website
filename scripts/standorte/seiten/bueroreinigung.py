@@ -1,7 +1,7 @@
 """Büroreinigung je Ort (Umbau 01.12.2026). Design: dunkles Petrol, Werkzeug sitzt direkt im Kopfbereich.
 Signatur = Kurzrechner Arbeitsplätze → Fläche → Zeit. Rechenmodell wie beispiel_unterhalt() mit Leistung 120 m²/Std.:
 Std je Einsatz = max(1, Viertel(0,5 + m² / 120 × Beanspruchung)); Monat = Std × Einsätze × 4,33 × 32 € als Spanne (×0,9 bis ×1,15,
-auf 10 € gerundet, mindestens 300 € netto). Ab 600 m² kein Preis, sondern individuelles Angebot.
+auf 10 € gerundet, mindestens 280 € netto). Ab 600 m² kein Preis, sondern individuelles Angebot.
 Fläche = Arbeitsplätze × m² je Arbeitsplatz. Der Wert je Arbeitsplatz ist eine einstellbare Annahme, kein Normwert.
 Texte: inhalte/bueroreinigung.py. Köln hat eine eigene Hauptseite, dorthin verweist hauptseite_hinweis().
 """
@@ -111,7 +111,7 @@ SKRIPT = r"""
 (function () {
   var f = document.getElementById('bform');
   if (!f) return;
-  var SATZ = 32, MIN = 300, WOCHEN = 4.33, LEIST = 120, MAXQM = 600, BEANSPR = {normal: 1, hoch: 1.3, sehr_hoch: 1.6};
+  var SATZ = 32, MIN = 280, WOCHEN = 4.33, LEIST = 120, MAXQM = 600, BEANSPR = {normal: 1, hoch: 1.3, sehr_hoch: 1.6};
   var de = function (n, d) { return n.toLocaleString('de-DE', {minimumFractionDigits: d || 0, maximumFractionDigits: d || 0}); };
   function viertel(h) { return Math.max(1, Math.floor(h * 4 + 0.5) / 4); }
   function r10(x) { return Math.floor(x / 10 + 0.5) * 10; }
@@ -131,8 +131,8 @@ SKRIPT = r"""
     document.getElementById('b-std').textContent = de(std, 2) + ' Std.';
     document.getElementById('b-einsatz').textContent = de(std * SATZ, 0) + ' €';
     document.getElementById('b-woche').textContent = de(std * takt, 2) + ' Std.';
-    document.getElementById('b-monat').textContent = nur ? '300 € (Mindestpreis)' : de(Math.max(MIN, u)) + '–' + de(o) + ' €';
-    document.getElementById('b-mindest').textContent = nur ? 'Mindestpreis 300 € netto im Monat greift' : 'bei ' + takt + '× pro Woche, netto';
+    document.getElementById('b-monat').textContent = nur ? '280 € (Mindestpreis)' : de(Math.max(MIN, u)) + '–' + de(o) + ' €';
+    document.getElementById('b-mindest').textContent = nur ? 'Mindestpreis 280 € netto im Monat greift' : 'bei ' + takt + '× pro Woche, netto';
   }
   f.addEventListener('input', rechne); f.addEventListener('change', rechne);
   rechne();

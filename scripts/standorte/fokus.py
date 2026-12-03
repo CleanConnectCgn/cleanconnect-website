@@ -9,7 +9,7 @@
 #             Freigabe von Julian/Fynn eintragen, nichts erfinden
 #
 # Preise nur wie auf preise.html: Unterhalt 32 €, Grund 38 €, Glas 45 € netto
-# pro Stunde, Treppenhaus 150-300 € netto pro Monat. Mindestens 300 € netto
+# pro Stunde, Treppenhaus 150-300 € netto pro Monat. Mindestens 280 € netto
 # im Monat je Unterhalts-Objekt, 150 € netto je Grund- oder Glasauftrag.
 
 FOKUS = {

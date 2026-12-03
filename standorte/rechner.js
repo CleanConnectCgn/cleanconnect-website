@@ -8,7 +8,7 @@
   // Grund- und Glasreinigung je Auftrag.
   // Regelwerk 02.12.2026: Ergebnisse als Spanne (x 0,9 bis x 1,15), Treppenhaus ab 150 €,
   // ab 600 m² kein Preis, Beanspruchung normal/hoch/sehr hoch.
-  var MINDEST = { unterhalt_monat: 300, auftrag: 150 };
+  var MINDEST = { unterhalt_monat: 280, auftrag: 150 };
   var MAX_QM = 600;
   var HINWEIS = ' Unverbindliche Annäherung. Den festen Preis nennen wir nach Besichtigung, Rücksprache oder anhand von Fotos.';
   var fmt = function (n, d) { return n.toLocaleString('de-DE', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0 }); };
@@ -38,7 +38,7 @@
         var monat = h * v.einsaetze * 4.33 * STUNDE.unterhalt;
         return [['Zeit pro Einsatz', 'ca. ' + fmt(h, 2) + ' Std.'], ['Pro Monat', spanne(monat, MINDEST.unterhalt_monat, 'Mindestpreis')]];
       },
-      fuss: 'Grundlage: 32 € netto pro Stunde, typische Reinigungsleistung je Nutzung plus eine halbe Stunde je Einsatz für Vorbereitung und Wege im Objekt, Anfahrt inklusive, mindestens 300 € netto im Monat je Objekt.' + HINWEIS
+      fuss: 'Grundlage: 32 € netto pro Stunde, typische Reinigungsleistung je Nutzung plus eine halbe Stunde je Einsatz für Vorbereitung und Wege im Objekt, Anfahrt inklusive, mindestens 280 € netto im Monat je Objekt.' + HINWEIS
     },
     glas: {
       titel: 'Wie lange dauert die Glasreinigung?',

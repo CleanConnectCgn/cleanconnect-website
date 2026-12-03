@@ -556,7 +556,7 @@ def rechner_seite(basis_css, geaendert):
     bsp = beispiel_unterhalt(200, "buero", 2)
     th = beispiel_treppenhaus(4, True, False)["txt"].replace(" €", "")
     kurz = (f"Eine Büroreinigung von 200 m² zweimal pro Woche braucht inklusive Vorbereitung und Wege im Objekt rund {bsp['std_txt']} Stunden je Einsatz "
-            f"zu 32 € netto, das sind rund {spanne_txt(bsp['unten'], bsp['oben'])} netto im Monat. Kleine Objekte kosten mindestens 300 € netto im Monat, "
+            f"zu 32 € netto, das sind rund {spanne_txt(bsp['unten'], bsp['oben'])} netto im Monat. Kleine Objekte kosten mindestens 280 € netto im Monat, "
             f"ab 600 m² erstellen wir ein individuelles Angebot nach Besichtigung. Ein Treppenhaus mit vier Etagen, wöchentlich gereinigt, liegt bei rund {th} € netto im Monat. "
             f"Die Anfahrt ist immer inklusive. {RECHEN_HINWEIS}")
     schema = {
@@ -746,7 +746,7 @@ def preisspiegel_seite(basis_css, geaendert):
     a('<section class="text">\n  <h2>Was im Preis enthalten ist</h2>')
     a('  <p>Alle Preise sind netto. Reinigungsmittel, Wasseraufbereitung und die Anfahrt sind enthalten, Verbrauchsmaterial wie '
       'Toilettenpapier, Seife und Handtücher stellt in der Regel der Kunde. Seit Dezember 2026 nehmen wir Unterhaltsreinigung '
-      'erst ab 300 € netto im Monat je Objekt an. Einige ältere Angebote in der Auswertung liegen darunter.</p>\n</section>')
+      'erst ab 280 € netto im Monat je Objekt an. Einige ältere Angebote in der Auswertung liegen darunter.</p>\n</section>')
     a('<section class="text">\n  <h2>So haben wir gerechnet</h2>\n  <ul>')
     for punkt in [
         f"Grundlage sind alle Angebote aus unserer Buchhaltung (sevDesk) von {zeitraum}, ohne Entwürfe.",

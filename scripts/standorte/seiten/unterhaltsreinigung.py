@@ -1,7 +1,7 @@
 """Unterhaltsreinigung je Ort (Umbau 01.12.2026). Design: Papierweiß mit Petrol, Aufbau wie ein Dienstplan-Blatt
 (Überschrift links, Inhalt rechts). Signatur = Wochenplan-Raster Mo–Fr.
 Rechenmodell wie standorte/rechner.js (unterhalt): Std je Einsatz = max(1, Viertel(0,5 + m² / Leistung × Beanspruchung));
-Monat = Std × Einsätze × 4,33 × 32 € als Spanne (×0,9 bis ×1,15, auf 10 € gerundet, mindestens 300 € netto). Ab 600 m² kein Preis.
+Monat = Std × Einsätze × 4,33 × 32 € als Spanne (×0,9 bis ×1,15, auf 10 € gerundet, mindestens 280 € netto). Ab 600 m² kein Preis.
 Beispiele rechnet beispiel_unterhalt().
 Texte: inhalte/unterhaltsreinigung.py. Köln hat eine eigene Hauptseite, dorthin verweist hauptseite_hinweis().
 """
@@ -119,7 +119,7 @@ SKRIPT = r"""
 (function () {
   var f = document.getElementById('wp');
   if (!f) return;
-  var SATZ = 32, MIN = 300, WOCHEN = 4.33, MAXQM = 600, BEANSPR = {normal: 1, hoch: 1.3, sehr_hoch: 1.6};
+  var SATZ = 32, MIN = 280, WOCHEN = 4.33, MAXQM = 600, BEANSPR = {normal: 1, hoch: 1.3, sehr_hoch: 1.6};
   var zellen = [].slice.call(f.querySelectorAll('input[data-tag]'));
   var knoepfe = [].slice.call(f.querySelectorAll('button.tag'));
   var dauer = [].slice.call(f.querySelectorAll('[data-dauer]'));
@@ -153,8 +153,8 @@ SKRIPT = r"""
     var roh = std * n * WOCHEN * SATZ, u = r10(roh * 0.9), o = r10(roh * 1.15), nur = o < MIN;
     o1.textContent = de(std, 2) + ' Std.';
     o2.textContent = 'rund ' + de(std * n * WOCHEN, 0) + ' Std.';
-    o3.textContent = nur ? '300 € (Mindestpreis)' : de(Math.max(MIN, u)) + '–' + de(o) + ' €';
-    k3.textContent = n + '× pro Woche, ' + de(std * SATZ, 0) + ' € netto je Einsatz' + (nur ? ', Mindestpreis 300 € netto im Monat' : '');
+    o3.textContent = nur ? '280 € (Mindestpreis)' : de(Math.max(MIN, u)) + '–' + de(o) + ' €';
+    k3.textContent = n + '× pro Woche, ' + de(std * SATZ, 0) + ' € netto je Einsatz' + (nur ? ', Mindestpreis 280 € netto im Monat' : '');
   }
   knoepfe.forEach(function (k, t) {
     k.addEventListener('click', function () { var a = aktiv(); setzeSpalte(t, !a[t]); rechne(); });
@@ -221,7 +221,7 @@ def render(ort):
         f'<p class="marke">Unterhaltsreinigung · {e(o["name"])}</p><h1>{i["h1"]}</h1><p class="unter">{e(i["einstieg"])}</p></div>'
         '<div class="zettel"><dl>'
         '<div><dt>Stundensatz</dt><dd>32 € netto</dd></div>'
-        '<div><dt>Mindestpreis je Objekt</dt><dd>300 € netto im Monat</dd></div>'
+        '<div><dt>Mindestpreis je Objekt</dt><dd>280 € netto im Monat</dd></div>'
         '<div><dt>Kündigung</dt><dd>üblich 3 Monate, auf Wunsch ohne Mindestlaufzeit oder länger</dd></div>'
         f'<div><dt>Luftlinie zu unserem Büro</dt><dd>{d} km</dd></div>'
         '</dl></div></div>'

@@ -7,7 +7,7 @@ Spalte 3 der Lagen-Tabelle ist unser Planungsvorschlag, keine Tatsachenbehauptun
 INHALT = {
     "leverkusen": {
         "titel": "Büroreinigung Leverkusen: Zeit und Preis | 32 €/Std.",
-        "meta": "Büroreinigung in Leverkusen für Dienstleister, Verwaltungen und Kanzleien: Arbeitsplätze eingeben, Zeit sehen. 32 € netto je Stunde, ab 300 € im Monat.",
+        "meta": "Büroreinigung in Leverkusen für Dienstleister, Verwaltungen und Kanzleien: Arbeitsplätze eingeben, Zeit sehen. 32 € netto je Stunde, ab 280 € im Monat.",
         "h1": "Büroreinigung in Leverkusen<span>Für Verwaltungen und Dienstleister rund um den Chempark und in Opladen.</span>",
         "einstieg": "Leverkusener Büros arbeiten oft für die Industrie, mit langen Fluren und vielen Besprechungen. Wir reinigen Ihre Arbeitsplätze, Küchen und Sanitärräume nach Plan und rechnen mit 32 € netto je Stunde ab.",
         "lokal_titel": "Büros zwischen Chempark, Wiesdorf und Opladen",
@@ -63,7 +63,7 @@ INHALT = {
         "fragen_titel": "Fragen zur Büroreinigung in Bergisch Gladbach",
         "fragen": [
 ("Reinigen Sie auch das Treppenhaus meiner Kanzlei?", "Wenn Sie wollen, ja. Gehört es der Hausgemeinschaft, klären wir vorher, wer es übernimmt, damit nichts doppelt läuft."),
-            ("Lohnt sich ein Termin für ein Büro mit sechs Plätzen?", "Ja. Für kleine Büros gilt der Mindestpreis von 300 € netto im Monat, das ist ein fester Betrag, den Sie vorher kennen."),
+            ("Lohnt sich ein Termin für ein Büro mit sechs Plätzen?", "Ja. Für kleine Büros gilt der Mindestpreis von 280 € netto im Monat, das ist ein fester Betrag, den Sie vorher kennen."),
             ("Wie gehen Sie mit Schlüsseln um?", "Übergabe und Rückgabe halten wir schriftlich fest. Sie wissen jederzeit, wer Zugang hat."),
             ("Können Sie die Teeküche besonders gründlich reinigen?", "Ja. Küche und Sanitär stehen bei Büros meist an erster Stelle im Plan, sie lassen sich als eigener Posten festlegen."),
         ],
@@ -74,7 +74,7 @@ INHALT = {
     },
     "frechen": {
         "titel": "Büroreinigung Frechen: Zeit und Preis | 32 €/Std.",
-        "meta": "Büroreinigung in Frechen für Firmenverwaltungen in den Gewerbegebieten: Arbeitsplätze eingeben, Zeit sehen. 32 € netto je Stunde, ab 300 € im Monat.",
+        "meta": "Büroreinigung in Frechen für Firmenverwaltungen in den Gewerbegebieten: Arbeitsplätze eingeben, Zeit sehen. 32 € netto je Stunde, ab 280 € im Monat.",
         "h1": "Büroreinigung in Frechen<span>Für Verwaltungen und Büros in den Gewerbegebieten am Kölner Rand.</span>",
         "einstieg": "Aus dem Industriestandort Frechen ist ein Ort mit vielen Dienstleistern geworden. Ihre Büros liegen heute vor allem in den Gewerbegebieten. Wir reinigen sie zu festen Zeiten außerhalb Ihrer Kernarbeitszeit.",
         "lokal_titel": "Vom Industrie- zum Büroort",
@@ -97,7 +97,7 @@ INHALT = {
         "fragen": [
             ("Wie komme ich in Frechen zu einem Termin?", "Fragen Sie an, wir melden uns binnen 24 Stunden an Werktagen. Nach einer kostenlosen Besichtigung erhalten Sie ein festes Angebot."),
             ("Reinigen Sie auch außerhalb der Arbeitszeit?", "Ja, vor Arbeitsbeginn oder am Abend. Abends und samstags gibt es keinen Zuschlag."),
-("Lohnt sich die Reinigung für ein Büro mit sechs Arbeitsplätzen?", "Ja, es gilt der Mindestpreis von 300 € netto im Monat. Größere Büros rechnen sich nach Stunden."),
+("Lohnt sich die Reinigung für ein Büro mit sechs Arbeitsplätzen?", "Ja, es gilt der Mindestpreis von 280 € netto im Monat. Größere Büros rechnen sich nach Stunden."),
             ("Wie erreichen Sie Frechen?", "Über die A4. Frechen liegt direkt westlich von Köln-Lindenthal."),
         ],
         "gebiet_titel": "Frechen und Umgebung",
@@ -107,7 +107,7 @@ INHALT = {
     },
     "huerth": {
         "titel": "Büroreinigung Hürth: Zeit und Preis | 32 €/Std.",
-        "meta": 'Büroreinigung in Hürth für Dienstleister und Verwaltungen: Arbeitsplätze eingeben, Zeit sehen. 32 € netto je Stunde, ab 300 € im Monat.',
+        "meta": 'Büroreinigung in Hürth für Dienstleister und Verwaltungen: Arbeitsplätze eingeben, Zeit sehen. 32 € netto je Stunde, ab 280 € im Monat.',
         "h1": 'Büroreinigung in Hürth<span>Für Dienstleister und Verwaltungen rund um den Hürth Park.</span>',
         "einstieg": 'Hürth liegt direkt an der Kölner Stadtgrenze. Dienstleister und Verwaltungen sitzen im Umfeld des Hürth Parks. Wir reinigen Büros mit wechselnder Besetzung zu festen Zeiten und mit festem Team.',
         "lokal_titel": 'Büros zwischen Hürth Park und Gewerbegebieten',
@@ -139,7 +139,7 @@ INHALT = {
     },
     "pulheim": {
         "titel": "Büroreinigung Pulheim: Zeit und Preis | 32 €/Std.",
-        "meta": "Büroreinigung in Pulheim, Brauweiler und Stommeln für kleine Büros und Kanzleien: Arbeitsplätze eingeben, Zeit sehen. 32 € netto je Stunde, ab 300 €.",
+        "meta": "Büroreinigung in Pulheim, Brauweiler und Stommeln für kleine Büros und Kanzleien: Arbeitsplätze eingeben, Zeit sehen. 32 € netto je Stunde, ab 280 €.",
         "h1": "Büroreinigung in Pulheim<span>Für kleine Büros, Kanzleien und Praxen in Pulheim-Mitte, Brauweiler und Stommeln.</span>",
         "einstieg": "Büros, Praxen und Kanzleien sind in Pulheim über viele Ortsteile verstreut. Für kleine Einheiten reicht oft ein fester Termin pro Woche. Wir legen ihn mit Ihnen fest und bündeln ihn mit anderen Objekten der Route.",
         "lokal_titel": "Kleine Einheiten, weite Wege",
@@ -160,11 +160,11 @@ INHALT = {
                      "text": "Angenommen, ein Büro in Brauweiler hat 9 Arbeitsplätze mit je 14 m² und einen Besprechungsraum."},
         "fragen_titel": "Fragen zur Büroreinigung in Pulheim",
         "fragen": [
-            ("Lohnt sich bei neun Arbeitsplätzen ein fester Termin?", "Ja. Das Beispiel oben zeigt, dass hier der Mindestpreis von 300 € netto im Monat greift. Das ist ein klarer Betrag ohne Überraschungen."),
+            ("Lohnt sich bei neun Arbeitsplätzen ein fester Termin?", "Ja. Das Beispiel oben zeigt, dass hier der Mindestpreis von 280 € netto im Monat greift. Das ist ein klarer Betrag ohne Überraschungen."),
             ("Kommen Sie nach Stommeln und Sinnersdorf?", "Ja, in alle Ortsteile. Mehrere Objekte in derselben Richtung besprechen wir zusammen."),
             ("Reinigen Sie auch bei Pollen und Laub besonders?", "Wir planen im Herbst mehr Zeit für den Eingang ein. Das legen wir im Plan fest."),
             ("Wie schnell bekomme ich ein Angebot?", "Wir melden uns binnen 24 Stunden an Werktagen und besichtigen kostenlos."),
-            ("Kann ich später auf zwei Einsätze wechseln?", "Ja. Mit jedem weiteren Einsatz pro Woche steigen die Stunden und damit der Preis. Der Mindestpreis von 300 € netto im Monat gilt, solange der Plan darunter bleibt."),
+            ("Kann ich später auf zwei Einsätze wechseln?", "Ja. Mit jedem weiteren Einsatz pro Woche steigen die Stunden und damit der Preis. Der Mindestpreis von 280 € netto im Monat gilt, solange der Plan darunter bleibt."),
         ],
         "gebiet_titel": "Büroreinigung in allen Ortsteilen",
         "stadtteile": ["Pulheim-Mitte", "Brauweiler", "Stommeln", "Sinnersdorf", "Dansweiler", "Geyen", "Sinthern", "Manstedten", "Ingendorf"],
@@ -173,7 +173,7 @@ INHALT = {
     },
     "bruehl": {
         "titel": "Büroreinigung Brühl: Zeit und Preis | 32 €/Std.",
-        "meta": "Büroreinigung in Brühl für Kanzleien und Verwaltungen rund um das Rathaus: Arbeitsplätze eingeben, Zeit sehen. 32 € netto je Stunde, ab 300 € im Monat.",
+        "meta": "Büroreinigung in Brühl für Kanzleien und Verwaltungen rund um das Rathaus: Arbeitsplätze eingeben, Zeit sehen. 32 € netto je Stunde, ab 280 € im Monat.",
         "h1": "Büroreinigung in Brühl<span>Für Kanzleien, Verwaltungen und Büros rund um Rathaus und Markt.</span>",
         "einstieg": "Rund um das Rathaus in Brühl liegen Kanzleien, Praxen und Verwaltungen. Wir reinigen Büros so, dass die Räume zum Dienstbeginn fertig sind, und rechnen nach Stunden ab.",
         "lokal_titel": "Kanzleien und Verwaltungen am Rathaus",
@@ -240,9 +240,9 @@ INHALT = {
     },
     "bergheim": {
         "titel": "Büroreinigung Bergheim: Zeit und Preis | 32 €/Std.",
-        "meta": "Büroreinigung in Bergheim für Verwaltungen, Kanzleien und Büros der Kreisstadt: Arbeitsplätze eingeben, Zeit sehen. 32 € netto je Stunde, ab 300 €.",
+        "meta": "Büroreinigung in Bergheim für Verwaltungen, Kanzleien und Büros der Kreisstadt: Arbeitsplätze eingeben, Zeit sehen. 32 € netto je Stunde, ab 280 €.",
         "h1": "Büroreinigung in Bergheim<span>Für Verwaltungen, Kanzleien und Büros der Kreisstadt.</span>",
-        "einstieg": "Als Kreisstadt des Rhein-Erft-Kreises bringt Bergheim viele Verwaltungen mit. Wir reinigen größere Büros an allen Werktagen und kleine Einheiten nach festem Wochenplan, ab 300 € netto im Monat.",
+        "einstieg": "Als Kreisstadt des Rhein-Erft-Kreises bringt Bergheim viele Verwaltungen mit. Wir reinigen größere Büros an allen Werktagen und kleine Einheiten nach festem Wochenplan, ab 280 € netto im Monat.",
         "lokal_titel": "Verwaltung, Kanzleien und neue Gewerbeflächen",
         "lokal": [
             "Neben den Verwaltungen gibt es Praxen, Kanzleien und Büros im Zentrum und in Quadrath-Ichendorf. Größere Verwaltungen brauchen täglich Küche und Sanitär, die Arbeitsplätze im Wechsel.",
@@ -273,7 +273,7 @@ INHALT = {
     },
     "troisdorf": {
         "titel": "Büroreinigung Troisdorf: Zeit und Preis | 32 €/Std.",
-        "meta": "Büroreinigung in Troisdorf für Dienstleister in Troisdorf-Mitte und Spich: Arbeitsplätze eingeben, Zeit sehen. 32 € netto je Stunde, ab 300 € im Monat.",
+        "meta": "Büroreinigung in Troisdorf für Dienstleister in Troisdorf-Mitte und Spich: Arbeitsplätze eingeben, Zeit sehen. 32 € netto je Stunde, ab 280 € im Monat.",
         "h1": "Büroreinigung in Troisdorf<span>Für Dienstleister und Verwaltungen in Troisdorf-Mitte und rund um Spich.</span>",
         "einstieg": "Dienstleister haben sich in Troisdorf-Mitte und um Spich niedergelassen. Wir reinigen ihre Büros nach Plan, mit Anfahrt über A3 und A59 und festen Tagen.",
         "lokal_titel": "Dienstleister zwischen Sieg, Agger und Flughafen",

@@ -80,7 +80,7 @@ def pruefe(lk):
             if int(n) not in (32, 38, 45):
                 fehler.append(f"{name}: Stundensatz {n} €")
         for n in re.findall(r"mindestens (\d+)\s?€ netto (?:im|pro) Monat", t):
-            if int(n) != 300:
+            if int(n) != 280:
                 fehler.append(f"{name}: Mindestpreis {n} €")
         if lk == "winterdienst":
             for treffer in re.findall(r".{0,40}\d[\d.,]*\s?(?:€|Euro).{0,20}", t):
