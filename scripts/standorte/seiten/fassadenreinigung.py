@@ -167,7 +167,7 @@ def russ_html():
     fall = next(x for x in PRAXIS if LK in x["leistungen"])
     w, h = (800, 600) if fall["format"] == "quer" else (800, 1067)
     bilder = "".join(
-        f'<figure><img src="../images/praxis/{e(d)}" alt="Fassadenreinigung, {"Vorher" if k == "vorher" else "Nachher"}: {e(fall["bildtext"])}" width="{w}" height="{h}" loading="lazy">'
+        f'<figure><img src="../images/praxis/{e(d)}" srcset="../images/praxis/{e(d[:-5])}-400.webp 400w, ../images/praxis/{e(d)} 800w" sizes="(max-width: 700px) 45vw, 400px" alt="Fassadenreinigung, {"Vorher" if k == "vorher" else "Nachher"}: {e(fall["bildtext"])}" width="{w}" height="{h}" loading="lazy">'
         f'<figcaption>{"Vorher" if k == "vorher" else "Nachher"}</figcaption></figure>'
         for d, k in [(fall["vorher"], "vorher"), (fall["nachher"], "nachher")])
     return ('<section class="russ"><div class="huelle"><h2>Aus unseren Einsätzen: Klinker nach einem Brand</h2>'

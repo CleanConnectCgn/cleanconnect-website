@@ -20,4 +20,6 @@ BILDER = {
     "glasreinigung-schaufenster-koeln": "Glasreinigung an einer großen Schaufensterscheibe mit Teleskopstange",
     "ansprechpartnerin-kundenbetreuung-clean-connect": "Ansprechpartnerin der Kundenbetreuung von Clean Connect",
     "bueroreinigung-fahrschule-koeln": "Mitarbeiterin von Clean Connect wischt einen Schreibtisch in den Räumen einer Fahrschule",
+    "praxis/bauendreinigung-teppichboden-buero-vorher": "Bauendreinigung, Vorher: dunkler Teppichboden an einer Glastür mit Putz- und Farbspritzern, Staub und Kabelresten",
+    "praxis/bauendreinigung-teppichboden-buero-nachher": "Bauendreinigung, Nachher: derselbe Teppichboden an der Glastür, sauber und einheitlich dunkel",
 }

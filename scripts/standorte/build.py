@@ -255,7 +255,7 @@ CSS_SEITEN = """
 .text p strong{color:#fff;font-weight:600}
 .text ul{color:var(--mu2);font-size:15px;margin:0 0 14px 20px}
 .text li{margin-bottom:6px}
-.text a{color:var(--teal)}
+.text a{color:var(--teal);text-decoration:underline;text-underline-offset:2px}
 .person{display:grid;grid-template-columns:140px 1fr;gap:22px;align-items:start;padding:22px;background:var(--s1);border:1px solid var(--br);border-radius:16px;margin-bottom:14px}
 @media(max-width:600px){.person{grid-template-columns:1fr}}
 .person img{width:140px;height:140px;border-radius:14px;object-fit:cover;object-position:top center}
@@ -483,8 +483,9 @@ def fall_html(f, prefix="", h="h3"):
     w, hh = (800, 600) if f["format"] == "quer" else (800, 1067)
     zeile = " &middot; ".join(e(x) for x in (f["objekt"], f["ort"], f["leistung"], f"seit {f['seit']}" if f["seit"] else None) if x)
     bilder = fall_bilder(f)
+    groessen = "(max-width: 700px) 90vw, 400px" if f["format"] == "quer" else "(max-width: 700px) 45vw, 400px"
     html = "".join(
-        f'<figure class="{k}"><img src="{prefix}images/praxis/{e(datei)}" alt="{e(f["leistung"])}, {e(BILD_ART[k])}: {e(f["bildtext"])}" '
+        f'<figure class="{k}"><img src="{prefix}images/praxis/{e(datei)}" srcset="{prefix}images/praxis/{e(datei[:-5])}-400.webp 400w, {prefix}images/praxis/{e(datei)} 800w" sizes="{groessen}" alt="{e(f["leistung"])}, {e(BILD_ART[k])}: {e(f["bildtext"])}" '
         f'loading="lazy" width="{w}" height="{hh}"><figcaption>{e(BILD_ART[k])}</figcaption></figure>'
         for datei, k in bilder)
     klassen = "fall" + (" quer" if f["format"] == "quer" else "")
@@ -874,7 +875,7 @@ def rsv_seite(basis_css, geaendert):
                   "Clean Connect sitzt in der Forststraße in Köln-Rath/Heumar. Im selben Veedel spielt die Jugend des "
                   "RSV Rath-Heumar 1920 e.V. Wir unterstützen den Jugendfußball des Vereins, auf den Trikots ist unser Logo zu sehen.")
     if foto:
-        a(f'<figure class="rsv-foto">\n  <img src="{RSV_FOTO}" width="1200" height="734" alt="Jugendmannschaft des RSV Rath-Heumar in Trikots mit Clean-Connect-Logo" loading="lazy">\n'
+        a(f'<figure class="rsv-foto">\n  <img src="{RSV_FOTO}" srcset="{RSV_FOTO[:-5]}-700.webp 700w, {RSV_FOTO} 1200w" sizes="(max-width: 900px) 100vw, 880px" width="1200" height="734" alt="Jugendmannschaft des RSV Rath-Heumar in Trikots mit Clean-Connect-Logo" loading="lazy">\n'
           '  <figcaption>Jugendmannschaft des RSV Rath-Heumar in den Trikots mit unserem Logo. Veröffentlicht mit Einverständnis der Familien.</figcaption>\n</figure>')
     a('<section>\n  <div class="rsv-fakten">')
     for kopfzeile, text in [("Seit 1920", "Der RSV Rath-Heumar wurde 1920 gegründet und ist ein Verein aus dem Veedel."),
