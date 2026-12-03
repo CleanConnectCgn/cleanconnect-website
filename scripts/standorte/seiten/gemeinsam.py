@@ -331,6 +331,19 @@ def fuss(mit_rechner=False, eigenes_skript=""):
             + "</body>\n</html>\n")
 
 
+def gebiet_chips(ort, liste, ziel=12):
+    """Stadtteil-Chips einer Seite (03.12.2026): Liste der Seite, aufgefüllt mit weiteren Stadtteilen aus orte.py bis `ziel`,
+    danach die angrenzenden Orte aus orte.py (gestrichelt), damit kleine Orte nicht mit vier Chips dastehen."""
+    o = ORTE[ort]
+    alle = list(liste) + [s for s in o["stadtteile"] if s not in liste]
+    alle = alle[:max(ziel, len(liste))]
+    html_ = "".join(f"<span>{e(s)}</span>" for s in alle)
+    nah = o.get("angrenzend", [])
+    if nah:
+        html_ += "".join(f'<span style="border-style:dashed" title="angrenzend, wir kommen auch dorthin">{e(s)}</span>' for s in nah)
+    return html_
+
+
 PFLICHTFELDER = ["titel", "meta", "h1", "einstieg", "lokal", "ortsmodul", "beispiel", "fragen", "stadtteile"]
 
 

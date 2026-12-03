@@ -4,7 +4,7 @@ Rechenmodell wie standorte/rechner.js (treppenhaus): Pauschale = clamp(150, 300,
 Turnus 1 (wöchentlich) oder 0,6 (alle zwei Wochen). Umlage je Wohnung = Pauschale × 1,19 / Wohnungen (brutto, 19 % MwSt.).
 Umlagefähigkeit: § 2 Nr. 9 BetrKV, nur wenn der Mietvertrag es vorsieht.
 """
-from seiten.gemeinsam import (ORTE, LEISTUNGEN, ORT_REIHENFOLGE, e, eur, zahl, kopf, nav, hauptseite_hinweis, fragen_html, kontakt,
+from seiten.gemeinsam import (gebiet_chips, ORTE, LEISTUNGEN, ORT_REIHENFOLGE, e, eur, zahl, kopf, nav, hauptseite_hinweis, fragen_html, kontakt,
                               karte, nachbar_links, weitere_leistungen, vorher_nachher, fuss, km_buero, TREPPENHAUS,
                               beispiel_treppenhaus, pruefe_inhalt, RECHEN_HINWEIS)
 from inhalte.treppenhausreinigung import INHALT
@@ -237,7 +237,7 @@ def render(ort):
         + "</div></section>",
         # Gebiet
         f'<section class="abschnitt"><div class="huelle"><h2>Treppenhäuser in ganz {e(o["name"])}</h2><div class="gebiet"><div><div class="chips">'
-        + "".join(f"<span>{e(s)}</span>" for s in i["stadtteile"])
+        + gebiet_chips(ort, i["stadtteile"])
         + f'</div><p class="klein">{nachbar_links(LK, ort)}</p><div class="mehr">{weitere_leistungen(LK, ort)}</div></div>{karte(ort)}</div></div></section>',
         f'<section class="abschnitt hell"><div class="huelle">{kontakt(LK, ort, i["kontakt_titel"], i.get("kontakt_text"))}</div></section>',
         "</main>",

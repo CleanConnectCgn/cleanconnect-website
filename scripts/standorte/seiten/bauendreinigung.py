@@ -7,7 +7,7 @@ Richtpreis seit 03.12.2026: h × 38 € netto als Spanne (×0,9 bis ×1,15, mind
 import json
 import math
 
-from seiten.gemeinsam import (ORTE, LEISTUNGEN, ORT_REIHENFOLGE, e, zahl, kopf, nav, fragen_html, kontakt, karte,
+from seiten.gemeinsam import (gebiet_chips, ORTE, LEISTUNGEN, ORT_REIHENFOLGE, e, zahl, kopf, nav, fragen_html, kontakt, karte,
                               nachbar_links, weitere_leistungen, vorher_nachher, fuss, km_buero, pruefe_inhalt)
 from seiten.gemeinsam import RECHEN_HINWEIS, MINDEST_AUFTRAG, spanne, spanne_txt
 from inhalte.bauendreinigung import INHALT
@@ -249,7 +249,7 @@ def render(ort):
         f'<section class="fragen-bereich"><div class="huelle"><h2>{e(i["fragen_titel"])}</h2><div class="fragen">{fragen_html(i["fragen"])}</div></div></section>',
         # Gebiet
         f'<section class="gebiet"><div class="huelle"><h2>Bauendreinigung in ganz {e(o["name"])}</h2><div class="gebiet-raster"><div><div class="chips">'
-        + "".join(f"<span>{e(x)}</span>" for x in i["stadtteile"])
+        + gebiet_chips(ort, i["stadtteile"])
         + f'</div><p class="klein">{nachbar_links(LK, ort)}</p><div class="mehr">{weitere_leistungen(LK, ort)}</div></div>{karte(ort)}</div></div></section>',
         f'<section class="abschluss"><div class="huelle">{kontakt(LK, ort, i["kontakt_titel"])}</div></section>',
         "</main>",

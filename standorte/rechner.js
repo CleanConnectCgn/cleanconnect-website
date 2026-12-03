@@ -43,16 +43,17 @@
     glas: {
       titel: 'Wie lange dauert die Glasreinigung?',
       felder: [
-        ['fluegel', 'Anzahl Fensterflügel', 'number', 20, 1, 2000],
+        ['einheit', 'Zählen nach', 'select', [['fluegel', 'Fensterflügel'], ['qm', 'Glasfläche in m²']]],
+        ['menge', 'Anzahl Flügel bzw. m² Glas', 'number', 10, 1, 2000],
         ['seiten', 'Seiten', 'select', [['2', 'innen und außen'], ['1', 'nur außen']]],
         ['rahmen', 'Rahmen und Fensterbänke', 'select', [['1.4', 'mit Rahmen'], ['1', 'ohne Rahmen']]],
         ['hoehe', 'Höhe', 'select', [['1', 'Erdgeschoss / mit Stange erreichbar'], ['1.25', 'Obergeschosse']]]
       ],
       rechne: function (v) {
-        var h = viertel(v.fluegel * 3 * v.seiten * v.rahmen * v.hoehe / 60);
+        var h = viertel(1.5 + v.menge * (v.einheit === 'qm' ? 5 : 7.5) * v.seiten * v.rahmen * v.hoehe / 60);
         return [['Zeit', 'ca. ' + fmt(h, 2) + ' Std.'], ['Kosten', kosten(h * STUNDE.glas)]];
       },
-      fuss: 'Grundlage: 45 € netto pro Stunde, mindestens 150 € netto pro Auftrag. Sehr große Scheiben oder eine gemietete Hebebühne kalkulieren wir gesondert.' + HINWEIS
+      fuss: 'Grundlage: 45 € netto pro Stunde, mindestens 150 € netto pro Auftrag. Gerechnet mit 1,5 Stunden Grundaufwand je Termin, dazu rund 7,5 Minuten je Flügel und Seite oder 5 Minuten je m² Glas und Seite. Sehr große Scheiben oder eine gemietete Hebebühne kalkulieren wir gesondert.' + HINWEIS
     },
     grund: {
       titel: 'Wie aufwendig ist die Grundreinigung?',

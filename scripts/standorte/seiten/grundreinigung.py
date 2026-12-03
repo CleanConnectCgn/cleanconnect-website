@@ -4,7 +4,7 @@ Leistung PVC/Linoleum 12, Fliesen 14, Naturstein 9, Teppich 18 m² je Std. (03.1
 Preis 38 € netto/Std. als Spanne (×0,9 bis ×1,15, auf 10 € gerundet), mindestens 150 € je Auftrag (beispiel_stunden). Neue Einpflege mit Schutzfilm ist nicht enthalten.
 Texte: inhalte/grundreinigung.py.
 """
-from seiten.gemeinsam import (ORTE, LEISTUNGEN, ORT_REIHENFOLGE, e, eur, zahl, kopf, nav, fragen_html, kontakt, karte,
+from seiten.gemeinsam import (gebiet_chips, ORTE, LEISTUNGEN, ORT_REIHENFOLGE, e, eur, zahl, kopf, nav, fragen_html, kontakt, karte,
                               nachbar_links, weitere_leistungen, vorher_nachher, fuss, km_buero, STUNDE, MINDEST_AUFTRAG,
                               beispiel_stunden, pruefe_inhalt, spanne_txt, RECHEN_HINWEIS)
 from inhalte.grundreinigung import INHALT
@@ -241,7 +241,7 @@ def render(ort):
         f'<section class="fragen-bereich"><div class="huelle fragen-raster"><h2>{e(i["fragen_titel"])}</h2><div class="fragen">{fragen_html(i["fragen"])}</div></div></section>',
         # Gebiet
         f'<section class="gebiet"><div class="huelle"><h2>Grundreinigung in ganz {e(o["name"])}</h2><div class="gebiet-raster"><div><div class="chips">'
-        + "".join(f"<span>{e(x)}</span>" for x in i["stadtteile"])
+        + gebiet_chips(ort, i["stadtteile"])
         + f'</div><p class="klein">{nachbar_links(LK, ort)}</p><div class="mehr">{weitere_leistungen(LK, ort)}</div></div>{karte(ort)}</div></div></section>',
         f'<section class="abschluss"><div class="huelle">{kontakt(LK, ort, i["kontakt_titel"])}</div></section>',
         "</main>",

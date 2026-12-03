@@ -7,7 +7,7 @@ Texte: inhalte/unterhaltsreinigung.py. Köln hat eine eigene Hauptseite, dorthin
 """
 import re
 
-from seiten.gemeinsam import (ORTE, LEISTUNGEN, ORT_REIHENFOLGE, e, eur, kopf, nav, fragen_html, kontakt, karte,
+from seiten.gemeinsam import (gebiet_chips, ORTE, LEISTUNGEN, ORT_REIHENFOLGE, e, eur, kopf, nav, fragen_html, kontakt, karte,
                               nachbar_links, weitere_leistungen, vorher_nachher, fuss, km_buero, hauptseite_hinweis,
                               beispiel_unterhalt, pruefe_inhalt, LEISTUNG_M2, STUNDE, MINDEST_MONAT, TELEFON, TELEFON_LINK, RECHEN_HINWEIS, AB_600_TEXT)
 from inhalte.unterhaltsreinigung import INHALT
@@ -258,7 +258,7 @@ def render(ort):
         + _vn(ort) + "</div></section>",
         # Gebiet
         f'<section class="zeile"><h2><small>Gebiet</small>{e(i["gebiet_titel"])}</h2><div><div class="chips">'
-        + "".join(f"<span>{e(s)}</span>" for s in i["stadtteile"])
+        + gebiet_chips(ort, i["stadtteile"])
         + f'</div><p class="klein">{nachbar_links(LK, ort)}</p><div class="mehr">{weitere_leistungen(LK, ort)}</div>{karte(ort, 240)}</div></section></div>',
         f'<section class="abschluss"><div class="huelle">{kontakt(LK, ort, i["kontakt_titel"], i.get("kontakt_text"))}</div></section>',
         "</main>",

@@ -143,7 +143,7 @@ INHALT = {
         "fragen": [
             ("Reinigen Sie auch große Glasflächen an Bürogebäuden?", "Ja. Eingangsbereiche aus Glas reinigen wir innen und außen, soweit sie vom Boden, mit Stange oder Leiter sicher erreichbar sind. Für sehr hohe Fronten planen wir eine gemietete Hebebühne extra ein."),
             ("Sind Efferen und Kalscheuren für Sie schnell erreichbar?", "Ja, beide liegen direkt an der Kölner Stadtgrenze. Über den Kölner Ring und die A4 sind wir von Rath/Heumar aus gut dort."),
-            ("Was kostet eine Glasreinigung in Hürth?", "45 € netto pro Stunde, mindestens 150 € netto je Auftrag. Eine kleine Praxis mit Tür und wenigen Fenstern liegt oft beim Mindestauftrag."),
+            ("Was kostet eine Glasreinigung in Hürth?", "45 € netto pro Stunde, mindestens 150 € netto je Auftrag. Eine kleine Praxis mit Tür und vier, fünf Fensterflügeln liegt beim Mindestauftrag."),
             ("Können Sie Fenster außerhalb der Öffnungszeiten reinigen?", "Ja. Für Praxen und Läden planen wir gern vor der Öffnung oder am späten Nachmittag. Nachts und an Sonn- und Feiertagen kostet es einen Zuschlag, den nennen wir vorher."),
             ("Gehen Streugut-Ränder nach dem Winter wieder ab?", "Meist ja. Helle Ränder unten an Türen und Scheiben lassen sich bei der ersten Reinigung im Frühjahr entfernen. Sind sie eingetrocknet, braucht es etwas mehr Zeit, die wir vorher einschätzen."),
         ],
@@ -158,7 +158,7 @@ INHALT = {
         "lokal_titel": "Offenes Land, kleine Ortskerne: Glas in Pulheim",
         "lokal": [
             "Rund um Pulheim ist es offen und flach. Der Wind treibt Staub und im Herbst Blätter auf Wege und Fensterbänke, von dort gelangt der Schmutz schnell an die Scheiben.",
-            "Kleine Läden reihen sich in Pulheim-Mitte an der Venloer Straße und in Brauweiler im Ortskern. Meist ist es ein Schaufenster mit Tür, das sich in einer knappen Stunde reinigen lässt. Das ergibt den Mindestauftrag von 150 €.",
+            "Kleine Läden reihen sich in Pulheim-Mitte an der Venloer Straße und in Brauweiler im Ortskern. Meist ist es ein Schaufenster mit Tür, das sich samt Aufbau in rund drei Stunden reinigen lässt. Das liegt knapp über dem Mindestauftrag von 150 €.",
             "Büros, Praxen und Kanzleien verteilen sich über die Ortsteile. Für mehrere kleine Aufträge in Stommeln, Sinnersdorf oder Brauweiler planen wir die Route über den Kölner Norden und legen sie auf einen Tag. Wer mehrere Standorte in Pulheim hat, bekommt dafür ein gemeinsames Angebot.",
         ],
         "ortsmodul": {"titel": "Wo wir in Pulheim Glas reinigen", "lagen": [
@@ -171,7 +171,7 @@ INHALT = {
                      "text": "Angenommen, ein Geschäft an der Venloer Straße hat ein Schaufenster aus vier Flächen und eine zweiflügelige Tür, innen und außen."},
         "fragen_titel": "Fragen zur Glasreinigung in Pulheim",
         "fragen": [
-            ("Lohnt sich ein kleiner Glasauftrag in Pulheim überhaupt?", "Ja. Für einen einzelnen Laden gilt der Mindestauftrag von 150 € netto. Haben Sie mehrere Standorte oder Nachbarn, die mitmachen, legen wir die Termine zusammen und die Zeit verteilt sich."),
+            ("Lohnt sich ein kleiner Glasauftrag in Pulheim überhaupt?", "Ja. Ein einzelner Laden mit Schaufenster und Tür liegt meist knapp über dem Mindestauftrag von 150 € netto. Haben Sie mehrere Standorte oder Nachbarn, die mitmachen, legen wir die Termine zusammen und die Zeit verteilt sich."),
             ("Kommen Sie auch nach Stommeln, Sinnersdorf und Geyen?", "Ja, in alle Pulheimer Ortsteile. Wir fahren über den Kölner Norden und planen mehrere Einsätze im selben Ortsteil auf einen Tag."),
             ("Warum sind Fensterbänke bei uns so schnell staubig?", "Pulheim liegt offen zwischen Feldern, und der Wind treibt Staub und Laub auf Wege und Fensterbänke. Deshalb lohnt es sich, Rahmen und Bänke bei der Glasreinigung mitzunehmen."),
             ("Was kostet Fensterputzen in Pulheim?", "45 € netto pro Stunde, mindestens 150 € netto je Auftrag. Den genauen Preis nennen wir nach einem Foto oder einer kurzen Besichtigung."),
@@ -233,7 +233,7 @@ INHALT = {
         "fragen": [
             ("Warum habe ich in Wesseling so oft Wasserflecken auf den Scheiben?", "Wesseling liegt direkt am Rhein, Nebel und Feuchtigkeit schlagen sich auf dem Glas nieder. Beim Trocknen bleiben Ränder. Eine gründliche Reinigung mit Abziehen entfernt sie, ein fester Turnus hält die Scheiben klar."),
             ("Können Sie mehrere Objekte in Wesseling an einem Tag reinigen?", "Ja. Wesseling ist klein genug, dass wir mehrere Adressen gut verbinden können. Das spart Wege und macht kleine Aufträge leichter planbar."),
-            ("Was kostet Fensterreinigung in Wesseling?", "45 € netto pro Stunde, mindestens 150 € netto je Auftrag. Eine Praxis mit Tür und rund zehn Flügeln liegt meist beim Mindestauftrag von 150 €."),
+            ("Was kostet Fensterreinigung in Wesseling?", "45 € netto pro Stunde, mindestens 150 € netto je Auftrag. Eine Praxis mit rund zehn Flügeln liegt bei etwa 160–210 € netto, mit nur vier, fünf Flügeln beim Mindestauftrag von 150 €."),
             ("Reinigen Sie auch in Urfeld und Berzdorf?", "Ja, in allen Wesselinger Stadtteilen, auch in Keldenich."),
             ("Brauche ich für die Glasreinigung einen Vertrag?", "Nein. Einmalig ist jederzeit möglich. Wer regelmäßig möchte, vereinbart einen Turnus, etwa alle vier Wochen oder jedes Quartal."),
         ],
