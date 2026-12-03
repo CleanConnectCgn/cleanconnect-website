@@ -2,7 +2,7 @@
 #
 # Preise NUR wie auf preise.html veroeffentlicht (Unterhalt/Buero 32 EUR/h,
 # Grund 38 EUR/h, Glas 45 EUR/h, Treppenhaus 150-300 EUR/Monat netto;
-# Untergrenzen: Unterhalt/Buero 300 EUR/Monat je Objekt, Grund/Glas 150 EUR je Auftrag).
+# Untergrenzen: Unterhalt/Buero 280 EUR/Monat je Objekt, Grund/Glas 150 EUR je Auftrag).
 # Fuer alle anderen Leistungen gibt es keinen veroeffentlichten Preis -> der
 # Rechner schaetzt dort nur Menge/Aufwand, keine Euro.
 #
@@ -31,7 +31,7 @@ LEISTUNGEN = {
         ],
         "umfang": ["Arbeitsplätze und Oberflächen", "Böden saugen und wischen", "Sanitärräume und Küchen", "Papierkörbe leeren und Müll trennen", "Türen, Griffe und Lichtschalter", "Eingangsbereiche und Treppen"],
         "ablauf": ["Kostenlose Besichtigung vor Ort", "Leistungsverzeichnis mit Intervallen", "Festes Angebot nach Stundenumfang", "Start mit Einweisung des Teams", "Regelmäßige Qualitätskontrolle"],
-        "preis": "Die Unterhaltsreinigung kostet 32 € netto pro Stunde, mindestens 300 € netto im Monat je Objekt. Wie viele Stunden Ihr Objekt braucht, legen wir nach der Besichtigung oder einer Erstreinigung verbindlich fest.",
+        "preis": "Die Unterhaltsreinigung kostet 32 € netto pro Stunde, mindestens 280 € netto im Monat je Objekt. Wie viele Stunden Ihr Objekt braucht, legen wir nach der Besichtigung oder einer Erstreinigung verbindlich fest.",
         "rechner": "unterhalt",
         "faq": [
             ("Wie oft sollte eine Unterhaltsreinigung stattfinden?", "Das hängt von der Nutzung ab. Büros mit wenigen Mitarbeitenden kommen oft mit ein bis zwei Terminen pro Woche aus, Praxen und Räume mit Publikumsverkehr brauchen meist tägliche Reinigung. Wir legen den Turnus bei der Besichtigung gemeinsam fest."),
@@ -60,7 +60,7 @@ LEISTUNGEN = {
         ],
         "umfang": ["Schreibtische und Arbeitsflächen", "Teeküche und Kühlschrank außen", "Sanitärräume", "Böden in Büros und Fluren", "Besprechungsräume und Empfang", "Papierkörbe und Mülltrennung"],
         "ablauf": ["Besichtigung und Bestandsaufnahme", "Reinigungsplan je Raum", "Schlüsselübergabe mit Protokoll", "Regelmäßige Reinigung", "Rückmeldung nach den ersten Wochen"],
-        "preis": "Büroreinigung rechnen wir wie die Unterhaltsreinigung ab: 32 € netto pro Stunde, mit fest vereinbartem Stundenumfang je Einsatz und mindestens 300 € netto im Monat.",
+        "preis": "Büroreinigung rechnen wir wie die Unterhaltsreinigung ab: 32 € netto pro Stunde, mit fest vereinbartem Stundenumfang je Einsatz und mindestens 280 € netto im Monat.",
         "rechner": "unterhalt",
         "faq": [
             ("Reinigen Sie auch während der Arbeitszeit?", "Wenn es nicht anders geht, ja. Meist ist eine Reinigung vor Arbeitsbeginn oder am Abend angenehmer, weil niemand gestört wird."),

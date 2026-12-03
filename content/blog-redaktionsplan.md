@@ -14,7 +14,7 @@ Stand: 01.12.2026 · 50 Artikel · Reihenfolge ab Nr. 20 am 01.12.2026 nach Sear
 
 - Zielt auf ein **Long-Tail-Keyword**, nie auf „gebäudereinigung köln“, „reinigungsfirma köln“ oder „büroreinigung köln“ – die gehören Startseite und Landingpages.
 - Verlinkt auf die **Ziel-Seite** aus der Tabelle, außerdem auf Preise und Erstreinigung, wo es passt.
-- Preise nur wie auf der Website: Unterhaltsreinigung 32 €, Grundreinigung 38 €, Glasreinigung 45 € netto/Std., Treppenhaus 150–300 €/Monat. Mindestens 300 €/Monat je Unterhalts-Objekt, 150 € je Grund- oder Glasauftrag; keine Beispiele darunter.
+- Preise nur wie auf der Website: Unterhaltsreinigung 32 €, Grundreinigung 38 €, Glasreinigung 45 € netto/Std., Treppenhaus 150–300 €/Monat. Mindestens 280 €/Monat je Unterhalts-Objekt, 150 € je Grund- oder Glasauftrag; keine Beispiele darunter.
 - Keine erfundenen Zahlen, Referenzen oder Rechtsaussagen. Rechtliche Themen verweisen auf die Quelle (Satzung, Verordnung) statt eigene Regeln aufzustellen.
 
 ## Umstellung 01.12.2026 (Search Console, 90 Tage bis 29.11.)

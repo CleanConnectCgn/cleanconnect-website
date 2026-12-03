@@ -22,7 +22,7 @@ FRAGEN = [
          ("preise.html", "Alle Preise"), "suche"),
         ("Was kostet Unterhaltsreinigung im Monat?",
          "Bei einer Reinigung pro Woche lag die Hälfte unserer Angebote zwischen 303 und 694 € netto im Monat, der Median "
-         "bei 404 €. Bei zwei Terminen pro Woche lag der Median bei 971 €. Unter 300 € netto im Monat je Objekt nehmen wir "
+         "bei 404 €. Bei zwei Terminen pro Woche lag der Median bei 971 €. Unter 280 € netto im Monat je Objekt nehmen wir "
          "keine Unterhaltsreinigung an, weil Verwaltung und Material sonst nicht gedeckt sind.",
          ("preisspiegel.html", "Preisspiegel aus 113 Angeboten"), "mail"),
         ("Was kostet Treppenhausreinigung?",
