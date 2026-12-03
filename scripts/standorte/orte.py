@@ -16,7 +16,7 @@
 #   handel     Einzelhandel, Schaufenster, Publikumsverkehr
 #   besonders  was den Ort von den anderen unterscheidet
 
-BUERO = (50.9171, 7.0853)  # Buero und Lager Forststrasse 33, Koeln-Rath/Heumar
+BUERO = (50.9171, 7.0853)  # Buero und Lager Forststrasse 35, Koeln-Rath/Heumar
 
 ORTE = {
     "koeln": {

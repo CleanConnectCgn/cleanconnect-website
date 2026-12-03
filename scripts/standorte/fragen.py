@@ -172,8 +172,7 @@ FRAGEN = [
     ]),
     ("Einsatzgebiet", [
         ("Ist Clean Connect eine Firma aus Köln?",
-         "Ja. Unser Büro und Lager liegen in der Forststraße 33 in 51107 Köln (Rath/Heumar), Firmensitz laut Impressum ist "
-         "die Berliner Straße 957 in Köln.",
+         "Ja. Büro, Lager und Geschäftsanschrift liegen in der Forststraße 35 in 51107 Köln (Rath/Heumar).",
          ("impressum.html", "Impressum"), "mail"),
         ("In welchen Städten reinigen Sie?",
          "In ganz Köln und im Umland: Leverkusen, Bergisch Gladbach, Troisdorf, Wesseling, Brühl, Hürth, Frechen, "
