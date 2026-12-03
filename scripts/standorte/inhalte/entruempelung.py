@@ -269,7 +269,7 @@ INHALT = {
             ("Brauche ich für die Wohnanlage eine Genehmigung der Verwaltung?", "Oft ja, zum Beispiel für den Ladeplatz im Hof. Wir klären das mit Ihnen vor dem Termin."),
             ("Wann ist eine Räumung sinnvoll statt einzelner Sperrmülltermine?", "Wenn Wohnungen, Büros oder Lager komplett leer werden sollen. Termin und Menge für Sperrmüll erfahren Sie bei den Entsorgungsbetrieben Wesseling. Wir geben nach der Besichtigung einen Festpreis."),
             ("Nehmen Sie auch Elektrogeräte mit?", "Ja. Wir trennen Elektro, Metall, Holz, Papier und Restmüll und entsorgen jeweils passend."),
-            ("Wie erreiche ich Sie, wenn ich in Wesseling kurzfristig einen Termin brauche?", "Telefonisch unter 0221 95490625, Mo–Fr 8–18 Uhr und Sa 8–16 Uhr. Per Mail antworten wir innerhalb von 24 Stunden an Werktagen."),
+            ("Wie erreiche ich Sie, wenn ich in Wesseling kurzfristig einen Termin brauche?", "Telefonisch unter 0221 95490625, Mo–Do 8–17, Fr 8–16 und Sa 9–12 Uhr. Per Mail antworten wir innerhalb von 24 Stunden an Werktagen."),
         ],
         "stadtteile": ["Wesseling-Mitte", "Berzdorf", "Keldenich", "Urfeld"],
         "kontakt_titel": "Entrümpelung in Wesseling anfragen",
