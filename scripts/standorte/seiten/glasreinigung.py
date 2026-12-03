@@ -1,6 +1,6 @@
 """Glasreinigung je Ort (Pilot des Umbaus, 01.12.2026). Design: hell, Glas-Blau, Signatur = Fensterfront-Rechner.
-Texte: inhalte/glasreinigung.py. Rechenmodell wie standorte/rechner.js (glas), seit 03.12.2026: Std = Viertel(1 Std. Grundaufwand + Flügel × 12 Min
-(oder m² Glas × 8 Min) × Seiten × Rahmen 1,4 × Höhe 1,25 / 60), mindestens 1 Std. (vorher ohne Grundaufwand, 3 Min je Flügel); Preis 45 € netto/Std. als Spanne (×0,9 bis ×1,15, auf 10 € gerundet),
+Texte: inhalte/glasreinigung.py. Rechenmodell wie standorte/rechner.js (glas), seit 03.12.2026: Std = Viertel(1 Std. Grundaufwand + Flügel × 12 Min, ab dem 11. Flügel 6 Min
+(oder m² Glas × 8 Min, ab dem 16. m² 4 Min) × Seiten × Rahmen 1,4 × Höhe 1,25 / 60), mindestens 1 Std. (vorher ohne Grundaufwand, 3 Min je Flügel); Preis 45 € netto/Std. als Spanne (×0,9 bis ×1,15, auf 10 € gerundet),
 mindestens 150 € je Auftrag.
 """
 from seiten.gemeinsam import (gebiet_chips, ORTE, LEISTUNGEN, ORT_REIHENFOLGE, e, eur, zahl, kopf, nav, fragen_html, kontakt, karte,
@@ -15,10 +15,13 @@ pruefe_inhalt(LK, INHALT)
 GRUND_STD = 1             # je Termin: Aufbau, Wasser, Abdecken
 MIN_FLUEGEL = 12          # Minuten je Flügel und Seite
 MIN_QM = 8                # Minuten je m² Glas und Seite
+STAFFEL = {False: 10, True: 15}   # ab dieser Menge (Flügel | m²) nur noch die halben Minuten je Stück
 
 
 def glas_preis(fluegel, seiten=2, rahmen=False, oben=False, qm=False):
-    std = max(1, viertel(GRUND_STD + fluegel * (MIN_QM if qm else MIN_FLUEGEL) * seiten * (1.4 if rahmen else 1) * (1.25 if oben else 1) / 60))
+    g = STAFFEL[qm]
+    menge = min(fluegel, g) + max(0, fluegel - g) / 2
+    std = max(1, viertel(GRUND_STD + menge * (MIN_QM if qm else MIN_FLUEGEL) * seiten * (1.4 if rahmen else 1) * (1.25 if oben else 1) / 60))
     unten, oben_, = beispiel_stunden(std, "glas")
     return std, unten, oben_
 
@@ -126,7 +129,8 @@ SKRIPT = r"""
     var fl = qm ? Math.max(1, Math.ceil(menge / 1.5)) : menge;
     document.getElementById('o-fluegel').textContent = menge;
     document.getElementById('l-menge').textContent = qm ? 'Glasfläche in m² ' : 'Fensterflügel ';
-    var std = Math.max(1, Math.floor((1 + menge * (qm ? 8 : 12) * seiten * (rahmen ? 1.4 : 1) * (oben ? 1.25 : 1) / 60) * 4 + 0.5) / 4);
+    var g = qm ? 15 : 10, eff = Math.min(menge, g) + Math.max(0, menge - g) / 2;
+    var std = Math.max(1, Math.floor((1 + eff * (qm ? 8 : 12) * seiten * (rahmen ? 1.4 : 1) * (oben ? 1.25 : 1) / 60) * 4 + 0.5) / 4);
     var roh = std * SATZ, u = Math.floor(roh * 0.9 / 10 + 0.5) * 10, o = Math.floor(roh * 1.15 / 10 + 0.5) * 10, nur = o < MIN;
     document.getElementById('g-preis').textContent = nur ? '150 € (Mindestauftrag)' : Math.max(MIN, u).toLocaleString('de-DE') + '–' + o.toLocaleString('de-DE') + ' €';
     document.getElementById('g-zeit').textContent = 'rund ' + std.toLocaleString('de-DE') + (std === 1 ? ' Stunde' : ' Stunden') + ' zu 45 € netto' + (nur ? ', Mindestauftrag 150 €' : '');
@@ -195,7 +199,7 @@ def render(ort):
         f'<label class="haken"><input type="checkbox" name="rahmen"{" checked" if b.get("rahmen") else ""}> Rahmen und Fensterbänke mit</label></form>'
         '<div class="bild"><svg id="g-front" viewBox="0 0 440 320" role="img" aria-label="Skizze der Fensterfront"></svg></div>'
         f'<div class="aus" aria-live="polite"><div class="gross"><span>geschätzt, netto</span><b id="g-preis">{preis_txt.replace(" netto", "")}</b><small id="g-zeit">rund {std_txt} {"Stunde" if std == 1 else "Stunden"} zu 45 € netto</small></div>'
-        '<p>Gerechnet mit einer Stunde Grundaufwand je Termin für Aufbau, Wasser und Abdecken, dazu rund 12 Minuten je Flügel und Seite oder 8 Minuten je m² Glas und Seite. Jede einzeln geputzte Scheibe zählt als Flügel. Rahmen und Obergeschosse brauchen länger. Sehr große Scheiben oder eine gemietete Hebebühne kalkulieren wir gesondert. ' + e(RECHEN_HINWEIS) + '</p>'
+        '<p>Gerechnet mit einer Stunde Grundaufwand je Termin für Aufbau, Wasser und Abdecken, dazu rund 12 Minuten je Flügel und Seite, ab dem elften Flügel die Hälfte. Bei Glasflächen sind es 8 Minuten je m² und Seite, ab dem 16. m² die Hälfte. Jede einzeln geputzte Scheibe zählt als Flügel. Rahmen und Obergeschosse brauchen länger. Sehr große Scheiben oder eine gemietete Hebebühne kalkulieren wir gesondert. ' + e(RECHEN_HINWEIS) + '</p>'
         f'<a class="knopf knopf-haupt" href="../?quelle=glas-{ort}#kontakt">Angebot anfragen</a></div></div></div></section>',
         # Ort
         f'<section class="abschnitt weiss"><div class="huelle"><h2>{e(i["lokal_titel"])}</h2><div class="zwei"><div>'
