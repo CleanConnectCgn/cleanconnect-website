@@ -1,5 +1,5 @@
 """Seiten-eigene Texte Bauendreinigung (Umbau 01.12.2026). Ortsfakten nur aus orte.py (Facetten bau, gewerbe, wohnen, lage, Stadtteile, Anfahrt).
-Keine Preise. Aufwand rechnet seiten/bauendreinigung.py nach rechner.js (Zustand 14 | 9 | 6 m² je Std., Spanne x0,85 bis x1,15).
+Richtpreis und Aufwand rechnet seiten/bauendreinigung.py nach rechner.js (Zustand 16 | 11 | 7 m² je Std., Spanne x0,85 bis x1,15, 38 € netto je Std.).
 Gewerke-Schlüssel: maler, putz, boden, fliese, sanitaer, fenster, elektro.
 Die Beispielobjekte sind angenommene Rechenbeispiele, keine Kundenaufträge.
 """
@@ -23,13 +23,13 @@ INHALT = {
             ("Büroumbau in Braunsfeld", "Ausbau einer Etage mit Teppich, Glaswänden und Sanitär."),
             ("Altbausanierung in Ehrenfeld", "Putzreste und Staub bis auf die Treppenstufen."),
         ]},
-        "beispiel": {"flaeche": 180, "zustand": 9, "gewerke": ["maler", "putz", "boden", "fenster"],
+        "beispiel": {"flaeche": 180, "zustand": 11, "gewerke": ["maler", "putz", "boden", "fenster"],
                      "text": "Angenommen, eine sanierte Altbauetage in Ehrenfeld mit Malerarbeiten, neuem Putz, neuem Boden und neuen Fenstern."},
         "fragen_titel": "Fragen zur Bauendreinigung in Köln",
         "fragen": [
             ("Wie früh vor der Übergabe sollten wir Sie in Köln anfragen?", "Je früher, desto besser, am besten schon beim Zeitplan der Baustelle. Nach Ihrer Anfrage nennen wir Ihnen innerhalb von 24 Stunden an Werktagen einen Besichtigungstermin. Der Reinigungstermin selbst folgt, wenn die letzten Gewerke raus sind."),
             ("Reinigen Sie auch Treppenhäuser mit Holzstufen nach der Sanierung?", "Ja, wir sehen uns den Belag vorher an und wählen die Methode danach. Bei Holz prüfen wir zuerst, wie viel Feuchtigkeit der Belag verträgt."),
-            ("Was kostet die Bauendreinigung für eine Etage in Köln?", "Das sagen wir erst nach Besichtigung oder anhand von Fotos. Zustand, Fläche und Gewerke ändern den Aufwand stark. Oben auf der Seite sehen Sie eine Schätzung der Arbeitsstunden."),
+            ("Was kostet die Bauendreinigung für eine Etage in Köln?", "Oben auf der Seite sehen Sie einen Richtpreis zu 38 € netto je Stunde, eine Etage mit 280 m² in normalem Zustand liegt bei rund 870–1.110 € netto. Den festen Preis nennen wir nach Besichtigung oder anhand von Fotos, denn Zustand, Fläche und Gewerke ändern den Aufwand stark."),
             ("Können Sie in Köln auch am Wochenende reinigen, damit die Übergabe am Montag klappt?", "Ja. Samstags berechnen wir keinen Zuschlag, an Sonn- und Feiertagen schon. Ob ein Wochenende nötig ist, klären wir mit Ihrer Bauleitung."),
             ("Reinigen Sie auch einzelne Wohnungen im Neubauquartier?", "Ja, von der einzelnen Wohnung bis zum ganzen Gebäude. Bei mehreren gleichen Einheiten schätzen wir den Aufwand einmal gründlich ab."),
         ],
@@ -53,7 +53,7 @@ INHALT = {
             ("Wiesdorf", "Umbauten von Büro- und Ladenflächen im Stadtteil."),
 ("Gewerbeumfeld Chempark", "Hallen, Werkstätten und Sozialräume vor der Übergabe."),
         ]},
-        "beispiel": {"flaeche": 600, "zustand": 14, "gewerke": ["maler", "boden", "sanitaer", "elektro"],
+        "beispiel": {"flaeche": 600, "zustand": 16, "gewerke": ["maler", "boden", "sanitaer", "elektro"],
                      "text": "Angenommen, ein Neubau in Opladen mit sechs Wohnungen, jede mit Maler-, Boden-, Sanitär- und Elektroarbeiten, nur noch Feinstaub."},
         "fragen_titel": "Fragen zur Bauendreinigung in Leverkusen",
         "fragen": [
@@ -84,13 +84,13 @@ INHALT = {
             ("Bensberg", "Umbauten von Wohnhäusern zu Kanzleien und Praxen."),
             ("Gewerbegebiete am Stadtrand", "Handwerks- und Handelsflächen nach Ausbau."),
         ]},
-        "beispiel": {"flaeche": 120, "zustand": 6, "gewerke": ["maler", "putz", "fliese", "sanitaer", "fenster"],
+        "beispiel": {"flaeche": 120, "zustand": 7, "gewerke": ["maler", "putz", "fliese", "sanitaer", "fenster"],
                      "text": "Angenommen, eine Kanzlei in Bensberg wird in einem Wohnhaus auf zwei Etagen komplett umgebaut, mit Farbe, Putz, Fliesen und neuem Sanitär."},
         "fragen_titel": "Fragen zur Bauendreinigung in Bergisch Gladbach",
         "fragen": [
 ("Arbeiten Sie in Bensberg im bewohnten Haus?", "Ja, wenn über oder unter der Baustelle noch Menschen wohnen, räumen wir leise und decken Wege ab. Das Treppenhaus reinigen wir auf Wunsch mit."),
             ("Reinigen Sie in Etappen auf einer großen Baustelle?", "Ja, abschnittsweise nach dem Bauzeitenplan. Wir kommen für jeden fertigen Abschnitt, damit die Übergabe nicht vom letzten Gewerk abhängt."),
-            ("Wie genau schätzen Sie den Aufwand vor der Besichtigung?", "Mit Fläche und Zustand rechnen wir die Arbeitsstunden als Spanne. Das hilft beim Termin. Das Angebot gibt es erst nach Besichtigung oder Fotos."),
+            ("Wie genau schätzen Sie den Aufwand vor der Besichtigung?", "Mit Fläche und Zustand rechnen wir die Arbeitsstunden als Spanne und daraus einen Richtpreis zu 38 € netto je Stunde. Das verbindliche Angebot gibt es nach Besichtigung oder Fotos."),
             ("Können Sie Fotos statt einer Besichtigung nutzen?", "Ja, bei kleinen Flächen oft. Schicken Sie uns Bilder aller Räume und der Böden. Bei Unklarheiten sehen wir uns die Baustelle trotzdem an."),
         ],
         "stadtteile": ["Stadtmitte", "Bensberg", "Refrath", "Paffrath", "Schildgen", "Hand", "Herkenrath", "Moitzfeld", "Frankenforst", "Gronau", "Heidkamp", "Hebborn"],
@@ -114,12 +114,12 @@ INHALT = {
             ("Hauptstraße in Frechen-Mitte", "Ladenumbauten, bei denen die Eröffnung am Termin hängt."),
             ("Wohnanlagen in Königsdorf", "Modernisierung einzelner Wohnungen durch die Verwaltung."),
         ]},
-        "beispiel": {"flaeche": 300, "zustand": 9, "gewerke": ["maler", "boden", "fenster", "elektro"],
+        "beispiel": {"flaeche": 300, "zustand": 11, "gewerke": ["maler", "boden", "fenster", "elektro"],
                      "text": "Angenommen, eine frühere Lagerhalle im Gewerbegebiet wird zu 300 m² Büro und Verkauf umgebaut."},
         "fragen_titel": "Fragen zur Bauendreinigung in Frechen",
         "fragen": [
 ("Reinigen Sie auch Hallenböden nach dem Umbau?", "Ja, bei Gewerbeflächen auch Hallenböden, Rolltore und Sozialräume. Welche Methode wir wählen, hängt vom Belag ab. Für Bodenschutzanstriche sprechen wir vorab mit Ihnen."),
-            ("Wie lange dauert die Endreinigung eines Ladenumbaus an der Hauptstraße?", "Das hängt von Fläche und Zustand ab. Ein Laden mit 90 m² und normalem Zustand liegt bei rund zehn Arbeitsstunden, also einem Tag mit kleinem Team."),
+            ("Wie lange dauert die Endreinigung eines Ladenumbaus an der Hauptstraße?", "Das hängt von Fläche und Zustand ab. Ein Laden mit 90 m² und normalem Zustand liegt bei rund acht Arbeitsstunden, also einem Tag mit kleinem Team."),
             ("Kommen Sie auch kurzfristig nach Frechen?", "Frechen erreichen wir über die A4 zügig. Rufen Sie uns an, wenn die Eröffnung näher rückt, wir melden uns innerhalb von 24 Stunden an Werktagen."),
             ("Wie nehme ich die Reinigung ab?", "Wir gehen gemeinsam durch die Räume, mit der Übergabeliste in der Hand. Was Ihnen auffällt, bessern wir nach."),
         ],
@@ -143,7 +143,7 @@ INHALT = {
             ("Hermülheim und Efferen", "Neue Wohnungen und sanierte Mehrfamilienhäuser."),
             ("Gewerbegebiete", "Hallen, Werkstätten und Lager nach Ausbau."),
         ]},
-        "beispiel": {"flaeche": 240, "zustand": 14, "gewerke": ["boden", "sanitaer", "fenster", "elektro"],
+        "beispiel": {"flaeche": 240, "zustand": 16, "gewerke": ["boden", "sanitaer", "fenster", "elektro"],
                      "text": "Angenommen, ein Büro in Kalscheuren mit 240 m² ist ausgebaut, die Gewerke sind abgezogen, es liegt nur noch Feinstaub."},
         "fragen_titel": "Fragen zur Bauendreinigung in Hürth",
         "fragen": [
@@ -173,7 +173,7 @@ INHALT = {
             ("Pulheim-Mitte", "Läden und Praxen, die für den Umbau schließen."),
             ("Gewerbegebiete Pulheim und Brauweiler", "Handwerk und Lager nach Ausbau der Büroanteile."),
         ]},
-        "beispiel": {"flaeche": 150, "zustand": 14, "gewerke": ["maler", "boden", "sanitaer", "fenster"],
+        "beispiel": {"flaeche": 150, "zustand": 16, "gewerke": ["maler", "boden", "sanitaer", "fenster"],
                      "text": "Angenommen, ein Reihenhaus im Neubaugebiet mit 150 m² Wohnfläche wird bezugsfertig übergeben, es liegt nur Feinstaub."},
         "fragen_titel": "Fragen zur Bauendreinigung in Pulheim",
         "fragen": [
@@ -203,12 +203,12 @@ INHALT = {
             ("Rathausumfeld", "Umbau von Kanzleien und Praxen."),
             ("Pingsdorf und Badorf", "Neue Wohnbauten und modernisierte Mehrfamilienhäuser."),
 ]},
-        "beispiel": {"flaeche": 90, "zustand": 9, "gewerke": ["maler", "putz", "boden"],
+        "beispiel": {"flaeche": 90, "zustand": 11, "gewerke": ["maler", "putz", "boden"],
                      "text": "Angenommen, ein saniertes Ladenlokal in der Fußgängerzone mit 90 m² wird vor der Neueröffnung gereinigt."},
         "fragen_titel": "Fragen zur Bauendreinigung in Brühl",
         "fragen": [
             ("Reinigen Sie in denkmalgeschützten Häusern?", "Das hängt von den Auflagen ab. Wir klären bei der Besichtigung, was geschützt werden muss, und reinigen dann in Absprache mit Bauleitung oder Eigentümer."),
-            ("Wie lange dauert die Endreinigung eines Ladens in der Fußgängerzone?", "Bei 90 m² und normalem Zustand rechnen wir mit rund zehn Arbeitsstunden. Ein kleines Team schafft das an einem Tag."),
+            ("Wie lange dauert die Endreinigung eines Ladens in der Fußgängerzone?", "Bei 90 m² und normalem Zustand rechnen wir mit rund acht Arbeitsstunden. Ein kleines Team schafft das an einem Tag."),
             ("Kann ich die Reinigung vor einer Neueröffnung terminieren?", "Ja, wir planen rückwärts vom Eröffnungstag. Ein bis zwei Tage Puffer nach der Reinigung sind sinnvoll, damit Einrichtung und Dekoration noch Platz haben."),
             ("Kommen Sie auch nach Schwadorf?", "Ja, nach Absprache. Wir klären bei der Besichtigung, wie wir hinkommen, die Anfahrt ist inklusive."),
             ("Reinigen Sie auch Treppenhäuser nach der Sanierung?", "Ja. Wir prüfen zuerst den Belag. Stein und Fliesen reinigen wir nass, Holz nur mit wenig Feuchtigkeit."),
@@ -233,12 +233,12 @@ INHALT = {
             ("Umfeld der Chemie", "Verwaltung, Werkstätten und Sozialräume nach Umbau."),
             ("Wesseling-Mitte", "Läden und Praxen im Zentrum nach Ausbau."),
         ]},
-        "beispiel": {"flaeche": 220, "zustand": 9, "gewerke": ["fliese", "sanitaer", "maler", "elektro"],
+        "beispiel": {"flaeche": 220, "zustand": 11, "gewerke": ["fliese", "sanitaer", "maler", "elektro"],
                      "text": "Angenommen, in einem Mehrfamilienhaus in Keldenich werden drei Wohnungen mit zusammen 220 m² saniert, mit neuen Bädern und frischer Farbe."},
         "fragen_titel": "Fragen zur Bauendreinigung in Wesseling",
         "fragen": [
             ("Kann ich mehrere Wohnungen in einem Haus gleichzeitig reinigen lassen?", "Ja. Wir arbeiten nacheinander oder mit mehreren Personen, je nach Ihrem Zeitplan. Das Angebot gilt für das ganze Haus."),
-            ("Wie lange dauert die Reinigung einer sanierten Wohnung?", "Bei 70 m² in normalem Zustand rechnen wir mit etwa sechs bis neun Arbeitsstunden. Bei Farbe, Mörtel und Folien gerne mehr. Die Schätzung oben hilft bei der Planung."),
+            ("Wie lange dauert die Reinigung einer sanierten Wohnung?", "Bei 70 m² in normalem Zustand rechnen wir mit etwa fünf bis acht Arbeitsstunden. Bei Farbe, Mörtel und Folien gerne mehr. Die Schätzung oben hilft bei der Planung."),
             ("Dürfen Sie in Betrieben im Chemieumfeld arbeiten?", "In Verwaltung, Sozialräumen und Werkstätten nach den Regeln des Betriebs. Ihre Vorgaben zu Zutritt und Einweisung brauchen wir vorab."),
             ("Bieten Sie im Anschluss eine Grundreinigung an?", "Ja. Soll der Boden neu eingepflegt werden, folgt die Grundreinigung nach der Bauendreinigung. Die Einpflege ist ein eigener Posten."),
             ("Fahren Sie auch nach Urfeld?", "Ja. Urfeld gehört zu unserem Gebiet. Von Rath/Heumar fahren wir über die A555 in kurzer Zeit."),
@@ -263,7 +263,7 @@ INHALT = {
             ("Quadrath-Ichendorf", "Büros, Kanzleien und Praxen nach Umbau."),
             ("Kenten und Zieverich", "Modernisierte Wohnungen in Mehrfamilienhäusern."),
 ]},
-        "beispiel": {"flaeche": 800, "zustand": 14, "gewerke": ["boden", "sanitaer", "fenster", "elektro"],
+        "beispiel": {"flaeche": 800, "zustand": 16, "gewerke": ["boden", "sanitaer", "fenster", "elektro"],
                      "text": "Angenommen, eine neue Halle mit Büro- und Sozialtrakt, zusammen 800 m², wird an einen Handwerksbetrieb übergeben."},
         "fragen_titel": "Fragen zur Bauendreinigung in Bergheim",
         "fragen": [
@@ -293,7 +293,7 @@ INHALT = {
             ("Sieglar und Oberlar", "Mehrfamilienhäuser und Wohnanlagen nach Modernisierung."),
             ("Troisdorf-Mitte", "Läden und Büros um die Kölner Straße."),
         ]},
-        "beispiel": {"flaeche": 1200, "zustand": 9, "gewerke": ["maler", "boden", "sanitaer", "fenster", "elektro"],
+        "beispiel": {"flaeche": 1200, "zustand": 11, "gewerke": ["maler", "boden", "sanitaer", "fenster", "elektro"],
                      "text": "Angenommen, ein neues Bürogebäude in Spich mit 1.200 m² auf vier Etagen wird nach dem Ausbau übergeben."},
         "fragen_titel": "Fragen zur Bauendreinigung in Troisdorf",
         "fragen": [

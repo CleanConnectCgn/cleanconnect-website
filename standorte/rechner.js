@@ -43,22 +43,23 @@
     glas: {
       titel: 'Wie lange dauert die Glasreinigung?',
       felder: [
-        ['fluegel', 'Anzahl Fensterflügel', 'number', 20, 1, 2000],
+        ['einheit', 'Zählen nach', 'select', [['fluegel', 'Fensterflügel'], ['qm', 'Glasfläche in m²']]],
+        ['menge', 'Anzahl Flügel bzw. m² Glas', 'number', 10, 1, 2000],
         ['seiten', 'Seiten', 'select', [['2', 'innen und außen'], ['1', 'nur außen']]],
         ['rahmen', 'Rahmen und Fensterbänke', 'select', [['1.4', 'mit Rahmen'], ['1', 'ohne Rahmen']]],
         ['hoehe', 'Höhe', 'select', [['1', 'Erdgeschoss / mit Stange erreichbar'], ['1.25', 'Obergeschosse']]]
       ],
       rechne: function (v) {
-        var h = viertel(v.fluegel * 3 * v.seiten * v.rahmen * v.hoehe / 60);
+        var h = viertel(1 + (Math.min(v.menge, v.einheit === 'qm' ? 15 : 10) + Math.max(0, v.menge - (v.einheit === 'qm' ? 15 : 10)) / 2) * (v.einheit === 'qm' ? 8 : 12) * v.seiten * v.rahmen * v.hoehe / 60);
         return [['Zeit', 'ca. ' + fmt(h, 2) + ' Std.'], ['Kosten', kosten(h * STUNDE.glas)]];
       },
-      fuss: 'Grundlage: 45 € netto pro Stunde, mindestens 150 € netto pro Auftrag. Sehr große Scheiben oder eine gemietete Hebebühne kalkulieren wir gesondert.' + HINWEIS
+      fuss: 'Grundlage: 45 € netto pro Stunde, mindestens 150 € netto pro Auftrag. Gerechnet mit einer Stunde Grundaufwand je Termin, dazu rund 12 Minuten je Flügel und Seite (ab dem elften Flügel die Hälfte) oder 8 Minuten je m² Glas und Seite (ab dem 16. m² die Hälfte). Sehr große Scheiben oder eine gemietete Hebebühne kalkulieren wir gesondert.' + HINWEIS
     },
     grund: {
       titel: 'Wie aufwendig ist die Grundreinigung?',
       felder: [
         ['flaeche', 'Bodenfläche in m²', 'number', 100, 10, 5000],
-        ['belag', 'Bodenbelag', 'select', [['25', 'PVC / Linoleum'], ['30', 'Fliesen'], ['20', 'Naturstein'], ['35', 'Teppich (Sprühextraktion)']]],
+        ['belag', 'Bodenbelag', 'select', [['12', 'PVC / Linoleum'], ['14', 'Fliesen'], ['9', 'Naturstein'], ['18', 'Teppich (Sprühextraktion)']]],
         ['zustand', 'Verschmutzung', 'select', [['1', 'normal'], ['1.4', 'stark']]]
       ],
       rechne: function (v) {
@@ -85,13 +86,13 @@
       titel: 'Wie viel Arbeit steckt in der Endreinigung?',
       felder: [
         ['flaeche', 'Fläche in m²', 'number', 120, 10, 20000],
-        ['zustand', 'Zustand', 'select', [['14', 'nur Feinstaub'], ['9', 'normal nach Ausbau'], ['6', 'stark (Farbe, Mörtel, Folien)']]]
+        ['zustand', 'Zustand', 'select', [['16', 'nur Feinstaub'], ['11', 'normal nach Ausbau'], ['7', 'stark (Farbe, Mörtel, Folien)']]]
       ],
       rechne: function (v) {
         var h = v.flaeche / v.zustand;
-        return [['Aufwand', 'ca. ' + fmt(Math.floor(h * 0.85)) + '–' + fmt(Math.ceil(h * 1.15)) + ' Arbeitsstunden'], ['Team', h > 40 ? 'mehrere Personen, 1–2 Tage' : 'kleines Team, 1 Tag']];
+        return [['Aufwand', 'ca. ' + fmt(Math.floor(h * 0.85)) + '–' + fmt(Math.ceil(h * 1.15)) + ' Arbeitsstunden'], ['Richtpreis', kosten(h * STUNDE.grund)], ['Team', h > 40 ? 'mehrere Personen, 1–2 Tage' : 'kleines Team, 1 Tag']];
       },
-      fuss: 'Bauendreinigungen kalkulieren wir nach Aufwand. Die Schätzung hilft bei der Terminplanung; den Preis nennen wir nach Besichtigung oder Fotos.'
+      fuss: 'Grundlage: 38 € netto pro Stunde, mindestens 150 € netto pro Auftrag. Bauendreinigungen kalkulieren wir nach Aufwand, den festen Preis nennen wir nach Besichtigung oder Fotos.'
     },
     winter: {
       titel: 'Wie groß ist Ihre Winterdienst-Fläche?',

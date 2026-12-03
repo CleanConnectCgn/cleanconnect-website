@@ -7,7 +7,7 @@ Texte: inhalte/bueroreinigung.py. Köln hat eine eigene Hauptseite, dorthin verw
 """
 import re
 
-from seiten.gemeinsam import (ORTE, LEISTUNGEN, ORT_REIHENFOLGE, e, eur, kopf, nav, fragen_html, kontakt, karte,
+from seiten.gemeinsam import (gebiet_chips, ORTE, LEISTUNGEN, ORT_REIHENFOLGE, e, eur, kopf, nav, fragen_html, kontakt, karte,
                               nachbar_links, weitere_leistungen, vorher_nachher, fuss, km_buero, hauptseite_hinweis,
                               beispiel_unterhalt, pruefe_inhalt, STUNDE, RECHEN_HINWEIS, AB_600_TEXT, ZUSCHLAG_TEXT)
 from inhalte.bueroreinigung import INHALT
@@ -216,7 +216,7 @@ def render(ort):
         + _vn(ort) + "</div></section>",
         # Gebiet
         f'<section class="block"><div class="huelle"><h2>{e(i["gebiet_titel"])}</h2><div class="gebiet"><div><div class="chips">'
-        + "".join(f"<span>{e(s)}</span>" for s in i["stadtteile"])
+        + gebiet_chips(ort, i["stadtteile"])
         + f'</div><p class="klein">{nachbar_links(LK, ort)}</p><div class="mehr">{weitere_leistungen(LK, ort)}</div>'
         f'<p class="klein">{d} km Luftlinie von unserem Büro in Köln-Rath/Heumar.</p></div>{karte(ort)}</div></div></section>',
         f'<section class="abschluss"><div class="huelle">{kontakt(LK, ort, i["kontakt_titel"], i.get("kontakt_text"))}</div></section>',

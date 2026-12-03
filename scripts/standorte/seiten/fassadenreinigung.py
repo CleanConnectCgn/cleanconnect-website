@@ -3,7 +3,7 @@ Verfahren und Technik wie standorte/rechner.js (fassade): Fläche = Breite × H�
 Klinker/Stein = Heißwasser / Niederdruck, Glas/Metall = Reinwasser; vor der ganzen Fläche eine Probefläche. Keine Preise.
 Texte: inhalte/fassadenreinigung.py.
 """
-from seiten.gemeinsam import (ORTE, LEISTUNGEN, e, zahl, kopf, nav, fragen_html, kontakt, karte,
+from seiten.gemeinsam import (gebiet_chips, ORTE, LEISTUNGEN, e, zahl, kopf, nav, fragen_html, kontakt, karte,
                               nachbar_links, weitere_leistungen, fuss, km_buero, pruefe_inhalt, PRAXIS)
 from seiten.gemeinsam import RECHEN_HINWEIS
 from inhalte.fassadenreinigung import INHALT
@@ -219,7 +219,7 @@ def render(ort):
         + "".join(f"<p>{e(x)}</p>" for x in i["lokal"]) + "</div></div></section>",
         f'<section class="fragen-abschnitt"><div class="huelle"><h2>{e(i["fragen_titel"])}</h2><div class="fragen">{fragen_html(i["fragen"])}</div></div></section>',
         f'<section class="gebiet-abschnitt"><div class="huelle"><h2>Fassadenreinigung in ganz {e(o["name"])}</h2><div class="gebiet"><div><div class="chips">'
-        + "".join(f"<span>{e(s)}</span>" for s in i["stadtteile"])
+        + gebiet_chips(ort, i["stadtteile"])
         + f'</div><p class="klein">{nachbar_links(LK, ort)}</p><div class="mehr">{weitere_leistungen(LK, ort)}</div></div>{karte(ort)}</div></div></section>',
         f'<section class="schluss"><div class="huelle">{kontakt(LK, ort, i["kontakt_titel"], i["kontakt_text"])}</div></section>',
         "</main>",

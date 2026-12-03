@@ -94,7 +94,7 @@ FOKUS = {
     },
     ("glasreinigung", "wesseling"): {
         "kurz": "Glasreinigung in Wesseling kostet bei uns 45 € netto pro Stunde. Wir reinigen Fenster, Rahmen und Schaufenster, regelmäßig oder einmalig, auch ohne laufenden Reinigungsvertrag.",
-        "beispiel": "Zwölf Fensterflügel im Obergeschoss, innen und außen, ohne Rahmen brauchen bei uns etwa 1,5 Stunden. Weil wir je Glasauftrag mindestens 150 € netto berechnen, kostet das 150 € netto. Lohnender wird es, wenn wir die Fenster gemeinsam mit weiteren Flächen reinigen.",
+        "beispiel": "Zwölf Fensterflügel im Obergeschoss, innen und außen, ohne Rahmen brauchen bei uns samt Aufbau etwa 6,5 Stunden. Das sind rund 260–340 € netto. Günstiger je Flügel wird es, wenn wir die Fenster gemeinsam mit weiteren Flächen reinigen.",
         "fragen": [],
         "praxis": [],
     },

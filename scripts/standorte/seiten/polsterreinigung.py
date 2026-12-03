@@ -3,7 +3,7 @@ Rechenmodell wie standorte/rechner.js (polster): Minuten = Stühle × 12 + Sofas
 Trocknung ca. 2–4 Std. Keine Preise, das Angebot richtet sich nach Stückzahl und Material.
 Texte: inhalte/polsterreinigung.py.
 """
-from seiten.gemeinsam import (ORTE, LEISTUNGEN, ORT_REIHENFOLGE, e, zahl, kopf, nav, fragen_html, kontakt, karte,
+from seiten.gemeinsam import (gebiet_chips, ORTE, LEISTUNGEN, ORT_REIHENFOLGE, e, zahl, kopf, nav, fragen_html, kontakt, karte,
                               nachbar_links, weitere_leistungen, fuss, km_buero, pruefe_inhalt)
 from seiten.gemeinsam import RECHEN_HINWEIS
 from inhalte.polsterreinigung import INHALT
@@ -217,7 +217,7 @@ def render(ort):
         + f'</ol></div><div><h2 class="fragen-kopf">{e(i["fragen_titel"])}</h2><div class="fragen">{fragen_html(i["fragen"])}</div></div></div></section>',
         # Gebiet
         f'<section class="gebiet"><div class="huelle"><h2>Polsterreinigung in ganz {e(o["name"])}</h2><div class="gebiet-raster"><div><div class="chips">'
-        + "".join(f"<span>{e(s)}</span>" for s in i["stadtteile"])
+        + gebiet_chips(ort, i["stadtteile"])
         + f'</div><p class="klein">{nachbar_links(LK, ort)}</p><div class="mehr">{weitere_leistungen(LK, ort)}</div></div>{karte(ort)}</div></div></section>',
         f'<section class="schluss"><div class="huelle">{kontakt(LK, ort, i["kontakt_titel"])}</div></section>',
         "</main>",

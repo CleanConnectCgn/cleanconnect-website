@@ -86,7 +86,7 @@ ORTE = {
         "in": "in Troisdorf",
         "kreis": "größte Stadt im Rhein-Sieg-Kreis",
         "geo": (50.8162, 7.1557),
-        "stadtteile": ["Troisdorf-Mitte", "Sieglar", "Spich", "Oberlar", "Friedrich-Wilhelms-Hütte", "Altenrath", "Troisdorf-Bergheim", "Müllekoven", "Eschmar", "Kriegsdorf"],
+        "stadtteile": ["Troisdorf-Mitte", "Sieglar", "Spich", "Oberlar", "Friedrich-Wilhelms-Hütte", "Altenrath", "Troisdorf-Bergheim", "Müllekoven", "Eschmar", "Kriegsdorf", "Rotter See", "Troisdorf-West"],
         "anfahrt": "Troisdorf liegt südöstlich von Köln an der A59. Über die A3 und die A59 sind wir von Rath/Heumar aus ohne Umweg über die Rheinbrücken dort.",
         "sperrmuell": "In Troisdorf holt die RSAG Sperrmüll aus privaten Haushalten auf Anmeldung ab, online über die RSAG-Seite oder telefonisch über den Terminservice.",
         "sperrmuell_quelle": "https://www.rsag.de/richtig-entsorgen/abfall-trennen/sperrmuell",  # Quelle: offizielle Seite, gelesen 01.12.2026
@@ -108,6 +108,8 @@ ORTE = {
         "kreis": "Stadt im Rhein-Erft-Kreis",
         "geo": (50.8268, 6.9759),
         "stadtteile": ["Wesseling-Mitte", "Berzdorf", "Keldenich", "Urfeld"],
+        # angrenzend (03.12.2026): Nachbarn, die wir mitbedienen; erscheinen als gestrichelte Chips
+        "angrenzend": ["Köln-Godorf", "Köln-Immendorf", "Köln-Rodenkirchen", "Brühl"],
         "anfahrt": "Wesseling liegt südlich von Köln direkt am Rhein, über die A555 schnell erreichbar.",
         "sperrmuell": "In Wesseling holt Remondis im Auftrag der Stadtwerke Wesseling Sperrgut aus Haushalten ab, die Anmeldung ist vorab per Formular nötig.",
         "sperrmuell_quelle": "https://www.stadtwerke-wesseling.de/entsorgung/abfall/abfallentsorgung/sperrgut/",  # Quelle: offizielle Seite, gelesen 01.12.2026
@@ -171,6 +173,7 @@ ORTE = {
         "kreis": "Stadt im Rhein-Erft-Kreis",
         "geo": (50.9128, 6.8106),
         "stadtteile": ["Frechen-Mitte", "Königsdorf", "Bachem", "Buschbell", "Habbelrath", "Grefrath", "Hücheln", "Benzelrath"],
+        "angrenzend": ["Köln-Marsdorf", "Köln-Junkersdorf", "Köln-Lövenich", "Köln-Weiden"],
         "anfahrt": "Frechen grenzt im Westen an Köln-Lindenthal. Über die A4 ist es von Köln aus schnell erreichbar.",
         "sperrmuell": "In Frechen holt der Stadtbetrieb Frechen Sperrmüll nach vorheriger Anmeldung per Telefon oder Online-Formular ab.",
         "sperrmuell_quelle": "https://stadtbetrieb-frechen.de/index.php/stadtbetrieb-frechen-sperrmuell",  # Quelle: offizielle Seite, gelesen 01.12.2026
@@ -191,7 +194,7 @@ ORTE = {
         "in": "in Pulheim",
         "kreis": "Stadt im Rhein-Erft-Kreis",
         "geo": (50.9998, 6.8077),
-        "stadtteile": ["Pulheim-Mitte", "Brauweiler", "Stommeln", "Sinnersdorf", "Dansweiler", "Geyen", "Sinthern", "Manstedten", "Ingendorf"],
+        "stadtteile": ["Pulheim-Mitte", "Brauweiler", "Stommeln", "Sinnersdorf", "Dansweiler", "Geyen", "Sinthern", "Manstedten", "Ingendorf", "Orr", "Freimersdorf", "Stommelerbusch"],
         "anfahrt": "Pulheim liegt nordwestlich von Köln an der A57 und der A1. Für Einsätze in Brauweiler oder Stommeln planen wir die Route über den Kölner Norden.",
         "sperrmuell": "In Pulheim bestellen Haushalte die Sperrmüllabfuhr über das Abfallberatungszentrum der Stadt, telefonisch oder online.",
         "sperrmuell_quelle": "https://www.pulheim.de/vv/produkte/sperrmuell.php",  # Quelle: offizielle Seite, gelesen 01.12.2026

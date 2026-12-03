@@ -1,10 +1,10 @@
 """Grundreinigung je Ort (Umbau 01.12.2026). Design: Stein/Sand, Signatur = Belagskarte.
 Rechenmodell wie standorte/rechner.js (grund): Std = Viertel(m² / Leistung je Belag × Faktor Verschmutzung), mindestens 1 Std.;
-Leistung PVC/Linoleum 25, Fliesen 30, Naturstein 20, Teppich 35 m² je Std.; normal ×1, stark ×1,4.
+Leistung PVC/Linoleum 12, Fliesen 14, Naturstein 9, Teppich 18 m² je Std. (03.12.2026, vorher 25/30/20/35); normal ×1, stark ×1,4.
 Preis 38 € netto/Std. als Spanne (×0,9 bis ×1,15, auf 10 € gerundet), mindestens 150 € je Auftrag (beispiel_stunden). Neue Einpflege mit Schutzfilm ist nicht enthalten.
 Texte: inhalte/grundreinigung.py.
 """
-from seiten.gemeinsam import (ORTE, LEISTUNGEN, ORT_REIHENFOLGE, e, eur, zahl, kopf, nav, fragen_html, kontakt, karte,
+from seiten.gemeinsam import (gebiet_chips, ORTE, LEISTUNGEN, ORT_REIHENFOLGE, e, eur, zahl, kopf, nav, fragen_html, kontakt, karte,
                               nachbar_links, weitere_leistungen, vorher_nachher, fuss, km_buero, STUNDE, MINDEST_AUFTRAG,
                               beispiel_stunden, pruefe_inhalt, spanne_txt, RECHEN_HINWEIS)
 from inhalte.grundreinigung import INHALT
@@ -14,10 +14,10 @@ pruefe_inhalt(LK, INHALT)
 
 # Schlüssel: (Leistung m²/Std., Name, Verfahren in Worten)
 BELAG = {
-    "pvc": (25, "PVC und Linoleum", "Alte Pflegefilme werden angelöst, die Einscheibenmaschine schrubbt die Fläche, der Nasssauger nimmt das Schmutzwasser auf. Ecken und Kanten folgen von Hand."),
-    "fliesen": (30, "Fliesen", "Die Einscheibenmaschine reinigt die Fläche, Fugen, Ecken und Sockel arbeiten wir von Hand nach, das Schmutzwasser nimmt der Nasssauger auf."),
-    "stein": (20, "Naturstein", "Wir nehmen ein Mittel, das zum Stein passt, und gehen maschinell und von Hand vor. Das braucht mehr Zeit je Quadratmeter, deshalb ist der Ansatz niedriger."),
-    "teppich": (35, "Teppich", "Sprühextraktion: Reinigungsflüssigkeit wird in den Teppich gesprüht und samt Schmutz wieder abgesaugt. Der Boden braucht danach Zeit zum Trocknen."),
+    "pvc": (12, "PVC und Linoleum", "Alte Pflegefilme werden angelöst, die Einscheibenmaschine schrubbt die Fläche, der Nasssauger nimmt das Schmutzwasser auf. Ecken und Kanten folgen von Hand."),
+    "fliesen": (14, "Fliesen", "Die Einscheibenmaschine reinigt die Fläche, Fugen, Ecken und Sockel arbeiten wir von Hand nach, das Schmutzwasser nimmt der Nasssauger auf."),
+    "stein": (9, "Naturstein", "Wir nehmen ein Mittel, das zum Stein passt, und gehen maschinell und von Hand vor. Das braucht mehr Zeit je Quadratmeter, deshalb ist der Ansatz niedriger."),
+    "teppich": (18, "Teppich", "Sprühextraktion: Reinigungsflüssigkeit wird in den Teppich gesprüht und samt Schmutz wieder abgesaugt. Der Boden braucht danach Zeit zum Trocknen."),
 }
 ZUSTAND = {"normal": 1, "stark": 1.4}
 
@@ -145,7 +145,7 @@ SKRIPT = r"""
 (function () {
   var f = document.getElementById('bform');
   if (!f) return;
-  var B = {pvc: [25, 'PVC und Linoleum'], fliesen: [30, 'Fliesen'], stein: [20, 'Naturstein'], teppich: [35, 'Teppich']};
+  var B = {pvc: [12, 'PVC und Linoleum'], fliesen: [14, 'Fliesen'], stein: [9, 'Naturstein'], teppich: [18, 'Teppich']};
   var V = __VERFAHREN__;
   var Z = {normal: 1, stark: 1.4}, SATZ = 38, MIN = 150;
   var fmt = function (n) { return n.toLocaleString('de-DE', {maximumFractionDigits: 2}); };
@@ -241,7 +241,7 @@ def render(ort):
         f'<section class="fragen-bereich"><div class="huelle fragen-raster"><h2>{e(i["fragen_titel"])}</h2><div class="fragen">{fragen_html(i["fragen"])}</div></div></section>',
         # Gebiet
         f'<section class="gebiet"><div class="huelle"><h2>Grundreinigung in ganz {e(o["name"])}</h2><div class="gebiet-raster"><div><div class="chips">'
-        + "".join(f"<span>{e(x)}</span>" for x in i["stadtteile"])
+        + gebiet_chips(ort, i["stadtteile"])
         + f'</div><p class="klein">{nachbar_links(LK, ort)}</p><div class="mehr">{weitere_leistungen(LK, ort)}</div></div>{karte(ort)}</div></div></section>',
         f'<section class="abschluss"><div class="huelle">{kontakt(LK, ort, i["kontakt_titel"])}</div></section>',
         "</main>",

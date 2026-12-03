@@ -3,7 +3,7 @@ Fristen-Zeitleiste nach der Satzung DIESER Stadt. Zusätzlich Flächenschätzer 
 laut Satzung + Zugänge + Parkplatz, ohne Preis. KEINE Euro-Beträge außer Bußgeldern aus der Satzung.
 Texte und Satzungsangaben: inhalte/winterdienst.py (Quelle je Ort als Link auf der Seite).
 """
-from seiten.gemeinsam import (ORTE, LEISTUNGEN, ORT_REIHENFOLGE, e, kopf, nav, hauptseite_hinweis, fragen_html, kontakt, karte,
+from seiten.gemeinsam import (gebiet_chips, ORTE, LEISTUNGEN, ORT_REIHENFOLGE, e, kopf, nav, hauptseite_hinweis, fragen_html, kontakt, karte,
                               nachbar_links, weitere_leistungen, fuss, km_buero, pruefe_inhalt)
 from inhalte.winterdienst import INHALT
 
@@ -244,7 +244,7 @@ def render(ort):
         f'<section class="abschnitt tief"><div class="huelle"><h2>{e(i["fragen_titel"])}</h2><div class="fragen">{fragen_html(i["fragen"])}</div></div></section>',
         # Gebiet
         f'<section class="abschnitt"><div class="huelle"><h2>Winterdienst in ganz {e(o["name"])}</h2><div class="gebiet"><div><div class="chips">'
-        + "".join(f"<span>{e(x)}</span>" for x in i["stadtteile"])
+        + gebiet_chips(ort, i["stadtteile"])
         + f'</div><p class="klein">{nachbar_links(LK, ort)}</p><div class="mehr">{weitere_leistungen(LK, ort)}</div></div>{karte(ort)}</div></div></section>',
         f'<section class="abschnitt tief"><div class="huelle">{kontakt(LK, ort, i["kontakt_titel"], i.get("kontakt_text"))}</div></section>',
         "</main>",
