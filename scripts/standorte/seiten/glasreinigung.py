@@ -27,7 +27,7 @@ def glas_preis(fluegel, seiten=2, rahmen=False, oben=False, qm=False):
 
 
 CSS = """
-:root{--glas:#eef4f7;--weiss:#fff;--tinte:#13232b;--leise:#526670;--linie:#cfdde4;--blau:#2f7fa3;--blau-hell:#dcecf4;--teal:#00C5C4;--nacht:#10202a}
+:root{--glas:#eef4f7;--weiss:#fff;--tinte:#13232b;--leise:#526670;--linie:#cfdde4;--blau:#276d8b;--blau-hell:#dcecf4;--teal:#00C5C4;--nacht:#10202a}
 body{background:var(--glas);color:var(--tinte)}
 a{color:var(--blau)}
 .huelle{max-width:1120px;margin:0 auto;padding:0 22px}
