@@ -239,6 +239,7 @@ footer{background:var(--bg);border-top:1px solid var(--br);padding:28px var(--gu
   .js .rv{opacity:1;transform:none}
 }
 </style>
+<script src="einwilligung.js" defer></script>
 <script src="statistik.js" defer></script>
 </head>
 <body>
@@ -597,7 +598,7 @@ footer{background:var(--bg);border-top:1px solid var(--br);padding:28px var(--gu
       var res = await fetch(FORMULAR.ENDPUNKT, {method:'POST', body:fd, headers:{'Accept':'application/json'}});
       var data = await res.json();
       if(!data.success) throw new Error(data.message || 'Fehler');
-      if (window.ccZaehle) window.ccZaehle('Formular', {formular: 'angebot'});
+      if (window.ccZaehle) window.ccZaehle('Formular', {formular: 'angebot', objektart: (form.elements.objektart && form.elements.objektart.value || '').slice(0, 40), variante: (form.elements.variante && form.elements.variante.value || '').slice(0, 40)});
       form.querySelectorAll('input:not([type=hidden]):not([type=checkbox]), textarea, select').forEach(function(el){ el.value = ''; el.removeAttribute('aria-invalid'); });
       show('ok', '<strong>Vielen Dank, Ihre Anfrage ist bei uns eingegangen.</strong><br>Wir melden uns innerhalb von 24 Stunden an Werktagen bei Ihnen.');
     }catch(err){

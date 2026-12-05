@@ -22,6 +22,7 @@ titel.update({
  "fynn-laubkermeier-geschaeftsfuehrer-clean-connect": "Fynn Laubkermeier, Geschäftsführer von Clean Connect Gebäudereinigung in Köln",
  "clean-connect-logo": "Logo von Clean Connect Gebäudereinigung Köln",
  "clean-connect-logo-96": "Logo von Clean Connect Gebäudereinigung Köln",
+ "engagement/rsv-rath-heumar-jugend-trikots": "Jugendmannschaft des RSV Rath-Heumar in Trikots mit Clean-Connect-Logo",
 })
 ART = {"vorher": "Vorher", "nachher": "Nachher", "einsatz": "Im Einsatz"}
 for f in PRAXIS:
@@ -40,9 +41,9 @@ def xmp(t):
 </rdf:Description></rdf:RDF></x:xmpmeta>
 <?xpacket end="w"?>'''
 ok = fehlt = 0
-for p in sorted(glob.glob("images/*.webp") + glob.glob("images/praxis/*.webp")):
+for p in sorted(glob.glob("images/*.webp") + glob.glob("images/praxis/*.webp") + glob.glob("images/engagement/*.webp")):
     key = p[len("images/"):-5]
-    basis = key[:-4] if key.endswith(("-560", "-400")) else key
+    basis = key[:-4] if key.endswith(("-560", "-400", "-700")) else key
     if basis not in titel:
         print("ohne Titel (bleibt):", p); fehlt += 1; continue
     with tempfile.NamedTemporaryFile("w", suffix=".xmp", delete=False, encoding="utf-8") as tf:

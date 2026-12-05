@@ -398,6 +398,7 @@ footer a{color:#9fb0ad;text-decoration:underline;text-underline-offset:2px}
   .ergebnis p{margin-top:10px}
 }
 </style>
+<script src="einwilligung.js" defer></script>
 <script src="statistik.js" defer></script>
 </head>
 <body>
@@ -801,7 +802,7 @@ footer a{color:#9fb0ad;text-decoration:underline;text-underline-offset:2px}
       .then(function (d) {
         if (!d.success) throw new Error(d.message || 'Fehler');
         zeige('Vielen Dank, Ihr Leistungsverzeichnis ist bei uns eingegangen. Wir melden uns innerhalb von 24 Stunden an Werktagen.', true);
-        if (window.ccZaehle) window.ccZaehle('Formular', {formular: 'leistungsverzeichnis'});
+        if (window.ccZaehle) window.ccZaehle('Formular', {formular: 'leistungsverzeichnis', art: (sendeForm.elements.art && sendeForm.elements.art.value || '').slice(0, 40), einsaetze: (sendeForm.elements.einsaetze && sendeForm.elements.einsaetze.value || '').slice(0, 10)});
         sendeForm.reset();
         sendeKnopf.textContent = 'Gesendet';
       })

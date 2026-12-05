@@ -899,6 +899,7 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
   ]
 }
 </script>
+<script src="einwilligung.js" defer></script>
 <script src="statistik.js" defer></script>
 </head>
 <body>
@@ -1640,7 +1641,7 @@ document.getElementById('contactForm').addEventListener('submit', async function
     const data = await response.json();
     if(data.success){
       successEl.style.display = 'block';
-      if (window.ccZaehle) window.ccZaehle('Formular', {formular: 'startseite'});
+      if (window.ccZaehle) window.ccZaehle('Formular', {formular: 'startseite', objektart: (form.elements.objektart && form.elements.objektart.value || '').slice(0, 40), gefunden: (form.elements.gefunden_ueber && form.elements.gefunden_ueber.value || '').slice(0, 40)});
       form.reset();
       btn.textContent = 'Angebot anfordern &#8594;'.replace('&#8594;','→');
     } else {
@@ -1848,23 +1849,6 @@ window.addEventListener('scroll',function(){
 
 </script>
 
-<div id="cookieBanner" style="position:fixed;bottom:0;left:0;right:0;z-index:9999;background:#0d1520;border-top:1px solid rgba(0,197,196,.3);padding:16px 20px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;">
-  <div style="flex:1;min-width:200px;">
-    <p style="margin:0;font-size:13px;color:#ccc;line-height:1.5;">
-      Diese Website setzt keine Tracking-Cookies ein. Eingebettete Karten werden erst geladen, wenn Sie das ausdrücklich bestätigen.
-      <a href="datenschutz.html" style="color:var(--teal);text-decoration:underline;">Datenschutzerklärung</a>
-    </p>
-  </div>
-  <div style="display:flex;gap:10px;flex-shrink:0;">
-    <button onclick="dismissNotice()" style="padding:9px 20px;background:var(--teal);color:#000;border:none;border-radius:8px;font-size:13px;font-weight:700;cursor:pointer;">Verstanden</button>
-  </div>
-</div>
-<script>
-(function(){
-  if(localStorage.getItem('cc_notice')==='1'){document.getElementById('cookieBanner').style.display='none';}
-  window.dismissNotice=function(){localStorage.setItem('cc_notice','1');document.getElementById('cookieBanner').style.display='none';}
-})();
-</script>
 
 <script src="maps-consent.js" defer></script>
 <script>
