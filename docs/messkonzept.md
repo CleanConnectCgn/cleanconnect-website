@@ -23,7 +23,7 @@ Grundzählung (immer): Seitenaufruf, Anruf, E-Mail, Formular, 404, Einwilligung.
 
 | Ereignis | Daten | Wozu |
 |---|---|---|
-| Anruf | nummer (festnetz/mobil), bereich | welcher Telefon-Knopf zieht |
+| Anruf | nummer (festnetz/mobil/ads), bereich | welcher Telefon-Knopf zieht; `ads` = eigene Ads-Nummer 0157 92492768, steht nur auf den Landingpages (lp/) |
 | E-Mail | adresse, bereich | |
 | Formular begonnen | formular | Abbruchquote = begonnen − abgeschickt |
 | Formular | formular, objektart, gefunden / variante / art, einsaetze | echte Anfragen, nach Objektart |
@@ -71,7 +71,7 @@ Nur Kleinbuchstaben, Ziffern, Bindestrich. Das Kontaktformular der Startseite sc
    - „Anruf-Klick Website“ (Kategorie Kontakt, Zählung „Eine“) → sekundär oder primär
    - „E-Mail-Klick“ → sekundär
    Aus dem Event-Snippet `send_to: 'AW-XXXXXXXXX/YYYYYYYY'` die ID `AW-XXXXXXXXX` und je Conversion das Label `YYYYYYYY` in `einwilligung.js` → `KONFIG` eintragen.
-4. **Anrufe aus Anzeigen**: Anruf-Asset mit Google-Weiterleitungsnummer, Conversion „Anrufe aus Anzeigen“ ab 60 Sekunden. Das läuft ganz ohne Website und ohne Banner.
+4. **Anrufe aus Anzeigen**: Anruf-Asset mit der Ads-Nummer 0157 92492768 (Julian 06.12.2026) und Google-Weiterleitungsnummer, Conversion „Anrufe aus Anzeigen“ ab 60 Sekunden. Das läuft ganz ohne Website und ohne Banner. Dieselbe Nummer und anfrage@cleanconnect.de (Weiterleitung an jm@) stehen auf allen Landingpages, die normale Handynummer und jm@ dort nicht; so ist jeder Anruf auf dieser Nummer und jede Mail an anfrage@ einer Ads-Anfrage zuzuordnen.
 5. **Offline-Conversions** (später): Jede Formularanfrage mit Einwilligung enthält `google_klick_id` und `herkunft`. Wird daraus ein Auftrag, die Klick-ID mit Datum in Google Ads hochladen (Ziele → Uploads, Vorlage „Conversions aus Klicks“). Klick-IDs sind 90 Tage gültig.
 6. **Remarketing** ist mit der Einwilligung abgedeckt; Zielgruppen erst anlegen, wenn genug Besucher da sind.
 7. Search Console mit Google Ads verknüpfen.

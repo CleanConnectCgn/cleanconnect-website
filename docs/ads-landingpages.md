@@ -19,7 +19,7 @@ Alle Seiten sind `noindex, nofollow`, stehen nicht in der Sitemap und werden nir
 
 Leistungen: `praxisreinigung`, `bueroreinigung`, `treppenhausreinigung`. Städte: `koeln`, `aachen`. Zusammen 24 Seiten + 2 Wechsel-Seiten.
 
-Kontakt auf allen Seiten (Julian 06.12.2026): Mobil 0157 92492755 und jm@cleanconnect.de, ohne Namen (Julian steht nicht namentlich auf CC-Seiten). Überschriften ohne Punkt; Handy zuerst: keine Silbentrennung in Überschriften, Vergleich am Handy als Karten. Prüfskript: kein Wort getrennt, kein Überlauf bei 360/390/1280 px.
+Kontakt auf allen Seiten (Julian 06.12.2026): eigene Ads-Nummer 0157 92492768 (`tel:+4915792492768`) und anfrage@cleanconnect.de (Weiterleitung an jm@), ohne Namen (Julian steht nicht namentlich auf CC-Seiten). Die normale Handynummer und jm@ stehen auf den lp/-Seiten nirgends, damit Anrufe und Mails eindeutig aus Ads kommen. Quelle: `TEL`/`MAIL` in `scripts/ads/landingpages.py`; `kampagne.py` prüft, dass sie zum Anruf-Asset passen. Antworten auf anfrage@-Mails wie gewohnt über das Inbox-Tool aus jm@. Umami zählt Klicks auf diese Nummer als `Anruf` mit `nummer = ads` (`statistik.js`). Überschriften ohne Punkt; Handy zuerst: keine Silbentrennung in Überschriften, Vergleich am Handy als Karten. Prüfskript: kein Wort getrennt, kein Überlauf bei 360/390/1280 px.
 
 Dazu je Stadt eine **Wechsel-Seite** `lp/wechsel-<stadt>.html` (Variante `w`) für Wettbewerber-Keywords und „Reinigungsfirma wechseln“: Erstreinigung kostenlos als Vergleich, Wechsel in 4 Schritten (Start nach Vertragsende), Vergleichstabelle, alle drei Leistungen mit Preis, Formular mit „Was wird gereinigt?“ und „Vertrag endet am“. **Auf der Seite und in den Anzeigen steht kein fremder Firmenname** (Markenrecht, § 6 UWG), auch keine automatische Keyword-Einfügung in den Anzeigentext.
 
@@ -57,7 +57,8 @@ Jede Seite zeigt im Kopf der Karte zufällig eines von drei echten Fotos (Funkti
 - Kontoeinstellungen: nur Suchnetzwerk, ohne Suchpartner und Display; AI Max (bei neuen Suchkampagnen standardmäßig an) mit Textanpassung und URL-Erweiterung aus, sonst kann Google „kostenlos“ ohne Bedingung in Anzeigen schreiben; automatisch übernommene Empfehlungen aus; Standortoption „Personen am Ort“.
 - Suffix der finalen URL (Kontoebene), siehe `docs/messkonzept.md`:
   `utm_source=google&utm_medium=cpc&utm_campaign={campaignid}&utm_content={creative}&utm_term={keyword}`
-- Anruf-Asset mit Google-Weiterleitungsnummer, damit Anrufe aus Anzeigen einem Keyword zugeordnet werden; Standort-Asset (Google-Unternehmensprofil) für Sterne und Adresse.
+- Anruf-Asset mit der Ads-Nummer 0157 92492768 (`ANRUF_ASSET` in `kampagne.py`) und Google-Weiterleitungsnummer, damit Anrufe aus Anzeigen einem Keyword zugeordnet werden; Standort-Asset (Google-Unternehmensprofil) für Sterne und Adresse.
+- Kanäle im Sheet (Reiter Leads): „Anruf Ads-Nummer“ (Anzeige oder Landingpage), „Mail anfrage@“, „Formular“. Ein Anruf über die Weiterleitungsnummer ist zusätzlich in Google Ads gezählt, ein direkter Anruf von der Landingpage nur über Umami (`nummer = ads`) und die Eintragung im Sheet.
 
 ## Was jede Anfrage mitschickt
 

@@ -31,9 +31,9 @@ ANGEBOT_A = {
     "stunden": None,       # Julian 06.12.2026 nachts: keine Stundengrenze; kostenlos nur bei anschließendem Auftrag
     "stundensatz": 32,
 }
-TEL = "0157 92492755"   # Julians Mobilnummer (ohne Namen, wie auf der Website)
-TEL_LINK = "+4915792492755"
-MAIL = "jm@cleanconnect.de"   # Julians direkte Adresse
+TEL = "0157 92492768"   # eigene Ads-Nummer (Julian 06.12.2026), nur auf lp/, damit Anrufe eindeutig Ads zuzuordnen sind
+TEL_LINK = "+4915792492768"
+MAIL = "anfrage@cleanconnect.de"   # eigene Ads-Adresse, wird an jm@ weitergeleitet (Julian 06.12.2026)
 WEB3FORMS_KEY = "a1baeef9-3b69-4ddf-b187-aab554abb5ea"
 
 STAEDTE = {

@@ -92,7 +92,7 @@
     if (!a) return;
     var h = a.getAttribute('href');
     if (h.indexOf('tel:') === 0) {
-      window.ccZaehle('Anruf', { nummer: h.indexOf('1579') > -1 ? 'mobil' : 'festnetz', bereich: bereich(a) });
+      window.ccZaehle('Anruf', { nummer: h.indexOf('92492768') > -1 ? 'ads' : (h.indexOf('1579') > -1 ? 'mobil' : 'festnetz'), bereich: bereich(a) });
       return;
     }
     if (h.indexOf('mailto:') === 0) {

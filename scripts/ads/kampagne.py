@@ -142,6 +142,11 @@ OHNE_BEI_PIN2 = {"Unzufrieden mit der Reinigung?", "Ständig neue Putzkräfte?",
 # Bedingung der Erstreinigung (Variante a), wie auf der Landingpage (erst_bedingung).
 BEDINGUNG = "Erstreinigung kostenlos, wenn Sie uns danach beauftragen. Sonst nur Arbeitszeit vor Ort."
 
+# Anruf-Asset (Julian 06.12.2026): eigene Ads-Nummer, im Konto mit Google-Weiterleitungsnummer.
+# Dieselbe Nummer und anfrage@ stehen auf allen Landingpages (landingpages.py TEL/MAIL); pruefen() gleicht ab.
+ANRUF_ASSET = "0157 92492768"
+ADS_MAIL = "anfrage@cleanconnect.de"   # wird an jm@ weitergeleitet; Antworten über das Inbox-Tool aus jm@
+
 
 def anzeigen(g):
     """Zwei responsive Suchanzeigen je Anzeigengruppe: a (Erstreinigung) und c (Team spricht Deutsch).
@@ -247,6 +252,12 @@ def pruefen():
         for ad in anzeigen(g):
             if g.get("pin2") and [t for t, p in ad["headlines"] if p == 2] != g["pin2"]:
                 fehler.append(f"{g['name']}/{ad['variante']}: Zielgruppe nicht auf Position 2 fixiert")
+    sys.path.insert(0, HIER)
+    import landingpages
+    if landingpages.TEL != ANRUF_ASSET or landingpages.TEL_LINK != "+49" + ANRUF_ASSET.replace(" ", "")[1:]:
+        fehler.append(f"Landingpage-Nummer {landingpages.TEL} / {landingpages.TEL_LINK} passt nicht zum Anruf-Asset {ANRUF_ASSET}")
+    if landingpages.MAIL != ADS_MAIL:
+        fehler.append(f"Landingpage-Mail {landingpages.MAIL} ist nicht {ADS_MAIL}")
     return fehler
 
 
