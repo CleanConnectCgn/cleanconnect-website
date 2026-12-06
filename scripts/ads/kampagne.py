@@ -24,6 +24,8 @@ BASIS = "https://cleanconnect.de/lp/"
 KAMPAGNEN = [
     {"name": "CC Suche Praxis Koeln", "budget_tag": 5.00, "status": "Paused"},
     {"name": "CC Suche Buero Koeln", "budget_tag": 12.00, "status": "Paused"},
+    # Julian 06.12. (Zweitprüfung): „Ja, aufnehmen“ — mehr Volumen für schnellere Daten, mit strengen Ausschlüssen.
+    {"name": "CC Suche Gebaeudereinigung Koeln", "budget_tag": 10.00, "status": "Paused"},
 ]
 
 # Anzeigengruppen: Kampagne, Name, Start-Höchstgebot (€), Landingpage-Stamm, Pfad 1, Leistungsdaten
@@ -34,6 +36,10 @@ GRUPPEN = [
      "seite": "bueroreinigung-koeln", "pfad1": "bueroreinigung", "leistung": "buero"},
     {"kampagne": "CC Suche Buero Koeln", "name": "Unterhaltsreinigung", "cpc": 5.00,
      "seite": "bueroreinigung-koeln", "pfad1": "unterhalt", "leistung": "unterhalt"},
+    # Planer: gebäudereinigung köln 1.000–10.000/Monat, Gebot oben 2,14–6,93 € (06.12.2026)
+    {"kampagne": "CC Suche Gebaeudereinigung Koeln", "name": "Gebaeudereinigung", "cpc": 4.50,
+     "seite": "bueroreinigung-koeln", "pfad1": "gebaeude", "leistung": "gebaeude",
+     "pin2": ["Für Firmen und Büros", "Reinigung für Unternehmen"]},
 ]
 
 # Keywords nur Wortgruppe ("Phrase") oder genau ("Exact"), nie weitgehend.
@@ -59,6 +65,13 @@ KEYWORDS = {
         ("unterhaltsreinigung", "Phrase"), ("unterhaltsreinigung büro", "Phrase"),
         ("unterhaltsreinigung firma", "Phrase"), ("gewerbereinigung köln", "Phrase"),
     ],
+    # Bewusst NICHT „reinigungsfirma köln“ / „putzfirma“ (viel Privat und Bewerber).
+    "Gebaeudereinigung": [
+        ("gebäudereinigung köln", "Exact"), ("gebäudereinigung köln", "Phrase"),
+        ("gebäudereinigung firma köln", "Phrase"), ("gebäudereinigungsfirma köln", "Phrase"),
+        ("gebäudereinigung gewerbe", "Phrase"), ("gebäudereinigung unternehmen", "Phrase"),
+        ("gebäudereinigung angebot", "Phrase"), ("gebäudereinigung für büros", "Phrase"),
+    ],
 }
 
 # Ausschließende Keywords (eine gemeinsame Liste für alle Kampagnen), Grund in Klammern.
@@ -82,7 +95,20 @@ AUSSCHLUSS = [
     ("privat", "Privat"), ("wohnung", "Privat"), ("haushalt", "Privat"), ("haushaltshilfe", "Privat"),
     ("umzugsreinigung", "andere Leistung"), ("endreinigung", "andere Leistung"), ("auto", "andere Leistung"),
     ("polster", "andere Leistung"), ("teppich", "andere Leistung"),
+    # Ergänzt 06.12. (Gebäudereinigung): Beruf und Jobsuche, gilt für alle
+    ("mitarbeiter", "Jobsuche"), ("quereinsteiger", "Jobsuche"), ("erfahrungen", "Jobsuche/Arbeitgeberbewertung"),
+    ("gebäudereiniger", "Beruf"), ("meister", "Beruf"), ("tarif", "Beruf"), ("tariflohn", "Beruf"),
+    ("mindestlohn", "Beruf"), ("gewerkschaft", "Beruf"), ("ig bau", "Beruf"),
 ]
+
+# Nur für einzelne Kampagnen: Wörter, die bei Praxis/Büro auch Käufer nutzen
+# („reinigungskraft für praxis gesucht“), bei Gebäudereinigung aber fast nur Bewerber/Privat.
+AUSSCHLUSS_KAMPAGNE = {
+    "CC Suche Gebaeudereinigung Koeln": [
+        ("reinigungskraft", "Bewerber/Privat"), ("putzfrau", "Bewerber/Privat"), ("putzhilfe", "Bewerber/Privat"),
+        ("putzkraft", "Bewerber/Privat"), ("gesucht", "Bewerber"),
+    ],
+}
 
 # ---------------------------------------------------------------- Anzeigentexte
 # Je Leistung: Wörter, die in die Textbausteine eingesetzt werden.
@@ -102,7 +128,16 @@ L = {
                   "extra": "Leistungsverzeichnis für Sie", "extra2": "Wechsel zum Fristende",
                   "wer": "Laufende Reinigung für Büros, Kanzleien und Agenturen in Köln, mit festem Team.",
                   "objekt": "Ihr Büro"},
+    "gebaeude": {"kw1": "Gebäudereinigung in Köln", "kw2": "Gebäudereinigung Köln",
+                 "zeit": "Früh, abends oder samstags", "zuschlag": "Ohne Zuschlag am Abend",
+                 "extra": "Leistungsverzeichnis für Sie", "extra2": "Wechsel zum Fristende",
+                 "wer": "Wir reinigen Büros, Kanzleien und Agenturen in Köln, mit festem Team.",
+                 "objekt": "Ihr Büro"},
 }
+
+# Überschriften, die bei Bewerbern/Privatleuten Klicks anziehen könnten: in Gruppen mit pin2 weglassen.
+OHNE_BEI_PIN2 = {"Unzufrieden mit der Reinigung?", "Ständig neue Putzkräfte?", "Wechsel zum Fristende",
+                 "Vertretung aus Ihrem Team"}
 
 # Bedingung der Erstreinigung (Variante a), wie auf der Landingpage (erst_bedingung).
 BEDINGUNG = "Erstreinigung kostenlos, wenn Sie uns danach beauftragen. Sonst nur Arbeitszeit vor Ort."
@@ -150,6 +185,11 @@ def anzeigen(g):
     }
     for ad in (a, c):
         ad["pfad1"], ad["pfad2"] = g["pfad1"], "koeln"
+        if g.get("pin2"):
+            # Zielgruppe fest auf Position 2, damit Bewerber und Privatleute nicht klicken; andere Fixierungen auf 2 lösen.
+            rest = [(t, None if p == 2 else p) for t, p in ad["headlines"][2:] if t not in OHNE_BEI_PIN2]
+            ad["headlines"] = ad["headlines"][:2] + [(t, 2) for t in g["pin2"]] + rest
+            ad["headlines"] = ad["headlines"][:15]
     return [a, c]
 
 
@@ -191,11 +231,22 @@ def pruefen():
     for gruppe in KEYWORDS:
         if gruppe not in [g["name"] for g in GRUPPEN]:
             fehler.append(f"Keywords für unbekannte Gruppe {gruppe}")
-    kw = {k for liste in KEYWORDS.values() for k, _ in liste}
-    for a, _ in AUSSCHLUSS:
-        for k in kw:
-            if a in k.split():
-                fehler.append(f"Ausschluss „{a}“ blockiert eigenes Keyword „{k}“")
+    def blockiert(neg, kw):
+        return f" {neg} " in f" {kw} "
+    kw_von = {k["name"]: {kw for g in GRUPPEN if g["kampagne"] == k["name"] for kw, _ in KEYWORDS[g["name"]]}
+              for k in KAMPAGNEN}
+    for kamp, kws in kw_von.items():
+        for a, _ in AUSSCHLUSS + AUSSCHLUSS_KAMPAGNE.get(kamp, []):
+            for k in kws:
+                if blockiert(a, k):
+                    fehler.append(f"Ausschluss „{a}“ blockiert eigenes Keyword „{k}“ ({kamp})")
+    for kamp in AUSSCHLUSS_KAMPAGNE:
+        if kamp not in kw_von:
+            fehler.append(f"Ausschlüsse für unbekannte Kampagne {kamp}")
+    for g in GRUPPEN:
+        for ad in anzeigen(g):
+            if g.get("pin2") and [t for t, p in ad["headlines"] if p == 2] != g["pin2"]:
+                fehler.append(f"{g['name']}/{ad['variante']}: Zielgruppe nicht auf Position 2 fixiert")
     return fehler
 
 
@@ -219,7 +270,7 @@ def schreiben():
         w = csv.writer(f)
         w.writerow(["Campaign", "Keyword", "Criterion Type", "Grund"])
         for k in KAMPAGNEN:
-            for a, grund in AUSSCHLUSS:
+            for a, grund in AUSSCHLUSS + AUSSCHLUSS_KAMPAGNE.get(k["name"], []):
                 w.writerow([k["name"], a, "Campaign Negative Phrase", grund])
 
     with open(os.path.join(EXPORT, "3-anzeigen.csv"), "w", newline="", encoding="utf-8") as f:
@@ -251,4 +302,4 @@ if __name__ == "__main__":
     schreiben()
     n_kw = sum(len(v) for v in KEYWORDS.values())
     print(f"OK: {len(KAMPAGNEN)} Kampagnen, {len(GRUPPEN)} Anzeigengruppen, {n_kw} Keywords, "
-          f"{len(AUSSCHLUSS)} Ausschlüsse, {len(GRUPPEN) * 2} Anzeigen → {EXPORT}")
+          f"{len(AUSSCHLUSS)} Ausschlüsse + {sum(len(v) for v in AUSSCHLUSS_KAMPAGNE.values())} kampagnenbezogen, {len(GRUPPEN) * 2} Anzeigen → {EXPORT}")
