@@ -130,6 +130,11 @@ def leistungen(stadt):
             "bild_nachher": ("images/praxis/sanitaerreinigung-wc-buero-nachher-400.webp", "images/praxis/sanitaerreinigung-wc-buero-nachher.webp"),
             "bild_alt": "WC",
             "bild_text": "Sanitärbereich vor und nach unserer Reinigung",
+            # Unten ein anderes Paar als im Kopfbild (Julian 06.12.: nicht zweimal dieselben Fotos)
+            "bild2_vorher": ("images/praxis/sanitaerreinigung-waschbecken-vorher-400.webp", "images/praxis/sanitaerreinigung-waschbecken-vorher.webp"),
+            "bild2_nachher": ("images/praxis/sanitaerreinigung-waschbecken-nachher-400.webp", "images/praxis/sanitaerreinigung-waschbecken-nachher.webp"),
+            "bild2_alt": "Waschbecken",
+            "bild2_text": "Waschbecken vor und nach unserer Reinigung",
             "c_vergleich": [
                 ("Großer Dienstleister, ständig neue Zuständige", "Kleinere Firma: Sie kennen Ihr Team und Ihren Ansprechpartner", "telefon"),
                 ("Jede Woche andere Reinigungskräfte", "Ein festes Team, Vertretung aus demselben Team", "team"),
@@ -181,6 +186,10 @@ def leistungen(stadt):
             "bild_nachher": ("images/praxis/bueroreinigung-teekueche-spuele-nachher-400.webp", "images/praxis/bueroreinigung-teekueche-spuele-nachher.webp"),
             "bild_alt": "Teeküche mit Spüle",
             "bild_text": "Teeküche vor und nach unserer Reinigung",
+            "bild2_vorher": ("images/praxis/fensterreinigung-buerofenster-vorher-400.webp", "images/praxis/fensterreinigung-buerofenster-vorher.webp"),
+            "bild2_nachher": ("images/praxis/fensterreinigung-buerofenster-nachher-400.webp", "images/praxis/fensterreinigung-buerofenster-nachher.webp"),
+            "bild2_alt": "Bürofenster",
+            "bild2_text": "Bürofenster vor und nach unserer Reinigung",
             "c_vergleich": [
                 ("Großer Dienstleister, ständig neue Zuständige", "Kleinere Firma: Sie kennen Ihr Team und Ihren Ansprechpartner", "telefon"),
                 ("Jede Woche andere Reinigungskräfte", "Ein festes Team, Vertretung aus demselben Team", "team"),
@@ -499,14 +508,17 @@ def bilder(L):
     if "bild_einzeln" in L:
         k, g = L["bild_einzeln"]
         return f"""<figure class="foto rv d2"><img src="../{g}" srcset="../{k} 560w, ../{g} 1000w" sizes="(min-width:900px) 40vw, 100vw" loading="lazy" alt="{e(L['bild_alt'])}"><figcaption>{L['bild_text']}</figcaption></figure>"""
-    vk, vg = L["bild_vorher"]
-    nk, ng = L["bild_nachher"]
+    # bild2_* = anderes Paar als im Kopfbild (bildkopf nutzt bild_*), damit dieselben Fotos nicht zweimal erscheinen
+    k = "bild2_" if "bild2_vorher" in L else "bild_"
+    vk, vg = L[k + "vorher"]
+    nk, ng = L[k + "nachher"]
+    alt, text = L[k + "alt"], L[k + "text"]
     return f"""<figure class="vn rv d2">
       <div class="vn-paar">
-        <div><img src="../{vg}" srcset="../{vk} 400w, ../{vg} 900w" sizes="(min-width:900px) 20vw, 50vw" loading="lazy" alt="{e(L['bild_alt'])} vorher"><span class="vn-tag">Vorher</span></div>
-        <div><img src="../{ng}" srcset="../{nk} 400w, ../{ng} 900w" sizes="(min-width:900px) 20vw, 50vw" loading="lazy" alt="{e(L['bild_alt'])} nachher"><span class="vn-tag vn-tag-n">Nachher</span></div>
+        <div><img src="../{vg}" srcset="../{vk} 400w, ../{vg} 900w" sizes="(min-width:900px) 20vw, 50vw" loading="lazy" alt="{e(alt)} vorher"><span class="vn-tag">Vorher</span></div>
+        <div><img src="../{ng}" srcset="../{nk} 400w, ../{ng} 900w" sizes="(min-width:900px) 20vw, 50vw" loading="lazy" alt="{e(alt)} nachher"><span class="vn-tag vn-tag-n">Nachher</span></div>
       </div>
-      <figcaption>{L['bild_text']}. Echte Fotos aus unseren Einsätzen.</figcaption>
+      <figcaption>{text}. Echte Fotos aus unseren Einsätzen.</figcaption>
     </figure>"""
 
 
