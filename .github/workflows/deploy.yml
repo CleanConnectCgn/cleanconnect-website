@@ -85,6 +85,7 @@ jobs:
             mirror -R --parallel=5 images $SFTP_DIR/images;
             mirror -R --parallel=5 standorte $SFTP_DIR/standorte;
             mirror -R --parallel=5 blog $SFTP_DIR/blog;
+            mirror -R --parallel=5 lp $SFTP_DIR/lp;
             rm -f $SFTP_DIR/images/img-002.jpg $SFTP_DIR/images/img-002.webp $SFTP_DIR/images/julian-muehlhoff.jpg;
             # Alte Bildnamen (seit 09./10.11. per 301 auf sprechende Namen) physisch entfernen
             rm -f $SFTP_DIR/images/img_01.webp $SFTP_DIR/images/img_01.jpg $SFTP_DIR/images/img_01-560.webp $SFTP_DIR/images/img_01-560.jpg $SFTP_DIR/images/img_03.webp $SFTP_DIR/images/img_03.jpg;

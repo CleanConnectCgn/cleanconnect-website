@@ -27,7 +27,7 @@
 
   var p = new URLSearchParams(location.search);
   var teile = [];
-  ['quelle', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'].forEach(function (k) {
+  ['quelle', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'bild'].forEach(function (k) {
     var v = p.get(k);
     if (v) teile.push(k + '=' + encodeURIComponent(v.slice(0, 100)));
   });
@@ -92,7 +92,7 @@
     if (!a) return;
     var h = a.getAttribute('href');
     if (h.indexOf('tel:') === 0) {
-      window.ccZaehle('Anruf', { nummer: h.indexOf('1579') > -1 ? 'mobil' : 'festnetz', bereich: bereich(a) });
+      window.ccZaehle('Anruf', { nummer: h.indexOf('92492768') > -1 ? 'ads' : (h.indexOf('1579') > -1 ? 'mobil' : 'festnetz'), bereich: bereich(a) });
       return;
     }
     if (h.indexOf('mailto:') === 0) {
