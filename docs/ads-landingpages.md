@@ -1,4 +1,4 @@
-# Landingpages für Google Ads (Stand 06.12.2026)
+# Landingpages und Kampagnen für Google Ads (Stand 06.12.2026)
 
 Erzeugt mit `python3 scripts/ads/landingpages.py` (Texte, Preise, Bedingungen nur dort ändern, dann neu erzeugen).
 Gestaltung in `scripts/ads/lp.css`, Verhalten und Formular in `scripts/ads/lp.js`.
@@ -42,14 +42,22 @@ Jede Seite zeigt im Kopf der Karte zufällig eines von drei echten Fotos (Funkti
 - Jede Anfrage-Mail enthält `bild`; jedes Umami-Ereignis der Landingpages (Anruf, Formular, mit Einwilligung auch Formular begonnen, Lesezeit …) bekommt `variante` und `bild` angehängt (`lp.js`).
 - Auswertung: Bild unabhängig vom Ansatz ausgelost → Bild und Ansatz (a/b/c) getrennt auswerten, jeweils über alle Seiten zusammen. Nur Köln, Aachen hat zu wenig Verkehr.
 
-## Test-Aufbau in Google Ads
+## Kampagnen, Keywords, Anzeigen (Stand 06.12.2026)
 
-- Pro Leistung und Stadt eine Anzeigengruppe (z. B. „Praxisreinigung Aachen“), Keywords nur als Wortgruppe oder genau passend.
-- Google erlaubt höchstens 3 aktive responsive Suchanzeigen je Anzeigengruppe. Runde 1: a, b, c; danach die schwächste gegen d tauschen. In jeder Anzeigengruppe drei responsive Suchanzeigen, je eine mit der finalen URL einer Variante. Texte der Anzeige passend zur Variante (a: „Erstreinigung kostenlos“, b: Preis, c: festes Team / keine Subunternehmer).
-- Anzeigenrotation: „Nicht optimieren, unbegrenzt abwechseln“, sonst schiebt Google früh eine Variante nach vorn.
+**Einzige Quelle: `scripts/ads/kampagne.py`.** Dort stehen Kampagnen, Budgets (Vorschlag), Anzeigengruppen, Keywords, Ausschlüsse und alle Anzeigentexte. `python3 scripts/ads/kampagne.py` prüft Zeichengrenzen (Überschrift 30, Beschreibung 90, Pfad 15), kein „!“ in Überschriften, „Erstreinigung gratis/kostenlos“ nur mit Bedingung, keine Ausschlüsse, die eigene Keywords blockieren. Danach schreibt es die Import-Dateien nach `ads-export/` (nicht im Repo):
+`1-kampagnen-gruppen-keywords.csv`, `2-ausschluss-keywords.csv`, `3-anzeigen.csv` (Spalten wie Google Ads Editor / Mehrfachupload, alles pausiert).
+
+**Live-Daten: Google Sheet „CC Google Ads – Steuerung“** (Julians Drive, `1kj8d67r28YPlXbArEA8O1FdZ0WHfWPZxoOkGT4_63g0`). Reiter: Start (Regeln), Regeln & Budget, Leads (Suchwort → Auftrag), Wochenwerte, Suchbegriffe-Log, Änderungen, Keywords, Ausschluss, Anzeigen, Kunden nach Branche, Praxis-Antworten, Checkliste Start. Jeder Wert dort mit Quelle und Datum; Texte nie nur im Konto oder nur im Sheet ändern, sondern erst in `kampagne.py`.
+
+- Kampagnen Köln: `CC Suche Praxis Koeln` (Praxisreinigung) und `CC Suche Buero Koeln` (Büroreinigung, Unterhaltsreinigung → Büro-Seiten). Treppenhaus und „Reinigungsfirma“ vorerst nicht (Treppenhaus-Aufträge klein, „Reinigungsfirma“ zieht Bewerber). Wettbewerber und Aachen später.
+- Keywords nur Wortgruppe oder genau passend, Ausschlussliste für alle Kampagnen.
+- Je Anzeigengruppe zwei responsive Suchanzeigen: **a** (Erstreinigung, Beschreibung 1 mit Bedingung fixiert) und **c** (Team spricht Deutsch). b und d bleiben pausiert, bis a gegen c entschieden ist (Regel R5 im Sheet). Grund: Köln bringt realistisch nur 40–60 Klicks im Monat.
+- Jede Aussage in den Anzeigen steht so auf der Landingpage. Wechselgründe aus den Antworten der Praxen auf Kaltmails (Reiter Praxis-Antworten).
+- Anzeigenrotation „Nicht optimieren, unbegrenzt abwechseln“. Bildtest läuft mit, Auswertung frühestens nach 3 Monaten.
+- Kontoeinstellungen: nur Suchnetzwerk, ohne Suchpartner und Display; AI Max (bei neuen Suchkampagnen standardmäßig an) mit Textanpassung und URL-Erweiterung aus, sonst kann Google „kostenlos“ ohne Bedingung in Anzeigen schreiben; automatisch übernommene Empfehlungen aus; Standortoption „Personen am Ort“.
 - Suffix der finalen URL (Kontoebene), siehe `docs/messkonzept.md`:
   `utm_source=google&utm_medium=cpc&utm_campaign={campaignid}&utm_content={creative}&utm_term={keyword}`
-- Auswertung je Anzeige: Klickrate, Kosten pro Klick, Conversions (Formular, Anruf-Klick, Anrufe aus Anzeigen). Varianten erst vergleichen, wenn jede mindestens rund 100 Klicks hat; vorher nur Zwischensignale (Anruf-Klick, „Formular begonnen“, Scrolltiefe).
+- Anruf-Asset mit Google-Weiterleitungsnummer, damit Anrufe aus Anzeigen einem Keyword zugeordnet werden; Standort-Asset (Google-Unternehmensprofil) für Sterne und Adresse.
 
 ## Was jede Anfrage mitschickt
 
