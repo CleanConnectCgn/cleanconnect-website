@@ -27,7 +27,7 @@
 
   var p = new URLSearchParams(location.search);
   var teile = [];
-  ['quelle', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'].forEach(function (k) {
+  ['quelle', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'bild'].forEach(function (k) {
     var v = p.get(k);
     if (v) teile.push(k + '=' + encodeURIComponent(v.slice(0, 100)));
   });
