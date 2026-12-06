@@ -114,9 +114,19 @@ Eigene Kampagne mit festem Budgetdeckel, Ziel `wechsel-<stadt>.html`, Standort K
 
 Wettbewerberliste mit Websites: Recherche 06.12.2026 (Suchtreffer, werkenntdenbesten, kennstdueinen, golocal); ob diese Firmen selbst Anzeigen schalten, ist nicht geprüft (Google-Anzeigenvorschau nutzen).
 
+## Startplan (Stand 06.12.2026)
+
+Kein Start im Dezember (Julian + Fynn 06.12.2026: Finanzen und Auswertung des letzten Monats stehen noch aus). Die Landingpages sind seit 06.12. live (noindex, unverlinkt, kosten nichts).
+
+- Dezember: nur kostenlose Vorbereitung. Ads-Nummer und anfrage@ testen, „Material inklusive“ klären, Fynns OK bis Ende Dezember; optional kurz vor Weihnachten Konto reaktivieren und alles pausiert einrichten.
+- Start Dienstag 05.01.2027 morgens, Lernphase 05.–16.01.2027 (Suchbegriffe säubern, echte Klickpreise, Gebote nach Impressionsanteil, Testanfrage). Anfragen aus der Lernphase zählen nicht für die Abschlussquote.
+- Testdeckel 3.000 € in zwei Stufen bis etwa Mitte April 2027 (Prüfpunkt nach ~1.000 €), höchstens ~600 €/Monat; Budget verschieben frühestens Anfang März, Gesamtentscheidung etwa Mitte April.
+
+Verbindliche Werte, Regeln und Checkliste stehen im Sheet „CC Google Ads – Steuerung“ (Reiter Regeln & Budget, Checkliste Start), nicht hier.
+
 ## Vor dem Start offen
 
-- Fynns OK und Testbudget.
+- Fynns OK und Testbudget (bis Ende Dezember).
 - Altes Google-Ads-Konto (cleanconnect.reinigungsdienst@gmail.com, aufgelöst) reaktivieren, Zahlungsart prüfen.
 - Conversion-Aktionen anlegen, IDs in `einwilligung.js` eintragen; Clarity-Projekt anlegen.
 - Variante c / Wechsel-Seite: „Ihr Team spricht Deutsch“ gilt für alle, die beim Kunden reinigen, auch für das künftige Aachen-Team (Julian 06.12.2026). Noch bestätigen: „Sie lernen Ihr Team bei der Erstreinigung kennen“ und „Start nach Vertragsende“. Teamfoto (Mitarbeiterin am Firmenwagen) stammt von der Startseite.
