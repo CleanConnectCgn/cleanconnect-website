@@ -792,7 +792,7 @@ def team_seite(basis_css, geaendert):
     a = teile.append
     teile += hero("Über uns", "Wer hinter <em>Clean Connect</em> steht",
                   "Clean Connect ist ein inhabergeführter Reinigungsdienst aus Köln. Gegründet 2024 von Fynn Laubkermeier, "
-                  "heute mit mehr als 20 fest angestellten Mitarbeitenden, Absprachen auf Deutsch und einem Büro mit Lager in Köln-Rath/Heumar.")
+                  "heute mit mehr als 20 Reinigungskräften im Einsatz, Absprachen auf Deutsch und einem Büro mit Lager in Köln-Rath/Heumar.")
     a('<section>\n  <h2>Geschäftsführung und Kundenbetreuung</h2>')
     a('  <div class="person" id="fynn-laubkermeier">\n    <img src="images/fynn-laubkermeier-geschaeftsfuehrer-clean-connect.webp" width="500" height="500" alt="Fynn Laubkermeier" loading="lazy">\n'
       '    <div><h3>Fynn Laubkermeier</h3><span class="rolle">Gründer und Geschäftsführer</span>\n'
@@ -808,7 +808,7 @@ def team_seite(basis_css, geaendert):
       'oder <a href="mailto:service@cleanconnect.de">service@cleanconnect.de</a>. Unsere <a href="blog/index.html">Ratgeber</a> '
       'und den <a href="preisspiegel.html">Preisspiegel</a> schreibt das Büroteam aus der eigenen Praxis.</p></div>\n  </div>\n</section>')
     a('<section class="text">\n  <h2>Das Team</h2>\n  <ul>')
-    for punkt in ["Mehr als 20 Mitarbeitende. Alle Mitarbeitenden sind bei uns angestellt, keine Selbstständigen, keine Subunternehmer.",
+    for punkt in ["Mehr als 20 Reinigungskräfte im Einsatz in Köln und Umgebung.",
                   "Absprachen auf Deutsch, fester Ansprechpartner, persönliche Einarbeitung.",
                   "Jedes Objekt hat ein festes Team. Fällt jemand aus, übernimmt eine Vertretung aus demselben Team.",
                   "Wir sind betriebshaftpflichtversichert."]:
@@ -892,7 +892,7 @@ def rsv_seite(basis_css, geaendert):
     a(f'  <p>Mehr über den Verein, seine Abteilungen und Mannschaften finden Sie auf der Website des '
       f'<a href="{RSV_URL}" rel="noopener" target="_blank">RSV Rath-Heumar 1920 e.V.</a></p>\n</section>')
     a('<section class="text">\n  <h2>Clean Connect kennenlernen</h2>')
-    a('  <p>Clean Connect ist ein inhabergeführter Reinigungsdienst mit fest angestellten Mitarbeitenden. Wer hinter dem '
+    a('  <p>Clean Connect ist ein inhabergeführter Reinigungsdienst aus Köln. Wer hinter dem '
       'Unternehmen steht, lesen Sie auf der Seite <a href="team.html">Über uns</a>, Beispiele aus unseren Objekten unter '
       '<a href="vorher-nachher.html">Vorher und nachher</a>.</p>\n</section>')
     a(cta_box().replace("Ihre Frage war nicht dabei?", "Lernen Sie uns kennen"))
