@@ -153,7 +153,7 @@ def anzeigen(g):
     Rückgabe: Liste von Dicts mit headlines [(text, pin)], descriptions [(text, pin)], url, pfad."""
     x = L[g["leistung"]]
     gemeinsam_ende = [
-        ("Immer dasselbe feste Team", None), ("Keine Subunternehmer", None), ("Fester Monatspreis", None),
+        ("Immer dasselbe feste Team", None), ("Haftpflichtversichert", None), ("Fester Monatspreis", None),
         ("Besichtigung kostenlos", None), ("Antwort in 24 Std. werktags", None),
     ]
     a = {
@@ -178,12 +178,12 @@ def anzeigen(g):
             (x["kw1"], 1), (x["kw2"], 1),
             ("Ihr Team spricht Deutsch", 2), ("Sie kennen Ihr Team beim Namen", 2),
             ("Kleinere Firma, kein Konzern", None), ("Vertretung aus Ihrem Team", None),
-            ("Alle bei uns angestellt", None), (x["zeit"], None), (x["extra"], None),
+            ("Über 20 Kräfte im Einsatz", None), (x["zeit"], None), (x["extra"], None),
             ("Ständig neue Putzkräfte?", None),
         ] + gemeinsam_ende,
         "descriptions": [
             (f"Ein festes Team reinigt {x['objekt']}. Absprachen auf Deutsch, ein fester Ansprechpartner.", None),
-            ("Kleinere Firma statt Konzern. Keine Subunternehmer, alle Kräfte bei uns angestellt.", None),
+            ("Kleinere Firma statt Konzern. Über 20 Reinigungskräfte und ein fester Ansprechpartner.", None),
             (x["wer"], None),
             ("Fester Monatspreis nach kostenloser Besichtigung. Antwort innerhalb von 24 Std. werktags.", None),
         ],
