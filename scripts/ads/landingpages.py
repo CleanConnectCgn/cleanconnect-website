@@ -366,7 +366,8 @@ def hero(v, L, S, lid):
 
 
 # ---------------------------------------------------------------- Bildtest im Hero
-# Jede Seite zeigt zufällig eines dieser echten Fotos (ohne Cookie, ohne Speicherung). Die Wahl wird als ?bild=… in die
+# Seit 09.12.2026 fest das Teamfoto (KI-Prüfung: bei wenig Klicks nicht Bild und Text gleichzeitig variieren); vorher Zufall.
+# Die Wahl wird als ?bild=… in die
 # Adresse geschrieben (Umami zählt Aufrufe je Bild, Neuladen zeigt dasselbe Bild) und geht mit jeder Anfrage und jedem
 # Ereignis mit. ?bild=team|kontakt|vorher erzwingt ein Bild (Durchsicht, Screenshots).
 VN_TREPPE = ("images/praxis/bauendreinigung-granittreppe-vorher-400.webp", "images/praxis/bauendreinigung-granittreppe-nachher-400.webp", "Treppe")
@@ -386,7 +387,7 @@ def bildkopf(L):
     return (f'\n        <div class="kbild" id="kbild"></div>{tpl}'
             "<script>(function(){var t=[].slice.call(document.querySelectorAll('template[data-bild]')),"
             "u=new URL(location.href),q=u.searchParams.get('bild'),w=t.filter(function(x){return x.dataset.bild===q})[0]"
-            "||t[Math.floor(Math.random()*t.length)];document.getElementById('kbild').appendChild(w.content.cloneNode(true));"
+            "||t.filter(function(x){return x.dataset.bild==='team'})[0];document.getElementById('kbild').appendChild(w.content.cloneNode(true));"
             "window.LP_BILD=w.dataset.bild;document.body.setAttribute('data-bild',w.dataset.bild);"
             "if(q!==w.dataset.bild){u.searchParams.set('bild',w.dataset.bild);try{history.replaceState(null,'',u)}catch(e){}}})();</script>")
 
@@ -575,7 +576,7 @@ def formular(v, L, S, lid):
     <form id="form" class="rv d1" novalidate data-lp="{lid}">
       <div class="frow">
         <div class="ff"><label for="f-name">Name *</label><input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name"><span class="ferr" id="e-name" aria-live="polite"></span></div>
-        <div class="ff"><label for="f-firma">{feld_firma}</label><input id="f-firma" name="firma" type="text" autocomplete="organization"></div>
+        <div class="ff"><label for="f-firma">{feld_firma} *</label><input id="f-firma" name="firma" type="text" autocomplete="organization" required aria-describedby="e-firma"><span class="ferr" id="e-firma" aria-live="polite"></span></div>
       </div>
       <div class="frow">
         <div class="ff"><label for="f-tel">Telefon *</label><input id="f-tel" name="telefon" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="e-tel"><span class="ferr" id="e-tel" aria-live="polite"></span></div>
@@ -604,7 +605,7 @@ def formular(v, L, S, lid):
 def faq(v, L, S):
     st, sz = ANGEBOT_A["stunden"], ANGEBOT_A["stundensatz"]
     fragen = list(L["faq"])
-    if v == "a":
+    if v in ("a", "c"):  # c: Anzeigen ab 09.12.2026 nennen die Erstreinigung bei Auftrag
         fragen.insert(0, ("Wann ist die Erstreinigung kostenlos?", erst_bedingung(S)))
     if v == "d":
         fragen.insert(0, ("Was genau ist der Startbonus?", GLAS_BEDINGUNG))
@@ -824,7 +825,7 @@ def wechsel_seite(stadt):
     <form id="form" class="rv d1" novalidate data-lp="{lid}">
       <div class="frow">
         <div class="ff"><label for="f-name">Name *</label><input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name"><span class="ferr" id="e-name" aria-live="polite"></span></div>
-        <div class="ff"><label for="f-firma">Firma oder Praxis</label><input id="f-firma" name="firma" type="text" autocomplete="organization"></div>
+        <div class="ff"><label for="f-firma">Firma oder Praxis *</label><input id="f-firma" name="firma" type="text" autocomplete="organization" required aria-describedby="e-firma"><span class="ferr" id="e-firma" aria-live="polite"></span></div>
       </div>
       <div class="frow">
         <div class="ff"><label for="f-tel">Telefon *</label><input id="f-tel" name="telefon" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="e-tel"><span class="ferr" id="e-tel" aria-live="polite"></span></div>
