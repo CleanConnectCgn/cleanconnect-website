@@ -13,11 +13,11 @@
    (zurück mit ?intern=aus). */
 (function () {
   var KONFIG = {
-    googleAds: '',                 // Google-Tag-ID, z. B. 'AW-123456789'
+    googleAds: 'AW-16918606651',   // Google-Tag-ID des Ads-Kontos 695-843-6589 (08.12.2026)
     konversionen: {                // Conversion-Labels aus Google Ads (Teil nach dem Schrägstrich)
-      'Formular': '',
-      'Anruf': '',
-      'E-Mail': ''
+      'Formular': '_NoiCNjyjMgdELvmtYM_',   // „Anfrage Formular“, primär, 50 €
+      'Anruf': 'Rdf4CNvyjMgdELvmtYM_',      // „Anruf-Klick Website“, sekundär
+      'E-Mail': 'bxK6CN7yjMgdELvmtYM_'      // „E-Mail-Klick Website“, sekundär
     },
     clarity: ''                    // Clarity-Projekt-ID, z. B. 'abcd1234ef'
   };
