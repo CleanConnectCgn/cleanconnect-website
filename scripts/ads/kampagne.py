@@ -77,6 +77,20 @@ KEYWORDS = {
     ],
 }
 
+# Abweichungen einzelner Keywords, Schlüssel (Gruppe, Keyword, Typ). Steht ein Keyword hier nicht,
+# gilt: aktiv, Höchstgebot der Anzeigengruppe.
+# 10.12.2026 (Julian „Ja, umsetzen“): „unterhaltsreinigung firma“ holte 47 von 58 Einblendungen der
+# Büro-Kampagne mit fachfremden Suchen (fensterputzer dormagen, weidemann reinigung).
+# 11.12.2026 (Julian „Ja“): „unterhaltsreinigung“ ohne Ort, 3 Klicks für 11,90 €, u. a. „firma klüh gebäudereinigung“.
+KEYWORD_PAUSIERT = {("Unterhaltsreinigung", "unterhaltsreinigung firma", "Phrase"),
+                    ("Unterhaltsreinigung", "unterhaltsreinigung", "Phrase")}
+# 10.12.2026: 4,50 € lag unter Googles Gebot für die erste Seite (6,81 €), keine Einblendung.
+# 11.12.2026 (Julian „Ja“): Googles Richtwert für die erste Seite 6,38 € bzw. 5,35 €, vorher 4,50 € / 4,00 €.
+KEYWORD_GEBOT = {("Bueroreinigung", "büroreinigung köln", "Exact"): 7.00,
+                 ("Bueroreinigung", "büroreinigung köln", "Phrase"): 6.50,
+                 ("Unterhaltsreinigung", "unterhaltsreinigung köln", "Exact"): 5.50,
+                 ("Unterhaltsreinigung", "unterhaltsreinigung köln", "Phrase"): 5.50}
+
 # Ausschließende Keywords (eine gemeinsame Liste für alle Kampagnen), Grund in Klammern.
 AUSSCHLUSS = [
     # Jobsuche
@@ -106,6 +120,25 @@ AUSSCHLUSS = [
     ("airbnb", "andere Leistung"), ("ferienwohnung", "andere Leistung"), ("messie", "andere Leistung"),
     ("schimmel", "andere Leistung"), ("entrümpelung", "andere Leistung"), ("entruempelung", "andere Leistung"),
     ("winterdienst", "andere Leistung"), ("hausmeister", "andere Leistung"), ("garten", "andere Leistung"),
+    # Ergänzt 10.12. (Suchbegriffe vom ersten Tag)
+    ("fensterputzer", "andere Leistung"), ("treppenhaus", "andere Leistung"),
+    ("treppenhausreinigung", "andere Leistung"), ("weidemann", "fremde Firma"),
+    ("firma braun", "fremde Firma"), ("clean nrw", "fremde Firma"),
+    # Ergänzt 11.12. (Suchbegriffe 10./11.12.)
+    ("klüh", "fremde Firma"), ("nadafa", "fremde Firma"), ("wunderlich", "fremde Firma"),
+    ("böhm", "fremde Firma"), ("jto", "fremde Firma"),
+    # Ergänzt 14.12. (Suchbegriffe 10.–14.12.)
+    ("arnold", "fremde Firma"), ("kramer", "fremde Firma"), ("wisag", "fremde Firma"),
+    ("cologne clean", "fremde Firma"), ("industriereiniger", "andere Leistung"),
+    # Ergänzt 14.12. vorbeugend (Julian: Punkt 3 „auf jeden Fall“): Kölner Mitbewerber + weitere Jobwörter.
+    # Bewusst NICHT „gesucht“ (reinigungsfirma gesucht = Käufer) und „putzfrau“ (putzfrau für büro).
+    ("piepenbrock", "fremde Firma"), ("dussmann", "fremde Firma"), ("gegenbauer", "fremde Firma"),
+    ("apleona", "fremde Firma"), ("vebego", "fremde Firma"), ("can facility", "fremde Firma"),
+    ("ferma", "fremde Firma"), ("wirtz", "fremde Firma"), ("gss", "fremde Firma"),
+    ("freiraum24", "fremde Firma"), ("klöckner", "fremde Firma"), ("kölner gebäudedienste", "fremde Firma"),
+    ("nebenjob", "Jobsuche"), ("karriere", "Jobsuche"), ("verdienst", "Jobsuche"), ("verdient", "Jobsuche"),
+    ("lebenslauf", "Jobsuche"), ("stellenanzeige", "Jobsuche"), ("kleinanzeigen", "Jobsuche"),
+    ("putzkraft", "Bewerber"), ("putzhilfe", "Bewerber"), ("reinigungshilfe", "Bewerber"),
 ]
 # 09.12. aus der gemeinsamen Liste genommen (blockieren Käufer, z. B. „reinigungsarbeiten“, „mitarbeiter fest“,
 # „stellen sie uns“, Zahlen in Flächenangaben): arbeiten, stelle, stellen, 450, 520, 538, 556, 603, mitarbeiter,
@@ -113,7 +146,11 @@ AUSSCHLUSS = [
 
 # Nur für einzelne Kampagnen: Wörter, die bei Praxis/Büro auch Käufer nutzen
 # („reinigungskraft für praxis gesucht“), bei Gebäudereinigung aber fast nur Bewerber/Privat.
+# 10.12.: „reinigungskraft“ auch bei Büro aus (Julian „Ja, umsetzen“; Suche „reinigungskraft büro regensburg“),
+# 11.12.: auch bei Praxis aus (Julian „Ja“; beide Praxis-Klicks, 9,63 €, kamen von „reinigungskraft …“).
 AUSSCHLUSS_KAMPAGNE = {
+    "CC Suche Praxis Koeln": [("reinigungskraft", "Bewerber")],
+    "CC Suche Buero Koeln": [("reinigungskraft", "Bewerber")],
     "CC Suche Gebaeudereinigung Koeln": [
         ("reinigungskraft", "Bewerber/Privat"), ("putzfrau", "Bewerber/Privat"), ("putzhilfe", "Bewerber/Privat"),
         ("putzkraft", "Bewerber/Privat"), ("gesucht", "Bewerber"),
@@ -312,6 +349,9 @@ def pruefen():
     for gruppe in KEYWORDS:
         if gruppe not in [g["name"] for g in GRUPPEN]:
             fehler.append(f"Keywords für unbekannte Gruppe {gruppe}")
+    for gruppe, kw, typ in KEYWORD_PAUSIERT | set(KEYWORD_GEBOT):
+        if (kw, typ) not in KEYWORDS.get(gruppe, []):
+            fehler.append(f"Pausiertes Keyword oder Gebot ohne Keyword: {gruppe} / {kw} / {typ}")
     def blockiert(neg, kw):
         return f" {neg} " in f" {kw} "
     kw_von = {k["name"]: {kw for g in GRUPPEN if g["kampagne"] == k["name"] for kw, _ in KEYWORDS[g["name"]]}
@@ -345,14 +385,17 @@ def schreiben():
     with open(os.path.join(EXPORT, "1-kampagnen-gruppen-keywords.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["Campaign", "Campaign Status", "Budget", "Ad Group", "Ad Group Status", "Max CPC",
-                    "Keyword", "Criterion Type", "Final URL"])
+                    "Keyword", "Criterion Type", "Final URL", "Status"])
         for k in KAMPAGNEN:
             budget = k.get("budget") or f"{k['budget_tag']:.2f}"
-            w.writerow([k["name"], k["status"], budget, "", "", "", "", "", ""])
+            w.writerow([k["name"], k["status"], budget, "", "", "", "", "", "", ""])
         for g in GRUPPEN:
-            w.writerow([g["kampagne"], "", "", g["name"], "Enabled", f"{g['cpc']:.2f}", "", "", ""])
+            w.writerow([g["kampagne"], "", "", g["name"], "Enabled", f"{g['cpc']:.2f}", "", "", "", ""])
             for kw, typ in KEYWORDS[g["name"]]:
-                w.writerow([g["kampagne"], "", "", g["name"], "", "", kw, typ, ""])
+                schluessel = (g["name"], kw, typ)
+                gebot = KEYWORD_GEBOT.get(schluessel)
+                w.writerow([g["kampagne"], "", "", g["name"], "", f"{gebot:.2f}" if gebot else "", kw, typ, "",
+                            "Paused" if schluessel in KEYWORD_PAUSIERT else "Enabled"])
 
     with open(os.path.join(EXPORT, "2-ausschluss-keywords.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
