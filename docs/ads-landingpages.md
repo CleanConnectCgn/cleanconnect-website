@@ -29,7 +29,7 @@ Alle Varianten haben dieselben Bausteine darunter (Leistungsumfang, echte Vorher
 
 ## Bildtest im Hero
 
-Jede Seite zeigt im Kopf der Karte zufällig eines von drei echten Fotos (Funktion `bildkopf()` in `landingpages.py`):
+Jede Seite zeigt im Kopf der Karte seit 09.12.2026 fest das Foto `team` (vorher zufällig eines von dreien; abgeschaltet, weil bei wenigen Klicks nicht Bild und Anzeigentext gleichzeitig variieren sollen). Funktion `bildkopf()` in `landingpages.py`:
 
 | bild | Foto |
 |---|---|
@@ -37,12 +37,14 @@ Jede Seite zeigt im Kopf der Karte zufällig eines von drei echten Fotos (Funkti
 | `kontakt` | Porträt Ansprechpartnerin Kundenbetreuung (Sarbjit, Fotograf; `images/ansprechpartnerin-kundenbetreuung-clean-connect-720.webp`) |
 | `vorher` | Vorher/Nachher der jeweiligen Leistung (Treppenhaus/Wechsel: Granittreppe) |
 
-- Auswahl per Zufall beim Aufruf, ohne Cookie und ohne Speicherung. Die Wahl wird als `?bild=…` in die Adresse geschrieben: Neuladen zeigt dasselbe Bild, und Umami zählt Seitenaufrufe je Bild (`bild` steht in der Liste der übernommenen Parameter in `statistik.js`).
+- Ohne `?bild=` immer `team`, ohne Cookie und ohne Speicherung. Die Wahl wird als `?bild=…` in die Adresse geschrieben: Neuladen zeigt dasselbe Bild, und Umami zählt Seitenaufrufe je Bild (`bild` steht in der Liste der übernommenen Parameter in `statistik.js`).
 - `?bild=team|kontakt|vorher` erzwingt ein Bild (Durchsicht, Screenshots).
 - Jede Anfrage-Mail enthält `bild`; jedes Umami-Ereignis der Landingpages (Anruf, Formular, mit Einwilligung auch Formular begonnen, Lesezeit …) bekommt `variante` und `bild` angehängt (`lp.js`).
 - Auswertung: Bild unabhängig vom Ansatz ausgelost → Bild und Ansatz (a/b/c) getrennt auswerten, jeweils über alle Seiten zusammen. Nur Köln, Aachen hat zu wenig Verkehr.
 
 ## Kampagnen, Keywords, Anzeigen (Stand 06.12.2026)
+
+**Stand 09.12.2026 (Änderungsliste KI-Prüfung, Julian „Ja, freigeben“):** gemeinsames Budget „CC Suche gesamt“ für Praxis + Büro (Dezember 27 €/Tag, nur 10.–18.12.; ab 05.01.2027 19,70 €/Tag wegen 30,4-Regel), Gebäudereinigung bleibt pausiert, Gebote Praxis 5,00 / Büro 4,50 / Unterhalt 4,00 €. Anzeigen: Botschaftstest nur in Büro (d „Absprachen auf Deutsch“ vs. t „Immer dasselbe feste Team“ auf Position 2, sonst identisch, beide auf die c-Seite), Praxis und Unterhalt je d; alte a/c-Anzeigen pausiert. Sitelinks, Zusatzinfos, Anruf-Zeiten und URL-Suffix stehen ebenfalls in `kampagne.py` (Export `4-assets.csv`). Formularfeld Firma ist Pflicht, Kopfbild fest `team`.
 
 **Einzige Quelle: `scripts/ads/kampagne.py`.** Dort stehen Kampagnen, Budgets (Vorschlag), Anzeigengruppen, Keywords, Ausschlüsse und alle Anzeigentexte. `python3 scripts/ads/kampagne.py` prüft Zeichengrenzen (Überschrift 30, Beschreibung 90, Pfad 15), kein „!“ in Überschriften, „Erstreinigung gratis/kostenlos“ nur mit Bedingung, keine Ausschlüsse, die eigene Keywords blockieren. Danach schreibt es die Import-Dateien nach `ads-export/` (nicht im Repo):
 `1-kampagnen-gruppen-keywords.csv`, `2-ausschluss-keywords.csv`, `3-anzeigen.csv` (Spalten wie Google Ads Editor / Mehrfachupload, alles pausiert).

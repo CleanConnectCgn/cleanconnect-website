@@ -48,6 +48,7 @@
   var fb = document.getElementById('f-bild'); if (fb) fb.value = window.LP_BILD || '';
   var rules = [
     {id:'f-name', err:'e-name', test:function(v){ return v.length >= 2; }, msg:'Bitte geben Sie Ihren Namen an.'},
+    {id:'f-firma', err:'e-firma', test:function(v){ return v.length >= 2; }, msg:'Bitte geben Sie Ihre Firma, Praxis oder Hausverwaltung an.'},
     {id:'f-tel', err:'e-tel', test:function(v){ return /^[+()\d\s\/.-]{6,}$/.test(v) && v.replace(/\D/g,'').length >= 6; }, msg:'Bitte geben Sie eine gültige Telefonnummer an.'},
     {id:'f-mail', err:'e-mail', test:function(v){ return v === '' || /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v); }, msg:'Bitte prüfen Sie Ihre E-Mail-Adresse.'}
   ];

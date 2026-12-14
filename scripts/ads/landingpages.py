@@ -5,7 +5,7 @@ Erzeugt lp/<leistung>-<stadt>-<variante>.html für
   Städte:     koeln, aachen
   Varianten:  a = kostenlose Erstreinigung (bis 2 Std., ohne Vertrag)
               b = nur das Angebot (Leistung, Preis, Ablauf)
-              c = Warum Clean Connect (Vergleich: festes Team, Deutsch, keine Subunternehmer …)
+              c = Warum Clean Connect (Vergleich: festes Team, Deutsch, Ansprechpartner …)
 
 Die Seiten sind noindex und stehen nicht in der Sitemap. Jede Anzeige verlinkt genau eine Variante,
 so lässt sich im Google-Ads-Bericht je Anzeige ablesen, welche Seite besser abschneidet.
@@ -139,7 +139,7 @@ def leistungen(stadt):
                 ("Großer Dienstleister, ständig neue Zuständige", "Kleinere Firma: Sie kennen Ihr Team und Ihren Ansprechpartner", "telefon"),
                 ("Jede Woche andere Reinigungskräfte", "Ein festes Team, Vertretung aus demselben Team", "team"),
                 ("Absprachen, die nicht ankommen", "Absprachen auf Deutsch, ein fester Ansprechpartner", "sprache"),
-                ("Subunternehmer, die niemand kennt", "Keine Subunternehmer, alle bei uns angestellt", "schild"),
+                ("Unklar, wer bei Schäden haftet", "Betriebshaftpflicht, ein Ansprechpartner", "schild"),
                 ("Unklar, wer was macht", "Leistungsverzeichnis nach Ihrem Hygieneplan", "plan"),
                 ("Preis erst nach langem Hin und Her", "Fester Monatspreis, schriftlich mit Leistungsverzeichnis", "euro"),
             ],
@@ -194,7 +194,7 @@ def leistungen(stadt):
                 ("Großer Dienstleister, ständig neue Zuständige", "Kleinere Firma: Sie kennen Ihr Team und Ihren Ansprechpartner", "telefon"),
                 ("Jede Woche andere Reinigungskräfte", "Ein festes Team, Vertretung aus demselben Team", "team"),
                 ("Absprachen, die nicht ankommen", "Absprachen auf Deutsch, ein fester Ansprechpartner", "sprache"),
-                ("Subunternehmer, die niemand kennt", "Keine Subunternehmer, alle bei uns angestellt", "schild"),
+                ("Unklar, wer bei Schäden haftet", "Betriebshaftpflicht, ein Ansprechpartner", "schild"),
                 ("Niemand erreichbar, wenn etwas fehlt", "Antwort innerhalb von 24 Stunden an Werktagen", "uhr"),
                 ("Preis erst nach langem Hin und Her", "Fester Monatspreis, schriftlich mit Leistungsverzeichnis", "euro"),
             ],
@@ -210,7 +210,7 @@ def leistungen(stadt):
                  "des alten. Noch während der alten Laufzeit reinigen wir einmal zur Probe. Der erste reguläre Einsatz liegt "
                  "direkt nach dem letzten Tag der alten Firma."),
                 ("Wer reinigt bei uns?",
-                 "Ein festes Team, alle bei uns angestellt, keine Subunternehmer. Fällt jemand aus, übernimmt eine "
+                 "Ein festes Team für Ihr Objekt. Fällt jemand aus, übernimmt eine "
                  "Vertretung aus demselben Team. Absprachen laufen auf Deutsch."),
             ],
         },
@@ -248,7 +248,7 @@ def leistungen(stadt):
                 ("Keiner weiß, ob wirklich geputzt wurde", "Nachweis für jeden Einsatz", "nachweis"),
                 ("Defekte Lampen bleiben wochenlang", "Wir melden Mängel direkt an die Verwaltung", "glocke"),
                 ("Jede Woche andere Leute im Haus", "Festes Team, Absprachen auf Deutsch", "team"),
-                ("Subunternehmer, die niemand kennt", "Keine Subunternehmer, alle bei uns angestellt", "schild"),
+                ("Unklar, wer bei Schäden haftet", "Betriebshaftpflicht, ein Ansprechpartner", "schild"),
             ],
             "faq": [
                 ("Was kostet die Treppenhausreinigung?",
@@ -366,7 +366,8 @@ def hero(v, L, S, lid):
 
 
 # ---------------------------------------------------------------- Bildtest im Hero
-# Jede Seite zeigt zufällig eines dieser echten Fotos (ohne Cookie, ohne Speicherung). Die Wahl wird als ?bild=… in die
+# Seit 09.12.2026 fest das Teamfoto (KI-Prüfung: bei wenig Klicks nicht Bild und Text gleichzeitig variieren); vorher Zufall.
+# Die Wahl wird als ?bild=… in die
 # Adresse geschrieben (Umami zählt Aufrufe je Bild, Neuladen zeigt dasselbe Bild) und geht mit jeder Anfrage und jedem
 # Ereignis mit. ?bild=team|kontakt|vorher erzwingt ein Bild (Durchsicht, Screenshots).
 VN_TREPPE = ("images/praxis/bauendreinigung-granittreppe-vorher-400.webp", "images/praxis/bauendreinigung-granittreppe-nachher-400.webp", "Treppe")
@@ -386,7 +387,7 @@ def bildkopf(L):
     return (f'\n        <div class="kbild" id="kbild"></div>{tpl}'
             "<script>(function(){var t=[].slice.call(document.querySelectorAll('template[data-bild]')),"
             "u=new URL(location.href),q=u.searchParams.get('bild'),w=t.filter(function(x){return x.dataset.bild===q})[0]"
-            "||t[Math.floor(Math.random()*t.length)];document.getElementById('kbild').appendChild(w.content.cloneNode(true));"
+            "||t.filter(function(x){return x.dataset.bild==='team'})[0];document.getElementById('kbild').appendChild(w.content.cloneNode(true));"
             "window.LP_BILD=w.dataset.bild;document.body.setAttribute('data-bild',w.dataset.bild);"
             "if(q!==w.dataset.bild){u.searchParams.set('bild',w.dataset.bild);try{history.replaceState(null,'',u)}catch(e){}}})();</script>")
 
@@ -400,11 +401,11 @@ def ohne_einblenden(s):
 
 def leiste(v, L):
     if L["objekt"] == "Treppenhaus":
-        punkte = [("euro", "Feste Pauschale"), ("nachweis", "Nachweis je Einsatz"), ("team", "Festes Team"), ("schild", "Keine Subunternehmer")]
+        punkte = [("euro", "Feste Pauschale"), ("nachweis", "Nachweis je Einsatz"), ("team", "Festes Team"), ("schild", "Haftpflichtversichert")]
     elif L["objekt"] == "Praxis":
         punkte = [("mond", "Nach der Sprechstunde"), ("plan", "Nach Ihrem Hygieneplan"), ("team", "Festes Team"), ("sprache", "Absprachen auf Deutsch")]
     else:
-        punkte = [("uhr", "Außerhalb Ihrer Arbeitszeit"), ("team", "Festes Team"), ("sprache", "Absprachen auf Deutsch"), ("schild", "Keine Subunternehmer")]
+        punkte = [("uhr", "Außerhalb Ihrer Arbeitszeit"), ("team", "Festes Team"), ("sprache", "Absprachen auf Deutsch"), ("schild", "Haftpflichtversichert")]
     li = "".join(f"<li>{ic(i)}<span>{t}</span></li>" for i, t in punkte)
     return f'<div class="leiste"><ul class="wrap">{li}</ul></div>'
 
@@ -479,7 +480,7 @@ def abschnitt_variante(v, L, S):
       </table>
     </div>
     <div class="kpis rv">
-      <div class="kpi"><strong>20+</strong><span>feste Mitarbeiter, alle bei uns angestellt</span></div>
+      <div class="kpi"><strong>20+</strong><span>Reinigungskräfte im Einsatz</span></div>
       <div class="kpi"><strong>24&nbsp;h</strong><span>bis zur Antwort an Werktagen</span></div>
       <div class="kpi"><strong>{BW.SCHNITT}</strong><span>von 5 bei {BW.ANZAHL} Google-Bewertungen</span></div>
     </div>
@@ -575,7 +576,7 @@ def formular(v, L, S, lid):
     <form id="form" class="rv d1" novalidate data-lp="{lid}">
       <div class="frow">
         <div class="ff"><label for="f-name">Name *</label><input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name"><span class="ferr" id="e-name" aria-live="polite"></span></div>
-        <div class="ff"><label for="f-firma">{feld_firma}</label><input id="f-firma" name="firma" type="text" autocomplete="organization"></div>
+        <div class="ff"><label for="f-firma">{feld_firma} *</label><input id="f-firma" name="firma" type="text" autocomplete="organization" required aria-describedby="e-firma"><span class="ferr" id="e-firma" aria-live="polite"></span></div>
       </div>
       <div class="frow">
         <div class="ff"><label for="f-tel">Telefon *</label><input id="f-tel" name="telefon" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="e-tel"><span class="ferr" id="e-tel" aria-live="polite"></span></div>
@@ -604,7 +605,7 @@ def formular(v, L, S, lid):
 def faq(v, L, S):
     st, sz = ANGEBOT_A["stunden"], ANGEBOT_A["stundensatz"]
     fragen = list(L["faq"])
-    if v == "a":
+    if v in ("a", "c"):  # c: Anzeigen ab 09.12.2026 nennen die Erstreinigung bei Auftrag
         fragen.insert(0, ("Wann ist die Erstreinigung kostenlos?", erst_bedingung(S)))
     if v == "d":
         fragen.insert(0, ("Was genau ist der Startbonus?", GLAS_BEDINGUNG))
@@ -642,7 +643,7 @@ def seite(leistung, stadt, v):
         "a": f"{L['name']} in {S['name']}: Erstreinigung kostenlos, wenn Sie uns danach beauftragen. Festes Team, Absprachen auf Deutsch.",
         "d": f"{L['name']} in {S['name']}: erste Glasreinigung vergünstigt oder kostenlos, wenn Sie uns mit der laufenden Reinigung beauftragen.",
         "b": f"{L['name']} in {S['name']}: fester Monatspreis, Besichtigung und Angebot kostenlos. Festes Team, Antwort in 24 Stunden.",
-        "c": f"{L['name']} in {S['name']}: festes, deutschsprachiges Team, ein Ansprechpartner, keine Subunternehmer. {BW.SCHNITT} von 5 bei Google.",
+        "c": f"{L['name']} in {S['name']}: festes, deutschsprachiges Team und ein fester Ansprechpartner. {BW.SCHNITT} von 5 bei Google.",
     }[v]
     cta_kurz = VARIANTEN[v]["cta_kurz"]
     inhalt = (hero(v, L, S, lid) + leiste(v, L) + abschnitt_variante(v, L, S) + umfang(L) + stimmen()
@@ -707,7 +708,7 @@ WECHSEL_VERGLEICH = [
     ("Ständig neue Reinigungskräfte", "Ein festes Team, Vertretung aus demselben Team", "team"),
     ("Absprachen, die nicht ankommen", "Absprachen auf Deutsch, ein fester Ansprechpartner", "sprache"),
     ("Niemand erreichbar, wenn etwas fehlt", "Antwort innerhalb von 24 Stunden an Werktagen", "uhr"),
-    ("Subunternehmer, die niemand kennt", "Keine Subunternehmer, alle bei uns angestellt", "schild"),
+    ("Unklar, wer bei Schäden haftet", "Betriebshaftpflicht, ein Ansprechpartner", "schild"),
     ("Unklar, was eigentlich gereinigt wird", "Leistungsverzeichnis für Ihr Objekt, Nachweis je Einsatz", "plan"),
 ]
 
@@ -746,7 +747,7 @@ def wechsel_seite(stadt):
 </section>""").replace("@@BILD@@", bildkopf(None))
     leiste_html = ('<div class="leiste"><ul class="wrap">' + "".join(
         f"<li>{ic(i)}<span>{t}</span></li>" for i, t in
-        [("team", "Festes Team"), ("sprache", "Absprachen auf Deutsch"), ("schild", "Keine Subunternehmer"), ("kalender", "Start nach Ihrem Vertragsende")])
+        [("team", "Festes Team"), ("sprache", "Absprachen auf Deutsch"), ("schild", "Haftpflichtversichert"), ("kalender", "Start nach Ihrem Vertragsende")])
         + "</ul></div>")
     ablauf = f"""
 <section class="sec" id="ablauf" aria-labelledby="h-ablauf">
@@ -781,7 +782,7 @@ def wechsel_seite(stadt):
       </table>
     </div>
     <div class="kpis rv">
-      <div class="kpi"><strong>20+</strong><span>feste Mitarbeiter, alle bei uns angestellt</span></div>
+      <div class="kpi"><strong>20+</strong><span>Reinigungskräfte im Einsatz</span></div>
       <div class="kpi"><strong>24&nbsp;h</strong><span>bis zur Antwort an Werktagen</span></div>
       <div class="kpi"><strong>{BW.SCHNITT}</strong><span>von 5 bei {BW.ANZAHL} Google-Bewertungen</span></div>
     </div>
@@ -824,7 +825,7 @@ def wechsel_seite(stadt):
     <form id="form" class="rv d1" novalidate data-lp="{lid}">
       <div class="frow">
         <div class="ff"><label for="f-name">Name *</label><input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name"><span class="ferr" id="e-name" aria-live="polite"></span></div>
-        <div class="ff"><label for="f-firma">Firma oder Praxis</label><input id="f-firma" name="firma" type="text" autocomplete="organization"></div>
+        <div class="ff"><label for="f-firma">Firma oder Praxis *</label><input id="f-firma" name="firma" type="text" autocomplete="organization" required aria-describedby="e-firma"><span class="ferr" id="e-firma" aria-live="polite"></span></div>
       </div>
       <div class="frow">
         <div class="ff"><label for="f-tel">Telefon *</label><input id="f-tel" name="telefon" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="e-tel"><span class="ferr" id="e-tel" aria-live="polite"></span></div>
@@ -862,7 +863,7 @@ def wechsel_seite(stadt):
          "Das hängt von Objekt, Fläche und Häufigkeit ab. Nach einer kostenlosen Besichtigung oder anhand von Fotos bekommen Sie "
          "einen festen Monatspreis, schriftlich und ohne versteckte Kosten."),
         ("Wer reinigt bei uns?",
-         "Ein festes Team, alle bei uns angestellt, keine Subunternehmer. Fällt jemand aus, kommt die Vertretung aus demselben Team. "
+         "Ein festes Team für Ihr Objekt. Fällt jemand aus, kommt die Vertretung aus demselben Team. "
          "Absprachen laufen auf Deutsch, über einen festen Ansprechpartner."),
     ]
     items = "".join(f"""

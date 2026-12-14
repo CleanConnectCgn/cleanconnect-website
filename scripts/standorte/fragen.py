@@ -150,8 +150,8 @@ FRAGEN = [
          ("winterdienst-koeln.html", "Winterdienst in Köln"), "mail"),
     ]),
     ("Team und Vertrauen", [
-        ("Arbeiten Sie mit Subunternehmern?",
-         "Nein. Alle Mitarbeitenden sind bei uns angestellt, keine Selbstständigen. Wir sind betriebshaftpflichtversichert.",
+        ("Sind Sie versichert?",
+         "Ja. Wir sind betriebshaftpflichtversichert, den Nachweis zeigen wir Ihnen auf Wunsch.",
          None, "mail"),
         ("Laufen die Absprachen auf Deutsch?",
          "Ja. Absprachen vor Ort, Schlüsselübergaben und Rückmeldungen laufen auf Deutsch, und Sie haben einen festen "
@@ -159,14 +159,14 @@ FRAGEN = [
          None, "mail"),
         ("Wer steht hinter Clean Connect?",
          "Clean Connect wurde 2024 von Fynn Laubkermeier in Köln gegründet, er führt das Unternehmen bis heute. Ein fester "
-         "Ansprechpartner im Büro betreut die Kunden und schreibt die Angebote. Dazu kommen mehr als 20 feste Mitarbeitende.",
+         "Ansprechpartner im Büro betreut die Kunden und schreibt die Angebote. Dazu kommen mehr als 20 Reinigungskräfte im Einsatz.",
          ("team.html", "Unser Team"), "mail"),
         ("Wie wird Clean Connect bewertet?",
          BEW.SATZ,
          (BEW.PROFIL, "Bewertungen bei Google"), "ki"),
         ("Woran erkenne ich eine gute Reinigungsfirma?",
-         "Fragen Sie nach einem festen Ansprechpartner, festem Personal und angestellten Mitarbeitenden ohne "
-         "Subunternehmer. Ein gutes Angebot hat ein Leistungsverzeichnis, und eine Probereinigung zeigt die Qualität, "
+         "Fragen Sie nach einem festen Ansprechpartner, festem Personal und einer Betriebshaftpflicht. "
+         "Ein gutes Angebot hat ein Leistungsverzeichnis, und eine Probereinigung zeigt die Qualität, "
          "bevor Sie sich binden.",
          ("blog/reinigungsfirma-finden.html", "Reinigungsfirma finden: die richtigen Fragen"), "ki"),
     ]),
