@@ -19,8 +19,6 @@
    Alle Werte in eckigen Klammern sind noch nicht festgelegt.
    ===================================================================== */
 var ANGEBOT = {
-  GUELTIG_BIS: '[DATUM]',               // z. B. '31.12.2026'
-  ERSTREINIGUNG_STUNDEN: '[X]',         // z. B. '3'
   GLAS_RABATT_PROZENT: 50,
   STANDARD_VARIANTE: 'glas'             // gilt, wenn ?v= fehlt oder unbekannt ist
 };
@@ -278,7 +276,7 @@ footer{background:var(--bg);border-top:1px solid var(--br);padding:28px var(--gu
         <a href="#anfrage" class="btn btn-p" id="hero-cta">Angebot anfordern &rarr;</a>
         <a href="tel:+4915792492755" class="btn btn-g">Anrufen: 0157 92492755</a>
       </div>
-      <p class="hnote rv d3">Gültig bis <span data-ph="GUELTIG_BIS">[DATUM]</span>. Nur für Neukunden.</p>
+      <p class="hnote rv d3">Nur für Neukunden.</p>
     </div>
     <div class="hbadge rv d2">
       <img src="images/clean-connect-mitarbeiterin-firmenfahrzeug-koeln.webp" width="620" height="964" alt="Mitarbeiterin von Clean Connect vor dem Firmenfahrzeug mit Leistungsübersicht in Köln" fetchpriority="high">
@@ -382,7 +380,7 @@ footer{background:var(--bg);border-top:1px solid var(--br);padding:28px var(--gu
           <li>Telefon: <a href="tel:+4915792492755">0157 92492755</a></li>
           <li>E-Mail: <a href="mailto:service@cleanconnect.de">service@cleanconnect.de</a></li>
         </ul>
-        <div class="offerbox" id="offerbox"><b>Ihr Angebot:</b> 50&nbsp;% Rabatt auf die erste Glasreinigung. Nur für Neukunden, gültig bis <span data-ph="GUELTIG_BIS">[DATUM]</span>.</div>
+        <div class="offerbox" id="offerbox"><b>Ihr Angebot:</b> 50&nbsp;% Rabatt auf die erste Glasreinigung. Nur für Neukunden.</div>
       </div>
 
       <form id="form" class="rv d1" novalidate>
@@ -426,11 +424,11 @@ footer{background:var(--bg);border-top:1px solid var(--br);padding:28px var(--gu
       </div>
       <div class="fq">
         <h3><button class="fq-btn" type="button" aria-expanded="false" aria-controls="q3" id="qb3"><span>Gilt das Angebot auch für Bestandskunden?</span><span class="plus" aria-hidden="true"></span></button></h3>
-        <div class="panel" id="q3" role="region" aria-labelledby="qb3"><div><p>Nein. Das Angebot gilt nur für Neukunden. Es ist gültig bis <span data-ph="GUELTIG_BIS">[DATUM]</span>.</p></div></div>
+        <div class="panel" id="q3" role="region" aria-labelledby="qb3"><div><p>Nein. Das Angebot gilt nur für Neukunden.</p></div></div>
       </div>
       <div class="fq">
         <h3><button class="fq-btn" type="button" aria-expanded="false" aria-controls="q4" id="qb4"><span>Was ist im Angebot enthalten?</span><span class="plus" aria-hidden="true"></span></button></h3>
-        <div class="panel" id="q4" role="region" aria-labelledby="qb4"><div><p id="faq-inhalt">Sie erhalten 50&nbsp;% Rabatt auf Ihre erste Glasreinigung. Grundlage ist unser Stundensatz von 45&nbsp;€ netto. Das Angebot gilt nur für Neukunden und bis zum <span data-ph="GUELTIG_BIS">[DATUM]</span>.</p></div></div>
+        <div class="panel" id="q4" role="region" aria-labelledby="qb4"><div><p id="faq-inhalt">Sie erhalten 50&nbsp;% Rabatt auf Ihre erste Glasreinigung. Grundlage ist unser Stundensatz von 45&nbsp;€ netto. Das Angebot gilt nur für Neukunden.</p></div></div>
       </div>
     </div>
   </div>
@@ -462,16 +460,16 @@ footer{background:var(--bg);border-top:1px solid var(--br);padding:28px var(--gu
       lead: 'Fenster, Schaufenster und Glasfronten, innen und außen. Sie zahlen für die erste Glasreinigung nur die Hälfte.',
       cta: 'Angebot anfordern',
       big: '<strong><span class="count" data-to="' + ANGEBOT.GLAS_RABATT_PROZENT + '">' + ANGEBOT.GLAS_RABATT_PROZENT + '</span>&nbsp;%</strong><span>Rabatt auf die erste Glasreinigung</span>',
-      box: '<b>Ihr Angebot:</b> ' + ANGEBOT.GLAS_RABATT_PROZENT + '&nbsp;% Rabatt auf die erste Glasreinigung. Nur für Neukunden, gültig bis {GUELTIG_BIS}.',
-      inhalt: 'Sie erhalten ' + ANGEBOT.GLAS_RABATT_PROZENT + '&nbsp;% Rabatt auf Ihre erste Glasreinigung. Grundlage ist unser Stundensatz von 45&nbsp;€ netto. Das Angebot gilt nur für Neukunden und bis zum {GUELTIG_BIS}.',
+      box: '<b>Ihr Angebot:</b> ' + ANGEBOT.GLAS_RABATT_PROZENT + '&nbsp;% Rabatt auf die erste Glasreinigung. Nur für Neukunden.',
+      inhalt: 'Sie erhalten ' + ANGEBOT.GLAS_RABATT_PROZENT + '&nbsp;% Rabatt auf Ihre erste Glasreinigung. Grundlage ist unser Stundensatz von 45&nbsp;€ netto. Das Angebot gilt nur für Neukunden.',
       msg: ''
     },
     erstreinigung: {
-      lead: 'Wenn Sie einen Dienstleistungsvertrag mit uns abschließen, reinigen wir Ihr Objekt bis zu {ERSTREINIGUNG_STUNDEN} Stunden kostenlos. So lernen Sie unser Team in Ihrem eigenen Objekt kennen.',
+      lead: 'Wenn Sie einen Dienstleistungsvertrag mit uns abschließen, ist Ihre Erstreinigung kostenlos. So lernen Sie unser Team in Ihrem eigenen Objekt kennen.',
       cta: 'Erstreinigung anfragen',
-      big: '<strong>0&nbsp;€</strong><span>für Ihre Erstreinigung bis {ERSTREINIGUNG_STUNDEN} Stunden</span>',
-      box: '<b>Ihr Angebot:</b> Kostenlose Erstreinigung bis {ERSTREINIGUNG_STUNDEN} Stunden bei Abschluss eines Dienstleistungsvertrags. Nur für Neukunden, gültig bis {GUELTIG_BIS}.',
-      inhalt: 'Sie erhalten eine kostenlose Erstreinigung im Umfang von bis zu {ERSTREINIGUNG_STUNDEN} Stunden, wenn Sie einen Dienstleistungsvertrag mit uns abschließen. Das Angebot gilt nur für Neukunden und bis zum {GUELTIG_BIS}.',
+      big: '<strong>0&nbsp;€</strong><span>für Ihre Erstreinigung bei Vertragsabschluss</span>',
+      box: '<b>Ihr Angebot:</b> Kostenlose Erstreinigung bei Abschluss eines Dienstleistungsvertrags. Nur für Neukunden.',
+      inhalt: 'Sie erhalten eine kostenlose Erstreinigung, wenn Sie einen Dienstleistungsvertrag mit uns abschließen. Das Angebot gilt nur für Neukunden.',
       msg: 'Ich möchte die kostenlose Erstreinigung anfragen. Objekt: '
     }
   };
