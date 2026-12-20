@@ -42,6 +42,9 @@ RedirectMatch 301 ^/standorte/polsterreinigung-wuppertal(\.html)?/?$ /standorte/
 RedirectMatch 301 ^/standorte/unterhaltsreinigung-koeln(\.html)?/?$ /unterhaltsreinigung-koeln.html
 RedirectMatch 301 ^/standorte/treppenhausreinigung-koeln(\.html)?/?$ /treppenhausreinigung-koeln.html
 RedirectMatch 301 ^/standorte/winterdienst-koeln(\.html)?/?$ /winterdienst-koeln.html
+# Falsch kodierte Sprungmarken (z. B. /%23leistungen aus der Brave-Suche, 17.12.2026): Apache dekodiert %23 zu #.
+# Ziel ohne Rückverweis ($1), damit mod_alias das # nicht wieder kodiert. Rest fängt 404.html per Skript ab.
+RedirectMatch 301 ^/#leistungen$ https://cleanconnect.de/#leistungen
 RedirectMatch 301 ^/(preise|rechner|standorte|impressum|datenschutz|agb|widerruf|angebot|broschuere|bueroreinigung-koeln|praxisreinigung-koeln|unterhaltsreinigung-koeln|treppenhausreinigung-koeln|winterdienst-koeln|fragen|preisspiegel|team|vorher-nachher)/?$ /$1.html
 RedirectMatch 301 ^/(standorte|blog)/([a-z0-9-]+)$ /$1/$2.html
 # Alte Bildnamen auf sprechende Namen (09.11.2026), damit Google-Bilder und alte Links weiter funktionieren

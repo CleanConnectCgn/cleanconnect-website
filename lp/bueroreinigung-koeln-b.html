@@ -296,6 +296,10 @@ p,li,blockquote,figcaption{text-wrap:pretty}
   .vergleich td:last-child{background:rgba(0,197,196,.06);border-top:1px solid var(--br)!important}
 }
 .hero h1 em{display:block;text-wrap:balance}
+/* Zusage unter den Knöpfen (Variante c, 20.12.2026) */
+.hzusage{display:flex;align-items:center;gap:8px;margin:14px 0 0;font-size:14px;font-weight:600;color:var(--tx)}
+.hzusage .ic{width:18px;height:18px;color:var(--teal,#00c5c4);flex:0 0 auto}
+.hlabel [data-kw]{display:contents}
 </style>
 <script src="../einwilligung.js" defer></script>
 <script src="../statistik.js" defer></script>
@@ -315,8 +319,8 @@ p,li,blockquote,figcaption{text-wrap:pretty}
 <section class="hero" aria-labelledby="h1">
   <div class="wrap hero-grid">
     <div>
-      <div class="hlabel"><span class="hldot"></span>Büroreinigung · Köln und Umgebung</div>
-      <h1 id="h1" >Büroreinigung in&nbsp;Köln<br><em>Fester Preis, festes Team</em></h1>
+      <div class="hlabel"><span class="hldot"></span><span data-kw>Büroreinigung</span> · Köln und Umgebung</div>
+      <h1 id="h1" ><span data-kw>Büroreinigung</span> in&nbsp;Köln<br><em>Fester Preis, festes Team</em></h1>
       <p class="lead">Wir reinigen Büros, Kanzleien und Agenturen früh morgens, abends oder am Wochenende, außerhalb Ihrer Arbeitszeiten. Mit festem Monatspreis und einem festen Team.</p>
       <div class="hbtns">
         <a href="#anfrage" class="btn btn-p">Angebot anfordern &rarr;</a>
@@ -460,6 +464,16 @@ var LP = { seite: 'bueroreinigung-koeln-b', variante: 'b', leistung: 'Büroreini
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var $ = function(s){ return document.querySelector(s); };
   var $$ = function(s){ return Array.prototype.slice.call(document.querySelectorAll(s)); };
+
+  /* Suchwort-Abgleich: Büro-Seiten nennen die Leistung so, wie gesucht wurde (utm_term aus der Anzeige).
+     Nur feste Wörter, nie das Suchwort selbst einsetzen. */
+  try{
+    var t = (new URLSearchParams(location.search).get('utm_term') || '').toLowerCase(), wort = '';
+    if (/gewerbe/.test(t)) wort = 'Gewerbereinigung';
+    else if (/unterhalt/.test(t)) wort = 'Unterhaltsreinigung';
+    else if (/geb(ä|ae)ude/.test(t)) wort = 'Gebäudereinigung';
+    if (wort) $$('[data-kw]').forEach(function(el){ el.textContent = wort; });
+  }catch(e){}
 
   /* Kopf und mobile Leiste */
   var kopf = $('#kopf'), mob = $('#leiste-mobil'), anfrage = $('#anfrage');

@@ -347,17 +347,28 @@ def hero(v, L, S, lid):
       </figure>"""
     karte = karte.replace("@@BILD@@", bildkopf(L))
     cta = VARIANTEN[v]["cta"]
+    # Suchwort-Abgleich (20.12.2026): Büro-Anzeigen laufen auch auf „gewerbereinigung köln“ und
+    # „unterhaltsreinigung köln“. lp.js tauscht den Leistungsnamen in Label und H1 passend zum utm_term.
+    if L["name"] == "Büroreinigung":
+        kw = f'<span data-kw>{L["name"]}</span>'
+        h1 = h1.replace(L["name"], kw, 1)
+        label_name = kw
+    else:
+        label_name = L["name"]
+    # Variante c hatte im ersten Bildschirm kein Angebot (Umami 30.11.–19.12.: 69 % Absprung, 0 Anfragen)
+    zusage = (f'<p class="hzusage rv d3">{ic("check")}Besichtigung und Angebot kostenlos · fester Monatspreis</p>'
+              if v == "c" else "")
     return ohne_einblenden(f"""
 <section class="hero" aria-labelledby="h1">
   <div class="wrap hero-grid">
     <div>
-      <div class="hlabel rv"><span class="hldot"></span>{L['name']} · {S['gebiet']}</div>
+      <div class="hlabel rv"><span class="hldot"></span>{label_name} · {S['gebiet']}</div>
       <h1 id="h1" class="rv d1">{h1}</h1>
       <p class="lead rv d2">{lead}</p>
       <div class="hbtns rv d3">
         <a href="#anfrage" class="btn btn-p">{cta} &rarr;</a>
         <a href="tel:{TEL_LINK}" class="btn btn-g">{ic('telefon')}{TEL}</a>
-      </div>
+      </div>{zusage}
       <a class="hmail" href="mailto:{MAIL}">{ic('mail')}Oder direkt an <b>{MAIL}</b></a>
       <a class="hsterne rv d3" href="#stimmen">{''.join(ic('stern', 'ic st') for _ in range(5))}<span><b>{BW.SCHNITT}</b> von 5 · {BW.ANZAHL} Google-Bewertungen</span></a>
     </div>{karte}

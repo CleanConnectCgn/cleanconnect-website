@@ -124,3 +124,10 @@ Wettbewerberliste mit Websites: Recherche 06.12.2026 (Suchtreffer, werkenntdenbe
 - Variante c / Wechsel-Seite: „Ihr Team spricht Deutsch“ gilt für alle, die beim Kunden reinigen, auch für das künftige Aachen-Team (Julian 06.12.2026). Noch bestätigen: „Sie lernen Ihr Team bei der Erstreinigung kennen“ und „Start nach Vertragsende“. Teamfoto (Mitarbeiterin am Firmenwagen) stammt von der Startseite.
 - Wettbewerber-Kampagne: Julian entscheidet bewusst (Restrisiko Markenrecht trotz Regeln oben).
 - Erstreinigung (Variante a), Julian 06.12. abends: kostenlos nur bei anschließendem Auftrag, sonst 32 € netto/Std. nur Arbeitszeit vor Ort, Anfahrt inklusive. Keine Stundengrenze (Julian 06.12.). Offen: ist „Material inklusive“ richtig?
+
+## Überarbeitung 20.12.2026 (Umami 30.11.–19.12.)
+
+Büro-Köln-c: 49 Sitzungen, zwei Drittel Handy, 69 % Absprung, Ø 43 s, 0 echte Anfragen. Suchwörter vor allem „gewerbereinigung köln“ (15) und „unterhaltsreinigung köln“ (15), kaum „büroreinigung“.
+- **Suchwort-Abgleich** (`lp.js`, `data-kw` aus `hero()`): Auf den Büro-Seiten steht in Label und H1 „Gewerbereinigung“, „Unterhaltsreinigung“ oder „Gebäudereinigung“, wenn `utm_term` das Wort enthält. Nur feste Wörter, nie das Suchwort selbst.
+- **Variante c** zeigt unter den Knöpfen „Besichtigung und Angebot kostenlos · fester Monatspreis“ (vorher kein Angebot im ersten Bildschirm).
+- **Einwilligungsbanner** (`einwilligung.js`, gilt für die ganze Website): erste Ebene kürzer, auf dem Handy „Nur notwendige“ und „Alle akzeptieren“ gleich groß nebeneinander; das Banner deckte vorher über die Hälfte des Handy-Bildschirms ab. Rechtsgrundlagen (§ 25 TDDDG, Art. 6 DSGVO) stehen jetzt unter „Einstellungen“.

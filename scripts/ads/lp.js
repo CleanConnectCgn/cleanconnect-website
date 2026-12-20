@@ -3,6 +3,16 @@
   var $ = function(s){ return document.querySelector(s); };
   var $$ = function(s){ return Array.prototype.slice.call(document.querySelectorAll(s)); };
 
+  /* Suchwort-Abgleich: Büro-Seiten nennen die Leistung so, wie gesucht wurde (utm_term aus der Anzeige).
+     Nur feste Wörter, nie das Suchwort selbst einsetzen. */
+  try{
+    var t = (new URLSearchParams(location.search).get('utm_term') || '').toLowerCase(), wort = '';
+    if (/gewerbe/.test(t)) wort = 'Gewerbereinigung';
+    else if (/unterhalt/.test(t)) wort = 'Unterhaltsreinigung';
+    else if (/geb(ä|ae)ude/.test(t)) wort = 'Gebäudereinigung';
+    if (wort) $$('[data-kw]').forEach(function(el){ el.textContent = wort; });
+  }catch(e){}
+
   /* Kopf und mobile Leiste */
   var kopf = $('#kopf'), mob = $('#leiste-mobil'), anfrage = $('#anfrage');
   function scroll(){
