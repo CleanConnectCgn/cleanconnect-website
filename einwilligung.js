@@ -205,8 +205,11 @@
     '#cc-ew label b{color:#fff;font-weight:600}',
     '#cc-ew input{margin-top:3px;accent-color:' + TEAL + ';width:16px;height:16px;flex:0 0 auto}',
     '#cc-ew button{text-align:center}',
-    '@media(max-width:600px){#cc-ew{padding:14px 16px}#cc-ew .cc-tx{flex-basis:100%}#cc-ew .cc-kn{flex:1 1 100%;width:100%}',
-    '#cc-ew button{flex:1 1 100%;min-width:0;padding:11px 14px}#cc-ew .cc-mehr{order:3}}'
+    '@media(max-width:600px){#cc-ew{padding:12px 14px}#cc-ew .cc-in{gap:10px}#cc-ew .cc-tx{flex-basis:100%}#cc-ew .cc-kn{flex:1 1 100%;width:100%;gap:8px}',
+    '#cc-ew h2{font-size:14px;margin-bottom:4px}#cc-ew p{font-size:12px;line-height:1.45}',
+    // „Nur notwendige“ und „Alle akzeptieren“ gleich groß nebeneinander, „Einstellungen“ darunter
+    '#cc-ew button{flex:1 1 40%;min-width:0;padding:11px 10px}#cc-ew .cc-mehr{order:3;flex-basis:100%;padding:8px 10px;border-color:transparent;text-decoration:underline}',
+    '#cc-ew .cc-wahl ~ .cc-kn button{flex-basis:40%}}'
   ].join('');
 
   function datenschutzLink() {
@@ -275,9 +278,11 @@
     box.setAttribute('aria-labelledby', 'cc-ew-t');
     box.setAttribute('aria-describedby', 'cc-ew-d');
 
-    var zweck = ['eine erweiterte Besucherstatistik auf unserem eigenen Server (Lesezeit, Scrolltiefe, Klicks)'];
-    if (angebot('google')) zweck.push('Google Ads, um zu messen, welche Anzeigen zu Anfragen führen, und für Remarketing');
-    if (angebot('clarity')) zweck.push('Microsoft Clarity für Heatmaps und Aufzeichnungen, wo geklickt und gescrollt wird');
+    // Erste Ebene kurz (20.12.2026): Auf dem Handy verdeckte der lange Text über die Hälfte der Landingpage.
+    // Zwecke, Empfänger samt USA, Freiwilligkeit, Widerruf und Link bleiben vorn; Rechtsgrundlagen in den Einstellungen.
+    var zweck = ['eine erweiterte Statistik auf unserem eigenen Server'];
+    if (angebot('google')) zweck.push('Google Ads (Erfolgsmessung und Remarketing)');
+    if (angebot('clarity')) zweck.push('Microsoft Clarity (Heatmaps, Aufzeichnungen)');
     zweck.push('Google Maps ohne weiteren Klick');
     var dritte = ['Google'];
     if (angebot('clarity')) dritte.push('Microsoft');
@@ -286,9 +291,9 @@
     var html = '<div class="cc-in"><div class="cc-tx">' +
       '<h2 id="cc-ew-t" tabindex="-1">Ihre Datenschutz-Einstellungen</h2>' +
       '<p id="cc-ew-d">Mit Ihrer Einwilligung nutzen wir ' + liste + '. ' +
-      'Dabei werden Daten an ' + dritte.join(' bzw. ') + ' übertragen, auch in die USA. ' +
-      'Die Einwilligung umfasst den Zugriff auf Ihr Gerät (§ 25 TDDDG) und die anschließende Verarbeitung (Art. 6 Abs. 1 lit. a DSGVO). ' +
-      'Sie ist freiwillig; die Website funktioniert auch ohne. Widerrufen können Sie jederzeit für die Zukunft über „Cookie-Einstellungen“ am Seitenende. ' +
+      'Dabei gehen Daten an ' + dritte.join(' bzw. ') + ', auch in die USA. ' +
+      'Freiwillig, die Seite funktioniert auch ohne; Widerruf jederzeit über „Cookie-Einstellungen“ am Seitenende. ' +
+      (einstellungen ? 'Die Einwilligung umfasst den Zugriff auf Ihr Gerät (§ 25 TDDDG) und die anschließende Verarbeitung (Art. 6 Abs. 1 lit. a DSGVO). ' : '') +
       '<a href="' + datenschutzLink() + '">Datenschutzerklärung</a></p></div>';
 
     var kartenSitzung = false;
