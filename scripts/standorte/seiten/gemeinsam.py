@@ -292,7 +292,11 @@ def nachbar_links(lk, ort):
 
 def weitere_leistungen(lk, ort):
     """Liste <a> zu den anderen Leistungen am selben Ort (Klassen setzt die Leistung selbst)."""
-    return "\n".join(f'<a href="{url(x, ort)}">{e(LEISTUNGEN[x]["name"])}</a>' for x in LEISTUNG_REIHENFOLGE if x != lk)
+    links = [f'<a href="{url(x, ort)}">{e(LEISTUNGEN[x]["name"])}</a>' for x in LEISTUNG_REIHENFOLGE if x != lk]
+    if ort == "koeln":  # Leistungen, die es nur als Köln-Hauptseite gibt (21.12.2026)
+        links += ['<a href="../praxisreinigung-koeln.html">Praxisreinigung</a>',
+                  '<a href="../hausmeisterservice-koeln.html">Hausmeisterservice</a>']
+    return "\n".join(links)
 
 
 def vorher_nachher(lk, n=2):
