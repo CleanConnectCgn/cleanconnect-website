@@ -37,6 +37,20 @@ FESTE_RATGEBER = [
 ]
 NEUESTE_RATGEBER = 3
 
+# Verwandte Artikel (21.12.2026): Viele Artikel waren nur ueber blog/index.html verlinkt und
+# wurden von Google nicht abgerufen. Jeder Artikel verweist im Block "Weiterfuehrende Links"
+# auf die naechsten VERWANDTE Artikel seines Themas (Ring nach Datum), so bekommt auch jeder
+# Artikel Links von anderen. Die Reihenfolge der Muster entscheidet, Rest = "firma".
+VERWANDTE = 3
+THEMEN = [
+    ("haus", r"treppenhaus|hausverwaltung|weg-|winterdienst|keller"),
+    ("firma", r"reinigungsfirma|reinigungsvertrag|angebote-|stundensatz|leistungsverzeichnis|"
+              r"qualitaetskontrolle|deutschsprachig|blauer-engel|putzfirma"),
+    ("spezial", r"grundreinigung|glasreinigung|fenster|schaufenster|photovoltaik|teppich|boden|"
+                r"bauend|umzug|fruehjahr|karneval|laden|showroom"),
+    ("buero", r"buero|arbeitsplatz|praxis|kanzlei|seminar|empfang|muelltrennung|unterhaltsreinigung"),
+]
+
 FRONTMATTER_RE = re.compile(r"<!--\s*FRONTMATTER\s*(.*?)-->", re.DOTALL)
 COMMENT_RE = re.compile(r"<!--(?!\s*FRONTMATTER).*?-->\s*", re.DOTALL)
 # Reste aus _TEMPLATE.html, die nie oeffentlich werden duerfen.
@@ -244,6 +258,39 @@ def update_startseite(articles):
     return True
 
 
+def thema(slug):
+    return next((name for name, muster in THEMEN if re.search(muster, slug)), "firma")
+
+
+def update_verwandte(articles):
+    """Schreibt Links auf verwandte Artikel ans Ende des Blocks "Weiterfuehrende Links"
+    (zwischen <!-- VERWANDT_START --> und <!-- VERWANDT_ENDE -->)."""
+    gruppen = {}
+    for path, fields in articles:
+        gruppen.setdefault(thema(path.stem), []).append((path, fields))
+    geaendert = 0
+    for gruppe in gruppen.values():
+        gruppe.sort(key=lambda a: (a[1].get("publish_date", ""), a[0].stem))
+        for i, (path, _fields) in enumerate(gruppe):
+            text = path.read_text(encoding="utf-8")
+            ohne = re.sub(r"\s*<!-- VERWANDT_START -->.*?<!-- VERWANDT_ENDE -->", "", text, flags=re.DOTALL)
+            block = re.search(r'<div class="internal-links">.*?(?=\s*</div>)', ohne, re.DOTALL)
+            if not block:
+                print(f"[warn] {path.name}: kein Block internal-links, keine verwandten Artikel")
+                continue
+            andere = [a for a in gruppe[i + 1:] + gruppe[:i] if f'href="{a[0].name}"' not in block.group(0)]
+            if not andere:
+                continue
+            links = "\n".join(
+                f'    <a href="{escape(p.name)}">{escape(f.get("title", p.stem))}</a>' for p, f in andere[:VERWANDTE])
+            neu = (ohne[:block.end()] + "\n    <!-- VERWANDT_START -->\n" + links
+                   + "\n    <!-- VERWANDT_ENDE -->" + ohne[block.end():])
+            if neu != text:
+                path.write_text(neu, encoding="utf-8")
+                geaendert += 1
+    return geaendert
+
+
 def update_sitemap(published, index_changed, today):
     if not SITEMAP_PATH.exists() or not (published or index_changed):
         return False
@@ -293,9 +340,10 @@ def main():
     articles = collect_public_articles()
     index_changed = update_blog_index(articles)
     startseite_changed = update_startseite(articles)
+    verwandte_changed = update_verwandte(articles)
     sitemap_changed = update_sitemap(published, index_changed, today)
 
-    if not published and not index_changed and not startseite_changed and not sitemap_changed:
+    if not (published or index_changed or startseite_changed or verwandte_changed or sitemap_changed):
         print("Keine faelligen Artikel, keine Aenderungen.")
         return 0
 
@@ -303,6 +351,7 @@ def main():
         f"Fertig: {len(published)} Artikel veroeffentlicht, "
         f"blog/index.html {'aktualisiert' if index_changed else 'unveraendert'}, "
         f"Startseite {'aktualisiert' if startseite_changed else 'unveraendert'}, "
+        f"verwandte Artikel in {verwandte_changed} Dateien, "
         f"sitemap.xml {'aktualisiert' if sitemap_changed else 'unveraendert'}."
     )
     return 0

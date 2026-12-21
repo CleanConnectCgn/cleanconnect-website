@@ -952,6 +952,10 @@ def aktualisiere_hub(geaendert):
             f'      <a href="{("" if (lk, o) in AUSNAHMEN else "standorte/")}{url(lk, o).replace("../", "")}">{e(ORTE[o]["name"])}</a>'
             for o in ORT_REIHENFOLGE)
         karten.append(f'  <div class="hub-card">\n    <h2>{e(l["name"])}</h2>\n    <p>{e(l["kicker"])}</p>\n    <div class="hub-links">\n{links}\n    </div>\n  </div>')
+    # Leistungen mit nur einer Seite (Köln und Umland gemeinsam), seit 21.12.2026
+    for name, kicker, ziel in (("Praxisreinigung", "Arzt- &amp; Therapiepraxen", "praxisreinigung-koeln.html"),
+                               ("Hausmeisterservice", "Kontrollgänge &amp; kleine Reparaturen", "hausmeisterservice-koeln.html")):
+        karten.append(f'  <div class="hub-card">\n    <h2>{name}</h2>\n    <p>{kicker}</p>\n    <div class="hub-links">\n      <a href="{ziel}">Köln und Umland</a>\n    </div>\n  </div>')
     neu = '<div class="wrap hub-grid">\n' + "\n".join(karten) + "\n</div>\n</main>\n<footer>"
     s, n = re.subn(r'<div class="wrap hub-grid">.*?</div>\s*</div>\s*(?:</main>\s*)?<footer>', lambda m: neu, s, count=1, flags=re.S)
     assert n == 1, "hub-grid nicht gefunden"
