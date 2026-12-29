@@ -49,6 +49,7 @@ jobs:
             put -O $SFTP_DIR index.html;
             put -O $SFTP_DIR impressum.html;
             put -O $SFTP_DIR datenschutz.html;
+            put -O $SFTP_DIR privacy-us.html;
             put -O $SFTP_DIR agb.html;
             put -O $SFTP_DIR widerruf.html;
             put -O $SFTP_DIR fonts.css;
