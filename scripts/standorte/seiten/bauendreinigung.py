@@ -7,7 +7,7 @@ Richtpreis seit 03.12.2026: h × 38 € netto als Spanne (×0,9 bis ×1,15, mind
 import json
 import math
 
-from seiten.gemeinsam import (gebiet_chips, ORTE, LEISTUNGEN, ORT_REIHENFOLGE, e, zahl, kopf, nav, fragen_html, kontakt, karte,
+from seiten.gemeinsam import (gebiet_chips, inkl, ORTE, LEISTUNGEN, ORT_REIHENFOLGE, e, zahl, kopf, nav, fragen_html, kontakt, karte,
                               nachbar_links, weitere_leistungen, vorher_nachher, fuss, km_buero, pruefe_inhalt)
 from seiten.gemeinsam import RECHEN_HINWEIS, MINDEST_AUFTRAG, spanne, spanne_txt
 from inhalte.bauendreinigung import INHALT
@@ -43,7 +43,14 @@ def richtpreis(h):
     return f"{MINDEST_AUFTRAG} € netto (Mindestauftrag)" if mindest else f"ca. {spanne_txt(unten, oben)} netto"
 
 
+def brutto_preis(h):
+    unten, oben, mindest = spanne(h * SATZ, MINDEST_AUFTRAG)
+    return ("" if mindest else "ca. ") + inkl(unten, oben) + " inkl. MwSt."
+
+
 CSS = """
+/* Preis inkl. MwSt. (PAngV) */
+.brutto{display:block;font-weight:800}
 :root{--beton:#e3e3e0;--beton2:#d3d4d1;--weiss:#f7f7f5;--dunkel:#25282a;--mitte:#575c60;--linie:#bdbfbc;--gelb:#f2c300;--hell:#c9ccce}
 body{background:var(--beton);color:var(--dunkel)}
 a{color:#25282a}
@@ -170,6 +177,8 @@ SKRIPT = r"""
     document.getElementById('w-team').textContent = h > 40 ? 'mehrere Personen, 1–2 Tage' : 'kleines Team, 1 Tag';
     var k = h * 38, u = Math.floor(k * 0.9 / 10 + 0.5) * 10, o = Math.floor(k * 1.15 / 10 + 0.5) * 10;
     document.getElementById('w-preis').textContent = 'Richtpreis: ' + (o < 150 ? '150 € netto (Mindestauftrag)' : 'ca. ' + Math.max(150, u).toLocaleString('de-DE') + '–' + o.toLocaleString('de-DE') + ' € netto');
+    var br = function (x) { return Math.round(x * 119 / 100).toLocaleString('de-DE'); };
+    document.getElementById('w-brutto').textContent = (o < 150 ? '178,50 €' : 'ca. ' + br(Math.max(150, u)) + '–' + br(o) + ' €') + ' inkl. MwSt.';
     var ul = document.getElementById('w-liste');
     while (ul.firstChild) ul.removeChild(ul.firstChild);
     function punkt(kopf, text) {
@@ -234,7 +243,7 @@ def render(ort):
         f'<fieldset><legend>Zustand</legend><div class="zustand">{zust}</div></fieldset></form>'
         '<div class="wz-rechts" aria-live="polite"><div><span class="l">Aufwand, geschätzt</span>'
         f'<span class="gross" id="w-stunden">ca. {zahl(von)}–{zahl(bis)} Arbeitsstunden</span></div>'
-        f'<span class="preis" id="w-preis">Richtpreis: {richtpreis(h)}</span>'
+        f'<span class="preis" id="w-preis">Richtpreis: {richtpreis(h)}</span><span class="preis brutto" id="w-brutto">{brutto_preis(h)}</span>'
         f'<span class="team" id="w-team">{team}</span>'
         f'<span class="l" id="w-anzahl"></span>'
         f'<ul class="liste" id="w-liste">{liste}</ul>'

@@ -16,6 +16,8 @@ LK = "bueroreinigung"
 pruefe_inhalt(LK, INHALT)
 
 CSS = """
+/* Preis inkl. MwSt. (PAngV) */
+.brutto{display:block;font-weight:800}
 :root{--nacht:#082326;--tiefe:#0d2f33;--platte:#12393e;--linie:#25555a;--text:#e5f0ef;--leise:#a7c4c2;--teal:#00C5C4;--teal-d:#052b2a;--papier:#f4f1e8;--tinte:#10292b}
 body{background:var(--nacht);color:var(--text)}
 a{color:#7fe3e1}
@@ -71,7 +73,10 @@ h1 span{display:block;margin-top:12px;font-size:.45em;line-height:1.3;letter-spa
 .bsp .zahl small{display:block;font-family:'Inter',sans-serif;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);font-weight:600;margin-bottom:4px}
 .bsp p{margin:0}
 .bsp .rechenhinweis{grid-column:1/-1;font-size:13px;color:var(--leise)}
-.bsp .zahl{font-size:clamp(24px,5vw,40px)}
+.bsp .zahl{font-size:clamp(19px,4.6vw,26px);line-height:1.25}
+.bsp .zahl .brutto{color:var(--teal)}
+.zeitreihe .brutto{display:flex}
+.zeitreihe .brutto span,.zeitreihe .brutto b{color:var(--teal);font-weight:700}
 .cc-vn{margin-top:34px}
 .cc-vn h3{font-size:16px;color:#fff}
 .cc-vn-bilder{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:560px;margin-top:10px}
@@ -113,6 +118,7 @@ SKRIPT = r"""
   if (!f) return;
   var SATZ = 32, MIN = 280, WOCHEN = 4.33, LEIST = 120, MAXQM = 600, BEANSPR = {normal: 1, hoch: 1.3, sehr_hoch: 1.6};
   var de = function (n, d) { return n.toLocaleString('de-DE', {minimumFractionDigits: d || 0, maximumFractionDigits: d || 0}); };
+  var br = function (n) { return de(Math.round(n * 119 / 100)); };  // inkl. 19 % MwSt.
   function viertel(h) { return Math.max(1, Math.floor(h * 4 + 0.5) / 4); }
   function r10(x) { return Math.floor(x / 10 + 0.5) * 10; }
   function rechne() {
@@ -123,16 +129,17 @@ SKRIPT = r"""
     document.getElementById('b-qm').textContent = de(qm) + ' m²';
     document.getElementById('b-qm-klein').textContent = ap + ' × ' + je + ' m² Arbeitsplatz, Flure, Küche und Sanitär eingerechnet';
     if (qm >= MAXQM) {
-      ['b-std', 'b-einsatz', 'b-woche', 'b-monat'].forEach(function (id) { document.getElementById(id).textContent = '–'; });
+      ['b-std', 'b-einsatz', 'b-woche', 'b-monat', 'b-brutto'].forEach(function (id) { document.getElementById(id).textContent = '–'; });
       document.getElementById('b-mindest').textContent = 'Ab 600 m² erstellen wir ein individuelles Angebot nach Besichtigung.';
       return;
     }
     var std = viertel(0.5 + qm / LEIST * bf), roh = std * takt * WOCHEN * SATZ, u = r10(roh * 0.9), o = r10(roh * 1.15), nur = o < MIN;
     document.getElementById('b-std').textContent = de(std, 2) + ' Std.';
-    document.getElementById('b-einsatz').textContent = de(std * SATZ, 0) + ' €';
+    document.getElementById('b-einsatz').textContent = de(std * SATZ, 0) + ' / ' + br(std * SATZ) + ' €';
     document.getElementById('b-woche').textContent = de(std * takt, 2) + ' Std.';
     document.getElementById('b-monat').textContent = nur ? '280 € (Mindestpreis)' : de(Math.max(MIN, u)) + '–' + de(o) + ' €';
-    document.getElementById('b-mindest').textContent = nur ? 'Mindestpreis 280 € netto im Monat greift' : 'bei ' + takt + '× pro Woche, netto';
+    document.getElementById('b-brutto').textContent = nur ? '333,20 €' : br(Math.max(MIN, u)) + '–' + br(o) + ' €';
+    document.getElementById('b-mindest').textContent = nur ? 'Hier gilt unser Mindestpreis im Monat.' : 'bei ' + takt + '× pro Woche';
   }
   f.addEventListener('input', rechne); f.addEventListener('change', rechne);
   rechne();
@@ -184,9 +191,10 @@ def render(ort):
         '<div class="pfeil" aria-hidden="true">&rarr;</div>'
         '<div class="stufe" aria-live="polite"><h3>3 · Zeit und Preis</h3>'
         '<span class="gross" id="b-std">–</span><span class="gross-klein">je Einsatz, inklusive Vorbereitung und Wege im Objekt</span>'
-        '<div class="zeitreihe"><div><span>Pro Einsatz</span><b id="b-einsatz">–</b></div>'
+        '<div class="zeitreihe"><div><span>Pro Einsatz netto / inkl. MwSt.</span><b id="b-einsatz">–</b></div>'
         '<div><span>Pro Woche</span><b id="b-woche">–</b></div>'
-        '<div><span>Pro Monat netto</span><b id="b-monat">–</b></div></div>'
+        '<div><span>Pro Monat netto</span><b id="b-monat">–</b></div>'
+        '<div class="brutto"><span>Pro Monat inkl. MwSt.</span><b id="b-brutto">–</b></div></div>'
         '<span class="gross-klein" id="b-mindest"></span></div></form>'
         '<p class="rechner-fuss">Der Wert je Arbeitsplatz ist Ihre Annahme, kein Normwert. Gerechnet wird mit 120 m² pro Stunde plus einer halben Stunde je Einsatz für Vorbereitung und Wege im Objekt, zu 32 € netto. '
         f'{e(RECHEN_HINWEIS)} '
@@ -204,7 +212,7 @@ def render(ort):
         + "".join(f"<p>{e(x)}</p>" for x in i["achten"]) + "</div></div></section>",
         # Zeitfenster + Beispiel
         f'<section class="block"><div class="huelle"><h2>{e(i["beispiel_titel"])}</h2>'
-        f'<div class="bsp"><div class="zahl"><small>Rechenbeispiel</small>{e(bsp["monat_txt"])}</div>'
+        f'<div class="bsp"><div class="zahl"><small>Rechenbeispiel</small>{e(bsp["monat_txt"])}<span class="brutto">{bsp["monat_brutto"]} inkl. MwSt.</span></div>'
         + f'<p>{e(b["text"])} Das ergibt {e(bsp["satz"])}</p><p class="rechenhinweis">{e(RECHEN_HINWEIS)}</p></div>'
         '<div class="zeitstrahl">'
         '<div><b>Vor Arbeitsbeginn</b><span>Die Räume sind fertig, wenn das Team kommt.</span></div>'

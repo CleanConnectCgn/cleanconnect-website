@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Treppenhausreinigung Köln ab 150 €/Monat | Clean Connect</title>
-<meta name="description" content="Treppenhausreinigung in Köln für Hausverwaltungen und WEGs: feste Pauschale 150–300 € netto im Monat, Umlage je Wohnung berechnen, Nachweis je Einsatz.">
+<title>Treppenhausreinigung Köln: Preis berechnen | Clean Connect</title>
+<meta name="description" content="Treppenhausreinigung in Köln für Hausverwaltungen und WEGs: Pauschale 150–300 € netto (178,50–357 € inkl. MwSt.) im Monat, Umlage je Wohnung.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://cleanconnect.de/treppenhausreinigung-koeln.html">
 <meta property="og:type" content="website">
@@ -118,7 +118,7 @@
           "name": "Was kostet Treppenhausreinigung in Köln?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Wir rechnen eine monatliche Pauschale zwischen 150 und 300 € netto pro Treppenhaus ab, abhängig von Stockwerken, Parteien, Turnus und ob der Kellerflur dazugehört. Ein Haus mit vier Etagen und wöchentlicher Reinigung liegt bei rund 180 bis 220 € netto im Monat. In unseren eigenen Angeboten lag der Median bei wöchentlicher Reinigung bei 218 € netto (Preisspiegel)."
+            "text": "Wir rechnen eine monatliche Pauschale zwischen 150 und 300 € netto (178,50 bis 357 € inkl. MwSt.) pro Treppenhaus ab, abhängig von Stockwerken, Parteien, Turnus und ob der Kellerflur dazugehört. Ein Haus mit vier Etagen und wöchentlicher Reinigung liegt bei rund 180 bis 220 € netto (214 bis 262 € inkl. MwSt.) im Monat. In unseren eigenen Angeboten lag der Median bei wöchentlicher Reinigung laut Preisspiegel bei 218 € netto (259 € inkl. MwSt.)."
           }
         },
         {
@@ -236,8 +236,10 @@ h1 span{color:var(--leise);font-weight:500}
 .gross small{display:block;font-size:13px;color:var(--leise);margin-top:2px}
 .zeilen{width:100%;border-collapse:collapse;font-size:14.5px}
 .zeilen td{padding:8px 0;border-top:1px solid var(--linie)}
+.zeilen .haupt td{font-weight:700}
 .zeilen td:last-child{text-align:right;font-family:var(--display);font-weight:700}
 .ergebnis p{font-size:12.5px;color:var(--leise)}
+#r-netto,#r-brutto{white-space:nowrap}
 .ergebnis .knopf{justify-content:center}
 
 /* Abschnitte */
@@ -327,7 +329,7 @@ footer a{color:#9aa6a3;text-decoration:underline;text-underline-offset:2px}
   <div class="huelle">
     <p class="ort">Treppenhausreinigung · Köln · für Hausverwaltungen und WEGs</p>
     <h1>Treppenhausreinigung in Köln. <span>Eine feste Pauschale, ein Nachweis je Einsatz.</span></h1>
-    <p class="unter">Wir reinigen Treppenhäuser für Hausverwaltungen, Eigentümergemeinschaften und Vermieter. Sie zahlen eine feste Pauschale von 150 bis 300 € netto im Monat pro Treppenhaus, sehen jeden Einsatz und bekommen Mängel direkt gemeldet.</p>
+    <p class="unter">Wir reinigen Treppenhäuser für Hausverwaltungen, Eigentümergemeinschaften und Vermieter. Sie zahlen eine feste Pauschale von 150 bis 300 € netto (178,50 bis 357 € inkl. MwSt.) im Monat pro Treppenhaus, sehen jeden Einsatz und bekommen Mängel direkt gemeldet.</p>
     <div class="knoepfe">
       <a class="knopf knopf-haupt" href="#rechner">Pauschale und Umlage berechnen</a>
       <a class="knopf" href="tel:+4922195490625">0221 95490625</a>
@@ -351,15 +353,15 @@ footer a{color:#9aa6a3;text-decoration:underline;text-underline-offset:2px}
       </form>
       <div class="schnitt"><svg id="t-haus" viewBox="0 0 320 392" role="img" aria-label="Schnitt durch das Haus"></svg></div>
       <div class="ergebnis" aria-live="polite">
-        <div class="gross"><span>je Wohnung und Monat</span><b id="r-wohnung">ca. 29,01 €</b><small id="r-wohnung-hinweis">inklusive 19 % MwSt., 8 Wohnungen</small></div>
+        <div class="gross" data-brutto><span>je Wohnung und Monat</span><b id="r-wohnung">ca. 29,01 €</b><small id="r-wohnung-hinweis">inklusive 19 % MwSt., 8 Wohnungen</small></div>
         <table class="zeilen">
           <tbody>
-            <tr><td>Pauschale pro Monat, netto</td><td id="r-netto">180–220 €</td></tr>
-            <tr><td>Mittelwert pro Monat, brutto</td><td id="r-brutto">232 €</td></tr>
-            <tr><td>je Wohnung im Jahr</td><td id="r-jahr">348 €</td></tr>
+            <tr><td>Pauschale pro Monat, netto</td><td id="r-netto" data-brutto>180–220 €</td></tr>
+            <tr class="haupt"><td>Pauschale pro Monat, inkl. MwSt.</td><td id="r-brutto" data-brutto>214–262 €</td></tr>
+            <tr><td id="r-jahr-text">je Wohnung im Jahr, inkl. MwSt.</td><td id="r-jahr" data-brutto>348 €</td></tr>
           </tbody>
         </table>
-        <p id="r-fuss">Unsere Pauschale liegt zwischen 150 und 300 € netto pro Treppenhaus und Monat. Wo genau, klären wir bei der Besichtigung. Für mehrere Häuser einer Verwaltung gibt es Staffelpreise. Unverbindliche Annäherung. Den festen Preis nennen wir nach Besichtigung, Rücksprache oder anhand von Fotos.</p>
+        <p id="r-fuss">Unsere Pauschale liegt zwischen 150 und 300 € netto (178,50 bis 357 € inkl. MwSt.) pro Treppenhaus und Monat. Wo genau, klären wir bei der Besichtigung. Für mehrere Häuser einer Verwaltung gibt es Staffelpreise. Unverbindliche Annäherung. Den festen Preis nennen wir nach Besichtigung, Rücksprache oder anhand von Fotos.</p>
         <a class="knopf knopf-haupt" id="r-anfrage" href="./?quelle=treppenhaus-rechner#kontakt">Besichtigung anfragen</a>
       </div>
     </div>
@@ -370,7 +372,7 @@ footer a{color:#9aa6a3;text-decoration:underline;text-underline-offset:2px}
   <div class="huelle">
     <h2>Was Sie als Verwaltung von uns bekommen</h2>
     <div class="zusagen">
-      <div><h3>Feste Pauschale</h3><p>150 bis 300 € netto pro Monat und Treppenhaus, keine Abrechnung nach Minuten.</p></div>
+      <div><h3>Feste Pauschale</h3><p>150 bis 300 € netto (178,50 bis 357 € inkl. MwSt.) pro Monat und Treppenhaus, keine Abrechnung nach Minuten.</p></div>
       <div><h3>Nachweis je Einsatz</h3><p>Sie sehen, wann wir da waren. Das hilft bei Rückfragen von Mietern und bei der Nebenkostenabrechnung.</p></div>
       <div><h3>Mängel werden gemeldet</h3><p>Defekte Lampen, Schäden, abgestellter Sperrmüll: Wir melden es der Verwaltung.</p></div>
       <div><h3>Mehrere Häuser, ein Tag</h3><p>Häuser einer Verwaltung in derselben Gegend bündeln wir auf einen Tag. Dafür gibt es Staffelpreise.</p></div>
@@ -424,7 +426,7 @@ footer a{color:#9aa6a3;text-decoration:underline;text-underline-offset:2px}
   <div class="huelle">
     <h2>Häufige Fragen von Hausverwaltungen</h2>
     <div class="fragen">
-      <details><summary>Was kostet Treppenhausreinigung in Köln?</summary><p>Wir rechnen eine monatliche Pauschale zwischen 150 und 300 € netto pro Treppenhaus ab, abhängig von Stockwerken, Parteien, Turnus und ob der Kellerflur dazugehört. Ein Haus mit vier Etagen und wöchentlicher Reinigung liegt bei rund 180 bis 220 € netto im Monat. In unseren eigenen Angeboten lag der Median bei wöchentlicher Reinigung bei 218 € netto (<a href="preisspiegel.html">Preisspiegel</a>).</p></details>
+      <details><summary>Was kostet Treppenhausreinigung in Köln?</summary><p>Wir rechnen eine monatliche Pauschale zwischen 150 und 300 € netto (178,50 bis 357 € inkl. MwSt.) pro Treppenhaus ab, abhängig von Stockwerken, Parteien, Turnus und ob der Kellerflur dazugehört. Ein Haus mit vier Etagen und wöchentlicher Reinigung liegt bei rund 180 bis 220 € netto (214 bis 262 € inkl. MwSt.) im Monat. In unseren eigenen Angeboten lag der Median bei wöchentlicher Reinigung laut <a href="preisspiegel.html">Preisspiegel</a> bei 218 € netto (259 € inkl. MwSt.).</p></details>
       <details><summary>Können die Kosten auf die Mieter umgelegt werden?</summary><p>Ja, wenn der Mietvertrag das vorsieht. Die Reinigung der gemeinsam genutzten Gebäudeteile wie Zugänge, Flure, Treppen und Keller gehört zu den Betriebskosten nach § 2 Nr. 9 der Betriebskostenverordnung. Unsere Rechnungen weisen die Leistung dafür passend aus.</p></details>
       <details><summary>Wie oft wird das Treppenhaus gereinigt?</summary><p>Meist wöchentlich oder alle zwei Wochen, je nach Anzahl der Parteien und Nutzung. Seltenere Arbeiten wie Fenster, Heizkörper oder Spinnweben laufen monatlich oder quartalsweise.</p></details>
       <details><summary>Gehört der Aufzug dazu?</summary><p>Nicht automatisch, er wird aber häufig mit vereinbart: Boden der Kabine wischen, Spiegel, Wände und Bedienfeld abwischen. Das legen wir im Leistungsverzeichnis fest.</p></details>
@@ -520,10 +522,11 @@ footer a{color:#9aa6a3;text-decoration:underline;text-underline-offset:2px}
     var b = netto * 1.19, basis = brutto ? b : netto;
     var u = Math.max(150, Math.round(netto * 0.9 / 10) * 10), o = Math.min(300, Math.round(netto * 1.15 / 10) * 10);
     document.getElementById('r-netto').textContent = Math.round(u).toLocaleString('de-DE') + '–' + eur(o);
-    document.getElementById('r-brutto').textContent = eur(b);
+    document.getElementById('r-brutto').textContent = Math.round(u * 119 / 100).toLocaleString('de-DE') + '–' + eur(Math.round(o * 119 / 100));
     document.getElementById('r-wohnung').textContent = 'ca. ' + (basis / wohnungen).toLocaleString('de-DE', {minimumFractionDigits: 2, maximumFractionDigits: 2}) + ' €';
     document.getElementById('r-wohnung-hinweis').textContent = brutto ? 'inklusive 19 % MwSt., ' + wohnungen + ' Wohnungen' : 'netto, ' + wohnungen + ' Wohnungen';
     document.getElementById('r-jahr').textContent = eur(basis / wohnungen * 12);
+    document.getElementById('r-jahr-text').textContent = 'je Wohnung im Jahr, ' + (brutto ? 'inkl. MwSt.' : 'netto');
     haus(etagen, keller, wohnungen);
     svg.setAttribute('aria-label', 'Schnitt durch ein Haus mit ' + etagen + ' Etagen und ' + wohnungen + ' Wohnungen' + (keller ? ', Kellerflur wird gereinigt' : ''));
   }

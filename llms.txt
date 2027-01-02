@@ -2,7 +2,7 @@
 
 > Inhabergeführte Gebäudereinigung aus Köln für Hausverwaltungen, Büros, Praxen und Gewerbeobjekte. Gegründet 2024, mehr als 20 Reinigungskräfte, Absprachen auf Deutsch, ein persönlicher Ansprechpartner pro Objekt. Bei Google 43 Bewertungen, 41 mit 5 Sternen und 2 mit 4 Sternen, im Schnitt gerundet 5,0 von 5 (Stand Dezember 2026).
 
-Preise (netto): Unterhalts- und Büroreinigung 32 € pro Stunde (mindestens 280 € im Monat je Objekt), Grundreinigung 38 € und Glasreinigung 45 € pro Stunde (je mindestens 150 € pro Auftrag), Treppenhausreinigung 150 bis 300 € pro Monat und Treppenhaus, Hausmeisterservice 45 € pro Stunde (mindestens eine Stunde je Einsatz). Die Anfahrt ist bei allen Leistungen eingerechnet, es gibt keine eigene Anfahrtspauschale. Den Stundenumfang legen wir nach einer kostenlosen Besichtigung oder einer Erstreinigung zum regulären Stundensatz fest. Für Einsätze nachts sowie an Sonn- und Feiertagen gibt es einen Zuschlag, der vorher im Angebot steht; abends und samstags nicht. Die Rechner auf der Website zeigen eine unverbindliche Spanne für normal genutzte Objekte; Gastronomie, Bars oder stark verschmutzte Räume brauchen mehr Zeit, ab 600 m² gibt es nur ein individuelles Angebot.
+Preise (netto, in Klammern inkl. 19 % MwSt.): Unterhalts- und Büroreinigung 32 € (38,08 €) pro Stunde, mindestens 280 € (333,20 €) im Monat je Objekt. Grundreinigung 38 € (45,22 €) und Glasreinigung 45 € (53,55 €) pro Stunde, je mindestens 150 € (178,50 €) pro Auftrag. Treppenhausreinigung 150 bis 300 € (178,50 bis 357 €) pro Monat und Treppenhaus. Hausmeisterservice 45 € (53,55 €) pro Stunde, mindestens eine Stunde je Einsatz. Die Anfahrt ist bei allen Leistungen eingerechnet, es gibt keine eigene Anfahrtspauschale. Den Stundenumfang legen wir nach einer kostenlosen Besichtigung oder einer Erstreinigung zum regulären Stundensatz fest. Für Einsätze nachts sowie an Sonn- und Feiertagen gibt es einen Zuschlag, der vorher im Angebot steht; abends und samstags nicht. Die Rechner auf der Website zeigen eine unverbindliche Spanne für normal genutzte Objekte; Gastronomie, Bars oder stark verschmutzte Räume brauchen mehr Zeit, ab 600 m² gibt es nur ein individuelles Angebot.
 
 Einsatzgebiet: Köln mit allen Stadtbezirken und die Umgebung, also Leverkusen, Bergisch Gladbach, Pulheim, Frechen, Hürth, Brühl, Wesseling, Troisdorf und Bergheim. Größere Objekte auf Anfrage auch darüber hinaus.
 
@@ -12,21 +12,21 @@ Unternehmen: Clean Connect Gebäudereinigung UG (haftungsbeschränkt), Amtsgeric
 
 ## Leistungen in Köln
 
-- [Praxisreinigung Köln](https://cleanconnect.de/praxisreinigung-koeln.html): Arzt-, Zahnarzt-, Physio- und Therapiepraxen, abends nach der Sprechstunde, nach dem Hygieneplan der Praxis, Reinigungsplan-Rechner, 32 € netto pro Stunde
-- [Büroreinigung Köln](https://cleanconnect.de/bueroreinigung-koeln.html): Büros, Kanzleien und Agenturen, Kostenrechner mit Grundriss, Anleitung zum Wechsel der Reinigungsfirma, 32 € netto pro Stunde
+- [Praxisreinigung Köln](https://cleanconnect.de/praxisreinigung-koeln.html): Arzt-, Zahnarzt-, Physio- und Therapiepraxen, abends nach der Sprechstunde, nach dem Hygieneplan der Praxis, Reinigungsplan-Rechner, 32 € netto (38,08 € inkl. MwSt.) pro Stunde
+- [Büroreinigung Köln](https://cleanconnect.de/bueroreinigung-koeln.html): Büros, Kanzleien und Agenturen, Kostenrechner mit Grundriss, Anleitung zum Wechsel der Reinigungsfirma, 32 € netto (38,08 € inkl. MwSt.) pro Stunde
 - [Unterhaltsreinigung Köln](https://cleanconnect.de/unterhaltsreinigung-koeln.html): regelmäßige Reinigung von Büros, Praxen, Läden und Showrooms, Leistungsverzeichnis zum Zusammenstellen, Preisspiegel aus 113 Angeboten
-- [Treppenhausreinigung Köln](https://cleanconnect.de/treppenhausreinigung-koeln.html): für Hausverwaltungen und WEGs, feste Pauschale 150–300 € netto pro Treppenhaus, Rechner für Umlage je Wohnung, Nachweis je Einsatz
+- [Treppenhausreinigung Köln](https://cleanconnect.de/treppenhausreinigung-koeln.html): für Hausverwaltungen und WEGs, feste Pauschale 150–300 € netto (178,50–357 € inkl. MwSt.) pro Treppenhaus, Rechner für Umlage je Wohnung, Nachweis je Einsatz
 - [Glasreinigung Köln](https://cleanconnect.de/standorte/glasreinigung-koeln.html): Fenster, Rahmen und Schaufenster, auch einmalig ohne Reinigungsvertrag
 - [Grundreinigung Köln](https://cleanconnect.de/standorte/grundreinigung-koeln.html): einmalig vor Neueröffnung oder Mieterwechsel, oder regelmäßig, je nach Objekt einmal im Jahr bis vierteljährlich
 - [Winterdienst Köln](https://cleanconnect.de/winterdienst-koeln.html): Räum- und Streupflicht nach der Kölner Satzung, jeder Einsatz dokumentiert
-- [Hausmeisterservice Köln](https://cleanconnect.de/hausmeisterservice-koeln.html): Kontrollgänge, Mülltonnen, Leuchtmittel und kleine Reparaturen, 45 € netto pro Stunde, Monatsplan-Rechner, keine Grünpflege
+- [Hausmeisterservice Köln](https://cleanconnect.de/hausmeisterservice-koeln.html): Kontrollgänge, Mülltonnen, Leuchtmittel und kleine Reparaturen, 45 € netto (53,55 € inkl. MwSt.) pro Stunde, Monatsplan-Rechner, keine Grünpflege
 - [Alle Leistungen und Städte](https://cleanconnect.de/standorte.html): zwölf Leistungen in zehn Städten, auch Fassaden-, Photovoltaik-, Teppich- und Polsterreinigung sowie Entrümpelung
 
 ## Preise
 
-- [Preise](https://cleanconnect.de/preise.html): Stundensätze, Treppenhaus-Pauschale und wie aus dem Stundensatz ein fester Monatspreis wird. Beispiele netto im Monat: Büro 100 m² 1× pro Woche 280 € (Mindestpreis), Büro 200 m² 2× pro Woche 560–720 €, Büro 400 m² 1× pro Woche 470–600 €, Arztpraxis 150 m² 5× pro Woche 1.250–1.590 €, Treppenhaus 4 Etagen wöchentlich 180–220 €. Einmalig: Grundreinigung 280 m² PVC 800–1.020 €, Glasreinigung 10 Fensterflügel 200–260 €
+- [Preise](https://cleanconnect.de/preise.html): Stundensätze, Treppenhaus-Pauschale und wie aus dem Stundensatz ein fester Monatspreis wird. Beispiele im Monat, netto und in Klammern inkl. MwSt.: Büro 100 m² 1× pro Woche zum Mindestpreis von 280 € (333,20 €), Büro 200 m² 2× pro Woche 560–720 € (666–857 €), Büro 400 m² 1× pro Woche 470–600 € (559–714 €), Arztpraxis 150 m² 5× pro Woche 1.250–1.590 € (1.488–1.892 €), Treppenhaus 4 Etagen wöchentlich 180–220 € (214–262 €). Einmalig: Grundreinigung 280 m² PVC 800–1.020 € (952–1.214 €), Glasreinigung 10 Fensterflügel 200–260 € (238–309 €)
 - [Rechner](https://cleanconnect.de/rechner.html): Schätzung für alle Leistungen mit denselben Stundensätzen
-- [Preisspiegel](https://cleanconnect.de/preisspiegel.html): Monatspreise, die wir in 113 eigenen Angeboten genannt haben (März 2025 bis November 2026), Unterhaltsreinigung einmal pro Woche im Median 404 € netto
+- [Preisspiegel](https://cleanconnect.de/preisspiegel.html): Monatspreise, die wir in 113 eigenen Angeboten genannt haben (März 2025 bis November 2026), Unterhaltsreinigung einmal pro Woche im Median 404 € netto (481 € inkl. MwSt.)
 - [Häufige Fragen](https://cleanconnect.de/fragen.html): 36 Fragen von Kunden zu Kosten, Ablauf, Vertrag, Winterdienst und Einsatzgebiet, jeweils mit kurzer Antwort
 
 ## Städte außerhalb von Köln

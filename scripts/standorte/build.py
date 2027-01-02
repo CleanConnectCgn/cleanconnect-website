@@ -36,6 +36,7 @@ from seiten.gemeinsam import beispiel_unterhalt, beispiel_treppenhaus, spanne_tx
 import bewertungen as BEW  # noqa: E402
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 from statistik import einbauen as statistik_einbauen  # noqa: E402
+from brutto import ergaenze as brutto_ergaenze, text as brutto_text, ganz as brutto_ganz  # noqa: E402
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 OUT = os.path.join(ROOT, "standorte")
@@ -276,9 +277,10 @@ def lade_basis_css():
 TITEL_ANREIZ = {
     "unterhaltsreinigung": "32 €/Std. netto",
     "bueroreinigung": "32 €/Std. netto",
-    "glasreinigung": "45 €/Std. netto",
-    "grundreinigung": "38 €/Std. netto",
-    "treppenhausreinigung": "ab 150 €/Monat",
+    # Diese Leistungen suchen auch Privatkunden und WEG: kein Nettopreis ohne Bruttopreis im Titel (PAngV)
+    "glasreinigung": "Preis berechnen",
+    "grundreinigung": "Preis berechnen",
+    "treppenhausreinigung": "Pauschale berechnen",
     "winterdienst": "Räumen nach Satzung",
     "bauendreinigung": "Angebot nach Fotos",
     "entruempelung": "Festpreis nach Besichtigung",
@@ -475,7 +477,7 @@ def seite(lk, ort, basis_css):
 
 
 # Bei neuen Stundensaetzen hier und auf preise.html nachziehen.
-PREISSTAND = ("2026-12-02", "Dezember 2026")
+PREISSTAND = ("2027-01-02", "Januar 2027")
 
 
 def fall_html(f, prefix="", h="h3"):
@@ -695,7 +697,7 @@ def preisspiegel_seite(basis_css, geaendert):
     canonical = f"{BASE}/preisspiegel.html"
     titel = f"Unterhaltsreinigung Preise Köln: Median aus {d['objekte']} Angeboten"
     meta = (f"Was haben wir für Unterhaltsreinigung in Köln angeboten? Monatspreise aus {d['objekte']} Angeboten: "
-            f"Median {tausend(u1['median'])} netto bei einer Reinigung pro Woche.")
+            f"Median {tausend(u1['median'])} netto ({brutto_ganz(u1['median'])} € inkl. MwSt.) bei einem Termin pro Woche.")
     zeitraum = f"{monat_de(d['von'])} bis {monat_de(d['bis'])}"
     gezeigt = sum(r["anzahl"] for r in d["zeilen"])
     z7 = z.get(("unterhalt", "7x"))
@@ -703,6 +705,7 @@ def preisspiegel_seite(basis_css, geaendert):
             f"{tausend(u1['p25'])} und {tausend(u1['p75'])} netto im Monat, der Median bei {tausend(u1['median'])}. Bei zwei "
             f"Terminen pro Woche lag der Median bei {tausend(u2['median'])}, bei werktäglicher Reinigung bei {tausend(u5['median'])}. "
             f"Grundlage sind {d['objekte']} Objekte, für die wir von {zeitraum} ein Angebot geschrieben haben.")
+    kurz = brutto_text(kurz)   # auch für die Beschreibung im Schema
     schema = {"@context": "https://schema.org", "@graph": [
         {"@type": "Article", "headline": "Preisspiegel Unterhaltsreinigung Köln: Was unsere Angebote zeigen",
          "description": meta, "url": canonical, "inLanguage": "de-DE", "datePublished": "2026-11-04", "dateModified": d["stand"],
@@ -718,7 +721,10 @@ def preisspiegel_seite(basis_css, geaendert):
             {"@type": "ListItem", "position": 2, "name": "Preise", "item": f"{BASE}/preise.html"},
             {"@type": "ListItem", "position": 3, "name": "Preisspiegel", "item": canonical}]},
     ]}
-    teile = kopf(titel, meta, canonical, schema, basis_css, og_typ="article")
+    teile = kopf(titel, meta, canonical, schema, basis_css, og_typ="article",
+                 extra_css=CSS_SEITEN + ".tabelle td .brutto{display:block;margin-top:2px;white-space:nowrap}\n"
+                 "@media(max-width:560px){.tabelle table{min-width:540px;font-size:13px}.tabelle th,.tabelle td{padding:10px 7px}"
+                 ".tabelle th{font-size:11px;letter-spacing:0}.tabelle td .brutto{white-space:normal}}\n")
     a = teile.append
     teile += hero("Eigene Auswertung", "Was kostet <em>Unterhaltsreinigung</em> in Köln? Unser Preisspiegel",
                   f"Wir haben ausgewertet, welche Monatspreise wir in {d['objekte']} Angeboten genannt haben. Das zeigt, "
@@ -730,9 +736,10 @@ def preisspiegel_seite(basis_css, geaendert):
     for r in sorted(d["zeilen"], key=lambda r: (r["art"] != "unterhalt", list(RHYTHMUS).index(r["intervall"]))):
         hinweis = "*" if r["anzahl"] < 10 else ""
         a(f'      <tr><td>{ART[r["art"]]}</td><td>{RHYTHMUS[r["intervall"]]}</td><td>{r["anzahl"]}{hinweis}</td>'
-          f'<td><b>{tausend(r["median"])}</b></td><td>{tausend(r["p25"])} bis {tausend(r["p75"])}</td></tr>')
+          f'<td>{tausend(r["median"])}<b class="brutto">{brutto_ganz(r["median"])} € inkl. MwSt.</b></td>'
+          f'<td>{tausend(r["p25"])} bis {tausend(r["p75"])}<b class="brutto">{brutto_ganz(r["p25"])} bis {brutto_ganz(r["p75"])} € inkl. MwSt.</b></td></tr>')
     a("    </tbody>\n  </table></div>")
-    a('  <p class="rechner-fuss">Alle Preise netto pro Monat und Objekt. * Weniger als zehn Angebote, nur ein grober Anhaltspunkt.</p>\n</section>')
+    a('  <p class="rechner-fuss">Preise pro Monat und Objekt, oben netto, darunter inkl. 19 % MwSt. * Weniger als zehn Angebote, nur ein grober Anhaltspunkt.</p>\n</section>')
     a('<section class="text">\n  <h2>So lesen Sie die Tabelle</h2>')
     a(f'  <p><strong>Median</strong> heißt: Die Hälfte der Angebote lag darunter, die andere Hälfte darüber. Einzelne sehr große '
       f'Objekte verzerren ihn kaum, anders als einen Durchschnitt. <strong>Mittlere Hälfte</strong> heißt: Jedes zweite Angebot '
@@ -746,7 +753,7 @@ def preisspiegel_seite(basis_css, geaendert):
       'mit mehr Terminen. Für Ihr Objekt rechnet unser <a href="rechner.html">Rechner</a> mit den Stundensätzen aus der '
       '<a href="preise.html">Preisliste</a>.</p>\n</section>')
     a('<section class="text">\n  <h2>Was im Preis enthalten ist</h2>')
-    a('  <p>Alle Preise sind netto. Reinigungsmittel, Wasseraufbereitung und die Anfahrt sind enthalten, Verbrauchsmaterial wie '
+    a('  <p>Wir nennen den Nettopreis und dazu den Preis inkl. 19 % MwSt. Reinigungsmittel, Wasseraufbereitung und die Anfahrt sind enthalten, Verbrauchsmaterial wie '
       'Toilettenpapier, Seife und Handtücher stellt in der Regel der Kunde. Seit Dezember 2026 nehmen wir Unterhaltsreinigung '
       'erst ab 280 € netto im Monat je Objekt an. Einige ältere Angebote in der Auswertung liegen darunter.</p>\n</section>')
     a('<section class="text">\n  <h2>So haben wir gerechnet</h2>\n  <ul>')
@@ -971,6 +978,7 @@ def aktualisiere_hub(geaendert):
 def schreibe(pfad, inhalt, geaendert):
     """Datei nur bei echter Aenderung schreiben und sie dann fuer lastmod vormerken."""
     if pfad.endswith(".html"):
+        inhalt = brutto_ergaenze(inhalt)   # zu jedem Nettopreis der Preis inkl. MwSt.
         inhalt = statistik_einbauen(inhalt, os.path.relpath(pfad, ROOT))
     if os.path.exists(pfad) and open(pfad, encoding="utf-8").read() == inhalt:
         return

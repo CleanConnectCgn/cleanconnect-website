@@ -22,6 +22,12 @@
     return fmt(u) + '–' + eur(o) + ' netto';
   };
   var kosten = function (n) { return spanne(n, MINDEST.auftrag, 'Mindestauftrag'); };
+  // Derselbe Betrag inkl. 19 % MwSt.
+  var mwst = function (n) { return Math.round(n * 119 / 100); };
+  var brutto = function (n, min) {
+    var u = Math.max(min, zehn(n * 0.9)), o = zehn(n * 1.15);
+    return o <= min ? fmt(min * 1.19, 2) + ' €' : fmt(mwst(u)) + '–' + eur(mwst(o));
+  };
 
   var ARTEN = {
     unterhalt: {
@@ -36,9 +42,9 @@
         if (v.flaeche >= MAX_QM) return [['Ab 600 m²', 'individuelles Angebot nach Besichtigung']];
         var h = viertel(0.5 + v.flaeche / v.nutzung * v.last); // eine halbe Stunde je Einsatz für Vorbereitung und Wege im Objekt
         var monat = h * v.einsaetze * 4.33 * STUNDE.unterhalt;
-        return [['Zeit pro Einsatz', 'ca. ' + fmt(h, 2) + ' Std.'], ['Pro Monat', spanne(monat, MINDEST.unterhalt_monat, 'Mindestpreis')]];
+        return [['Zeit pro Einsatz', 'ca. ' + fmt(h, 2) + ' Std.'], ['Pro Monat', spanne(monat, MINDEST.unterhalt_monat, 'Mindestpreis')], ['Pro Monat inkl. MwSt.', brutto(monat, MINDEST.unterhalt_monat)]];
       },
-      fuss: 'Grundlage: 32 € netto pro Stunde, typische Reinigungsleistung je Nutzung plus eine halbe Stunde je Einsatz für Vorbereitung und Wege im Objekt, Anfahrt inklusive, mindestens 280 € netto im Monat je Objekt.' + HINWEIS
+      fuss: 'Grundlage: 32 € netto (38,08 € inkl. MwSt.) pro Stunde, typische Reinigungsleistung je Nutzung plus eine halbe Stunde je Einsatz für Vorbereitung und Wege im Objekt, Anfahrt inklusive, mindestens 280 € netto (333,20 €) im Monat je Objekt.' + HINWEIS
     },
     glas: {
       titel: 'Wie lange dauert die Glasreinigung?',
@@ -51,9 +57,9 @@
       ],
       rechne: function (v) {
         var h = viertel(1 + (Math.min(v.menge, v.einheit === 'qm' ? 15 : 10) + Math.max(0, v.menge - (v.einheit === 'qm' ? 15 : 10)) / 2) * (v.einheit === 'qm' ? 8 : 12) * v.seiten * v.rahmen * v.hoehe / 60);
-        return [['Zeit', 'ca. ' + fmt(h, 2) + ' Std.'], ['Kosten', kosten(h * STUNDE.glas)]];
+        return [['Zeit', 'ca. ' + fmt(h, 2) + ' Std.'], ['Kosten', kosten(h * STUNDE.glas)], ['Kosten inkl. MwSt.', brutto(h * STUNDE.glas, MINDEST.auftrag)]];
       },
-      fuss: 'Grundlage: 45 € netto pro Stunde, mindestens 150 € netto pro Auftrag. Gerechnet mit einer Stunde Grundaufwand je Termin, dazu rund 12 Minuten je Flügel und Seite (ab dem elften Flügel die Hälfte) oder 8 Minuten je m² Glas und Seite (ab dem 16. m² die Hälfte). Sehr große Scheiben oder eine gemietete Hebebühne kalkulieren wir gesondert.' + HINWEIS
+      fuss: 'Grundlage: 45 € netto (53,55 € inkl. MwSt.) pro Stunde, mindestens 150 € netto (178,50 €) pro Auftrag. Gerechnet mit einer Stunde Grundaufwand je Termin, dazu rund 12 Minuten je Flügel und Seite (ab dem elften Flügel die Hälfte) oder 8 Minuten je m² Glas und Seite (ab dem 16. m² die Hälfte). Sehr große Scheiben oder eine gemietete Hebebühne kalkulieren wir gesondert.' + HINWEIS
     },
     grund: {
       titel: 'Wie aufwendig ist die Grundreinigung?',
@@ -64,9 +70,9 @@
       ],
       rechne: function (v) {
         var h = viertel(v.flaeche / v.belag * v.zustand);
-        return [['Zeit', 'ca. ' + fmt(h, 2) + ' Std.'], ['Kosten', kosten(h * STUNDE.grund)]];
+        return [['Zeit', 'ca. ' + fmt(h, 2) + ' Std.'], ['Kosten', kosten(h * STUNDE.grund)], ['Kosten inkl. MwSt.', brutto(h * STUNDE.grund, MINDEST.auftrag)]];
       },
-      fuss: 'Grundlage: 38 € netto pro Stunde, mindestens 150 € netto pro Auftrag. Eine neue Einpflege mit Schutzfilm ist nicht enthalten.' + HINWEIS
+      fuss: 'Grundlage: 38 € netto (45,22 € inkl. MwSt.) pro Stunde, mindestens 150 € netto (178,50 €) pro Auftrag. Eine neue Einpflege mit Schutzfilm ist nicht enthalten.' + HINWEIS
     },
     treppenhaus: {
       titel: 'Wo liegt Ihr Treppenhaus in unserer Preisspanne?',
@@ -78,9 +84,11 @@
       rechne: function (v) {
         var p = Math.min(300, Math.max(150, (95 + v.etagen * 25) * v.turnus + v.keller));
         var u = Math.max(150, zehn(p * 0.9)), o = Math.min(300, zehn(p * 1.15));
-        return [['Einordnung', (o <= 150 ? '150 € netto (Mindestpauschale)' : fmt(u) + '–' + eur(o) + ' netto') + ' / Monat'], ['Unsere Spanne', '150–300 € netto / Monat']];
+        return [['Pauschale im Monat', o <= 150 ? '150 € netto (Mindestpauschale)' : fmt(u) + '–' + eur(o) + ' netto'],
+          ['Pauschale inkl. MwSt.', o <= 150 ? '178,50 €' : fmt(mwst(u)) + '–' + eur(mwst(o))],
+          ['Unsere Spanne', '150–300 € netto, 178,50–357 € inkl. MwSt.']];
       },
-      fuss: 'Unsere Pauschale liegt zwischen 150 und 300 € netto pro Treppenhaus und Monat. Wo genau, klären wir bei der Besichtigung.' + HINWEIS
+      fuss: 'Unsere Pauschale liegt zwischen 150 und 300 € netto (178,50 bis 357 € inkl. MwSt.) pro Treppenhaus und Monat. Wo genau, klären wir bei der Besichtigung.' + HINWEIS
     },
     bauend: {
       titel: 'Wie viel Arbeit steckt in der Endreinigung?',
@@ -90,9 +98,9 @@
       ],
       rechne: function (v) {
         var h = v.flaeche / v.zustand;
-        return [['Aufwand', 'ca. ' + fmt(Math.floor(h * 0.85)) + '–' + fmt(Math.ceil(h * 1.15)) + ' Arbeitsstunden'], ['Richtpreis', kosten(h * STUNDE.grund)], ['Team', h > 40 ? 'mehrere Personen, 1–2 Tage' : 'kleines Team, 1 Tag']];
+        return [['Aufwand', 'ca. ' + fmt(Math.floor(h * 0.85)) + '–' + fmt(Math.ceil(h * 1.15)) + ' Arbeitsstunden'], ['Richtpreis', kosten(h * STUNDE.grund)], ['Richtpreis inkl. MwSt.', brutto(h * STUNDE.grund, MINDEST.auftrag)], ['Team', h > 40 ? 'mehrere Personen, 1–2 Tage' : 'kleines Team, 1 Tag']];
       },
-      fuss: 'Grundlage: 38 € netto pro Stunde, mindestens 150 € netto pro Auftrag. Bauendreinigungen kalkulieren wir nach Aufwand, den festen Preis nennen wir nach Besichtigung oder Fotos.'
+      fuss: 'Grundlage: 38 € netto (45,22 € inkl. MwSt.) pro Stunde, mindestens 150 € netto (178,50 €) pro Auftrag. Bauendreinigungen kalkulieren wir nach Aufwand, den festen Preis nennen wir nach Besichtigung oder Fotos.'
     },
     winter: {
       titel: 'Wie groß ist Ihre Winterdienst-Fläche?',

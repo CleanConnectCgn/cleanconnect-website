@@ -139,14 +139,14 @@ SKRIPT = r"""
     var std = viertel(0.5 + qm / leist * bf);
     knoepfe.forEach(function (k, t) { k.setAttribute('aria-pressed', a[t] ? 'true' : 'false'); });
     dauer.forEach(function (d, t) { d.textContent = a[t] ? de(std, 2) : '–'; });
-    var o1 = document.getElementById('w-einsatz'), o2 = document.getElementById('w-stunden'), o3 = document.getElementById('w-monat'), k3 = document.getElementById('w-hinweis');
+    var o1 = document.getElementById('w-einsatz'), o2 = document.getElementById('w-stunden'), o3 = document.getElementById('w-monat'), o4 = document.getElementById('w-brutto'), k3 = document.getElementById('w-hinweis');
     if (!n) {
-      o1.textContent = '–'; o2.textContent = '–'; o3.textContent = '–';
+      o1.textContent = '–'; o2.textContent = '–'; o3.textContent = '–'; o4.textContent = '–';
       k3.textContent = 'Wählen Sie mindestens einen Tag.';
       return;
     }
     if (qm >= MAXQM) {
-      o1.textContent = '–'; o2.textContent = '–'; o3.textContent = '–';
+      o1.textContent = '–'; o2.textContent = '–'; o3.textContent = '–'; o4.textContent = '–';
       k3.textContent = 'Ab 600 m² erstellen wir ein individuelles Angebot nach Besichtigung.';
       return;
     }
@@ -154,7 +154,9 @@ SKRIPT = r"""
     o1.textContent = de(std, 2) + ' Std.';
     o2.textContent = 'rund ' + de(std * n * WOCHEN, 0) + ' Std.';
     o3.textContent = nur ? '280 € (Mindestpreis)' : de(Math.max(MIN, u)) + '–' + de(o) + ' €';
-    k3.textContent = n + '× pro Woche, ' + de(std * SATZ, 0) + ' € netto je Einsatz' + (nur ? ', Mindestpreis 280 € netto im Monat' : '');
+    var br = function (x) { return de(Math.round(x * 119 / 100), 0); };
+    o4.textContent = nur ? '333,20 €' : br(Math.max(MIN, u)) + '–' + br(o) + ' €';
+    k3.textContent = n + '× pro Woche, je Einsatz ' + de(std * SATZ, 0) + ' € netto (' + br(std * SATZ) + ' € inkl. MwSt.)';
   }
   knoepfe.forEach(function (k, t) {
     k.addEventListener('click', function () { var a = aktiv(); setzeSpalte(t, !a[t]); rechne(); });
@@ -239,7 +241,7 @@ def render(ort):
         '<div class="erg" aria-live="polite">'
         '<div><span>Zeit je Einsatz</span><b id="w-einsatz">–</b></div>'
         '<div><span>Stunden im Monat</span><b id="w-stunden">–</b></div>'
-        '<div><span>Monat, netto</span><b id="w-monat">–</b><small id="w-hinweis"></small></div></div>'
+        '<div><span>Monat, netto</span><b id="w-monat">–</b><span>Monat, inkl. MwSt.</span><b id="w-brutto">–</b><small id="w-hinweis"></small></div></div>'
         '<p class="plan-fuss">Der Plan legt die Einsatztage fest, die Zeit je Einsatz folgt aus Fläche und Nutzung, plus eine halbe Stunde für Vorbereitung und Wege im Objekt. '
         f'{e(RECHEN_HINWEIS)} <a href="../?quelle={LK}-{ort}#kontakt">Verbindliches Angebot anfragen</a></p></form></div></section>',
         # Ort

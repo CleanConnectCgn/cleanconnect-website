@@ -3,7 +3,7 @@ Texte: inhalte/glasreinigung.py. Rechenmodell wie standorte/rechner.js (glas), s
 (oder m² Glas × 8 Min, ab dem 16. m² 4 Min) × Seiten × Rahmen 1,4 × Höhe 1,25 / 60), mindestens 1 Std. (vorher ohne Grundaufwand, 3 Min je Flügel); Preis 45 € netto/Std. als Spanne (×0,9 bis ×1,15, auf 10 € gerundet),
 mindestens 150 € je Auftrag.
 """
-from seiten.gemeinsam import (gebiet_chips, ORTE, LEISTUNGEN, ORT_REIHENFOLGE, e, eur, zahl, kopf, nav, fragen_html, kontakt, karte,
+from seiten.gemeinsam import (gebiet_chips, inkl, ORTE, LEISTUNGEN, ORT_REIHENFOLGE, e, eur, zahl, kopf, nav, fragen_html, kontakt, karte,
                               nachbar_links, weitere_leistungen, vorher_nachher, fuss, km_buero, STUNDE, MINDEST_AUFTRAG,
                               pruefe_inhalt, beispiel_stunden, spanne_txt, viertel, RECHEN_HINWEIS)
 from inhalte.glasreinigung import INHALT
@@ -27,6 +27,8 @@ def glas_preis(fluegel, seiten=2, rahmen=False, oben=False, qm=False):
 
 
 CSS = """
+/* Preis inkl. MwSt. (PAngV) */
+.brutto{display:block;font-weight:800}
 :root{--glas:#eef4f7;--weiss:#fff;--tinte:#13232b;--leise:#526670;--linie:#cfdde4;--blau:#276d8b;--blau-hell:#dcecf4;--teal:#00C5C4;--nacht:#10202a}
 body{background:var(--glas);color:var(--tinte)}
 a{color:var(--blau)}
@@ -58,7 +60,7 @@ h1 span{display:block;color:var(--leise);font-weight:500}
 .aus{padding:22px;border-left:1px solid var(--linie);display:grid;gap:12px;align-content:start}
 .gross{background:var(--blau-hell);border-radius:14px;padding:16px 18px}
 .gross span{display:block;font-size:12.5px;color:var(--leise)}
-.gross b{font-family:'Plus Jakarta Sans',sans-serif;font-size:36px;line-height:1.1;font-variant-numeric:tabular-nums}
+.gross b{font-family:'Plus Jakarta Sans',sans-serif;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
 .gross small{display:block;font-size:13px;color:var(--leise)}
 .aus p{font-size:12.5px;color:var(--leise)}
 /* Abschnitte */
@@ -83,7 +85,7 @@ h3{font-size:18px;line-height:1.3}
 .beispiel span{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#8fb9cc}
 .beispiel p{color:#c6d8e0}
 .beispiel .rechenhinweis{font-size:13.5px;margin-top:8px}
-.beispiel b{font-size:clamp(24px,5vw,34px)}
+.beispiel b{font-size:clamp(19px,4.6vw,26px);line-height:1.3}
 .cc-vn{margin-top:26px}
 .cc-vn p{color:var(--leise);margin:6px 0 12px;max-width:760px}
 .cc-vn-bilder{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:640px}
@@ -133,7 +135,9 @@ SKRIPT = r"""
     var std = Math.max(1, Math.floor((1 + eff * (qm ? 8 : 12) * seiten * (rahmen ? 1.4 : 1) * (oben ? 1.25 : 1) / 60) * 4 + 0.5) / 4);
     var roh = std * SATZ, u = Math.floor(roh * 0.9 / 10 + 0.5) * 10, o = Math.floor(roh * 1.15 / 10 + 0.5) * 10, nur = o < MIN;
     document.getElementById('g-preis').textContent = nur ? '150 € (Mindestauftrag)' : Math.max(MIN, u).toLocaleString('de-DE') + '–' + o.toLocaleString('de-DE') + ' €';
-    document.getElementById('g-zeit').textContent = 'rund ' + std.toLocaleString('de-DE') + (std === 1 ? ' Stunde' : ' Stunden') + ' zu 45 € netto' + (nur ? ', Mindestauftrag 150 €' : '');
+    var br = function (x) { return Math.round(x * 119 / 100).toLocaleString('de-DE'); };
+    document.getElementById('g-brutto').textContent = nur ? '178,50 €' : br(Math.max(MIN, u)) + '–' + br(o) + ' €';
+    document.getElementById('g-zeit').textContent = 'rund ' + std.toLocaleString('de-DE') + (std === 1 ? ' Stunde' : ' Stunden') + ' zu 45 € netto (53,55 € inkl. MwSt.)';
     // Fassade zeichnen: bis zu 48 Flügel sichtbar, Rest als Zahl
     while (svg.firstChild) svg.removeChild(svg.firstChild);
     var zeigen = Math.min(fl, 48), spalten = Math.min(8, Math.max(3, Math.ceil(Math.sqrt(zeigen * 1.6)))), reihen = Math.ceil(zeigen / spalten);
@@ -187,7 +191,7 @@ def render(ort):
         f'<h1>{i["h1"]}</h1><p class="unter">{e(i["einstieg"])}</p>'
         '<div class="knoepfe"><a class="knopf knopf-haupt" href="#front">Zeit und Preis für Ihre Fenster</a>'
         '<a class="knopf" href="tel:+4922195490625">0221 95490625</a></div>'
-        f'<p class="eck"><span><b>45 €</b> netto pro Stunde, Anfahrt inklusive</span><span><b>150 €</b> Mindestauftrag</span><span><b>auch einmalig</b> ohne Vertrag</span>'
+        f'<p class="eck"><span><b>45 €</b> netto, <b>53,55 €</b> inkl. MwSt. pro Stunde, Anfahrt inklusive</span><span>Mindestauftrag <b>150 €</b> netto, <b>178,50 €</b> inkl. MwSt.</span><span><b>auch einmalig</b> ohne Vertrag</span>'
         f'<span><b>{"0" if ort == "koeln" else d} km</b> {"bis zu uns" if ort != "koeln" else "Heimatstandort"}</span></p></div></section>',
         # Fensterfront
         f'<section class="front" id="front" aria-labelledby="front-titel"><div class="huelle"><div class="front-raster">'
@@ -198,7 +202,7 @@ def render(ort):
         f'<div class="feld"><label for="g-hoehe">Lage</label><select id="g-hoehe" name="hoehe"><option value="unten"{"" if b.get("oben") else " selected"}>Erdgeschoss, mit Stange erreichbar</option><option value="oben"{" selected" if b.get("oben") else ""}>Obergeschosse</option></select></div>'
         f'<label class="haken"><input type="checkbox" name="rahmen"{" checked" if b.get("rahmen") else ""}> Rahmen und Fensterbänke mit</label></form>'
         '<div class="bild"><svg id="g-front" viewBox="0 0 440 320" role="img" aria-label="Skizze der Fensterfront"></svg></div>'
-        f'<div class="aus" aria-live="polite"><div class="gross"><span>geschätzt, netto</span><b id="g-preis">{preis_txt.replace(" netto", "")}</b><small id="g-zeit">rund {std_txt} {"Stunde" if std == 1 else "Stunden"} zu 45 € netto</small></div>'
+        f'<div class="aus" aria-live="polite"><div class="gross" data-brutto><span>geschätzt, netto</span><b id="g-preis">{preis_txt.replace(" netto", "")}</b><span>geschätzt, inkl. MwSt.</span><b id="g-brutto">{inkl(unten, oben_p)}</b><small id="g-zeit">rund {std_txt} {"Stunde" if std == 1 else "Stunden"} zu 45 € netto</small></div>'
         '<p>Gerechnet mit einer Stunde Grundaufwand je Termin für Aufbau, Wasser und Abdecken, dazu rund 12 Minuten je Flügel und Seite, ab dem elften Flügel die Hälfte. Bei Glasflächen sind es 8 Minuten je m² und Seite, ab dem 16. m² die Hälfte. Jede einzeln geputzte Scheibe zählt als Flügel. Rahmen und Obergeschosse brauchen länger. Sehr große Scheiben oder eine gemietete Hebebühne kalkulieren wir gesondert. ' + e(RECHEN_HINWEIS) + '</p>'
         f'<a class="knopf knopf-haupt" href="../?quelle=glas-{ort}#kontakt">Angebot anfragen</a></div></div></div></section>',
         # Ort
@@ -208,7 +212,7 @@ def render(ort):
         f'<ul class="lagen" aria-label="{e(om["titel"])}">'
         + "".join(f"<li><b>{e(n)}</b><span>{e(t)}</span></li>" for n, t in om["lagen"])
         + "</ul></div>"
-        f'<div class="beispiel"><div><span>Rechenbeispiel</span><b>{preis_txt.replace(" netto", "")}</b></div><div><p>{e(b["text"])} Das sind rund {std_txt} {"Stunde" if std == 1 else "Stunden"} zu 45 € netto'
+        f'<div class="beispiel"><div><span>Rechenbeispiel</span><b>{preis_txt if " netto" in preis_txt else preis_txt.replace(" €", " € netto")}</b><b class="brutto">{inkl(unten, oben_p)} inkl. MwSt.</b></div><div><p>{e(b["text"])} Das sind rund {std_txt} {"Stunde" if std == 1 else "Stunden"} zu 45 € netto'
         + (f", also der Mindestauftrag von 150 €." if nur_min else f", zusammen {spanne_txt(unten, oben_p)} netto.") + f'</p><p class="rechenhinweis">{e(RECHEN_HINWEIS)}</p></div></div></div></section>',
         # Vorher/Nachher + Fragen
         f'<section class="abschnitt weiss"><div class="huelle"><h2>{e(i["fragen_titel"])}</h2><div class="fragen">{fragen_html(i["fragen"])}</div>'
