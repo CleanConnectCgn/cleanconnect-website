@@ -671,7 +671,9 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
       .social-einblicke>.vid-scroll{grid-column:2;grid-row:1/4;max-height:none;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
       .social-einblicke>:last-child{grid-column:1;grid-row:3;padding-top:16px}
     }
-.rv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:22px}
+.rv-grid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:22px}
+@media(min-width:640px){.rv-grid{grid-template-columns:1fr 1fr}.rv-card:last-child{grid-column:1/-1}}
+@media(min-width:900px){.rv-grid{grid-template-columns:repeat(6,1fr)}.rv-grid .rv-card{grid-column:span 2}.rv-grid .rv-card:nth-child(n+4){grid-column:span 3}}
 .rv-card{margin:0;background:var(--s1);border:1px solid rgba(255,255,255,.07);border-radius:14px;padding:20px 22px;display:flex;flex-direction:column;gap:10px}
 .rv-kopf{display:flex;align-items:center;gap:12px}
 .rv-av{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:15px;flex-shrink:0}
@@ -781,8 +783,11 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
 .vg-beispiele div{border-bottom:1px solid var(--br)}
 .vg-beispiele div:nth-child(3n){border-right:0}
 .vg-beispiele div:nth-last-child(-n+3){border-bottom:0}
+.vg-beispiele .netto{font-size:16px;color:#ccc;font-variant-numeric:tabular-nums}
+.vg-beispiele b{display:block;line-height:1.35}
+.vg-beispiele b small{display:inline;font-size:13px;font-weight:600;color:var(--mu2);white-space:nowrap}
 .vg-beispiele em{display:block;font-style:normal;font-size:12.5px;color:var(--teal);margin:2px 0 6px}
-@media(max-width:900px){.vg-beispiele{grid-template-columns:1fr 1fr}.vg-beispiele div{border-right:1px solid var(--br)!important;border-bottom:1px solid var(--br)!important}.vg-beispiele div:nth-child(2n){border-right:0!important}.vg-beispiele div:nth-last-child(-n+2){border-bottom:0!important}}
+@media(max-width:900px){.vg-beispiele b{font-size:20px;white-space:nowrap}.vg-beispiele b small{display:block}.vg-beispiele{grid-template-columns:1fr 1fr}.vg-beispiele div{border-right:1px solid var(--br)!important;border-bottom:1px solid var(--br)!important}.vg-beispiele div:nth-child(2n){border-right:0!important}.vg-beispiele div:nth-last-child(-n+2){border-bottom:0!important}}
 @media(max-width:900px){.wg-raster{grid-template-columns:1fr 1fr}.vg-preistab{grid-template-columns:1fr 1fr}.vg-preistab div:nth-child(2){border-right:0}.vg-preistab div:nth-child(-n+2){border-bottom:1px solid var(--br)}}
 @media(max-width:700px){.wg-raster,.vg-check,.vg-punkte{grid-template-columns:1fr}.vg-ein{border-right:0;border-bottom:1px solid var(--br)}.vg-aus{padding:20px 18px}}
 </style>
@@ -797,7 +802,7 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
       "name": "Woran erkenne ich eine seriöse Reinigungsfirma in Köln?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Achten Sie darauf, dass im Angebot die Stunden pro Reinigung und ein Leistungsverzeichnis stehen, dass das Objekt vorher besichtigt wurde und es einen festen Ansprechpartner gibt. Rechnen Sie den Monatspreis auf die geleisteten Stunden um: Liegt der Preis pro Stunde unter dem Branchenmindestlohn von 15,00 € (2026), kann er Lohn, Sozialabgaben und Material nicht decken. Fragen Sie außerdem nach Haftpflichtversicherung, festem Ansprechpartner und der Kündigungsfrist."
+        "text": "Achten Sie darauf, dass im Angebot die Stunden pro Reinigung und ein Leistungsverzeichnis stehen, dass das Objekt vorher besichtigt wurde und es einen festen Ansprechpartner gibt. Rechnen Sie den Monatspreis auf die geleisteten Stunden um: Liegt der Preis pro Stunde unter dem gesetzlichen Mindestlohn von 14,60 € (2027), kann er Lohn, Sozialabgaben und Material nicht decken. Fragen Sie außerdem nach Haftpflichtversicherung, festem Ansprechpartner und der Kündigungsfrist."
       }
     },
     {
@@ -805,7 +810,7 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
       "name": "Was kostet Gebäudereinigung in Köln?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Unterhaltsreinigung und Büroreinigung berechnen wir mit 32 € netto pro Stunde, mindestens 280 € netto im Monat je Objekt. Treppenhausreinigung läuft als monatliche Pauschale, meist zwischen 150 und 300 € netto pro Treppenhaus, je nach Stockwerken, Parteien und Turnus. Für Grundreinigung berechnen wir 38 € und für Glasreinigung 45 € netto pro Stunde, jeweils mindestens 150 € netto pro Auftrag. Bauendreinigung kalkulieren wir nach Aufwand. Nach einer kostenlosen Besichtigung oder einer Erstreinigung erhalten Sie ein individuelles Angebot mit festem Monatspreis, ohne versteckte Kosten."
+        "text": "Unterhaltsreinigung und Büroreinigung berechnen wir mit 32 € netto (38,08 € inkl. MwSt.) pro Stunde, mindestens 280 € netto (333,20 €) im Monat je Objekt. Treppenhausreinigung läuft als monatliche Pauschale, meist zwischen 150 und 300 € netto (178,50 bis 357 € inkl. MwSt.) pro Treppenhaus, je nach Stockwerken, Parteien und Turnus. Für Grundreinigung berechnen wir 38 € (45,22 € inkl. MwSt.) und für Glasreinigung 45 € netto (53,55 €) pro Stunde, jeweils mindestens 150 € netto (178,50 €) pro Auftrag. Bauendreinigung kalkulieren wir nach Aufwand. Nach einer kostenlosen Besichtigung oder einer Erstreinigung erhalten Sie ein individuelles Angebot mit festem Monatspreis, ohne versteckte Kosten."
       }
     },
     {
@@ -845,7 +850,7 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
       "name": "Können wir Ihren Service unverbindlich ausprobieren?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ja, mit einer einmaligen Erstreinigung zum regulären Stundensatz von 32 € netto, Anfahrt inklusive und ohne Vertragsbindung. Sie lernen unser Team und unsere Arbeitsqualität in Ihrem Objekt kennen. Danach erstellen wir ein passgenaues Angebot statt einer groben Schätzung. Die Erstreinigung kann vor oder nach der Angebotserstellung stattfinden."
+        "text": "Ja, mit einer einmaligen Erstreinigung zum regulären Stundensatz von 32 € netto (38,08 € inkl. MwSt.), Anfahrt inklusive und ohne Vertragsbindung. Sie lernen unser Team und unsere Arbeitsqualität in Ihrem Objekt kennen. Danach erstellen wir ein passgenaues Angebot statt einer groben Schätzung. Die Erstreinigung kann vor oder nach der Angebotserstellung stattfinden."
       }
     },
     {
@@ -1143,11 +1148,6 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
         <blockquote>„Sehr zuverlässige und professionelle Gebäudereinigungsfirma. Die Arbeit wird sauber und ordentlich erledigt, die Kommunikation ist freundlich und unkompliziert. Absolut empfehlenswert!“</blockquote>
       </article>
       <article class="rv-card">
-        <div class="rv-kopf"><span class="rv-av" style="background:#e53935" aria-hidden="true">S</span><div class="rv-wer"><strong>Samantha K.</strong><span>November 2026</span></div><svg class="rv-g" viewBox="0 0 48 48" width="18" height="18" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg></div>
-        <div class="rv-stars" role="img" aria-label="4 von 5 Sternen">★★★★<span class="rv-leer">★</span></div>
-        <blockquote>„Heute um 5 waren die netten Herren bei uns am Haus streuen. Sehr nett : )“</blockquote>
-      </article>
-      <article class="rv-card">
         <div class="rv-kopf"><span class="rv-av" style="background:#8e24aa" aria-hidden="true">R</span><div class="rv-wer"><strong>Romina W.</strong><span>Oktober 2026</span></div><svg class="rv-g" viewBox="0 0 48 48" width="18" height="18" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg></div>
         <div class="rv-stars" role="img" aria-label="5 von 5 Sternen">★★★★★</div>
         <blockquote>„Das Unternehmen hat ein sehr kompetentes Team. Sehr freundlich und ihre Arbeit ist sauber und zuverlässig“</blockquote>
@@ -1176,30 +1176,30 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
     <div class="vg-check">
       <form class="vg-ein" id="vgform" aria-label="Angaben aus dem Angebot" onsubmit="return false">
         <h3>Was kostet eine Stunde in Ihrem Angebot?</h3>
-        <div class="vg-feld vg-regler"><label for="vg-satz">Stundensatz netto <output id="vg-satz-wert" for="vg-satz">32,00 €</output></label><input id="vg-satz" name="satz" type="range" min="10" max="50" step="0.5" value="32"><div class="vg-regler-skala" aria-hidden="true"><span>10 €</span><span>30 €</span><span>50 €</span></div></div>
+        <div class="vg-feld vg-regler"><label for="vg-satz" data-brutto>Stundensatz netto <output id="vg-satz-wert" for="vg-satz">32,00 €</output></label><input id="vg-satz" name="satz" type="range" min="10" max="50" step="0.5" value="32"><div class="vg-regler-skala" aria-hidden="true" data-brutto><span>10 €</span><span>30 €</span><span>50 €</span></div></div>
         <details class="vg-aus-angebot">
           <summary>Nur Monatspreis bekannt? Stundensatz ausrechnen</summary>
           <div class="vg-feld"><label for="vg-preis">Monatspreis netto laut Angebot</label><input id="vg-preis" name="preis" type="number" min="0" max="100000" step="10" value="416" inputmode="decimal"></div>
           <div class="vg-feld"><label for="vg-takt">Reinigungen pro Woche</label><select id="vg-takt" name="takt"><option value="1" selected>1×</option><option value="2">2×</option><option value="3">3×</option><option value="5">5× (werktäglich)</option><option value="6">6×</option><option value="7">7× (täglich)</option></select></div>
           <div class="vg-feld"><label for="vg-std">Stunden pro Reinigung</label><input id="vg-std" name="std" type="number" min="0.25" max="100" step="0.25" value="3" inputmode="decimal"><small>Steht im Angebot keine Stundenzahl, fragen Sie danach. Eine seriöse Firma kann sie nennen.</small></div>
-          <div class="vg-feld"><label for="vg-lohn">Branchenmindestlohn pro Stunde</label><input id="vg-lohn" name="lohn" type="number" min="1" max="50" step="0.05" value="15.00" inputmode="decimal"><small>2026 für Innen- und Unterhaltsreinigung (Lohngruppe 1), gültig bis 31.12.2026.</small></div>
+          <div class="vg-feld"><label for="vg-lohn">Mindestlohn pro Stunde</label><input id="vg-lohn" name="lohn" type="number" min="1" max="50" step="0.05" value="14.60" inputmode="decimal"><small>Gesetzlicher Mindestlohn seit 01.01.2027.</small></div>
           <p class="vg-std-monat" id="vg-std-monat">416 € ÷ 13 Stunden im Monat = 32,00 €</p>
         </details>
       </form>
       <div class="vg-aus" aria-live="polite">
-        <div class="vg-satz"><span>pro geleisteter Stunde, netto</span><b id="vg-stunde">32,00 €</b><small id="vg-bereich">im üblichen Bereich</small></div>
+        <div class="vg-satz" data-brutto><span>pro geleisteter Stunde, netto</span><b id="vg-stunde">32,00 €</b><small id="vg-bereich">im üblichen Bereich</small></div>
         <div class="vg-skala"><svg id="vg-skala" viewBox="0 0 600 92" role="img" aria-label="Skala von 10 bis 50 Euro pro Stunde"></svg></div>
         <p class="vg-urteil" id="vg-urteil"></p>
-        <p class="vg-quelle">Der übliche Bereich von 28 bis 40 € ist unser Erfahrungswert aus Vergleichsangeboten in Köln, keine amtliche Statistik. Monatspreise gerechnet mit 52 Wochen ÷ 12 Monate. Mindestlohn laut <a href="https://www.gesetze-im-internet.de/tvmindestlohngeb_ude_2024/__2.html" target="_blank" rel="noopener">Verordnung über zwingende Arbeitsbedingungen in der Gebäudereinigung</a>, gültig bis 31.12.2026. Ihre Eingaben bleiben in Ihrem Browser.</p>
+        <p class="vg-quelle">Der übliche Bereich von 28 bis 40 € netto ist unser Erfahrungswert aus Vergleichsangeboten in Köln, keine amtliche Statistik. Monatspreise gerechnet mit 52 Wochen ÷ 12 Monate. Der gesetzliche Mindestlohn von 14,60 € gilt seit 01.01.2027 (<a href="https://www.gesetze-im-internet.de/milov5/__1.html" target="_blank" rel="noopener">Fünfte Mindestlohnanpassungsverordnung</a>). Der höhere Branchenmindestlohn der Gebäudereinigung (zuletzt 15,00 €) ist am 31.12.2026 ausgelaufen, ein neuer steht noch nicht fest (Stand Januar 2027). Ihre Eingaben bleiben in Ihrem Browser.</p>
       </div>
     </div>
 
     <div class="vg-liste">
       <h3>Steht das in Ihrem Angebot?</h3>
       <p class="sp" style="max-width:640px">Haken Sie ab, was Ihr Angebot oder Ihre jetzige Firma erfüllt. Darunter steht jeweils, wie wir es handhaben.</p>
-      <div class="vg-zaehler" id="vg-zaehler" aria-live="polite">0 von 9 Punkten erfüllt</div>
+      <div class="vg-zaehler" id="vg-zaehler" aria-live="polite">0 von 8 Punkten erfüllt</div>
       <ul class="vg-punkte" id="vg-punkte">
-        <li><label><input type="checkbox"> Stunden pro Reinigung sind genannt</label><p><b>Bei uns:</b> Jedes Angebot nennt Stunden und Stundensatz, für Unterhaltsreinigung 32 € netto. Daraus ergibt sich der Monatspreis.</p></li>
+        <li><label><input type="checkbox"> Stunden pro Reinigung sind genannt</label><p><b>Bei uns:</b> Jedes Angebot nennt Stunden und Stundensatz, für Unterhaltsreinigung 32 € netto (38,08 € inkl. MwSt.). Daraus ergibt sich der Monatspreis.</p></li>
         <li><label><input type="checkbox"> Ein Leistungsverzeichnis sagt, was wie oft gereinigt wird</label><p><b>Bei uns:</b> Immer schriftlich. Für die Unterhaltsreinigung können Sie es <a href="unterhaltsreinigung-koeln.html">selbst zusammenstellen</a>.</p></li>
         <li><label><input type="checkbox"> Das Objekt wurde vorher besichtigt</label><p><b>Bei uns:</b> Kostenlose Besichtigung oder eine Erstreinigung zum regulären Stundensatz, ohne Vertragsbindung.</p></li>
         <li><label><input type="checkbox"> Es gibt einen festen Ansprechpartner</label><p><b>Bei uns:</b> Sie erreichen immer dieselbe Person, die Ihr Objekt kennt, kein Callcenter.</p></li>
@@ -1212,14 +1212,14 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
 
     <div class="vg-preise">
       <h3>Was Reinigung bei uns kostet: Beispiele</h3>
-      <p class="sp" style="max-width:640px">Gerechnet mit unserem <a href="rechner.html">Rechner</a>: 32 € netto pro Stunde, typische Reinigungsleistung je Nutzung plus eine halbe Stunde je Einsatz für Vorbereitung und Wege im Objekt, Anfahrt inklusive. Netto pro Monat. Unverbindliche Annäherung für normal genutzte Objekte: Gastronomie, Bars oder stark verschmutzte Räume brauchen mehr Zeit. Den festen Monatspreis nennen wir nach Besichtigung, Rücksprache oder anhand von Fotos.</p>
+      <p class="sp" style="max-width:640px">Gerechnet mit unserem <a href="rechner.html">Rechner</a>: 32 € netto (38,08 € inkl. MwSt.) pro Stunde, typische Reinigungsleistung je Nutzung plus eine halbe Stunde je Einsatz für Vorbereitung und Wege im Objekt, Anfahrt inklusive. Preise pro Monat, oben netto, darunter inkl. 19 % MwSt. Unverbindliche Annäherung für normal genutzte Objekte: Gastronomie, Bars oder stark verschmutzte Räume brauchen mehr Zeit. Den festen Monatspreis nennen wir nach Besichtigung, Rücksprache oder anhand von Fotos.</p>
       <div class="vg-preistab vg-beispiele">
-        <div><span>Kleines Büro, 150 m²</span><em>1× pro Woche</em><b>280 €</b><small>Mindestpreis je Objekt</small></div>
-        <div><span>Büro, 400 m²</span><em>1× pro Woche</em><b>470–600 €</b><small>ca. 3,75 Std. pro Einsatz</small></div>
-        <div><span>Büro, 300 m²</span><em>2× pro Woche</em><b>750–960 €</b><small>ca. 3 Std. pro Einsatz</small></div>
-        <div><span>Laden oder Showroom, 200 m²</span><em>3× pro Woche</em><b>750–960 €</b><small>ca. 2 Std. pro Einsatz</small></div>
-        <div><span>Arztpraxis, 150 m²</span><em>werktäglich</em><b>1.250–1.590 €</b><small>ca. 2 Std. pro Einsatz</small></div>
-        <div><span>Treppenhaus, 4 Etagen, 8 Wohnungen</span><em>1× pro Woche</em><b>180–220 €</b><small>rund 27–33 € je Wohnung inkl. MwSt.</small></div>
+        <div data-brutto><span>Kleines Büro, 150 m²</span><em>1× pro Woche</em><span class="netto">280 € netto</span><b>333,20 € <small>inkl. MwSt.</small></b><small>Mindestpreis je Objekt</small></div>
+        <div data-brutto><span>Büro, 400 m²</span><em>1× pro Woche</em><span class="netto">470–600 € netto</span><b>559–714 € <small>inkl. MwSt.</small></b><small>ca. 3,75 Std. pro Einsatz</small></div>
+        <div data-brutto><span>Büro, 300 m²</span><em>2× pro Woche</em><span class="netto">750–960 € netto</span><b>893–1.142 € <small>inkl. MwSt.</small></b><small>ca. 3 Std. pro Einsatz</small></div>
+        <div data-brutto><span>Laden oder Showroom, 200 m²</span><em>3× pro Woche</em><span class="netto">750–960 € netto</span><b>893–1.142 € <small>inkl. MwSt.</small></b><small>ca. 2 Std. pro Einsatz</small></div>
+        <div data-brutto><span>Arztpraxis, 150 m²</span><em>werktäglich</em><span class="netto">1.250–1.590 € netto</span><b>1.488–1.892 € <small>inkl. MwSt.</small></b><small>ca. 2 Std. pro Einsatz</small></div>
+        <div data-brutto><span>Treppenhaus, 4 Etagen, 8 Wohnungen</span><em>1× pro Woche</em><span class="netto">180–220 € netto</span><b>214–262 € <small>inkl. MwSt.</small></b><small>rund 27–33 € je Wohnung inkl. MwSt.</small></div>
       </div>
       <p class="vg-quelle" style="margin-top:12px">Wie sich unsere tatsächlichen Angebote verteilen, zeigt der <a href="preisspiegel.html">Preisspiegel</a>. <a href="rechner.html">Eigenes Objekt berechnen &rarr;</a></p>
     </div>
@@ -1250,7 +1250,7 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
         <a href="#kontakt" class="btn btn-p" data-anliegen="erstreinigung">Erstreinigung anfragen &#8594;</a>
       </div>
       <ul class="offer-facts">
-        <li><strong>32 &euro; <small>netto / Std.</small></strong><span>Stundensatz der Unterhaltsreinigung, kein Aufpreis</span></li>
+        <li data-brutto><strong>32 &euro; <small>netto / Std.</small></strong><strong>38,08 &euro; <small>inkl. MwSt. / Std.</small></strong><span>Stundensatz der Unterhaltsreinigung, kein Aufpreis</span></li>
         <li><strong>Anfahrt inklusive</strong><span>Keine zusätzlichen Fahrtkosten</span></li>
         <li><strong>Keine Vertragsbindung</strong><span>Einmalig und unverbindlich</span></li>
       </ul>
@@ -1392,7 +1392,7 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
         <button type="submit" id="fsub" class="btn btn-p" style="width:100%;margin-top:6px;justify-content:center;font-size:15px;padding:14px">Angebot anfordern &#8594;</button>
         <p id="form-success" style="display:none;font-size:13px;color:#00c5c4;text-align:center;margin-top:10px">✓ Vielen Dank, Ihre Anfrage ist bei uns eingegangen. Wir melden uns innerhalb von 24 Stunden an Werktagen.</p>
         <p id="form-error" style="display:none;font-size:13px;color:#ff6b6b;text-align:center;margin-top:10px"></p>
-        <p style="font-size:11px;color:var(--mu);text-align:center;margin-top:4px">Mit dem Absenden stimmen Sie unserer Datenschutzerklärung zu. Ihre Daten werden vertraulich behandelt.</p>
+        <p style="font-size:11px;color:var(--mu);text-align:center;margin-top:4px">Wie wir Ihre Daten verarbeiten, steht in unserer <a href="datenschutz.html" style="color:inherit;text-decoration:underline">Datenschutzerklärung</a>.</p>
       </form>
       </div>
 
@@ -1511,7 +1511,7 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
 
       <details class="faq-item fu" open>
         <summary>Was kostet Gebäudereinigung in Köln?</summary>
-        <p>Unterhaltsreinigung und Büroreinigung berechnen wir mit 32 € netto pro Stunde, mindestens 280 € netto im Monat je Objekt. Treppenhausreinigung läuft als monatliche Pauschale, meist zwischen 150 und 300 € netto pro Treppenhaus, je nach Stockwerken, Parteien und Turnus. Für Grundreinigung berechnen wir 38 € und für Glasreinigung 45 € netto pro Stunde, jeweils mindestens 150 € netto pro Auftrag. Bauendreinigung kalkulieren wir nach Aufwand. Nach einer kostenlosen Besichtigung oder einer Erstreinigung erhalten Sie ein individuelles Angebot mit festem Monatspreis, ohne versteckte Kosten. <a href="preise.html" style="color:var(--teal);text-decoration:underline">Alle Preise im Überblick &#8594;</a> <a href="rechner.html" style="color:var(--teal);text-decoration:underline">Preis selbst berechnen &#8594;</a></p>
+        <p>Unterhaltsreinigung und Büroreinigung berechnen wir mit 32 € netto (38,08 € inkl. MwSt.) pro Stunde, mindestens 280 € netto (333,20 €) im Monat je Objekt. Treppenhausreinigung läuft als monatliche Pauschale, meist zwischen 150 und 300 € netto (178,50 bis 357 € inkl. MwSt.) pro Treppenhaus, je nach Stockwerken, Parteien und Turnus. Für Grundreinigung berechnen wir 38 € (45,22 € inkl. MwSt.) und für Glasreinigung 45 € netto (53,55 €) pro Stunde, jeweils mindestens 150 € netto (178,50 €) pro Auftrag. Bauendreinigung kalkulieren wir nach Aufwand. Nach einer kostenlosen Besichtigung oder einer Erstreinigung erhalten Sie ein individuelles Angebot mit festem Monatspreis, ohne versteckte Kosten. <a href="preise.html" style="color:var(--teal);text-decoration:underline">Alle Preise im Überblick &#8594;</a> <a href="rechner.html" style="color:var(--teal);text-decoration:underline">Preis selbst berechnen &#8594;</a></p>
       </details>
 
       <details class="faq-item fu">
@@ -1535,7 +1535,7 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
       </details>
         <details class="faq-item fu">
           <summary>Können wir Ihren Service unverbindlich ausprobieren?</summary>
-          <p>Ja, mit einer einmaligen Erstreinigung zum regulären Stundensatz von 32 € netto, Anfahrt inklusive und ohne Vertragsbindung. Sie lernen unser Team und unsere Arbeitsqualität in Ihrem Objekt kennen. Danach erstellen wir ein passgenaues Angebot statt einer groben Schätzung. Die Erstreinigung kann vor oder nach der Angebotserstellung stattfinden.</p>
+          <p>Ja, mit einer einmaligen Erstreinigung zum regulären Stundensatz von 32 € netto (38,08 € inkl. MwSt.), Anfahrt inklusive und ohne Vertragsbindung. Sie lernen unser Team und unsere Arbeitsqualität in Ihrem Objekt kennen. Danach erstellen wir ein passgenaues Angebot statt einer groben Schätzung. Die Erstreinigung kann vor oder nach der Angebotserstellung stattfinden.</p>
         </details>
         <details class="faq-item fu">
           <summary>Muss jemand anwesend sein, wenn gereinigt wird?</summary>
@@ -1560,7 +1560,7 @@ footer{position:relative;z-index:1;background:var(--bg);border-top:1px solid var
 
       <details class="faq-item fu">
         <summary>Woran erkenne ich eine seriöse Reinigungsfirma in Köln?</summary>
-        <p>Achten Sie darauf, dass im Angebot die Stunden pro Reinigung und ein Leistungsverzeichnis stehen, dass das Objekt vorher besichtigt wurde und es einen festen Ansprechpartner gibt. Rechnen Sie den Monatspreis auf die geleisteten Stunden um: Liegt der Preis pro Stunde unter dem Branchenmindestlohn von 15,00 € (2026), kann er Lohn, Sozialabgaben und Material nicht decken. Fragen Sie außerdem nach Haftpflichtversicherung, festem Ansprechpartner und der Kündigungsfrist. Eine Checkliste und einen Rechner dafür finden Sie <a href="#vergleich" style="color:var(--teal)">weiter oben</a>.</p>
+        <p>Achten Sie darauf, dass im Angebot die Stunden pro Reinigung und ein Leistungsverzeichnis stehen, dass das Objekt vorher besichtigt wurde und es einen festen Ansprechpartner gibt. Rechnen Sie den Monatspreis auf die geleisteten Stunden um: Liegt der Preis pro Stunde unter dem gesetzlichen Mindestlohn von 14,60 € (2027), kann er Lohn, Sozialabgaben und Material nicht decken. Fragen Sie außerdem nach Haftpflichtversicherung, festem Ansprechpartner und der Kündigungsfrist. Eine Checkliste und einen Rechner dafür finden Sie <a href="#vergleich" style="color:var(--teal)">weiter oben</a>.</p>
       </details>
 
       <details class="faq-item fu">
@@ -1673,7 +1673,7 @@ function mM(){var m=document.getElementById('mm'),h=document.getElementById('ham
 function prefillAnliegen(a){
   if(a!=='erstreinigung')return;
   var f=document.getElementById('contactForm'),t=f.querySelector('textarea[name="nachricht"]'),sub=f.querySelector('input[name="subject"]');
-  if(t&&!t.value.trim())t.value='Ich möchte eine Erstreinigung anfragen (32 € netto/Std., Anfahrt inklusive). Objekt: ';
+  if(t&&!t.value.trim())t.value='Ich möchte eine Erstreinigung anfragen (32 € netto/Std., 38,08 € inkl. MwSt., Anfahrt inklusive). Objekt: ';
   if(sub)sub.value='Anfrage Erstreinigung über cleanconnect.de';
 }
 document.querySelectorAll('a[data-anliegen]').forEach(function(a){a.addEventListener('click',function(){prefillAnliegen(a.getAttribute('data-anliegen'));});});
@@ -1872,23 +1872,23 @@ window.addEventListener('scroll',function(){
     return null;
   }
   function rechne(satz) {
-    var lohn = zahl(f.elements.lohn); if (!(lohn > 0)) lohn = 15;
+    var lohn = zahl(f.elements.lohn); if (!(lohn > 0)) lohn = 14.6;
     document.getElementById('vg-satz-wert').textContent = geld(satz);
     document.getElementById('vg-stunde').textContent = geld(satz);
     var u = document.getElementById('vg-urteil'), ber = document.getElementById('vg-bereich');
     u.className = 'vg-urteil';
     if (satz < lohn) {
       u.className = 'vg-urteil rot'; ber.textContent = 'unter dem Mindestlohn';
-      u.textContent = 'Das liegt unter dem Branchenmindestlohn von ' + geld(lohn) + ' pro Stunde. Davon lässt sich nicht einmal der reine Bruttolohn bezahlen, geschweige denn Sozialabgaben, Urlaub, Material und Anfahrt. Fragen Sie nach, wie viele Stunden tatsächlich vor Ort gearbeitet werden.';
+      u.textContent = 'Das liegt unter dem Mindestlohn von ' + geld(lohn) + ' pro Stunde. Davon lässt sich nicht einmal der reine Bruttolohn bezahlen, geschweige denn Sozialabgaben, Urlaub, Material und Anfahrt. Fragen Sie nach, wie viele Stunden tatsächlich vor Ort gearbeitet werden.';
     } else if (satz < UNTEN) {
       u.className = 'vg-urteil gelb'; ber.textContent = 'unter dem üblichen Bereich';
       u.textContent = 'Der Mindestlohn ist gedeckt, viel mehr aber nicht. Ein voller Stundensatz muss zusätzlich Arbeitgeberanteile zur Sozialversicherung, Urlaub, Krankheitstage, Material, Anfahrt und Versicherung tragen. Nach unserer Erfahrung liegen seriöse Angebote in Köln selten unter 28 € netto. Fragen Sie, wie viele Stunden wirklich geleistet werden und was enthalten ist.';
     } else if (satz <= OBEN) {
       ber.textContent = 'im üblichen Bereich';
-      u.textContent = 'Das liegt im üblichen Bereich für Gebäudereinigung in Köln. Wir rechnen mit ' + CC + ' € netto pro Stunde, Anfahrt inklusive. Vergleichen Sie dann vor allem das Leistungsverzeichnis: was wie oft gereinigt wird.';
+      u.textContent = 'Das liegt im üblichen Bereich für Gebäudereinigung in Köln. Wir rechnen mit 32 € netto (38,08 € inkl. MwSt.) pro Stunde, Anfahrt inklusive. Vergleichen Sie dann vor allem das Leistungsverzeichnis: was wie oft gereinigt wird.';
     } else {
       ber.textContent = 'über dem üblichen Bereich';
-      u.textContent = 'Das liegt über dem üblichen Bereich. Für Sonderreinigungen kann das passen, für eine regelmäßige Unterhaltsreinigung lohnt sich ein Vergleichsangebot. Wir rechnen mit ' + CC + ' € netto pro Stunde.';
+      u.textContent = 'Das liegt über dem üblichen Bereich. Für Sonderreinigungen kann das passen, für eine regelmäßige Unterhaltsreinigung lohnt sich ein Vergleichsangebot. Wir rechnen mit 32 € netto (38,08 € inkl. MwSt.) pro Stunde.';
     }
     while (svg.firstChild) svg.removeChild(svg.firstChild);
     var schmal = svg.parentNode.clientWidth < 480, VW = schmal ? 340 : 600, fs = schmal ? 13 : 12;
@@ -1903,13 +1903,13 @@ window.addEventListener('scroll',function(){
     mk('line', {x1: x(lohn), y1: 30, x2: x(lohn), y2: 52, stroke: '#e8846f', 'stroke-width': 2});
     mk('text', {x: Math.max(x(lohn), x0 + 2), y: 22, 'font-size': fs, 'text-anchor': 'start', fill: '#e8846f', 'font-family': 'Inter, sans-serif'}, schmal ? 'Mindestlohn' : 'Mindestlohn ' + geld(lohn));
     mk('line', {x1: x(CC), y1: 30, x2: x(CC), y2: 52, stroke: '#fff', 'stroke-width': 2, 'stroke-dasharray': '3 2'});
-    mk('text', {x: x(CC), y: 68, 'font-size': fs, 'text-anchor': 'middle', fill: '#e6e6e6', 'font-family': 'Inter, sans-serif'}, 'Clean Connect 32 €');
+    mk('text', {x: x(CC), y: 68, 'font-size': fs, 'text-anchor': 'middle', fill: '#e6e6e6', 'font-family': 'Inter, sans-serif'}, 'Clean Connect 32 € netto');
     (schmal ? [10, 30, 50] : [10, 20, 30, 40, 50]).forEach(function (v) { mk('text', {x: x(v), y: schmal ? 96 : 88, 'font-size': fs - 1, 'text-anchor': v === MIN ? 'start' : (v === MAX ? 'end' : 'middle'), fill: '#777', 'font-family': 'Inter, sans-serif'}, v + ' €'); });
     var px = x(satz);
     mk('circle', {cx: px, cy: 41, r: 9, fill: '#fff', stroke: '#111', 'stroke-width': 2});
     if (satz > MAX) mk('text', {x: px - 14, y: 45, 'font-size': 12, 'text-anchor': 'end', fill: '#fff', 'font-family': 'Inter, sans-serif'}, 'über 50 €');
     if (satz < MIN) mk('text', {x: px + 14, y: 45, 'font-size': 12, 'text-anchor': 'start', fill: '#fff', 'font-family': 'Inter, sans-serif'}, 'unter 10 €');
-    svg.setAttribute('aria-label', 'Skala: Angebot ' + geld(satz) + ' pro Stunde, Mindestlohn ' + geld(lohn) + ', üblicher Bereich 28 bis 40 €, Clean Connect 32 €');
+    svg.setAttribute('aria-label', 'Skala: Angebot ' + geld(satz) + ' pro Stunde, Mindestlohn ' + geld(lohn) + ', üblicher Bereich 28 bis 40 €, Clean Connect 32 € netto');
   }
   var letzter = CC;
   f.addEventListener('input', function (e) {
@@ -1921,7 +1921,7 @@ window.addEventListener('scroll',function(){
   window.addEventListener('resize', function () { rechne(letzter); });
   rechne(letzter);
   var liste = document.getElementById('vg-punkte'), z = document.getElementById('vg-zaehler');
-  function zaehle() { var n = liste.querySelectorAll('input:checked').length; z.textContent = n + ' von 9 Punkten erfüllt' + (n === 9 ? '. So soll es sein.' : ''); }
+  function zaehle() { var n = liste.querySelectorAll('input:checked').length, alle = liste.querySelectorAll('input').length; z.textContent = n + ' von ' + alle + ' Punkten erfüllt' + (n === alle ? '. So soll es sein.' : ''); }
   liste.addEventListener('change', zaehle); zaehle();
 })();
 </script>

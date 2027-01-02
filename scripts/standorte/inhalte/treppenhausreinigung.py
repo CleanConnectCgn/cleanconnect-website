@@ -26,7 +26,7 @@ _tro = _p(6, True, False, 12)
 INHALT = {
     "leverkusen": {
         "titel": "Treppenhausreinigung Leverkusen | Clean Connect",
-        "meta": "Treppenhausreinigung in Leverkusen für Hausverwaltungen und WEG: feste Pauschale von 150 bis 300 € netto im Monat, Nachweis je Einsatz, Umlage je Wohnung.",
+        "meta": "Treppenhausreinigung in Leverkusen für Hausverwaltungen und WEG: feste Pauschale von 150 bis 300 € netto (178,50 bis 357 € inkl. MwSt.) im Monat.",
         "h1": "Treppenhausreinigung in Leverkusen<span>für Mehrfamilienhäuser in Schlebusch, Lützenkirchen und Steinbüchel.</span>",
         "einstieg": "Wir reinigen Treppenhäuser in Leverkusen für Hausverwaltungen und Eigentümergemeinschaften. Sie zahlen eine feste Monatspauschale je Haus und können sie, wenn der Mietvertrag es vorsieht, als Betriebskosten umlegen.",
         "lokal_titel": 'Treppenhäuser',
@@ -64,7 +64,7 @@ INHALT = {
     },
     "bergisch-gladbach": {
         "titel": "Treppenhausreinigung Bergisch Gladbach | Clean Connect",
-        "meta": "Treppenhausreinigung in Bergisch Gladbach für Eigentümergemeinschaften und Verwaltungen: Pauschale 150 bis 300 € netto im Monat, Umlage je Wohnung.",
+        "meta": "Treppenhausreinigung in Bergisch Gladbach für Hausverwaltungen und Eigentümer: Pauschale 150 bis 300 € netto (178,50 bis 357 € inkl. MwSt.) im Monat.",
         "h1": "Treppenhausreinigung in Bergisch Gladbach<span>für Eigentümergemeinschaften in Refrath, Frankenforst und Moitzfeld.</span>",
         "einstieg": 'In Bergisch Gladbach reinigen wir Treppenhäuser für Eigentümergemeinschaften und Hausverwaltungen.',
         "lokal_titel": "Ruhige Wohnlagen, gepflegte Treppenhäuser",
@@ -100,7 +100,7 @@ INHALT = {
     },
     "frechen": {
         "titel": "Treppenhausreinigung Frechen | Clean Connect",
-        "meta": "Treppenhausreinigung in Frechen für Wohnanlagen und Hausverwaltungen: feste Pauschale 150 bis 300 € netto im Monat, Umlage je Wohnung, Nachweis je Einsatz.",
+        "meta": "Treppenhausreinigung in Frechen für Wohnanlagen und Hausverwaltungen: feste Pauschale 150 bis 300 € netto (178,50 bis 357 € inkl. MwSt.) im Monat.",
         "h1": "Treppenhausreinigung in Frechen<span>für Wohnanlagen in Königsdorf, Bachem und Frechen-Mitte.</span>",
         "einstieg": "Frechen grenzt im Westen an Köln-Lindenthal. Wir reinigen hier Treppenhäuser von Wohnanlagen und Mehrfamilienhäusern, die eine Verwaltung betreut, zu einer festen Monatspauschale je Haus.",
         "lokal_titel": "Wohnanlagen für Pendler",
@@ -136,7 +136,7 @@ INHALT = {
     },
     "huerth": {
         "titel": "Treppenhausreinigung Hürth | Clean Connect",
-        "meta": "Treppenhausreinigung in Hürth für Mehrfamilienhäuser und Wohnanlagen: Pauschale zwischen 150 und 300 € netto im Monat, Umlage je Wohnung, mit Nachweis.",
+        "meta": "Treppenhausreinigung in Hürth für Mehrfamilienhäuser und Wohnanlagen: Pauschale zwischen 150 und 300 € netto (178,50 bis 357 € inkl. MwSt.) im Monat.",
         "h1": "Treppenhausreinigung in Hürth<span>für Mehrfamilienhäuser in Hermülheim, Efferen und Fischenich.</span>",
         "einstieg": "Hürth grenzt im Südwesten an Köln. Wir reinigen hier Treppenhäuser für Verwaltungen und Eigentümer, mit fester Pauschale je Haus und einem Nachweis für jeden Einsatz.",
         "lokal_titel": "Beliebte Wohnorte am Kölner Stadtrand",
@@ -175,7 +175,7 @@ INHALT = {
     },
     "pulheim": {
         "titel": "Treppenhausreinigung Pulheim | Clean Connect",
-        "meta": "Treppenhausreinigung in Pulheim für Eigentümergemeinschaften und Verwaltungen: Pauschale 150 bis 300 € netto im Monat, Umlage je Wohnung, mit Nachweis.",
+        "meta": "Treppenhausreinigung in Pulheim für Eigentümergemeinschaften und Verwaltungen: Pauschale 150 bis 300 € netto (178,50 bis 357 € inkl. MwSt.) im Monat.",
         "h1": "Treppenhausreinigung in Pulheim<span>für Häuser in Brauweiler, Sinnersdorf und Pulheim-Mitte.</span>",
         "einstieg": "Pulheim erreichen wir nordwestlich von Köln über A57 und A1. Wir reinigen hier Treppenhäuser in Reihen- und Mehrfamilienhäusern, mit fester Monatspauschale und Nachweis für jeden Einsatz.",
         "lokal_titel": "Reihen- und Mehrfamilienhäuser mit Eigentümergemeinschaft",
@@ -214,7 +214,7 @@ INHALT = {
     },
     "bruehl": {
         "titel": "Treppenhausreinigung Brühl | Clean Connect",
-        "meta": "Treppenhausreinigung in Brühl für Mehrfamilienhäuser und kleinere Eigentümergemeinschaften: Pauschale 150 bis 300 € netto im Monat, Umlage je Wohnung.",
+        "meta": "Treppenhausreinigung in Brühl für Mehrfamilienhäuser und Eigentümergemeinschaften: Pauschale 150 bis 300 € netto (178,50 bis 357 € inkl. MwSt.) im Monat.",
         "h1": "Treppenhausreinigung in Brühl<span>für gewachsene Viertel in Pingsdorf, Badorf und Vochem.</span>",
         "einstieg": "Brühl liegt südwestlich von Köln an der A553. Wir reinigen hier Treppenhäuser in Mehrfamilienhäusern und kleineren Eigentümergemeinschaften, zu einer festen Pauschale je Haus.",
         "lokal_titel": "Gewachsene Viertel mit kleinen Eigentümergemeinschaften",
@@ -253,7 +253,7 @@ INHALT = {
     },
     "wesseling": {
         "titel": "Treppenhausreinigung Wesseling | Clean Connect",
-        "meta": "Treppenhausreinigung in Wesseling für Wohnanlagen und Verwaltungen: Pauschale 150 bis 300 € netto im Monat, Umlage je Wohnung, Nachweis für jeden Einsatz.",
+        "meta": "Treppenhausreinigung in Wesseling für Wohnanlagen und Verwaltungen: Pauschale 150 bis 300 € netto (178,50 bis 357 € inkl. MwSt.) im Monat.",
         "h1": "Treppenhausreinigung in Wesseling<span>für Wohnanlagen in Keldenich, Berzdorf und Wesseling-Mitte.</span>",
         "einstieg": "Wesseling liegt südlich von Köln direkt am Rhein. Wir reinigen hier Treppenhäuser von Mehrfamilienhäusern und Wohnanlagen zu einer festen Pauschale und halten jeden Einsatz im Nachweis fest.",
         "lokal_titel": 'Mehrfamilienhäuser',
@@ -291,7 +291,7 @@ INHALT = {
     },
     "bergheim": {
         "titel": "Treppenhausreinigung Bergheim | Clean Connect",
-        "meta": "Treppenhausreinigung in Bergheim für Mehrfamilienhäuser und Siedlungen: feste Pauschale von 150 bis 300 € netto im Monat, Umlage je Wohnung, mit Nachweis.",
+        "meta": "Treppenhausreinigung in Bergheim für Mehrfamilienhäuser und Siedlungen: feste Pauschale von 150 bis 300 € netto (178,50 bis 357 € inkl. MwSt.) im Monat.",
         "h1": "Treppenhausreinigung in Bergheim<span>für Wohnanlagen in Kenten, Quadrath-Ichendorf und Zieverich.</span>",
         "einstieg": "Bergheim ist die Kreisstadt des Rhein-Erft-Kreises. Wir reinigen hier Treppenhäuser in Mehrfamilienhäusern und Siedlungen, mit fester Monatspauschale und Nachweis für jeden Einsatz.",
         "lokal_titel": 'Mehrfamilienhäuser und Wohnanlagen',
@@ -327,7 +327,7 @@ INHALT = {
     },
     "troisdorf": {
         "titel": "Treppenhausreinigung Troisdorf | Clean Connect",
-        "meta": "Treppenhausreinigung in Troisdorf für Wohnanlagen und Hausverwaltungen: Pauschale 150 bis 300 € netto im Monat, Umlage je Wohnung, Nachweis je Einsatz.",
+        "meta": "Treppenhausreinigung in Troisdorf für Wohnanlagen und Hausverwaltungen: Pauschale 150 bis 300 € netto (178,50 bis 357 € inkl. MwSt.) im Monat.",
         "h1": "Treppenhausreinigung in Troisdorf<span>für Wohnanlagen in Sieglar, Oberlar und Spich.</span>",
         "einstieg": "Troisdorf ist die größte Stadt im Rhein-Sieg-Kreis. Wir reinigen hier Treppenhäuser von Mehrfamilienhäusern und Wohnanlagen, die Hausverwaltungen betreuen, zu einer festen Pauschale je Haus.",
         "lokal_titel": "Wohnanlagen unter Verwaltung",

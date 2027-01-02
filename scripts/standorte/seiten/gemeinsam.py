@@ -14,11 +14,13 @@ import sys
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(HIER))
+sys.path.insert(0, os.path.dirname(os.path.dirname(HIER)))
 from orte import ORTE, ORT_REIHENFOLGE, BUERO  # noqa: E402
 from leistungen import LEISTUNGEN, LEISTUNG_REIHENFOLGE  # noqa: E402
 from indextest import TESTGRUPPE  # noqa: E402
 from praxis import PRAXIS  # noqa: E402
 import bewertungen as BEW  # noqa: E402
+from brutto import einzel, spanne_txt as brutto_spanne  # noqa: E402
 
 BASE = "https://cleanconnect.de"
 e = html.escape
@@ -115,6 +117,12 @@ def spanne_txt(unten, oben):
     return f"{eur(unten).replace(' €', '')}–{eur(oben)}"
 
 
+def inkl(unten, oben=None):
+    """Derselbe Betrag mit 19 % MwSt. (Pflicht gegenüber Privatkunden und WEG): inkl(560, 720) -> „666–857 €“, inkl(150) -> „178,50 €“.
+    Im Fließtext ergänzt scripts/brutto.py den Bruttopreis beim Schreiben von selbst."""
+    return f"{einzel(unten)} €" if oben in (None, unten) else brutto_spanne(unten, oben)
+
+
 def beispiel_unterhalt(qm, nutzung, takt, beanspruchung="normal"):
     """Rechenbeispiel Unterhalts-/Büroreinigung nach dem öffentlichen Modell (wie rechner.js), Regeln R1/R5.
     nutzung: buero | praxis | kita | laden; takt: Einsätze pro Woche; beanspruchung: normal | hoch | sehr_hoch.
@@ -128,7 +136,7 @@ def beispiel_unterhalt(qm, nutzung, takt, beanspruchung="normal"):
     std_txt = zahl(std, 2).rstrip("0").rstrip(",")
     einsatz = round(std * STUNDE["unterhalt"])
     if mindest:
-        monat_txt = (f"Bei {takt}× pro Woche ergäbe das weniger als {MINDEST_MONAT} €, deshalb gilt der Mindestpreis von "
+        monat_txt = (f"Bei {takt}× pro Woche ergäbe das weniger als unseren Mindestpreis, deshalb gelten "
                      f"{MINDEST_MONAT} € netto im Monat.")
     else:
         monat_txt = f"Bei {takt}× pro Woche sind das rund {spanne_txt(unten, oben)} netto im Monat."
@@ -136,7 +144,7 @@ def beispiel_unterhalt(qm, nutzung, takt, beanspruchung="normal"):
             + monat_txt)
     return {"zu_gross": False, "std": std, "std_txt": std_txt, "einsatz": einsatz, "monat": roh, "unten": unten, "oben": oben,
             "mindest": mindest, "monat_txt": (f"{MINDEST_MONAT} € netto (Mindestpreis)" if mindest else f"{spanne_txt(unten, oben)} netto"),
-            "satz": satz}
+            "monat_brutto": inkl(unten, oben), "satz": satz}
 
 
 def beispiel_treppenhaus(etagen, takt_woechentlich=True, keller=False, wohnungen=None):
@@ -144,6 +152,7 @@ def beispiel_treppenhaus(etagen, takt_woechentlich=True, keller=False, wohnungen
     p = min(TREPPENHAUS[1], max(TREPPENHAUS[0], (95 + etagen * 25) * (1 if takt_woechentlich else 0.6) + (20 if keller else 0)))
     out = {"netto": round(p), "unten": max(TREPPENHAUS[0], r10(p * SPANNE_UNTEN)), "oben": min(TREPPENHAUS[1], r10(p * SPANNE_OBEN))}
     out["txt"] = spanne_txt(out["unten"], out["oben"])
+    out["brutto_txt"] = inkl(out["unten"], out["oben"])
     if wohnungen:
         out["je_wohnung_brutto"] = round(p * 1.19 / wohnungen, 2)
     return out

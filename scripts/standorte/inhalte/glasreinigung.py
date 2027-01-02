@@ -4,8 +4,8 @@ Preise rechnet seiten/glasreinigung.py aus dem Beispiel (Flügel, Seiten, Rahmen
 
 INHALT = {
     "koeln": {
-        "titel": "Glasreinigung Köln: 45 €/Std. netto | Clean Connect",
-        "meta": "Glasreinigung in Köln für Schaufenster, Büros und Glasfronten: 45 € netto pro Stunde, ab 150 € je Auftrag, auch einmalig. Zeit und Preis selbst schätzen.",
+        "titel": "Glasreinigung Köln: Preis berechnen | Clean Connect",
+        "meta": "Glasreinigung in Köln für Schaufenster, Büros und Glasfronten: 45 € netto (53,55 € inkl. MwSt.) pro Stunde, auch einmalig. Zeit und Preis selbst schätzen.",
         "h1": "Glasreinigung in Köln<span>für Schaufenster an der Schildergasse genauso wie für das Büro in Deutz.</span>",
         "einstieg": "Wir reinigen Fenster, Schaufenster und Glasfronten in ganz Köln, regelmäßig oder einmalig. Abgerechnet wird nach Zeit, 45 € netto pro Stunde, und unser Büro und Lager liegen in Rath/Heumar im Stadtbezirk Kalk.",
         "lokal_titel": "Warum Glas in Köln schneller grau wird",
@@ -34,8 +34,8 @@ INHALT = {
         "kontakt_titel": "Fenster in Köln reinigen lassen",
     },
     "leverkusen": {
-        "titel": "Glasreinigung Leverkusen: 45 €/Std. | Clean Connect",
-        "meta": "Glasreinigung in Leverkusen für Läden in Wiesdorf und Opladen, Büros und Praxen: 45 € netto pro Stunde, ab 150 € je Auftrag. Preis online schätzen.",
+        "titel": "Glasreinigung Leverkusen: Preis berechnen | Clean Connect",
+        "meta": "Glasreinigung in Leverkusen für Läden in Wiesdorf und Opladen, Büros und Praxen: 45 € netto (53,55 € inkl. MwSt.) pro Stunde. Preis online schätzen.",
         "h1": "Glasreinigung in Leverkusen<span>Glasfronten in Wiesdorf und Opladen, Bürofenster rund um den Chempark.</span>",
         "einstieg": "Leverkusen liegt direkt nördlich von Köln und gehört für uns zum täglichen Einsatzgebiet. Wir reinigen Schaufenster, Bürofenster und Glastüren, einmalig oder im festen Turnus, für 45 € netto pro Stunde.",
         "lokal_titel": 'Autobahn und Fußgängerzonen: Glas in Leverkusen',
@@ -64,8 +64,8 @@ INHALT = {
         "kontakt_titel": "Glasreinigung in Leverkusen anfragen",
     },
     "bergisch-gladbach": {
-        "titel": "Glasreinigung Bergisch Gladbach: 45 €/Std. netto",
-        "meta": "Glasreinigung in Bergisch Gladbach, Bensberg und Refrath: Fenster, Schaufenster und Glastüren für 45 € netto pro Stunde, auch einmalig ohne Vertrag.",
+        "titel": "Glasreinigung Bergisch Gladbach: Preis berechnen",
+        "meta": "Glasreinigung in Bergisch Gladbach, Bensberg und Refrath: Fenster, Schaufenster und Glastüren für 45 € netto (53,55 € inkl. MwSt.) pro Stunde.",
         "h1": "Glasreinigung in Bergisch Gladbach<span>vom Schaufenster in der Fußgängerzone bis zur Kanzlei in Bensberg.</span>",
         "einstieg": 'Wir reinigen Fenster und Glasflächen in Bergisch Gladbach für 45 € netto pro Stunde, Refrath und Bensberg sind nur wenige Minuten von uns entfernt.',
         "lokal_titel": "Mehrere Etagen, kleine Läden: Glas in Bergisch Gladbach",
@@ -92,8 +92,8 @@ INHALT = {
         "kontakt_titel": "Fenster in Bergisch Gladbach reinigen lassen",
     },
     "frechen": {
-        "titel": "Glasreinigung Frechen: 45 €/Std. netto | Clean Connect",
-        "meta": "Glasreinigung in Frechen: Schaufenster an der Hauptstraße, Bürofenster in den Gewerbegebieten, 45 € netto pro Stunde. Auch einmalig, ab 150 € je Auftrag.",
+        "titel": "Glasreinigung Frechen: Preis berechnen | Clean Connect",
+        "meta": "Glasreinigung in Frechen: Schaufenster an der Hauptstraße, Bürofenster in den Gewerbegebieten, 45 € netto (53,55 € inkl. MwSt.) pro Stunde. Auch einmalig.",
         "h1": 'Glasreinigung in Frechen<span>für Läden an der Hauptstraße und Büros im Gewerbegebiet.</span>',
         "einstieg": 'Frechen grenzt im Westen an Köln. Wir reinigen Schaufenster, Bürofenster und Glastüren in allen Stadtteilen für 45 € netto pro Stunde.',
         "lokal_titel": 'Hauptstraße und Gewerbegebiet: was Frechener Glas aushalten muss',
@@ -122,8 +122,8 @@ INHALT = {
         "kontakt_titel": "Glasreinigung in Frechen anfragen",
     },
     "huerth": {
-        "titel": "Glasreinigung Hürth: 45 €/Std. netto | Clean Connect",
-        "meta": 'Glasreinigung in Hürth für Läden, Büros und Praxen in Hermülheim, Efferen und am Hürth Park: 45 € netto pro Stunde, ab 150 € je Auftrag.',
+        "titel": "Glasreinigung Hürth: Preis berechnen | Clean Connect",
+        "meta": 'Glasreinigung in Hürth für Läden, Büros und Praxen in Hermülheim, Efferen und am Hürth Park: 45 € netto (53,55 € inkl. MwSt.) pro Stunde.',
         "h1": 'Glasreinigung in Hürth<span>für Ladenlokale am Hürth Park, Büros in Hürth und Praxen in Efferen.</span>',
         "einstieg": "Hürth grenzt im Südwesten an Köln, Efferen und Kalscheuren liegen direkt an der Stadtgrenze. Wir reinigen dort Fenster, Schaufenster und Glasfronten für 45 € netto pro Stunde, auch einmalig.",
         "lokal_titel": 'Hürth Park und Stadtrand: Glasflächen in Hürth',
@@ -151,8 +151,8 @@ INHALT = {
         "kontakt_titel": "Fenster in Hürth reinigen lassen",
     },
     "pulheim": {
-        "titel": "Glasreinigung Pulheim: 45 €/Std. netto | Clean Connect",
-        "meta": "Glasreinigung in Pulheim, Brauweiler und Stommeln: Fenster und Schaufenster für 45 € netto pro Stunde, auch einmalig. Zeit und Preis selbst schätzen.",
+        "titel": "Glasreinigung Pulheim: Preis berechnen | Clean Connect",
+        "meta": "Glasreinigung in Pulheim, Brauweiler und Stommeln: Fenster und Schaufenster für 45 € netto (53,55 € inkl. MwSt.) pro Stunde, auch einmalig.",
         "h1": "Glasreinigung in Pulheim<span>wenn Wind von den Feldern Staub und Blätter an die Scheiben trägt.</span>",
         "einstieg": "Pulheim liegt flach zwischen Feldern in der Kölner Bucht, nordwestlich von Köln. Wir reinigen Fenster, Schaufenster und Glastüren in allen Ortsteilen für 45 € netto pro Stunde, einmalig oder regelmäßig.",
         "lokal_titel": "Offenes Land, kleine Ortskerne: Glas in Pulheim",
@@ -181,8 +181,8 @@ INHALT = {
         "kontakt_titel": "Glasreinigung in Pulheim anfragen",
     },
     "bruehl": {
-        "titel": "Glasreinigung Brühl: 45 €/Std. netto | Clean Connect",
-        "meta": "Glasreinigung in Brühl für Läden an der Uhlstraße, Kanzleien und Praxen: 45 € netto pro Stunde, ab 150 € je Auftrag. Preis für Ihre Fenster schätzen.",
+        "titel": "Glasreinigung Brühl: Preis berechnen | Clean Connect",
+        "meta": "Glasreinigung in Brühl für Läden an der Uhlstraße, Kanzleien und Praxen: 45 € netto (53,55 € inkl. MwSt.) pro Stunde. Preis für Ihre Fenster schätzen.",
         "h1": "Glasreinigung in Brühl<span>für Schaufenster an der Uhlstraße und Büros rund um Markt und Rathaus.</span>",
         "einstieg": "Brühl liegt südwestlich von Köln am Rand der Ville. Wir reinigen Fenster, Schaufenster und Glastüren in der Innenstadt und in allen Ortsteilen für 45 € netto pro Stunde.",
         "lokal_titel": "Zwischen Fußgängerzone und Grün: Glas in Brühl",
@@ -210,8 +210,8 @@ INHALT = {
         "kontakt_titel": "Fenster in Brühl reinigen lassen",
     },
     "wesseling": {
-        "titel": "Glasreinigung Wesseling: 45 €/Std. netto | Clean Connect",
-        "meta": "Glasreinigung in Wesseling, Berzdorf und Urfeld: Fenster und Schaufenster für 45 € netto pro Stunde, auch einmalig ohne Vertrag, ab 150 € je Auftrag.",
+        "titel": "Glasreinigung Wesseling: Preis berechnen | Clean Connect",
+        "meta": "Glasreinigung in Wesseling, Berzdorf und Urfeld: Fenster und Schaufenster für 45 € netto (53,55 € inkl. MwSt.) pro Stunde.",
         "h1": "Glasreinigung in Wesseling<span>wo Feuchtigkeit vom Rhein auf jeder Scheibe sichtbar wird.</span>",
         "einstieg": "Wesseling liegt flach am Rhein zwischen Köln und Bonn, über die A555 schnell erreichbar. Wir reinigen Fenster, Schaufenster und Glastüren für 45 € netto pro Stunde, einmalig oder im festen Turnus.",
         "lokal_titel": "Nebel, Rhein und kurze Wege: Glas in Wesseling",
@@ -241,8 +241,8 @@ INHALT = {
         "kontakt_titel": "Glasreinigung in Wesseling anfragen",
     },
     "bergheim": {
-        "titel": "Glasreinigung Bergheim: 45 €/Std. netto | Clean Connect",
-        "meta": "Glasreinigung in Bergheim und Quadrath-Ichendorf: Fenster, Schaufenster und Verwaltungsgebäude für 45 € netto pro Stunde, ab 150 € je Auftrag.",
+        "titel": "Glasreinigung Bergheim: Preis berechnen | Clean Connect",
+        "meta": "Glasreinigung in Bergheim und Quadrath-Ichendorf: Fenster, Schaufenster und Verwaltungsgebäude für 45 € netto (53,55 € inkl. MwSt.) pro Stunde.",
         "h1": 'Glasreinigung in Bergheim<span>für die Kreisstadt an der Erft.</span>',
         "einstieg": "Bergheim liegt westlich von Köln, über die A61 und die A4 gut erreichbar. Wir reinigen Fenster und Glasflächen für Läden, Praxen und Verwaltungen und legen regelmäßige Einsätze auf feste Tage.",
         "lokal_titel": 'Kreisstadt an der Erft: Glas in Bergheim',
@@ -270,8 +270,8 @@ INHALT = {
         "kontakt_titel": "Fenster in Bergheim reinigen lassen",
     },
     "troisdorf": {
-        "titel": "Glasreinigung Troisdorf: 45 €/Std. netto | Clean Connect",
-        "meta": "Glasreinigung in Troisdorf, Spich und Sieglar: Fenster und Glasfronten nahe dem Flughafen Köln/Bonn für 45 € netto pro Stunde, ab 150 € je Auftrag.",
+        "titel": "Glasreinigung Troisdorf: Preis berechnen | Clean Connect",
+        "meta": "Glasreinigung in Troisdorf, Spich und Sieglar: Fenster und Glasfronten nahe dem Flughafen Köln/Bonn für 45 € netto (53,55 € inkl. MwSt.) pro Stunde.",
         "h1": "Glasreinigung in Troisdorf<span>zwischen Kölner Straße, Spich und dem Flughafen Köln/Bonn.</span>",
         "einstieg": "Südöstlich von Köln liegt Troisdorf an der A59, und über die A3 kommen wir ohne Umweg über die Rheinbrücken. Wir reinigen Fenster, Schaufenster und Glasfronten für 45 € netto pro Stunde.",
         "lokal_titel": "Flughafen und A59: Glas in Troisdorf",

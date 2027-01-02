@@ -6,8 +6,8 @@ Die Aussagen zu Belägen in den Karten sind allgemeine Erfahrungswerte je Objekt
 
 INHALT = {
     "koeln": {
-        "titel": "Grundreinigung Köln: 38 €/Std. netto | Clean Connect",
-        "meta": "Grundreinigung in Köln für Läden, Büros und Hausflure: PVC, Fliesen, Stein und Teppich. 38 € netto pro Stunde, ab 150 € je Auftrag, Aufwand vorab geschätzt.",
+        "titel": "Grundreinigung Köln: Preis berechnen | Clean Connect",
+        "meta": "Grundreinigung in Köln für Läden, Büros und Hausflure: PVC, Fliesen, Stein und Teppich. 38 € netto (45,22 € inkl. MwSt.) pro Stunde, Aufwand vorab geschätzt.",
         "h1": "Grundreinigung in Köln<span>für den Hausflur im Veedel, den Laden an der Einkaufsstraße und das Büro im Mediapark.</span>",
         "einstieg": "Wenn Laufspuren, Kalk und alte Pflegefilme beim Wischen nicht mehr weggehen, bringen wir den Boden gründlich auf Stand. Unser Büro mit Lager sitzt in Rath/Heumar, Köln ist für uns Heimatgebiet.",
         "lokal_titel": "Welche Böden Köln mitbringt",
@@ -36,8 +36,8 @@ INHALT = {
         "kontakt_titel": "Grundreinigung in Köln anfragen",
     },
     "leverkusen": {
-        "titel": "Grundreinigung Leverkusen: 38 €/Std. | Clean Connect",
-        "meta": "Grundreinigung in Leverkusen: Büroböden, Hausflure und Sozialräume gründlich gereinigt. 38 € netto pro Stunde, ab 150 € je Auftrag. Aufwand online schätzen.",
+        "titel": "Grundreinigung Leverkusen: Preis berechnen | Clean Connect",
+        "meta": "Grundreinigung in Leverkusen: Büroböden, Hausflure und Sozialräume gründlich gereinigt. 38 € netto (45,22 € inkl. MwSt.) pro Stunde. Aufwand online schätzen.",
         "h1": "Grundreinigung in Leverkusen<span>für Büroteppich in Wiesdorf, Hausflure in Schlebusch und Sozialräume rund um die Industrie.</span>",
         "einstieg": "Im Norden schließt Leverkusen an Köln an und zählt zu unserem täglichen Einsatzgebiet. Wir reinigen Böden dort, wo der normale Wischdienst an Grenzen stößt, und nennen den Aufwand vorher.",
         "lokal_titel": "Chempark, Bahnstadt und Wohnblöcke: Böden in Leverkusen",
@@ -65,8 +65,8 @@ INHALT = {
         "kontakt_titel": "Grundreinigung in Leverkusen anfragen",
     },
     "bergisch-gladbach": {
-        "titel": "Grundreinigung Bergisch Gladbach: 38 €/Std. netto",
-        "meta": "Grundreinigung in Bergisch Gladbach für Kanzleien, Praxen und Wohnanlagen: Böden gründlich gereinigt, 38 € netto pro Stunde, ab 150 € je Auftrag.",
+        "titel": "Grundreinigung Bergisch Gladbach: Preis berechnen",
+        "meta": "Grundreinigung in Bergisch Gladbach für Kanzleien, Praxen und Wohnanlagen: Böden gründlich gereinigt, 38 € netto (45,22 € inkl. MwSt.) pro Stunde.",
         "h1": "Grundreinigung in Bergisch Gladbach<span>für Kanzleien in Bensberg, Wohnanlagen in Refrath und das künftige Quartier auf dem Zanders-Gelände.</span>",
         "einstieg": "Unser Büro in Rath/Heumar liegt nah an Bergisch Gladbach, bis Refrath ist es nur ein kurzes Stück. Kurze Wege machen auch kleine Grundreinigungen möglich.",
         "lokal_titel": "Böden zwischen Königsforst und Bergischem Land",
@@ -95,8 +95,8 @@ INHALT = {
         "kontakt_titel": "Grundreinigung in Bergisch Gladbach anfragen",
     },
     "frechen": {
-        "titel": "Grundreinigung Frechen: 38 €/Std. netto | Clean Connect",
-        "meta": "Grundreinigung in Frechen: Böden in Läden, Büros und Gewerbehöfen gründlich gereinigt. 38 € netto pro Stunde, ab 150 € je Auftrag. Aufwand vorab geschätzt.",
+        "titel": "Grundreinigung Frechen: Preis berechnen | Clean Connect",
+        "meta": "Grundreinigung in Frechen: Böden in Läden, Büros und Gewerbehöfen gründlich gereinigt. 38 € netto (45,22 € inkl. MwSt.) pro Stunde. Aufwand vorab geschätzt.",
         "h1": 'Grundreinigung in Frechen<span>für die Hauptstraße und die Gewerbegebiete am Kölner Rand.</span>',
         "einstieg": 'Frechen grenzt im Westen an Köln. Wir reinigen Böden in Läden, Büros und Gewerbehöfen gründlich, wenn der Wischdienst nicht mehr genügt.',
         "lokal_titel": 'Keramikstadt, Hauptstraße und Pendlerwohnen',
@@ -123,8 +123,8 @@ INHALT = {
         "kontakt_titel": "Grundreinigung in Frechen anfragen",
     },
     "huerth": {
-        "titel": "Grundreinigung Hürth: 38 €/Std. netto | Clean Connect",
-        "meta": 'Grundreinigung in Hürth: Büros, Läden und Einkaufsflächen gründlich gereinigt. 38 € netto pro Stunde, ab 150 € je Auftrag. Aufwand vorab geschätzt.',
+        "titel": "Grundreinigung Hürth: Preis berechnen | Clean Connect",
+        "meta": 'Grundreinigung in Hürth: Büros, Läden und Einkaufsflächen gründlich gereinigt. 38 € netto (45,22 € inkl. MwSt.) pro Stunde. Aufwand vorab geschätzt.',
         "h1": 'Grundreinigung in Hürth<span>für Büroflächen, Läden rund um den Hürth Park und Wohnanlagen in Efferen.</span>',
         "einstieg": "Hürth grenzt im Südwesten an Köln. Büros und Verkaufsflächen werden dort stark genutzt, und im Boden sammelt sich viel. Wir bringen ihn auf Stand, nach Zeit abgerechnet.",
         "lokal_titel": 'Büros, Einkaufszentrum und Stadtrand',
@@ -152,8 +152,8 @@ INHALT = {
         "kontakt_titel": "Grundreinigung in Hürth anfragen",
     },
     "pulheim": {
-        "titel": "Grundreinigung Pulheim: 38 €/Std. netto | Clean Connect",
-        "meta": "Grundreinigung in Pulheim: Böden in Praxen, Läden und Gewerbehöfen gründlich gereinigt. 38 € netto pro Stunde, ab 150 € je Auftrag. Aufwand vorab geschätzt.",
+        "titel": "Grundreinigung Pulheim: Preis berechnen | Clean Connect",
+        "meta": "Grundreinigung in Pulheim: Böden in Praxen, Läden und Gewerbehöfen gründlich gereinigt. 38 € netto (45,22 € inkl. MwSt.) pro Stunde. Aufwand vorab geschätzt.",
         "h1": "Grundreinigung in Pulheim<span>wenn Feld, Wind und Laub bis in die Flure und Verkaufsräume wandern.</span>",
         "einstieg": "Pulheim liegt flach in der Kölner Bucht zwischen Feldern, und was draußen aufgewirbelt wird, kommt an den Schuhen hinein. Wir reinigen Böden dort gründlich, wo es der Wischdienst nicht mehr schafft.",
         "lokal_titel": "Böden zwischen Feldern und Ortskernen",
@@ -182,8 +182,8 @@ INHALT = {
         "kontakt_titel": "Grundreinigung in Pulheim anfragen",
     },
     "bruehl": {
-        "titel": "Grundreinigung Brühl: 38 €/Std. netto | Clean Connect",
-        "meta": "Grundreinigung in Brühl: Böden in Läden, Kanzleien und Hallen gründlich gereinigt. 38 € netto pro Stunde, ab 150 € je Auftrag. Aufwand vorab geschätzt.",
+        "titel": "Grundreinigung Brühl: Preis berechnen | Clean Connect",
+        "meta": "Grundreinigung in Brühl: Böden in Läden, Kanzleien und Hallen gründlich gereinigt. 38 € netto (45,22 € inkl. MwSt.) pro Stunde. Aufwand vorab geschätzt.",
         "h1": "Grundreinigung in Brühl<span>für Läden an der Uhlstraße, Kanzleien am Rathaus und Hallen im Gewerbegebiet.</span>",
         "einstieg": "Brühl bekommt Besucher aus der ganzen Region, die Schlösser und der Freizeitpark ziehen viele an. Entsprechend beansprucht sind Böden in Läden und Eingangsbereichen. Wir reinigen sie nach Zeit und schätzen den Aufwand vorab.",
         "lokal_titel": "Schlossstadt, Fußgängerzone, Gewerbegebiet: Böden in Brühl",
@@ -210,8 +210,8 @@ INHALT = {
         "kontakt_titel": "Grundreinigung in Brühl anfragen",
     },
     "wesseling": {
-        "titel": "Grundreinigung Wesseling: 38 €/Std. | Clean Connect",
-        "meta": "Grundreinigung in Wesseling für Sozialräume, Werkstätten und Wohnanlagen. 38 € netto pro Stunde, ab 150 € je Auftrag, mehrere Objekte an einem Tag.",
+        "titel": "Grundreinigung Wesseling: Preis berechnen | Clean Connect",
+        "meta": "Grundreinigung in Wesseling für Sozialräume, Werkstätten und Wohnanlagen. 38 € netto (45,22 € inkl. MwSt.) pro Stunde, mehrere Objekte an einem Tag.",
         "h1": "Grundreinigung in Wesseling<span>für Sozialräume im Chemieumfeld, Werkstätten und Wohnanlagen in Keldenich.</span>",
         "einstieg": "Wesseling ist klein genug, dass wir mehrere Objekte an einem Tag verbinden können. Das hilft bei der Grundreinigung, weil Maschine und Team nur einmal anfahren.",
         "lokal_titel": "Chemiestandort am Rhein: was Böden in Wesseling aushalten",
@@ -239,8 +239,8 @@ INHALT = {
         "kontakt_titel": "Grundreinigung in Wesseling anfragen",
     },
     "bergheim": {
-        "titel": "Grundreinigung Bergheim: 38 €/Std. netto | Clean Connect",
-        "meta": "Grundreinigung in Bergheim: Verwaltungen, Praxen und Wohnsiedlungen, Böden gründlich gereinigt. 38 € netto pro Stunde, ab 150 € je Auftrag, Aufwand vorab.",
+        "titel": "Grundreinigung Bergheim: Preis berechnen | Clean Connect",
+        "meta": "Grundreinigung in Bergheim: Verwaltungen, Praxen und Wohnsiedlungen, Böden gründlich gereinigt. 38 € netto (45,22 € inkl. MwSt.) pro Stunde, Aufwand vorab.",
         "h1": 'Grundreinigung in Bergheim<span>für Verwaltungsgebäude, Kanzleien in Quadrath-Ichendorf und Wohnanlagen.</span>',
         "einstieg": "Bergheim ist die Kreisstadt des Rhein-Erft-Kreises und liegt mitten im Strukturwandel. Wir reinigen Böden in Büros, Praxen und Wohnanlagen gründlich und nennen den Aufwand vorher.",
         "lokal_titel": 'Kreisstadt Bergheim: Böden in Verwaltung und Wohnanlage',
@@ -269,8 +269,8 @@ INHALT = {
         "kontakt_titel": "Grundreinigung in Bergheim anfragen",
     },
     "troisdorf": {
-        "titel": "Grundreinigung Troisdorf: 38 €/Std. | Clean Connect",
-        "meta": "Grundreinigung in Troisdorf: Böden in Werkstätten, Büros und Wohnanlagen gründlich gereinigt. 38 € netto pro Stunde, ab 150 € je Auftrag. Aufwand vorab.",
+        "titel": "Grundreinigung Troisdorf: Preis berechnen | Clean Connect",
+        "meta": "Grundreinigung in Troisdorf: Böden in Werkstätten, Büros und Wohnanlagen gründlich gereinigt. 38 € netto (45,22 € inkl. MwSt.) pro Stunde. Aufwand vorab.",
         "h1": "Grundreinigung in Troisdorf<span>für Sozialräume in Hallenbetrieben, Büros in Spich und Läden an der Kölner Straße.</span>",
         "einstieg": "Troisdorf ist traditionell ein Industriestandort. Produktionshallen und Werkstätten verschmutzen Böden anders als ein Büro, und das schlägt sich in der Zeit nieder. Wir nennen Ihnen den Aufwand vorher.",
         "lokal_titel": "Kunststoff, Chemie und Flughafennähe: Böden in Troisdorf",

@@ -6,7 +6,7 @@ Preise rechnet seiten/unterhaltsreinigung.py über beispiel_unterhalt(), hier st
 INHALT = {
     "leverkusen": {
         "titel": "Unterhaltsreinigung Leverkusen: 32 €/Std. netto",
-        "meta": "Unterhaltsreinigung in Leverkusen für Büros, Praxen und Läden in Wiesdorf, Opladen und Schlebusch: 32 € netto je Stunde, ab 280 € im Monat.",
+        "meta": "Unterhaltsreinigung in Leverkusen für Büros, Praxen und Läden in Wiesdorf, Opladen und Schlebusch: 32 € netto (38,08 € inkl. MwSt.) je Stunde.",
         "h1": "Unterhaltsreinigung in Leverkusen<span>Feste Einsatztage für Büros, Praxen und Läden zwischen Wiesdorf und Opladen.</span>",
         "einstieg": "Wer in Leverkusen ein Objekt betreibt, braucht eine Reinigung, die Woche für Woche gleich verlässlich läuft. Wir legen mit Ihnen Tage, Bereiche und Stundenumfang fest und rechnen den Einsatz mit 32 € netto je Stunde ab.",
         "lokal_titel": "Was Leverkusener Objekte voneinander unterscheidet",
@@ -38,8 +38,8 @@ INHALT = {
         "kontakt_text": "Nennen Sie uns Fläche und Nutzung. Wir melden uns binnen 24 Stunden an Werktagen und sehen uns das Objekt kostenlos an.",
     },
     "bergisch-gladbach": {
-        "titel": "Unterhaltsreinigung Bergisch Gladbach ab 32 €/Std.",
-        "meta": "Unterhaltsreinigung in Bergisch Gladbach, Bensberg und Refrath für Kanzleien, Praxen und Läden: 32 € netto je Stunde, mindestens 280 € im Monat.",
+        "titel": "Unterhaltsreinigung Bergisch Gladbach ab 32 €/Std. netto",
+        "meta": "Unterhaltsreinigung in Bergisch Gladbach, Bensberg und Refrath für Kanzleien, Praxen und Läden: 32 € netto (38,08 € inkl. MwSt.) je Stunde.",
         "h1": "Unterhaltsreinigung in Bergisch Gladbach<span>Für Kanzleien, Praxen und Läden in Stadtmitte, Bensberg und Refrath.</span>",
         "einstieg": 'Die laufende Reinigung Ihrer Praxis, Kanzlei oder Ihres Ladens in Bergisch Gladbach legen wir deshalb mit kurzen Wegen und festen Tagen fest.',
         "lokal_titel": "Mehrstöckig, hanglastig, nah",
@@ -72,7 +72,7 @@ INHALT = {
     },
     "frechen": {
         "titel": "Unterhaltsreinigung Frechen: 32 €/Std. netto",
-        "meta": "Unterhaltsreinigung in Frechen für Läden, Büros und Gewerbebetriebe: 32 € netto je Stunde, ab 280 € im Monat, Anfahrt inklusive. Wochenplan online.",
+        "meta": "Unterhaltsreinigung in Frechen für Läden, Büros und Gewerbebetriebe: 32 € netto (38,08 € inkl. MwSt.) je Stunde, Anfahrt inklusive. Wochenplan online.",
         "h1": "Unterhaltsreinigung in Frechen<span>Laufende Reinigung für Läden an der Hauptstraße und Büros in den Gewerbegebieten.</span>",
         "einstieg": "Frechen grenzt an Köln-Lindenthal und ist über die A4 schnell erreichbar. Wir reinigen Läden, Büros und kleine Betriebe nach einem festen Plan, mit Stundenumfang und Einsatztagen, die Sie vorher kennen.",
         "lokal_titel": "Frechen zwischen Einkaufsstraße und Gewerbegebiet",
@@ -104,7 +104,7 @@ INHALT = {
     },
     "huerth": {
         "titel": "Unterhaltsreinigung Hürth: 32 €/Std. netto",
-        "meta": 'Unterhaltsreinigung in Hürth für Büros, Kitas und Läden: 32 € netto pro Stunde, ab 280 € im Monat. Wochenplan und Zeit schätzen.',
+        "meta": 'Unterhaltsreinigung in Hürth für Büros, Kitas und Läden: 32 € netto (38,08 € inkl. MwSt.) pro Stunde. Wochenplan und Zeit schätzen.',
         "h1": "Unterhaltsreinigung in Hürth<span>Laufende Reinigung für Büros, Kitas und Läden in Hermülheim, Efferen und Kalscheuren.</span>",
         "einstieg": "Hürth liegt südwestlich von Köln, Efferen und Kalscheuren sind die nächsten Stadtteile an der Grenze. Für Büros, Kitas und Läden planen wir feste Einsatztage und legen den Stundenumfang schriftlich fest.",
         "lokal_titel": 'Büros, Chemiepark und Einkaufszentrum',
@@ -136,7 +136,7 @@ INHALT = {
     },
     "pulheim": {
         "titel": "Unterhaltsreinigung Pulheim: 32 €/Std. netto",
-        "meta": "Unterhaltsreinigung in Pulheim, Brauweiler und Stommeln für Praxen, Büros und Handwerksbetriebe: 32 € netto je Stunde, ab 280 € im Monat. Plan selbst legen.",
+        "meta": "Unterhaltsreinigung in Pulheim, Brauweiler und Stommeln für Praxen, Büros und Handwerksbetriebe: 32 € netto (38,08 € inkl. MwSt.) je Stunde.",
         "h1": "Unterhaltsreinigung in Pulheim<span>Feste Termine für Praxen, Kanzleien und Betriebe in Pulheim-Mitte, Brauweiler und Stommeln.</span>",
         "einstieg": "Pulheim ist weitläufig und eher ruhig. Büros und Praxen liegen in Pulheim über viele Ortsteile verstreut. Wir legen mit Ihnen feste Tage fest.",
         "lokal_titel": "Viele Ortsteile, ein Plan",
@@ -169,7 +169,7 @@ INHALT = {
     },
     "bruehl": {
         "titel": "Unterhaltsreinigung Brühl: 32 €/Std. netto",
-        "meta": "Unterhaltsreinigung in Brühl für Läden an der Uhlstraße, Kanzleien, Praxen und Gewerbe: 32 € netto je Stunde, ab 280 € im Monat. Wochenplan online.",
+        "meta": "Unterhaltsreinigung in Brühl für Läden an der Uhlstraße, Kanzleien, Praxen und Gewerbe: 32 € netto (38,08 € inkl. MwSt.) je Stunde. Wochenplan online.",
         "h1": 'Unterhaltsreinigung in Brühl<span>Für Läden rund um den Markt, Kanzleien am Rathaus und Betriebe in Brühl.</span>',
         "einstieg": "Von Köln aus erreichen Sie Brühl in Richtung Südwesten über die A553. Wir halten Läden, Kanzleien und Betriebe nach festem Plan sauber, mit Einsatztagen, die zu Ihrem Geschäftsrhythmus passen.",
         "lokal_titel": "Zwischen Schloss, Rathaus und Gewerbegebiet",
@@ -201,7 +201,7 @@ INHALT = {
     },
     "wesseling": {
         "titel": "Unterhaltsreinigung Wesseling: 32 €/Std. netto",
-        "meta": "Unterhaltsreinigung in Wesseling für Büros, Verwaltungen und Praxen im Umfeld der Chemie- und Energiebetriebe: 32 € netto je Stunde, ab 280 € im Monat.",
+        "meta": "Unterhaltsreinigung in Wesseling für Büros, Verwaltungen und Praxen im Umfeld der Chemie- und Energiebetriebe: 32 € netto (38,08 € inkl. MwSt.) je Stunde.",
         "h1": "Unterhaltsreinigung in Wesseling<span>Für Verwaltungen, Büros und Praxen am Rhein, gebündelt an einem Einsatztag.</span>",
         "einstieg": "Wesseling ist klein, die Wege sind kurz. Wir besprechen gern, mehrere Objekte in einer Tour zu verbinden. Das hält den Plan einfach, bei 32 € netto je Stunde und festen Einsatztagen.",
         "lokal_titel": "Chemie, Verwaltung und Zentrum",
@@ -234,7 +234,7 @@ INHALT = {
     },
     "bergheim": {
         "titel": "Unterhaltsreinigung Bergheim: 32 €/Std. netto",
-        "meta": "Unterhaltsreinigung in Bergheim für Verwaltungen, Praxen, Kanzleien und Gewerbe: 32 € netto je Stunde, ab 280 € im Monat, feste Einsatztage.",
+        "meta": "Unterhaltsreinigung in Bergheim für Verwaltungen, Praxen, Kanzleien und Gewerbe: 32 € netto (38,08 € inkl. MwSt.) je Stunde, feste Einsatztage.",
         "h1": "Unterhaltsreinigung in Bergheim<span>Feste Einsatztage für Verwaltungen, Praxen und Büros in Bergheim-Mitte und Quadrath-Ichendorf.</span>",
         "einstieg": "Als Kreisstadt des Rhein-Erft-Kreises liegt Bergheim an der Erft, wir erreichen es über A61 und A4. Wir legen für Ihre Büros und Praxen feste Tage fest, an denen wir kommen.",
         "lokal_titel": "Kreisstadt im Strukturwandel",
@@ -266,7 +266,7 @@ INHALT = {
     },
     "troisdorf": {
         "titel": "Unterhaltsreinigung Troisdorf: 32 €/Std. netto",
-        "meta": "Unterhaltsreinigung in Troisdorf für Büros, Betriebe und Läden in Troisdorf-Mitte, Spich und Sieglar: 32 € netto je Stunde, ab 280 € im Monat.",
+        "meta": "Unterhaltsreinigung in Troisdorf für Büros, Betriebe und Läden in Troisdorf-Mitte, Spich und Sieglar: 32 € netto (38,08 € inkl. MwSt.) je Stunde.",
         "h1": "Unterhaltsreinigung in Troisdorf<span>Büros, Betriebe und Läden in Troisdorf-Mitte, Spich und Sieglar.</span>",
         "einstieg": "Troisdorf erreichen wir von Rath/Heumar über A3 und A59, ohne die Rheinbrücken zu queren. Wir reinigen Büros und Betriebe nach festem Plan.",
         "lokal_titel": "Industriestadt mit wachsendem Dienstleistungsbereich",

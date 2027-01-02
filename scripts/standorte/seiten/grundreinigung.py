@@ -4,7 +4,7 @@ Leistung PVC/Linoleum 12, Fliesen 14, Naturstein 9, Teppich 18 m² je Std. (03.1
 Preis 38 € netto/Std. als Spanne (×0,9 bis ×1,15, auf 10 € gerundet), mindestens 150 € je Auftrag (beispiel_stunden). Neue Einpflege mit Schutzfilm ist nicht enthalten.
 Texte: inhalte/grundreinigung.py.
 """
-from seiten.gemeinsam import (gebiet_chips, ORTE, LEISTUNGEN, ORT_REIHENFOLGE, e, eur, zahl, kopf, nav, fragen_html, kontakt, karte,
+from seiten.gemeinsam import (gebiet_chips, inkl, ORTE, LEISTUNGEN, ORT_REIHENFOLGE, e, eur, zahl, kopf, nav, fragen_html, kontakt, karte,
                               nachbar_links, weitere_leistungen, vorher_nachher, fuss, km_buero, STUNDE, MINDEST_AUFTRAG,
                               beispiel_stunden, pruefe_inhalt, spanne_txt, RECHEN_HINWEIS)
 from inhalte.grundreinigung import INHALT
@@ -29,6 +29,8 @@ def grund_std(flaeche, belag, zustand):
 
 
 CSS = """
+/* Preis inkl. MwSt. (PAngV) */
+.brutto{display:block;font-weight:800}
 :root{--sand:#efe7d8;--sand2:#e3d8c3;--papier:#faf6ee;--stein:#2b2723;--leise:#625848;--linie:#cfc2a8;--braun:#7a5f2e;--tief:#3a342d}
 body{background:var(--sand);color:var(--stein)}
 a{color:#6b4f1c}
@@ -86,7 +88,7 @@ legend{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--l
 .zustaende .opt .in{min-height:48px;align-content:center;justify-items:center;text-align:center}
 .ergebnis{background:var(--stein);color:#efe7d8;padding:26px;display:grid;gap:14px}
 .ergebnis .l{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#cdbf9f}
-.ergebnis .gross{font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:38px;line-height:1.1;font-variant-numeric:tabular-nums;color:#fff}
+.ergebnis .gross{font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:clamp(21px,2.6vw,28px);line-height:1.2;font-variant-numeric:tabular-nums;color:#fff}
 .ergebnis .mitte{font-size:17px;font-variant-numeric:tabular-nums}
 .ergebnis .verfahren{border-top:1px solid #5a5146;padding-top:14px;font-size:15px;color:#e3d9c4}
 .ergebnis .klein{font-size:13px;color:#cdbf9f}
@@ -96,7 +98,7 @@ legend{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--l
 .beispiel .huelle{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 40px;align-items:center}
 .beispiel .l{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#cdbf9f}
 .beispiel .rechenhinweis{font-size:13.5px;color:#cdbf9f;margin-top:8px}
-.beispiel b{font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(26px,5vw,44px);color:#fff;font-variant-numeric:tabular-nums}
+.beispiel b{font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(20px,4vw,30px);line-height:1.3;color:#fff;font-variant-numeric:tabular-nums}
 .beispiel p{max-width:720px}
 .weg{margin-top:18px;font-size:14px;color:var(--leise)}
 .weg b{font-family:'Plus Jakarta Sans',sans-serif;font-size:20px;color:var(--stein)}
@@ -138,7 +140,7 @@ legend{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--l
 .cc-knopf{display:inline-flex;align-items:center;min-height:46px;padding:12px 22px;background:var(--sand2);color:#2b2723!important;font-weight:700;text-decoration:none;border-radius:6px}
 @media (max-width:900px){.optionen{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:820px){.hero-raster,.boeden-raster,.karte-raster,.fragen-raster,.gebiet-raster,.cc-kontakt,.beispiel .huelle,.vn-reihe{grid-template-columns:1fr}.fragen-raster h2{position:static}.cc-kontakt{padding:26px}.hero-raster{gap:28px}}
-@media (max-width:460px){.zeile{grid-template-columns:1fr}.ergebnis .gross{font-size:32px}}
+@media (max-width:460px){.zeile{grid-template-columns:1fr}.ergebnis .gross{font-size:22px}}
 """
 
 SKRIPT = r"""
@@ -158,7 +160,9 @@ SKRIPT = r"""
     var kosten = h * SATZ, u = Math.floor(kosten * 0.9 / 10 + 0.5) * 10, o = Math.floor(kosten * 1.15 / 10 + 0.5) * 10;
     document.getElementById('b-zeit').textContent = 'rund ' + fmt(h) + ' Stunden';
     document.getElementById('b-preis').textContent = o < MIN ? MIN.toLocaleString('de-DE') + ' € netto (Mindestauftrag)' : 'ca. ' + Math.max(MIN, u).toLocaleString('de-DE') + '–' + o.toLocaleString('de-DE') + ' € netto';
-    document.getElementById('b-hinweis').textContent = o < MIN ? 'Mindestauftrag von 150 € netto, weil ' + fmt(h) + ' Stunden zu 38 € darunter liegen.' : fmt(fl) + ' m² ' + B[belag][1] + ', ' + zu + ' verschmutzt, zu 38 € netto je Stunde.';
+    document.getElementById('b-hinweis').textContent = o < MIN ? 'Mindestauftrag, weil ' + fmt(h) + ' Stunden zu 38 € netto (45,22 € inkl. MwSt.) darunter liegen.' : fmt(fl) + ' m² ' + B[belag][1] + ', ' + zu + ' verschmutzt, zu 38 € netto (45,22 € inkl. MwSt.) je Stunde.';
+    var br = function (x) { return Math.round(x * 119 / 100).toLocaleString('de-DE'); };
+    document.getElementById('b-brutto').textContent = (o < MIN ? '178,50 €' : 'ca. ' + br(Math.max(MIN, u)) + '–' + br(o) + ' €') + ' inkl. MwSt.';
     document.getElementById('b-verfahren').textContent = V[belag];
   }
   f.addEventListener('input', rechne); f.addEventListener('change', rechne); rechne();
@@ -195,7 +199,7 @@ def render(ort):
     belag_opts = optionen("belag", [(k, v[1], k) for k, v in BELAG.items()], b["belag"])
     zust_opts = optionen("zustand", [("normal", "normal", None), ("stark", "stark", None)], b["zustand"])
     kosten_txt = (f"{MINDEST_AUFTRAG} € netto (Mindestauftrag)" if mindest else f"ca. {spanne_txt(unten, oben)} netto")
-    hinweis0 = (f"Mindestauftrag von 150 € netto, weil {std_txt} Stunden zu 38 € darunter liegen." if mindest
+    hinweis0 = (f"Mindestauftrag, weil {std_txt} Stunden zu 38 € netto darunter liegen." if mindest
                 else f"{zahl(b['flaeche'])} m² {BELAG[b['belag']][1]}, {b['zustand']} verschmutzt, zu 38 € netto je Stunde.")
     teile = [
         kopf(LK, ort, i["titel"], i["meta"], CSS, i["fragen"], bild=None,
@@ -225,14 +229,14 @@ def render(ort):
         f'<div class="zeile"><div><label class="k" for="b-flaeche">Fläche in m²</label><input class="zahl" id="b-flaeche" name="flaeche" type="number" min="10" max="5000" step="1" inputmode="numeric" value="{b["flaeche"]}"></div>'
         f'<fieldset><legend>Verschmutzung</legend><div class="zustaende">{zust_opts}</div></fieldset></div></form>'
         '<div class="ergebnis" aria-live="polite"><span class="l">Geschätzt</span>'
-        f'<span class="gross" id="b-preis">{kosten_txt}</span><span class="mitte" id="b-zeit">rund {std_txt} Stunden</span>'
+        f'<span class="gross" id="b-preis">{kosten_txt}</span><span class="gross brutto" id="b-brutto">{"" if mindest else "ca. "}{inkl(unten, oben)} inkl. MwSt.</span><span class="mitte" id="b-zeit">rund {std_txt} Stunden</span>'
         f'<span class="klein" id="b-hinweis">{e(hinweis0)}</span>'
         f'<p class="verfahren" id="b-verfahren">{e(BELAG[b["belag"]][2])}</p>'
         '<span class="klein">Eine neue Einpflege mit Schutzfilm ist nicht enthalten. '
         + e(RECHEN_HINWEIS) + '</span>'
         f'<a href="../?quelle=grund-{ort}#kontakt">Angebot anfragen</a></div></div></div></section>',
         # Rechenbeispiel
-        f'<section class="beispiel"><div class="huelle"><div><span class="l">Rechenbeispiel</span><b>{kosten_txt.replace("ca. ", "")}</b></div>'
+        f'<section class="beispiel"><div class="huelle"><div><span class="l">Rechenbeispiel</span><b>{kosten_txt.replace("ca. ", "")}</b><b class="brutto">{inkl(unten, oben)} inkl. MwSt.</b></div>'
         f'<div><p>{e(b["text"])} Das sind rund {std_txt} Stunden zu 38 € netto'
         + (", also der Mindestauftrag." if mindest else f", zusammen {spanne_txt(unten, oben)} netto.") + f'</p><p class="rechenhinweis">{e(RECHEN_HINWEIS)}</p></div></div></section>',
         # Einsätze

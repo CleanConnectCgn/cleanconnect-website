@@ -9,7 +9,7 @@ vom 04.11.2026). Nur Fakten, die auch auf der Website oder in unseren Angeboten
 stehen. Neue Fragen hier eintragen und build.py laufen lassen.
 """
 
-STAND = ("2026-12-02", "Dezember 2026")
+STAND = ("2027-01-02", "Januar 2027")
 
 # (Gruppe, [(Frage, Antwort, (Link, Linktext) oder None, Quelle)])
 import bewertungen as BEW  # noqa: E402
@@ -50,7 +50,8 @@ FRAGEN = [
          "Wie viele Stunden ein Einsatz braucht, klären wir vorher bei einer Besichtigung oder anhand von Fotos.",
          ("preise.html", "Alle Preise"), "suche"),
         ("Sind die Preise netto oder brutto?",
-         "Alle Preise auf dieser Website sind Nettopreise. Dazu kommt die gesetzliche Umsatzsteuer, derzeit 19 %.",
+         "Sie finden beide. Zuerst steht der Nettopreis für Unternehmen, dahinter der Preis inkl. 19 % MwSt., den Privatkunden und "
+         "Eigentümergemeinschaften bezahlen.",
          None, "suche"),
         ("Gibt es günstigere Preise für mehrere Objekte?",
          "Ja. Betreuen wir mehrere Häuser oder Standorte für Sie, zum Beispiel als Hausverwaltung, sprechen wir über "
@@ -79,7 +80,7 @@ FRAGEN = [
          None, "mail"),
         ("Geht auch eine einmalige Reinigung ohne Vertrag?",
          "Ja, Glasreinigung, Grundreinigung und Bauendreinigung buchen Sie auch einmalig ohne Reinigungsvertrag. Der "
-         "Mindestauftrag für einmalige Reinigungen liegt bei 150 € netto (gilt nicht für die Erstreinigung).",
+         "Mindestauftrag für einmalige Reinigungen liegt bei 150 € netto, außer bei der Erstreinigung.",
          None, "mail"),
     ]),
     ("Ablauf im Alltag", [

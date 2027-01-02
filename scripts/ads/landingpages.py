@@ -23,6 +23,8 @@ HIER = os.path.dirname(os.path.abspath(__file__))
 WURZEL = os.path.dirname(os.path.dirname(HIER))
 sys.path.insert(0, os.path.join(WURZEL, "scripts", "standorte"))
 import bewertungen as BW  # noqa: E402
+sys.path.insert(0, os.path.join(WURZEL, "scripts"))
+from brutto import ergaenze as brutto_ergaenze  # noqa: E402
 
 ZIEL = os.path.join(WURZEL, "lp")
 
@@ -607,7 +609,7 @@ def formular(v, L, S, lid):
       <div class="hp" aria-hidden="true"><label for="f-bot">Nicht ausfüllen</label><input type="checkbox" name="botcheck" id="f-bot" tabindex="-1"></div>
       <button type="submit" class="btn btn-p" id="f-btn">{VARIANTEN[v]['cta']} &rarr;</button>
       <div class="fmsg" id="f-msg-box" role="status" aria-live="polite" tabindex="-1" hidden></div>
-      <p class="fnote">* Pflichtfeld. Mit dem Absenden stimmen Sie unserer <a href="../datenschutz.html">Datenschutzerklärung</a> zu.</p>
+      <p class="fnote">* Pflichtfeld. Wie wir Ihre Daten verarbeiten, steht in unserer <a href="../datenschutz.html">Datenschutzerklärung</a>.</p>
     </form>
   </div>
 </section>"""
@@ -860,7 +862,7 @@ def wechsel_seite(stadt):
       <div class="hp" aria-hidden="true"><label for="f-bot">Nicht ausfüllen</label><input type="checkbox" name="botcheck" id="f-bot" tabindex="-1"></div>
       <button type="submit" class="btn btn-p" id="f-btn">Wechsel anfragen &rarr;</button>
       <div class="fmsg" id="f-msg-box" role="status" aria-live="polite" tabindex="-1" hidden></div>
-      <p class="fnote">* Pflichtfeld. Mit dem Absenden stimmen Sie unserer <a href="../datenschutz.html">Datenschutzerklärung</a> zu.</p>
+      <p class="fnote">* Pflichtfeld. Wie wir Ihre Daten verarbeiten, steht in unserer <a href="../datenschutz.html">Datenschutzerklärung</a>.</p>
     </form>
   </div>
 </section>"""
@@ -906,12 +908,12 @@ def main():
             for v in VARIANTEN:
                 name = f"{leistung}-{stadt}-{v}.html"
                 with open(os.path.join(ZIEL, name), "w", encoding="utf-8") as f:
-                    f.write(seite(leistung, stadt, v))
+                    f.write(brutto_ergaenze(seite(leistung, stadt, v)))
                 liste.append(name)
     for stadt in STAEDTE:
         name = f"wechsel-{stadt}.html"
         with open(os.path.join(ZIEL, name), "w", encoding="utf-8") as f:
-            f.write(wechsel_seite(stadt))
+            f.write(brutto_ergaenze(wechsel_seite(stadt)))
         liste.append(name)
     print(f"{len(liste)} Seiten in lp/ geschrieben")
 
